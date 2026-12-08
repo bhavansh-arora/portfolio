@@ -870,3 +870,124 @@ html[data-theme="forest"]{
 .msg .q b{display:block;font-size:.7rem;margin-bottom:2px}
 .chat-follow{font-family:var(--serif);font-size:clamp(1.35rem,2.2vw,1.8rem);line-height:1.2;color:var(--text-dim);margin-top:22px;max-width:30ch}
 .chat-follow em{color:var(--brand-hi);font-style:italic}
+
+/* ==========================================================================
+   LUXE LAYER: gilded type, layered gradient lighting, foil buttons,
+   gold-edged glowing cards, animated borders on lead-capture elements
+   ========================================================================== */
+:root{--accent2-rgb:64,104,160}
+html[data-theme="bordeaux"]{--accent2-rgb:128,40,72}
+html[data-theme="forest"]{--accent2-rgb:46,112,92}
+:root{
+  --foil:linear-gradient(100deg,var(--brand-lo) 0%,var(--brand) 18%,var(--brand-hi) 34%,#fbf1d6 46%,var(--brand-hi) 56%,var(--brand) 72%,var(--brand-lo) 90%,var(--brand) 100%);
+  --foil-dark:linear-gradient(100deg,#5e4416 0%,var(--brand-lo) 25%,var(--brand) 48%,var(--brand-lo) 70%,#5e4416 100%);
+  --gold-btn:linear-gradient(135deg,var(--brand-hi) 0%,var(--brand) 42%,var(--brand-lo) 100%);
+}
+@property --ang{syntax:"<angle>";inherits:false;initial-value:0deg}
+@keyframes foil{to{background-position:-200% 0}}
+@keyframes spinAng{to{--ang:360deg}}
+@keyframes spin{to{transform:translate(-50%,-50%) rotate(360deg)}}
+@keyframes drift{0%{transform:translate(0,0) scale(1)}50%{transform:translate(-4%,3%) scale(1.08)}100%{transform:translate(3%,-2%) scale(.96)}}
+
+/* gilded headline words */
+.h1 em,.h2 em,.h3 em,.display em,.chat-quote em,.chat-follow em,.foot-top h2 em,.founder blockquote em,.serif-em{
+  background-image:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;
+  animation:foil 9s linear infinite;padding-right:.04em}
+.light .h1 em,.light .h2 em,.light .h3 em,.light .display em{background-image:var(--foil-dark);animation:none}
+.hero h1 em .char{color:var(--brand-hi);-webkit-text-fill-color:var(--brand-hi)}
+.numbers b,.hero-stats b{background:linear-gradient(180deg,var(--text) 35%,var(--brand-hi) 140%);-webkit-background-clip:text;background-clip:text;color:transparent}
+.numbers b sup{-webkit-text-fill-color:var(--brand)}
+.kicker-num,.svc .num{background:var(--foil);background-size:200% 100%;-webkit-background-clip:text;background-clip:text;color:transparent}
+
+/* layered lighting on dark sections (alternating so no two look the same) */
+main > .section:not(.light),main > section.hs,main > .section-tight,.phero{
+  background:
+    radial-gradient(55% 45% at 88% 0%,rgba(var(--accent2-rgb),.20),transparent 70%),
+    radial-gradient(45% 40% at 0% 100%,rgba(var(--brand-rgb),.09),transparent 70%),
+    var(--ink)}
+main > .section:not(.light):nth-of-type(even){
+  background:
+    radial-gradient(50% 45% at 8% 0%,rgba(var(--brand-rgb),.10),transparent 70%),
+    radial-gradient(55% 50% at 100% 100%,rgba(var(--accent2-rgb),.18),transparent 70%),
+    var(--ink)}
+.section.light{
+  background:
+    radial-gradient(60% 55% at 100% 0%,rgba(var(--brand-rgb),.16),transparent 65%),
+    radial-gradient(55% 55% at 0% 100%,rgba(var(--accent2-rgb),.08),transparent 65%),
+    linear-gradient(180deg,var(--paper) 0%,var(--paper-2) 100%)}
+/* gold hairline between dark sections */
+main > .section:not(.light)::after,main > .section-tight::after,.cta::after{
+  content:"";position:absolute;top:0;left:50%;width:min(760px,72%);height:1px;transform:translateX(-50%);
+  background:linear-gradient(90deg,transparent,rgba(var(--brand-rgb),.55) 50%,transparent);pointer-events:none}
+.hero-glow{animation:drift 22s ease-in-out infinite alternate}
+
+/* strip + nav */
+.strip{background:linear-gradient(90deg,var(--ink-2),var(--ink-3) 50%,var(--ink-2));-webkit-mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent);mask-image:linear-gradient(90deg,transparent,#000 8%,#000 92%,transparent)}
+.nav.is-scrolled{border-color:transparent;background:linear-gradient(180deg,rgba(var(--ink-rgb),.96),rgba(var(--ink-rgb),.88))}
+.nav.is-scrolled::after{content:"";position:absolute;left:0;right:0;bottom:-1px;height:1px;background:linear-gradient(90deg,transparent,rgba(var(--brand-rgb),.65),transparent)}
+
+/* foil buttons with sheen; gradient-ring ghost buttons */
+.btn:not(.btn-ghost):not(.btn-dark){background:var(--gold-btn);color:var(--ink);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),inset 0 -1px 0 rgba(0,0,0,.15),0 10px 30px -14px var(--brand-glow)}
+.btn:not(.btn-ghost):not(.btn-dark):hover{box-shadow:inset 0 1px 0 rgba(255,255,255,.45),0 18px 44px -14px rgba(var(--brand-rgb),.65)}
+.btn::before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 25%,rgba(255,255,255,.55) 50%,transparent 75%);transform:translateX(-130%);transition:transform .9s var(--ease-out);pointer-events:none}
+.btn:hover::before{transform:translateX(130%)}
+.btn-ghost{border-color:transparent;background:linear-gradient(135deg,rgba(var(--brand-rgb),.10),rgba(var(--accent2-rgb),.08))}
+.btn-ghost::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1px;pointer-events:none;
+  background:linear-gradient(135deg,var(--brand-hi),rgba(var(--brand-rgb),.25) 45%,var(--brand) 100%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0)}
+.btn-ghost::before{background:linear-gradient(110deg,transparent 25%,rgba(var(--brand-rgb),.25) 50%,transparent 75%)}
+.btn-dark{background:linear-gradient(135deg,var(--ink-3),var(--ink));box-shadow:inset 0 1px 0 rgba(255,255,255,.08)}
+.light .btn-ghost{background:linear-gradient(135deg,rgba(var(--brand-rgb),.10),transparent)}
+
+/* glowing, gold-edged cards (spotlight follows the cursor via --mx/--my) */
+.card,.step,.aside-card,.form-card,.hs-end,.takeaways{
+  border-color:rgba(var(--brand-rgb),.2);
+  background:
+    radial-gradient(420px circle at var(--mx,-50%) var(--my,-50%),rgba(var(--brand-rgb),.14),transparent 45%),
+    linear-gradient(160deg,rgba(var(--text-rgb),.06),rgba(var(--text-rgb),.012) 45%,rgba(var(--accent2-rgb),.10)),
+    var(--ink-2);
+  box-shadow:inset 0 1px 0 rgba(255,255,255,.06),0 30px 60px -40px rgba(0,0,0,.7)}
+.light .card,.light .step,.quote,.light .form-card,.author-box,.side-cta,.inline-cta.alt{
+  border-color:rgba(var(--brand-rgb),.28);
+  background:
+    radial-gradient(420px circle at var(--mx,-50%) var(--my,-50%),rgba(var(--brand-rgb),.16),transparent 45%),
+    linear-gradient(160deg,#fffefb,var(--card) 50%,rgba(var(--brand-rgb),.06));
+  box-shadow:inset 0 1px 0 #fff,0 30px 60px -42px rgba(var(--text-ink-rgb),.45)}
+.card:hover,.step:hover,.quote:hover{border-color:rgba(var(--brand-rgb),.5)}
+.inline-cta{background:radial-gradient(70% 120% at 100% 0%,rgba(var(--brand-rgb),.22),transparent 60%),linear-gradient(135deg,var(--ink-3),var(--ink))}
+.takeaways{background:radial-gradient(80% 120% at 100% 0%,rgba(var(--brand-rgb),.16),transparent 60%),linear-gradient(160deg,var(--ink-3),var(--ink))}
+
+/* animated gold border on the key lead-capture elements */
+.url-demo,.form-card{position:relative}
+.url-demo::after,.form-card::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;pointer-events:none;z-index:3;
+  background:conic-gradient(from var(--ang),transparent 0 55%,var(--brand-lo) 66%,var(--brand-hi) 78%,var(--brand) 86%,transparent 96%);
+  -webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask:linear-gradient(#000 0 0) content-box exclude,linear-gradient(#000 0 0);
+  animation:spinAng 7s linear infinite}
+.url-demo{background:linear-gradient(160deg,var(--ink-3),var(--ink));box-shadow:0 50px 100px -40px rgba(var(--text-ink-rgb),.6),0 0 80px -30px rgba(var(--brand-rgb),.45)}
+.badge-free{background:var(--gold-btn);box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 30px -8px var(--brand-glow)}
+
+/* imagery: gold-edged frames */
+.wcard .media,.tpl-media,.cover,.founder-photo{box-shadow:0 0 0 1px rgba(var(--brand-rgb),.18),0 40px 80px -45px rgba(0,0,0,.85)}
+.wcard:hover .media{box-shadow:0 0 0 1px rgba(var(--brand-rgb),.5),0 40px 90px -40px rgba(var(--brand-rgb),.35)}
+.ind::after{background:linear-gradient(to top,rgba(var(--ink-rgb),.96) 22%,rgba(var(--ink-rgb),.5) 60%,rgba(var(--accent2-rgb),.22))}
+.ind{border-color:rgba(var(--brand-rgb),.22)}
+.ind:hover{border-color:rgba(var(--brand-rgb),.55);box-shadow:0 30px 70px -40px rgba(var(--brand-rgb),.45)}
+.phone-x{box-shadow:0 0 0 1.5px rgba(var(--brand-rgb),.35),0 60px 120px -40px rgba(0,0,0,.9),0 0 140px -30px rgba(var(--brand-rgb),.45)}
+
+/* CTA: slowly rotating halo behind the final call to action */
+.cta{background:radial-gradient(60% 60% at 50% 50%,rgba(var(--accent2-rgb),.16),transparent 70%),var(--ink)}
+.cta .wrap{position:relative;z-index:1}
+.cta-halo{position:absolute;left:50%;top:50%;width:min(980px,130vw);aspect-ratio:1;border-radius:50%;transform:translate(-50%,-50%);pointer-events:none;filter:blur(50px);opacity:.9;
+  background:conic-gradient(from 0deg,transparent,rgba(var(--brand-rgb),.28) 12%,transparent 30%,rgba(var(--accent2-rgb),.32) 52%,transparent 70%,rgba(var(--brand-hi-rgb),.18) 86%,transparent);
+  animation:spin 34s linear infinite}
+
+/* footer + misc */
+.footer{background:radial-gradient(60% 50% at 50% 100%,rgba(var(--brand-rgb),.14),transparent 70%),radial-gradient(50% 50% at 100% 0%,rgba(var(--accent2-rgb),.14),transparent 70%),linear-gradient(180deg,var(--ink-2),var(--ink))}
+.seg input:checked+span{background:var(--gold-btn)}
+.chip[aria-pressed="true"]{background:var(--gold-btn)}
+.progress{box-shadow:0 0 12px rgba(var(--brand-rgb),.7)}
+@media (prefers-reduced-motion:reduce){.cta-halo,.hero-glow,.url-demo::after,.form-card::after{animation:none}}
+.light .kicker-num,.light .svc .num{background-image:var(--foil-dark)}
+.hero{background:radial-gradient(55% 60% at 82% 18%,rgba(var(--accent2-rgb),.34),transparent 70%),radial-gradient(45% 55% at 8% 95%,rgba(var(--brand-rgb),.16),transparent 70%),linear-gradient(180deg,var(--ink) 0%,var(--ink-2) 100%)}
+.gl.on{opacity:.42}
+@media (max-width:760px){.gl.on{opacity:.3}}

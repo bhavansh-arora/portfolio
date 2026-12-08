@@ -269,6 +269,7 @@ def faq_block(faqs, light=False, title="Questions, <em>answered.</em>", eyebrow=
 def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None):
     lead = lead or f"Tell us about your business and we'll design a live homepage preview, free, usually {SITE['preview_turnaround']}. No card. No contract. No pressure."
     return f"""<section class="cta" aria-labelledby="cta-h">
+  <span class="cta-halo" aria-hidden="true"></span>
   <div class="wrap">
     <img class="cta-bunny" src="/assets/img/brand/bunny.webp" alt="" width="64" height="64" loading="lazy">
     <h2 class="h1 rv" id="cta-h">{title}</h2>

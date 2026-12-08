@@ -61,7 +61,7 @@
     if (h1 && Split) {
       $$(".line > span", h1).forEach(function (s) { s.style.animation = "none"; s.style.transform = "none"; });
       var sp = new Split(h1, { type: "chars", charsClass: "char" });
-      G.from(sp.chars, { yPercent: 110, rotateX: -80, opacity: 0, transformOrigin: "50% 100%", stagger: 0.022, duration: 1.1, ease: "expo.out", delay: 0.05 });
+      G.from(sp.chars, { yPercent: 110, rotateX: -80, opacity: 0, transformOrigin: "50% 100%", stagger: 0.022, duration: 1.1, ease: "expo.out", delay: 0.05, onComplete: function () { sp.revert(); } });
     }
     var aside = $(".hero-aside");
     if (aside) setTimeout(function () { aside.classList.add("drawn"); }, 900);
@@ -231,6 +231,15 @@
         b.style.translate = mx * 0.22 + "px " + my * 0.32 + "px";
       });
       b.addEventListener("mouseleave", function () { b.style.transition = "translate .6s cubic-bezier(.3,1.6,.5,1),transform .35s,box-shadow .35s,background .25s"; b.style.translate = "0 0"; setTimeout(function () { b.style.transition = ""; }, 600); });
+    });
+
+    // spotlight glow that follows the cursor on cards
+    $$(".card, .step, .quote, .aside-card, .form-card, .hs-end, .author-box, .side-cta, .takeaways").forEach(function (c) {
+      c.addEventListener("mousemove", function (e) {
+        var r = c.getBoundingClientRect();
+        c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
+      });
+      c.addEventListener("mouseleave", function () { c.style.removeProperty("--mx"); c.style.removeProperty("--my"); });
     });
 
     // 3D tilt + glare on project media
