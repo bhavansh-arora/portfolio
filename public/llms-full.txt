@@ -65,9 +65,9 @@ Author: Bhavansh Arora · Updated 2026-11-16
 Real price ranges for small business websites in 2026, what drives the cost up or down, and how to avoid paying for things you don't need.
 
 Key takeaways:
-- Most small business websites cost between $1,500 and $10,000 to build professionally
+- What you pay depends on scope, features and who builds it, not on page count alone
 - Page count matters less than features like booking, payments and custom design
-- Ongoing costs (domain, hosting, maintenance) usually run $10 to $150 a month
+- Plan for the running costs too: domain, hosting, email and maintenance
 - A fixed quote and a preview before you pay removes most of the risk
 
 "How much does a website cost?" is the first question almost every business owner asks us, and the honest answer is a range. A website is closer to a renovation than a product on a shelf: the price depends on what you're building, who builds it and how much of the thinking is done for you.
@@ -131,16 +131,6 @@ The build is a one-off. These are not:
 
 A fair all-in running cost for most small businesses is $20 to $100 a month. If you're being quoted $300 a month for "hosting" on a five-page site, ask exactly what's included. We cover this in detail in our website maintenance guide (/blog/website-maintenance-guide/).
 
-## Three sample budgets
-
-To make this concrete, here's how three common projects typically price out.
-
-**A one-page site for a new coach.** A single long page with an about section, services, testimonials and a booking link. Expect $800 to $2,500 depending on design polish and whether copy is included.
-
-**A lead-generation site for a local service business.** Eight to fifteen pages: home, about, a page per service, a few location pages, reviews, contact and a quote form. Expect $3,000 to $8,000 with proper SEO setup.
-
-**A booking or e-commerce site.** A salon with online booking and deposits, or a store with 50 products and Stripe checkout. Expect $5,000 to $15,000 depending on the catalog and integrations.
-
 ## How to avoid overpaying
 
 1. **Get a fixed quote, in writing.** Hourly billing puts all the risk on you. A fixed price for a defined scope puts it where it belongs.
@@ -175,7 +165,7 @@ Author: Bhavansh Arora · Updated 2026-11-16
 An honest comparison of custom-built websites and DIY builders like Wix and Squarespace: cost, speed, SEO, flexibility and when each one makes sense.
 
 Key takeaways:
-- Builders are the right choice when you're starting out and budget matters more than polish
+- Builders are the right choice when you're just starting out and speed matters more than polish
 - Custom sites win on speed, flexibility, SEO control and standing out from competitors
 - The real cost of DIY is your time and the leads a generic site doesn't convert
 - Many businesses start on a builder and move to custom once the website becomes a sales channel
@@ -1113,7 +1103,7 @@ What website maintenance actually involves, what it should cost for a small busi
 
 Key takeaways:
 - Maintenance covers security, backups, updates, performance and content
-- Costs range from almost nothing for static sites to $50 to $300 a month for complex ones
+- Static sites need very little upkeep; complex CMS and e-commerce sites need regular care
 - WordPress needs the most upkeep because of plugins
 - A 30-minute monthly check catches most problems early
 
@@ -3985,7 +3975,7 @@ Author: Bhavansh Arora · Updated 2026-11-16
 An honest comparison of Squarespace, Showit, Pixieset and custom-built websites for wedding photographers: cost, speed, SEO, design freedom and when to switch.
 
 Key takeaways:
-- Templates are a sensible start when you're new and budget is tight
+- Templates are a sensible start when you're new and still finding your style
 - Custom wins on speed, uniqueness and SEO control, which matter most in competitive cities
 - The biggest cost of a template is looking like everyone else
 - Switching platforms is safe if redirects are handled properly
@@ -10850,10 +10840,10 @@ Author: Bhavansh Arora · Updated 2026-11-16
 Realistic mobile app development costs in 2026, what drives the price, how React Native reduces it, ongoing costs and how to budget for an MVP.
 
 Key takeaways:
-- A focused MVP typically costs $15,000 to $40,000; complex apps cost far more
+- Start with a focused MVP and grow it with real user feedback
 - Features, design, backend and integrations drive cost more than screen count
 - React Native lets one codebase serve iOS and Android
-- Budget 15 to 20% of the build cost each year for maintenance
+- Plan for ongoing maintenance from day one; apps need regular updates
 
 App pricing is confusing because "an app" can mean a simple booking tool or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
 
@@ -10931,7 +10921,7 @@ It's why it's our default for client apps. Fully native development still makes 
 
 Operating systems update every year. Devices change. Libraries need patching. An app left alone slowly breaks. Budget for it from day one.
 
-## How to keep the budget under control
+## How to keep the scope under control
 
 ### Build an MVP
 

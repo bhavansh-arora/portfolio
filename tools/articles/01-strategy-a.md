@@ -3,7 +3,7 @@ title: How Much Does a Website Cost for a Small Business in 2026?
 desc: Real price ranges for small business websites in 2026, what drives the cost up or down, and how to avoid paying for things you don't need.
 cat: strategy
 kw: website cost, small business website cost, how much does a website cost, web design pricing
-takeaways: Most small business websites cost between $1,500 and $10,000 to build professionally | Page count matters less than features like booking, payments and custom design | Ongoing costs (domain, hosting, maintenance) usually run $10 to $150 a month | A fixed quote and a preview before you pay removes most of the risk
+takeaways: What you pay depends on scope, features and who builds it, not on page count alone | Page count matters less than features like booking, payments and custom design | Plan for the running costs too: domain, hosting, email and maintenance | A fixed quote and a preview before you pay removes most of the risk
 ---
 "How much does a website cost?" is the first question almost every business owner asks us, and the honest answer is a range. A website is closer to a renovation than a product on a shelf: the price depends on what you're building, who builds it and how much of the thinking is done for you.
 
@@ -68,16 +68,6 @@ A fair all-in running cost for most small businesses is $20 to $100 a month. If 
 
 [[cta]]
 
-## Three sample budgets
-
-To make this concrete, here's how three common projects typically price out.
-
-**A one-page site for a new coach.** A single long page with an about section, services, testimonials and a booking link. Expect $800 to $2,500 depending on design polish and whether copy is included.
-
-**A lead-generation site for a local service business.** Eight to fifteen pages: home, about, a page per service, a few location pages, reviews, contact and a quote form. Expect $3,000 to $8,000 with proper SEO setup.
-
-**A booking or e-commerce site.** A salon with online booking and deposits, or a store with 50 products and Stripe checkout. Expect $5,000 to $15,000 depending on the catalog and integrations.
-
 ## How to avoid overpaying
 
 1. **Get a fixed quote, in writing.** Hourly billing puts all the risk on you. A fixed price for a defined scope puts it where it belongs.
@@ -108,7 +98,7 @@ title: Custom Website vs Wix vs Squarespace: Which Should You Choose?
 desc: An honest comparison of custom-built websites and DIY builders like Wix and Squarespace: cost, speed, SEO, flexibility and when each one makes sense.
 cat: strategy
 kw: custom website vs wix, squarespace vs custom website, website builder vs web designer
-takeaways: Builders are the right choice when you're starting out and budget matters more than polish | Custom sites win on speed, flexibility, SEO control and standing out from competitors | The real cost of DIY is your time and the leads a generic site doesn't convert | Many businesses start on a builder and move to custom once the website becomes a sales channel
+takeaways: Builders are the right choice when you're just starting out and speed matters more than polish | Custom sites win on speed, flexibility, SEO control and standing out from competitors | The real cost of DIY is your time and the leads a generic site doesn't convert | Many businesses start on a builder and move to custom once the website becomes a sales channel
 ---
 Website builders have made it possible for anyone to get online in a weekend. So why do businesses still pay for custom websites? Because "online" and "winning customers online" are different goals.
 

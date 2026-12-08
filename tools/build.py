@@ -6,6 +6,7 @@
 No dependencies. Copy lives in tools/content.py and project data in tools/projects.json.
 """
 import math
+import re
 import datetime
 import html
 import json
@@ -910,7 +911,7 @@ def cover(a, big=False, eager=False):
     w = 1200 if big else 640
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
     return (f'<div class="cover art{" big" if big else ""}" style="--hue:{c["hue"]}">'
-            f'<img src="/assets/img/blog/{a["slug"]}-{w}.webp" width="{w}" height="{w * 10 // 16}" alt="Illustration: {esc(a["title"])}" {load}>'
+            f'<img src="/assets/img/blog/{a["slug"]}-{w}.webp" width="{w}" height="{w * 10 // 16}" alt="Diagram: {esc(a["title"])}" {load}>'
             f'<span class="cover-cat">{esc(c["short"])}</span></div>')
 
 
@@ -1066,7 +1067,9 @@ def build_blog():
     os.makedirs(os.path.join(OUT, "blog"), exist_ok=True)
     open(os.path.join(OUT, "blog", "feed.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom"><channel><title>Code Bunny Blog</title><link>{BASE}/blog/</link><atom:link href="{BASE}/blog/feed.xml" rel="self" type="application/rss+xml"/><description>Website, SEO and lead generation guides for small businesses.</description><language>en</language><lastBuildDate>{rfc(TODAY)}</lastBuildDate>{items}</channel></rss>\n')
     # data for OG image renderer
-    json.dump([{"slug": a["slug"], "title": a["title"], "cat": BCATS[a["cat"]]["name"], "hue": BCATS[a["cat"]]["hue"], "shot": pick_shot(a), "key": a["cat"], "kw": (a.get("kw") or [a["title"]])[0]} for a in ARTICLES], open(os.path.join(ROOT, ".og-blog.json"), "w"))
+    json.dump([{"slug": a["slug"], "title": a["title"], "cat": BCATS[a["cat"]]["name"], "hue": BCATS[a["cat"]]["hue"], "shot": pick_shot(a), "key": a["cat"], "kw": (a.get("kw") or [a["title"]])[0],
+                "heads": [h for h in re.findall(r"^## (.+)$", a["body"], re.M) if not re.search(r"frequently asked|budget|\$", h, re.I)],
+                "takeaways": a.get("takeaways") or []} for a in ARTICLES], open(os.path.join(ROOT, ".og-blog.json"), "w"))
 
 
 def cat_chips(active):

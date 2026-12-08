@@ -207,7 +207,7 @@ title: Website Maintenance: What It Is, What It Costs and What You Can Skip
 desc: What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
 cat: strategy
 kw: website maintenance, website maintenance cost, website care plan, website upkeep
-takeaways: Maintenance covers security, backups, updates, performance and content | Costs range from almost nothing for static sites to $50 to $300 a month for complex ones | WordPress needs the most upkeep because of plugins | A 30-minute monthly check catches most problems early
+takeaways: Maintenance covers security, backups, updates, performance and content | Static sites need very little upkeep; complex CMS and e-commerce sites need regular care | WordPress needs the most upkeep because of plugins | A 30-minute monthly check catches most problems early
 ---
 A website isn't finished at launch. Like a shop, it needs someone to sweep the floor, change the window display and make sure the lock works. The good news: for most small business sites, that's not much work, and you shouldn't be paying a fortune for it.
 

@@ -1476,3 +1476,10 @@ html[data-theme="dark"] .hero h1{max-width:13ch}
 .ln-mask{padding:.04em .08em .28em;margin:-.04em -.08em -.28em}
 .hero h1 .line{padding-bottom:.2em;margin-bottom:-.2em}
 .h1 em,.h2 em,.display em,.chat-quote em{padding-bottom:.08em}
+.post-wrap{padding-top:calc(120px + clamp(40px,5vw,64px))}
+
+/* diagram covers carry their own label */
+.cover.art .cover-cat{display:none}
+.cover.art,.cover.art.big{aspect-ratio:16/10}
+.post-cover .cover.art{max-width:1040px;margin-inline:auto}
+.bcard:hover .cover.art img,.bfeat:hover .cover.art img{transform:none}

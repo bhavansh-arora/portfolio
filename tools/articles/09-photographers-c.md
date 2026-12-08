@@ -203,7 +203,7 @@ title: Squarespace vs Custom Websites for Photographers
 desc: An honest comparison of Squarespace, Showit, Pixieset and custom-built websites for wedding photographers: cost, speed, SEO, design freedom and when to switch.
 cat: photographers
 kw: squarespace for photographers, showit vs custom website, photography website platform, custom website for photographers
-takeaways: Templates are a sensible start when you're new and budget is tight | Custom wins on speed, uniqueness and SEO control, which matter most in competitive cities | The biggest cost of a template is looking like everyone else | Switching platforms is safe if redirects are handled properly
+takeaways: Templates are a sensible start when you're new and still finding your style | Custom wins on speed, uniqueness and SEO control, which matter most in competitive cities | The biggest cost of a template is looking like everyone else | Switching platforms is safe if redirects are handled properly
 ---
 Most wedding photographers start on Squarespace, Showit, Pixieset or a similar builder, and for good reason: they're affordable, attractive and quick to set up. The question isn't whether they're good. It's whether they're still the right tool once your business depends on standing out.
 

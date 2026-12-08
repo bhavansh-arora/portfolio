@@ -394,7 +394,7 @@ title: How Much Does a Mobile App Cost in 2026?
 desc: Realistic mobile app development costs in 2026, what drives the price, how React Native reduces it, ongoing costs and how to budget for an MVP.
 cat: tech
 kw: mobile app cost, how much does an app cost, react native app cost, app development pricing
-takeaways: A focused MVP typically costs $15,000 to $40,000; complex apps cost far more | Features, design, backend and integrations drive cost more than screen count | React Native lets one codebase serve iOS and Android | Budget 15 to 20% of the build cost each year for maintenance
+takeaways: Start with a focused MVP and grow it with real user feedback | Features, design, backend and integrations drive cost more than screen count | React Native lets one codebase serve iOS and Android | Plan for ongoing maintenance from day one; apps need regular updates
 ---
 App pricing is confusing because "an app" can mean a simple booking tool or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
 
@@ -472,7 +472,7 @@ It's why it's our default for client apps. Fully native development still makes 
 
 Operating systems update every year. Devices change. Libraries need patching. An app left alone slowly breaks. Budget for it from day one.
 
-## How to keep the budget under control
+## How to keep the scope under control
 
 ### Build an MVP
 
