@@ -54,7 +54,7 @@ def load_articles():
             for line in meta_txt.strip().splitlines():
                 k, v = line.split(":", 1)
                 meta[k.strip()] = v.strip()
-            a = {"slug": slug.strip(), "title": meta["title"], "desc": meta["desc"], "cat": meta["cat"],
+            a = {"slug": slug.strip(), "title": meta["title"], "seo": meta.get("seo", meta["title"]), "desc": meta["desc"], "cat": meta["cat"],
                  "kw": [k.strip() for k in meta.get("kw", "").split(",") if k.strip()],
                  "takeaways": [t.strip() for t in meta.get("takeaways", "").split("|") if t.strip()],
                  "date": meta.get("date", LAUNCH), "updated": meta.get("updated", meta.get("date", LAUNCH)), "body": body.strip()}

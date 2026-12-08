@@ -1,5 +1,6 @@
 === ecommerce-website-guide
 title: Building an E-commerce Website: Shopify vs Custom, and What You Need
+seo: E-commerce Website Guide: Shopify vs Custom Build
 desc: How to build an e-commerce website for a small business: choosing between Shopify and custom, essential pages, product pages that sell, checkout and SEO.
 cat: tech
 kw: ecommerce website guide, shopify vs custom ecommerce, build online store, ecommerce for small business

@@ -1,5 +1,6 @@
 === website-redesign-checklist
 title: The Website Redesign Checklist: 30 Steps to Relaunch Without Losing Traffic
+seo: Website Redesign Checklist: 30 Steps, No Lost Traffic
 desc: A 30-step website redesign checklist covering planning, content, SEO redirects, testing and launch, so your new site keeps its rankings and wins more leads.
 cat: strategy
 kw: website redesign checklist, website relaunch, redesign website seo, website migration checklist
@@ -292,6 +293,7 @@ Compare scope first. The cheapest quote often leaves out copywriting, SEO or mob
 
 === website-ownership-explained
 title: Do You Really Own Your Website? Domains, Hosting and Code Explained
+seo: Do You Own Your Website? Domains, Hosting, Code
 desc: Many business owners discover too late that they don't control their own website. Here's what ownership really means and how to check yours in ten minutes.
 cat: strategy
 kw: website ownership, who owns my website, domain ownership, website hosting explained

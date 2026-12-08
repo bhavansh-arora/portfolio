@@ -1,5 +1,6 @@
 === google-business-profile-photographers
 title: Google Business Profile for Wedding Photographers: Setup and Optimisation
+seo: Google Business Profile for Wedding Photographers
 desc: How wedding photographers and videographers can set up and optimise a Google Business Profile to appear in map results and win more local enquiries.
 cat: photographers
 kw: google business profile photographers, google my business wedding photographer, local seo photographers, photographer google maps
@@ -301,6 +302,7 @@ Yes. We'll design a [free preview](/free-website-preview/) of your homepage to c
 
 === reviews-for-wedding-vendors
 title: How Wedding Vendors Can Get More Reviews (Without Feeling Awkward)
+seo: How Wedding Vendors Can Get More Reviews
 desc: A simple system for wedding photographers, videographers and vendors to collect more Google and platform reviews, with timing tips and message templates.
 cat: photographers
 kw: wedding vendor reviews, how to get more google reviews, wedding photographer reviews, ask clients for reviews

@@ -204,6 +204,7 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 
 === website-maintenance-guide
 title: Website Maintenance: What It Is, What It Costs and What You Can Skip
+seo: Website Maintenance: What You Need and What to Skip
 desc: What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
 cat: strategy
 kw: website maintenance, website maintenance cost, website care plan, website upkeep

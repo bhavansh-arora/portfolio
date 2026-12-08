@@ -110,7 +110,7 @@ def faq_schema(faqs):
 NAV = [("Work", "/work/"), ("Services", "/services/"), ("Industries", "/industries/"), ("Templates", "/templates/"), ("Blog", "/blog/"), ("About", "/about/"), ("Contact", "/contact/")]
 
 
-def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False, preload_img=None, og_type="website", extra_meta=""):
+def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False, preload_img=None, og_type="website", extra_meta="", og_title=None):
     url = BASE + path
     full_title = title if ("Code Bunny" in title or len(title) > 47) else f"{title} | Code Bunny"
     graph = {"@context": "https://schema.org", "@graph": org_graph() + [
@@ -141,6 +141,8 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
 <link rel="canonical" href="{url}">
+<link rel="alternate" hreflang="en" href="{url}">
+<link rel="alternate" hreflang="x-default" href="{url}">
 <meta name="robots" content="{'noindex, follow' if noindex else 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}">
 <meta name="author" content="{SITE['founder']}">
 <meta name="theme-color" content="{THEME_COLOR}">
@@ -148,15 +150,17 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Code Bunny">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="{esc(full_title)}">
+<meta property="og:title" content="{esc(og_title or full_title)}">
 <meta property="og:description" content="{esc(desc)}">
 <meta property="og:url" content="{url}">
 <meta property="og:image" content="{BASE}/assets/img/og/{og_image}">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
-<meta property="og:image:alt" content="Code Bunny: web design and development studio">
+<meta property="og:image:type" content="image/jpeg">
+<meta property="og:image:alt" content="{esc(og_title or full_title)}">
+<meta name="twitter:image:alt" content="{esc(og_title or full_title)}">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="{esc(full_title)}">
+<meta name="twitter:title" content="{esc(og_title or full_title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{BASE}/assets/img/og/{og_image}">
 <link rel="icon" href="/favicon.ico" sizes="48x48">
@@ -869,7 +873,7 @@ def build_templates():
 {faq_block(faqs)}
 {cta_block('Don\'t see your niche? <em>We\'ll design it.</em>')}"""
     items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": f"{t['key']} website template: {P[t['slug']]['name']}", "description": t["desc"], "image": f"{BASE}/assets/img/work/{t['slug']}-1200.webp", "brand": {"@type": "Brand", "name": "Code Bunny"}, "url": P[t["slug"]]["url"]}} for i, t in enumerate(TEMPLATES)]
-    page("/templates/", body, title="Ready-Made Websites for Sale", desc="Buy a ready-made, professionally designed website for beauty, salons, clinics, dentists, interiors, furniture, events, solar or manufacturing. Source code included.",
+    page("/templates/", body, title="Ready-Made Websites for Sale", desc="Buy a ready-made, professionally designed website for salons, clinics, dentists, interiors, furniture, events, solar or manufacturing. Source code included.",
          schema=[crumbs_schema([("Home", "/"), ("Templates", "/templates/")]), {"@type": "ItemList", "itemListElement": items}, faq_schema(faqs)], active="/templates/")
 
 
@@ -1104,11 +1108,17 @@ def build_blog():
             "publisher": {"@id": ORG_ID}, "mainEntityOfPage": {"@id": BASE + path + "#webpage"}, "articleSection": c["name"],
             "keywords": a["kw"], "wordCount": a["words"], "inLanguage": "en", "isAccessibleForFree": True,
             "about": [{"@type": "Thing", "name": k} for k in a["kw"][:3]],
+            "alternativeHeadline": a["seo"] if a["seo"] != a["title"] else None,
+            "timeRequired": f"PT{a['minutes']}M", "url": BASE + path,
+            "speakable": {"@type": "SpeakableSpecification", "cssSelector": [".post-hero h1", ".takeaways"]},
         }
+        art_schema = {k: v for k, v in art_schema.items() if v is not None}
         schema = [crumbs_schema(trail), art_schema] + ([faq_schema([(q, ans) for q, ans in faqs])] if faqs else [])
         extra = (f'<meta property="article:published_time" content="{a["date"]}T09:00:00+00:00">\n<meta property="article:modified_time" content="{a["updated"]}T09:00:00+00:00">\n'
                  f'<meta property="article:author" content="{BASE}/about/">\n<meta property="article:section" content="{esc(c["name"])}">\n' + "".join(f'<meta property="article:tag" content="{esc(k)}">\n' for k in a["kw"]))
-        page(path, body, title=a["title"], desc=a["desc"], schema=schema, active="/blog/", og_image=f"blog/{a['slug']}.jpg", og_type="article", extra_meta=extra)
+        extra += (f'<meta name="twitter:label1" content="Written by">\n<meta name="twitter:data1" content="{SITE["founder"]}">\n'
+                  f'<meta name="twitter:label2" content="Reading time">\n<meta name="twitter:data2" content="{a["minutes"]} min read">\n')
+        page(path, body, title=a["seo"], og_title=a["title"], desc=a["desc"], schema=schema, active="/blog/", og_image=f"blog/{a['slug']}.jpg", og_type="article", extra_meta=extra)
         LASTMOD[path] = a["updated"]
         feed_items.append(a)
 
@@ -1141,7 +1151,7 @@ def build_blog():
 {cta_block()}"""
     blog_schema = {"@type": "Blog", "@id": BASE + "/blog/#blog", "name": "Code Bunny Blog", "url": BASE + "/blog/", "publisher": {"@id": ORG_ID}, "inLanguage": "en",
                    "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{BASE}/blog/{a['slug']}/", "datePublished": a["date"]} for a in ARTICLES]}
-    page("/blog/", body, title="Blog: Website, SEO & Lead Generation Guides", desc=f"{len(ARTICLES)} free guides on small business websites, SEO, AI search, web design and lead generation from Code Bunny.", schema=[crumbs_schema([("Home", "/"), ("Blog", "/blog/")]), blog_schema], active="/blog/")
+    page("/blog/", body, title="Blog: Website, SEO & Lead Generation Guides", desc=f"{len(ARTICLES)} free, practical guides on small business websites, SEO, AI search, web design and lead generation from the Code Bunny studio.", schema=[crumbs_schema([("Home", "/"), ("Blog", "/blog/")]), blog_schema], active="/blog/")
 
     # RSS
     def rfc(iso):
@@ -1177,7 +1187,7 @@ def build_privacy():
   <h2>Who processes it</h2><p>Form submissions are delivered to our inbox through <a href="https://formsubmit.co" rel="noopener">FormSubmit</a>. Our site is hosted on our own server. Links to WhatsApp open WhatsApp's own service, which has its own privacy policy.</p>
   <h2>Your rights</h2><p>You can ask us to see, correct or delete the information you've sent us at any time. Email <a href="mailto:{SITE['email']}">{SITE['email']}</a>.</p>
 </div></section>"""
-    page("/privacy/", body, title="Privacy Policy", desc="How Code Bunny collects, uses and protects the information you share through our website forms.", schema=[crumbs_schema([("Home", "/"), ("Privacy", "/privacy/")])])
+    page("/privacy/", body, title="Privacy Policy", desc="How Code Bunny collects, uses and protects the information you share through our website forms and WhatsApp, in short, plain English.", schema=[crumbs_schema([("Home", "/"), ("Privacy", "/privacy/")])])
 
 
 def build_404():
@@ -1237,8 +1247,19 @@ def build_meta_files():
         if p in ("/free-website-preview/", "/work/", "/services/", "/blog/"): return "0.9"
         if p.startswith("/blog/category/"): return "0.6"
         return "0.8" if p.count("/") <= 3 and not p.startswith("/blog/") else "0.7"
-    urls = "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{LASTMOD.get(p, TODAY)}</lastmod><priority>{pri(p)}</priority></url>" for p in SITEMAP)
-    open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">{urls}</urlset>\n')
+    def images(p):  # main content images per page, for Google Images
+        f = os.path.join(OUT, p.strip("/"), "index.html") if p.endswith("/") else os.path.join(OUT, p.lstrip("/"))
+        try:
+            t = open(f).read()
+        except OSError:
+            return ""
+        seen = []
+        for m in re.findall(r'/assets/img/(?:work|blog)/[\w-]+-1200\.webp', t):
+            if m not in seen:
+                seen.append(m)
+        return "".join(f"<image:image><image:loc>{BASE}{m}</image:loc></image:image>" for m in seen[:12])
+    urls = "".join(f"<url><loc>{BASE}{p}</loc><lastmod>{LASTMOD.get(p, TODAY)}</lastmod><priority>{pri(p)}</priority>{images(p)}</url>" for p in SITEMAP)
+    open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">{urls}</urlset>\n')
 
     ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User",
                "Google-Extended", "GoogleOther", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "meta-externalagent", "MistralAI-User", "YouBot", "CCBot", "Amazonbot"]

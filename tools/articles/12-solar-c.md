@@ -125,6 +125,7 @@ Explain why you chose it. A confident recommendation is more reassuring than a l
 
 === commercial-solar-website
 title: Commercial and Agricultural Solar: Website Content That Wins B2B Deals
+seo: Commercial & Agricultural Solar Websites That Win B2B
 desc: How to present commercial and agricultural solar on your website: what business and farm buyers look for, the content they need and how to capture enquiries.
 cat: solar
 kw: commercial solar website, agricultural solar marketing, b2b solar lead generation, solar for business content
@@ -251,6 +252,7 @@ Real numbers are far more persuasive. If a client prefers privacy, use ranges an
 
 === solar-website-examples
 title: Solar Website Examples from Four Countries (and What They Do Well)
+seo: Solar Website Examples from Four Countries
 desc: Five solar company websites from Ireland, Canada, the USA and New Zealand, with a breakdown of the design and lead-generation ideas worth borrowing.
 cat: solar
 kw: solar website examples, best solar websites, solar company website design examples, solar installer website inspiration

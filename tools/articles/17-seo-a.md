@@ -1,5 +1,6 @@
 === ai-search-optimization
 title: How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews
+seo: Get Your Business Cited by ChatGPT & Google AI Overviews
 desc: A practical guide to AI search optimisation (GEO) for small businesses: how AI assistants choose sources and what to change on your website to get cited.
 cat: seo
 kw: ai search optimization, generative engine optimization, get mentioned in chatgpt, google ai overviews seo, llms.txt
@@ -478,6 +479,7 @@ Lab scores change immediately. Field data in Search Console updates over about 2
 
 === title-tags-meta-descriptions
 title: Title Tags and Meta Descriptions: How to Write Them (With Examples)
+seo: How to Write Title Tags & Meta Descriptions
 desc: How to write title tags and meta descriptions that rank and get clicked, with formulas, length guidance and examples for small business pages.
 cat: seo
 kw: title tags, meta descriptions, how to write title tags, seo titles, meta description examples

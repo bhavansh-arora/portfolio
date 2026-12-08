@@ -211,6 +211,7 @@ They cover the basics. Custom sites offer more control over speed and structure,
 
 === wedding-videographer-website
 title: Wedding Videographer Website: Showcasing Films Without Slowing Down
+seo: Wedding Videographer Websites: Films Without Lag
 desc: How to build a wedding videography website that puts your films front and centre, loads quickly, and converts couples into enquiries.
 cat: photographers
 kw: wedding videographer website, wedding film website, videography website design, wedding filmmaker website
@@ -395,6 +396,7 @@ Review them at least once a year, or whenever you're booking more than about 70%
 
 === venue-pages-for-photographers
 title: Venue Pages: The Most Underrated SEO Strategy for Wedding Photographers
+seo: Venue Pages: SEO Strategy for Wedding Photographers
 desc: How wedding photographers and videographers can use venue pages and real-wedding posts to rank on Google and reach couples who have already booked a venue.
 cat: photographers
 kw: wedding venue pages seo, venue guides for photographers, wedding photographer venue seo, real wedding blog posts

@@ -222,6 +222,7 @@ The programme pages. They're where families decide.
 
 === manufacturer-website-b2b
 title: Websites for Manufacturers: Turning Technical Buyers into B2B Leads
+seo: Websites for Manufacturers: Turn Buyers into B2B Leads
 desc: How manufacturers and industrial suppliers can use their website to generate quote requests: capabilities, product catalogs, proof of quality and RFQ forms.
 cat: local
 kw: manufacturer website, industrial website design, b2b manufacturing lead generation, product catalog website

@@ -102,6 +102,7 @@ A phone number people can tap, followed closely by reviews.
 
 === online-booking-for-small-business
 title: Online Booking for Small Businesses: How to Add It to Your Website
+seo: Online Booking for Small Business: How to Add It
 desc: How to add online booking to a small business website: choosing a tool, embedding it well, taking deposits, reducing no-shows and avoiding common mistakes.
 cat: local
 kw: online booking system, add booking to website, appointment scheduling small business, online appointments
@@ -202,6 +203,7 @@ Yes. Most tools integrate with Stripe, Square or PayPal for deposits and full pa
 
 === whatsapp-for-business-website
 title: Adding WhatsApp to Your Website: A Practical Guide for Small Businesses
+seo: How to Add WhatsApp to Your Business Website
 desc: How and why to add a WhatsApp chat button to your business website, with setup steps, message templates, etiquette and tips for turning chats into customers.
 cat: local
 kw: whatsapp button website, whatsapp for business, click to chat whatsapp, whatsapp business website integration

@@ -1,5 +1,6 @@
 === wedding-photographer-blog-ideas
 title: 40 Blog Post Ideas for Wedding Photographers (That Bring in Enquiries)
+seo: 40 Blog Post Ideas for Wedding Photographers
 desc: Forty blog post ideas for wedding photographers and videographers, grouped by goal: ranking for venues, answering couples' questions and showing your style.
 cat: photographers
 kw: wedding photographer blog ideas, photography blog post ideas, what to blog about photographer, wedding blog topics
@@ -115,6 +116,7 @@ Yes. Instagram is for discovery; Google is where couples research venues and ven
 
 === photography-website-speed
 title: How to Make Your Photography Website Load Fast (Without Losing Quality)
+seo: Make Your Photography Website Load Fast
 desc: Practical steps to speed up an image-heavy photography website: formats, sizing, lazy loading, galleries and video, with no visible loss in quality.
 cat: photographers
 kw: photography website speed, optimize images for web photographers, fast photography website, image compression photographers

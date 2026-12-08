@@ -96,6 +96,7 @@ It helps with SEO and gives you content for social. Recipes, practical guides an
 
 === career-coach-website
 title: Career Coach Website Guide: Win Clients Who Are Ready for a Change
+seo: Career Coach Website Guide: Win Ready-to-Change Clients
 desc: What a career coach website needs to attract and convert professionals: niche positioning, proof of outcomes, packages and a simple booking path.
 cat: coaches
 kw: career coach website, career coaching website, career transition coach, job search coach website

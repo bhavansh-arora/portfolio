@@ -1,5 +1,6 @@
 === website-copywriting-guide
 title: Website Copywriting for Small Businesses: Words That Win Customers
+seo: Website Copywriting Guide for Small Businesses
 desc: A practical guide to writing website copy for a small business: headlines, service pages, about pages, calls to action and editing tips that lift conversions.
 cat: design
 kw: website copywriting, small business website copy, how to write website content, web copy tips
@@ -146,6 +147,7 @@ Whenever your services, prices or proof change, and review everything at least y
 
 === landing-page-vs-website
 title: Landing Page vs Website: What's the Difference and Which Do You Need?
+seo: Landing Page vs Website: Which Do You Need?
 desc: The difference between a landing page and a full website, when to use each, and what a high-converting landing page should include.
 cat: design
 kw: landing page vs website, what is a landing page, landing page for small business, one page website
