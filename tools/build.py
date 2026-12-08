@@ -1128,6 +1128,38 @@ def build_redirect_stubs():
         open(os.path.join(OUT, old), "w").write(f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{BASE}{new}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={new}"><script>location.replace("{new}"+location.search)</script><a href="{new}">This page has moved</a>')
 
 
+
+_IMG_HASH = {}
+
+
+def bust_images():
+    """Append a content hash to every /assets/img/ URL in the built HTML, so browsers
+    fetch an image again whenever it changes (images are cached for 30 days)."""
+    import hashlib
+    rx = re.compile(r'((?:https://(?:www\.)?codebunny\.net)?/assets/img/[\w./-]+\.(?:webp|png|jpe?g|svg|gif|avif))(?![\w?])')
+
+    def ver(m):
+        url = m.group(1)
+        rel = re.sub(r"^https://(?:www\.)?codebunny\.net", "", url)
+        fp = os.path.join(OUT, rel.lstrip("/"))
+        if fp not in _IMG_HASH:
+            _IMG_HASH[fp] = hashlib.md5(open(fp, "rb").read()).hexdigest()[:10] if os.path.isfile(fp) else ""
+        h = _IMG_HASH[fp]
+        return f"{url}?v={h}" if h else url
+
+    n = 0
+    for root, _, files in os.walk(OUT):
+        for f in files:
+            if not f.endswith(".html"):
+                continue
+            fp = os.path.join(root, f)
+            src = open(fp, encoding="utf-8").read()
+            out = rx.sub(ver, src)
+            if out != src:
+                open(fp, "w", encoding="utf-8").write(out)
+                n += 1
+    return n
+
 def build_meta_files():
     def pri(p):
         if p == "/": return "1.0"
@@ -1185,4 +1217,5 @@ if __name__ == "__main__":
     build_home(); build_work(); build_services(); build_industries(); build_templates()
     build_about(); build_contact(); build_preview(); build_privacy(); build_404()
     build_blog(); build_redirect_stubs(); build_meta_files()
-    print(f"{len(ARTICLES)} articles. Built {len(SITEMAP)} indexable pages into {os.path.normpath(OUT)}")
+    n_busted = bust_images()
+    print(f"{len(ARTICLES)} articles. Built {len(SITEMAP)} indexable pages into {os.path.normpath(OUT)} ({n_busted} pages with versioned images)")
