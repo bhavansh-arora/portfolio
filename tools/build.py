@@ -121,7 +121,7 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
     pre = f'<link rel="preload" as="image" href="{preload_img}" fetchpriority="high">' if preload_img else ""
     loader_flag = "true" if path == "/" else "false"
     boot = ('<script>(function(h){h.className=h.className.replace("no-js","js");try{if(' + loader_flag +
-            '&&!sessionStorage.getItem("cbv")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)h.classList.add("is-loading")}catch(e){}})(document.documentElement)</script>')
+            '&&!sessionStorage.getItem("cbv")&&!matchMedia("(prefers-reduced-motion: reduce)").matches)h.classList.add("is-loading");if(sessionStorage.getItem("cbpt")){sessionStorage.removeItem("cbpt");if(!matchMedia("(prefers-reduced-motion: reduce)").matches)h.classList.add("pt-in")}}catch(e){}})(document.documentElement)</script>')
     return f"""<!doctype html>
 <html lang="en" class="no-js" data-theme="{SITE.get('theme', 'heritage')}">
 <head>
@@ -164,6 +164,7 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <script type="application/ld+json">{json.dumps(graph, ensure_ascii=False, separators=(",", ":"))}</script>
 </head>
 <body>
+<div class="pt" aria-hidden="true"><span class="pt-o"></span><span class="pt-k"></span><div class="pt-mark"><img src="/assets/img/brand/bunny.webp" alt="" width="56" height="56"><span class="pt-label"></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
 """
 
@@ -565,7 +566,13 @@ def build_home():
     latest = blog_teasers(3) if ARTICLES else ""
 
     body = f"""
-<div class="loader" aria-hidden="true"><span class="ld-orange"></span><span class="ld-black"></span><div class="loader-in"><div class="loader-word"><span>Code</span><em>Bunny</em></div><div class="loader-tag">Websites that win you clients</div></div><div class="loader-count"><span>0</span></div><div class="loader-bar"><i></i></div></div>
+<div class="loader" aria-hidden="true"><span class="ld-orange"></span><span class="ld-black"></span>
+  <div class="ld-stage">
+    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="" width="281" height="52"></span></div>
+    <div class="ld-tag"><span>Web design</span><i></i><span>Development</span><i></i><span>SEO</span></div>
+  </div>
+  <div class="ld-pct"><span>000</span></div>
+</div>
 <section class="hero" aria-labelledby="hero-h">
   <canvas class="gl" aria-hidden="true"></canvas>
   <div class="hero-glow" aria-hidden="true"></div>
