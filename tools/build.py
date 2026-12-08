@@ -129,6 +129,14 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <head>
 <meta charset="utf-8">
 {boot}
+<!-- Google tag (gtag.js) -->
+<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){{dataLayer.push(arguments);}}
+  gtag('js', new Date());
+  gtag('config', '{GA_ID}');
+</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(full_title)}</title>
 <meta name="description" content="{esc(desc)}">
@@ -1129,6 +1137,7 @@ def build_redirect_stubs():
 
 
 
+GA_ID = "G-JE8DCV54HL"
 _IMG_HASH = {}
 
 
