@@ -1,13 +1,19 @@
-# Caddy config for www.codebunny.net (static site in ./public).
-# Copy the site to the VPS (see deploy/deploy.sh), merge this block into
-# /etc/caddy/Caddyfile, then: sudo systemctl reload caddy
+# Caddy config for codebunny.net (the static site in ./public).
+#
+# On the VPS:
+#   sudo git clone https://github.com/bhavansh-arora/portfolio /var/www/codebunny-site
+#   (later updates: cd /var/www/codebunny-site && sudo git pull)
+# Then replace the existing codebunny.net / www.codebunny.net / web.codebunny.net
+# blocks in /etc/caddy/Caddyfile with the blocks below (leave any other sites alone),
+# and run:  sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
 
-codebunny.net {
+# Every other address forwards to the one main address (better for SEO than duplicate copies)
+codebunny.net, web.codebunny.net {
 	redir https://www.codebunny.net{uri} permanent
 }
 
 www.codebunny.net {
-	root * /var/www/codebunny
+	root * /var/www/codebunny-site/public
 	encode zstd gzip
 
 	# Old URLs from the previous site -> new pages (keeps Google rankings + ?site= links)
