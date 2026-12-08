@@ -295,45 +295,47 @@
   }
 
   /* ---------------------------------------------------------------- WhatsApp chat playback */
-  $$("[data-chat]").forEach(function (chat) {
-    var items = $$(".msg", chat), typing = $(".typing-b", chat), status = $(".status", chat.closest(".phone-x"));
-    if (reduce || !("IntersectionObserver" in w)) { items.forEach(function (m) { m.classList.add("show"); }); return; }
-    chat.classList.add("armed");
-    var played = false;
-    function scrollEnd() { chat.scrollTop = chat.scrollHeight; }
-    function play() {
-      var i = 0;
-      (function next() {
-        if (i >= items.length) return;
-        var m = items[i++], inc = m.classList.contains("in"), wait = +(m.getAttribute("data-wait") || (inc ? 1100 : 650));
-        if (inc) { typing.classList.add("on"); if (status) { status.textContent = "typing…"; status.classList.add("typing"); } chat.appendChild(typing); scrollEnd(); }
-        setTimeout(function () {
-          typing.classList.remove("on"); if (status) { status.textContent = "online"; status.classList.remove("typing"); }
-          chat.insertBefore(m, typing); m.classList.add("show"); scrollEnd();
-          if (inc) $$(".msg.out .ticks", chat).forEach(function (t) { t.classList.add("read"); });
-          var r = m.getAttribute("data-react-on");
-          if (r) { var tgt = $("#" + r); var re = tgt && $(".react", tgt); if (re) { re.classList.add("pop"); hearts(); } }
-          if (m.classList.contains("star")) hearts(6);
-          next();
-        }, wait);
-      })();
-    }
-    function hearts(n) {
-      var box = $(".burst", chat.closest(".phone-x")); if (!box) return;
+  (function () {
+    var chats = $$("[data-chat]");
+    if (!chats.length) return;
+    if (reduce || !("IntersectionObserver" in w)) { chats.forEach(function (c) { $$(".msg", c).forEach(function (m) { m.classList.add("show"); }); }); return; }
+    chats.forEach(function (c) { c.classList.add("armed"); });
+    function hearts(phone, n) {
+      var box = $(".burst", phone); if (!box) return;
       for (var k = 0; k < (n || 3); k++) (function (k) {
         setTimeout(function () {
-          var h = d.createElement("span"); h.className = "float-heart"; h.textContent = ["❤️", "🧡", "✨"][k % 3];
+          var h = d.createElement("span"); h.className = "float-heart"; h.textContent = ["\u2764\ufe0f", "\ud83e\udde1", "\u2728"][k % 3];
           h.style.left = 55 + Math.random() * 30 + "%"; h.style.top = "70%"; h.style.setProperty("--dx", (Math.random() * 80 - 40) + "px");
           box.appendChild(h); setTimeout(function () { h.remove(); }, 1700);
         }, k * 140);
       })(k);
     }
-    // remove from flow so they appear one by one
-    items.forEach(function (m) { m.remove(); });
+    function playChat(chat, done) {
+      var phone = chat.closest(".phone-x"), items = $$(".msg", chat), typing = $(".typing-b", chat), status = $(".status", phone), i = 0;
+      phone.classList.add("live");
+      (function next() {
+        if (i >= items.length) { phone.classList.remove("live"); return setTimeout(done, 500); }
+        var m = items[i++], inc = m.classList.contains("in"), wait = +(m.getAttribute("data-wait") || (inc ? 1100 : 650));
+        if (inc) { typing.classList.add("on"); if (status) { status.textContent = "typing\u2026"; status.classList.add("typing"); } }
+        setTimeout(function () {
+          typing.classList.remove("on"); if (status) { status.textContent = "online"; status.classList.remove("typing"); }
+          m.classList.add("show");
+          if (inc) $$(".msg.out .ticks", chat).forEach(function (t) { t.classList.add("read"); });
+          var r = m.getAttribute("data-react-on");
+          if (r) { var tgt = $("#" + r); var re = tgt && $(".react", tgt); if (re) { re.classList.add("pop"); hearts(phone); } }
+          if (m.classList.contains("star")) hearts(phone, 6);
+          next();
+        }, wait);
+      })();
+    }
+    var played = false;
     new IntersectionObserver(function (es, ob) {
-      if (es[0].isIntersecting && !played) { played = true; ob.disconnect(); play(); }
-    }, { threshold: 0.45 }).observe(chat.closest(".phone-x"));
-  });
+      if (!es[0].isIntersecting || played) return;
+      played = true; ob.disconnect();
+      var k = 0;
+      (function nextChat() { if (k < chats.length) playChat(chats[k++], nextChat); })();
+    }, { threshold: 0.2 }).observe(chats[0].closest(".phone-x"));
+  })();
 
   /* ---------------------------------------------------------------- work filter (+Flip) */
   var chips = $$(".chip[data-filter]"), cards = $$(".grid-work .wcard");

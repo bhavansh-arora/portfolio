@@ -1121,3 +1121,83 @@ html:not([data-theme="brand"]) .hero-stats{display:flex}
   .hv-badge{left:auto;right:12%;top:-8%}
 }
 @media (min-width:1600px){.hero-visual{width:min(42%,600px)}}
+
+/* ==========================================================================
+   DARK THEME (default): warm charcoal + CodeBunny orange
+   ========================================================================== */
+html[data-theme="dark"]{
+  --ink-rgb:20,16,13; --ink:#14100d; --ink-2:#1a1511; --ink-3:#231d18; --ink-4:#2d2620;
+  --paper:#1a1511; --paper-2:#1f1914; --paper-3:#29221c; --card:#211b16;
+  --text-rgb:247,242,235; --text:#f7f2eb; --text-dim:#bdb3a8; --text-faint:#8a7f74;
+  --text-ink-rgb:247,242,235; --text-ink:#f7f2eb; --text-ink-dim:#bdb3a8; --prose:#d9d0c6;
+  --brand-rgb:242,146,40; --brand:#f29228; --brand-hi-rgb:255,181,101; --brand-hi:#ffb565; --brand-lo-rgb:224,116,26; --brand-lo:#e0741a;
+  --chrome:#241f1b; --chrome-dot:#3d352e; --chrome-edge:#0e0b09;
+  --gl-base:.078,.063,.051; --gl-a:.95,.57,.16; --gl-b:1,.8,.55;
+  --accent2-rgb:255,120,60;
+  --foil:linear-gradient(100deg,#e0741a 0%,#f29228 18%,#ffb565 34%,#ffe2bf 46%,#ffb565 56%,#f29228 72%,#e0741a 90%,#f29228 100%);
+  --foil-dark:var(--foil);
+  --gold-btn:linear-gradient(135deg,#ffb05c 0%,#f29228 45%,#e27512 100%);
+  --r-sm:6px; --r:10px; --r-lg:16px; --r-xl:22px;
+  --shadow-soft:inset 0 1px 0 rgba(255,255,255,.05),0 30px 60px -40px rgba(0,0,0,.75);
+}
+html[data-theme="dark"] .btn{border-radius:10px}
+html[data-theme="dark"] .btn-dark{background:var(--gold-btn);color:#1a1410;box-shadow:inset 0 1px 0 rgba(255,255,255,.4),0 10px 26px -12px rgba(226,117,18,.55)}
+html[data-theme="dark"] .btn-dark .arrow{background:rgba(26,20,16,.14)}
+html[data-theme="dark"] .light .btn-ghost{border-color:transparent}
+/* cards that were cream in other themes become warm charcoal */
+html[data-theme="dark"] :is(.light .card,.light .step,.quote,.light .form-card,.author-box,.side-cta,.inline-cta.alt,.ind){
+  border-color:rgba(242,146,40,.18);
+  background:radial-gradient(420px circle at var(--mx,-50%) var(--my,-50%),rgba(242,146,40,.13),transparent 45%),linear-gradient(160deg,#28211b,#1d1813 55%,rgba(242,146,40,.05));
+  box-shadow:var(--shadow-soft)}
+html[data-theme="dark"] .quote .av{background:#14100d;color:#ffb565;border:1px solid rgba(242,146,40,.3)}
+html[data-theme="dark"] .ind .count{color:#ffb565}
+html[data-theme="dark"] .hero-visual{display:block}
+html[data-theme="dark"] .hero h1{font-size:clamp(3.2rem,6vw,6.1rem);max-width:11ch}
+@media (min-width:1100px){
+  html[data-theme="dark"] .hero-stats{display:none}
+  html[data-theme="dark"] .hv-browser{background:#1d1813;border-color:rgba(255,255,255,.08);box-shadow:0 0 0 1px rgba(242,146,40,.18),0 50px 90px -40px rgba(0,0,0,.85)}
+  html[data-theme="dark"] .hv-browser .chrome{background:#241f1b;border-color:rgba(255,255,255,.06)}
+  html[data-theme="dark"] .hv-browser .chrome em{color:#8a7f74;background:rgba(255,255,255,.06)}
+  html[data-theme="dark"] .hv-chip{background:rgba(29,24,19,.88);border-color:rgba(242,146,40,.35);box-shadow:0 30px 60px -30px rgba(0,0,0,.8)}
+  html[data-theme="dark"] .hv-chip b{color:#f7f2eb}
+  html[data-theme="dark"] .hv-chip span:last-child{color:#bdb3a8}
+  html[data-theme="dark"] .hv-phone{border-color:#2d2620}
+}
+@media (max-width:1099px){html[data-theme="dark"] .hero-visual{display:none}}
+html[data-theme="dark"] .gl.on{opacity:.32}
+html[data-theme="dark"] .show-frame{box-shadow:0 0 0 1px rgba(242,146,40,.12),0 30px 60px -30px rgba(0,0,0,.8)}
+
+/* ---------- less empty space ---------- */
+.section{padding-block:clamp(64px,8vw,116px)}
+.section-tight{padding-block:clamp(44px,5vw,72px)}
+.sec-head{margin-bottom:clamp(32px,4vw,56px)}
+.phero{padding-top:calc(var(--nav-h) + clamp(40px,6vw,84px));padding-bottom:clamp(40px,5vw,72px)}
+.cta{padding-block:clamp(72px,9vw,124px)}
+.foot-big{margin-top:clamp(32px,4vw,56px)}
+.footer{padding-top:clamp(56px,6vw,88px)}
+
+/* ---------- CTA trust row + proof ---------- */
+.cta-trust{position:relative;display:flex;flex-wrap:wrap;justify-content:center;gap:10px 26px;margin-top:30px;font-size:.92rem;color:var(--text-dim)}
+.cta-trust li{display:inline-flex;align-items:center;gap:8px}
+.cta-trust svg{width:16px;height:16px;color:var(--brand)}
+.cta-proof{position:relative;display:inline-flex;align-items:center;gap:12px;margin-top:26px;padding:12px 18px;border-radius:12px;border:1px solid rgba(242,146,40,.25);background:rgba(255,255,255,.04);font-size:.92rem;color:var(--text-dim);text-align:left}
+.cta-proof .stars{color:var(--brand);letter-spacing:2px;white-space:nowrap}
+.cta-proof b{display:block;font-weight:500;color:var(--text);font-size:.82rem;margin-top:2px}
+.cta .wrap{display:flex;flex-direction:column;align-items:center}
+
+/* ---------- WhatsApp: two phones, full conversations ---------- */
+.chat-grid{grid-template-columns:minmax(0,1fr) auto;gap:clamp(32px,5vw,72px);align-items:start}
+.phones{display:flex;gap:22px;align-items:flex-start}
+.phones .phone-x{width:300px;aspect-ratio:auto;transform:rotate(-1.5deg);margin:0}
+.phones .phone-x:nth-child(2){margin-top:120px;transform:rotate(1.5deg)}
+.phones .phone-x .screen{height:auto}
+.phones .chat{overflow:visible;flex:none;position:relative;padding-bottom:46px}
+.phones .typing-b{position:absolute;left:12px;bottom:10px}
+.phones .phone-x.live{box-shadow:0 0 0 1.5px rgba(242,146,40,.6),0 60px 120px -40px rgba(0,0,0,.9),0 0 140px -20px rgba(242,146,40,.55)}
+.phone-cap{position:absolute;left:0;right:0;bottom:-34px;text-align:center;font-size:.72rem;letter-spacing:.16em;text-transform:uppercase;color:var(--text-faint)}
+.chat-sec{padding-bottom:clamp(96px,10vw,140px)}
+@media (max-width:1180px){.phones .phone-x{width:270px}}
+@media (max-width:1020px){.chat-grid{grid-template-columns:1fr}.phones{justify-content:center}}
+@media (max-width:640px){.phones{flex-direction:column;align-items:center;gap:64px}.phones .phone-x,.phones .phone-x:nth-child(2){width:min(330px,100%);margin-top:0;transform:none}}
+.chat-grid .chat-quote{font-size:clamp(2.4rem,4.4vw,4.1rem);max-width:13ch}
+.chat-grid .chat-quote{font-size:clamp(2.3rem,3.7vw,3.5rem);max-width:none}

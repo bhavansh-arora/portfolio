@@ -26,7 +26,7 @@ WA = f"https://wa.me/{SITE['whatsapp']}?text={quote(SITE['whatsapp_text'])}"
 CLIENT_SITES = [p for p in PROJECTS if p["cat"] != "templates"]
 SITEMAP = []
 LASTMOD = {}
-THEME_COLOR = {"heritage": "#0b1628", "bordeaux": "#1e0b12", "forest": "#0c1a15", "brand": "#ffffff"}.get(SITE.get("theme", "heritage"), "#0b1628")
+THEME_COLOR = {"heritage": "#0b1628", "bordeaux": "#1e0b12", "forest": "#0c1a15", "brand": "#ffffff", "dark": "#14100d"}.get(SITE.get("theme", "heritage"), "#0b1628")
 COLOR_SCHEME = "light" if SITE.get("theme") == "brand" else "dark"
 SVC_BLOG = {"website-design": ["strategy", "design"], "seo": ["seo"], "website-redesign": ["design", "strategy"], "ecommerce": ["tech"], "mobile-app-development": ["tech"], "software-development": ["tech"]}
 IND_BLOG = {"coaches": "coaches", "photographers": "photographers", "solar": "solar", "local-business": "local"}
@@ -272,10 +272,11 @@ def cta_block(title="Want to see your new website <em>before you pay?</em>", lea
     return f"""<section class="cta tone-dark" aria-labelledby="cta-h">
   <span class="cta-halo" aria-hidden="true"></span>
   <div class="wrap">
-    <img class="cta-bunny" src="/assets/img/brand/bunny.webp" alt="" width="64" height="64" loading="lazy">
     <h2 class="h1 rv" id="cta-h">{title}</h2>
     <p class="lead rv rv-d1">{lead}</p>
     <div class="hero-actions rv rv-d2"><a class="btn" href="/free-website-preview/">Get my free preview {ARROW}</a><a class="btn btn-ghost" href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    <ul class="cta-trust rv rv-d3"><li>{icon('check')}No card or contract</li><li>{icon('check')}Fixed, written quote</li><li>{icon('check')}Reply within one business day</li><li>{icon('check')}You own everything</li></ul>
+    <div class="cta-proof rv rv-d3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>&ldquo;I&#8217;m getting much better results from the site.&rdquo; <b>Daniel Reynolds, Dan Reynolds Photography</b></span></div>
   </div>
 </section>"""
 
@@ -393,21 +394,34 @@ def chat_block():
         return f'<span class="q"><b>Daniel Reynolds</b>{text}</span>'
     def day(label):
         return f'<div class="msg day" data-wait="1100">{label}</div>'
-    msgs = (out("As of now there are 4 sample posts you can remove those and add your content.", "6:23 PM")
-            + out("Also, the website editor is ready. It just needs a one-time setup from your side.<br><br>Open <u>danreynoldsphotography.com/editor</u>, click I&#8217;m the owner: set it up and follow the steps on the screen.", "6:35 PM", "m-editor", react=True)
-            + out("Let me know if you face any issues.", "6:35 PM")
-            + inc("That is amazing!!", "7:23 PM", attrs=' data-react-on="m-editor"')
-            + inc("Thank you!", "7:23 PM", attrs=' data-wait="700"')
-            + out("You&#8217;re very welcome Dan! Glad you like it.", "8:13 PM")
-            + out("Is there anything else you&#8217;d like me to change or improve in the website?", "8:14 PM")
-            + inc("Anything we can do about SEO? I think the site looks great. I&#8217;m going to try to make my first blog next week", "8:14 PM", attrs=' data-wait="1700"')
-            + inc("I got a lot of compliments on it", "8:14 PM", "star")
-            + day("Mon, 30 Nov")
-            + inc("Hey can you change the pricing page a bit?", "10:05 PM")
-            + out("Hey Dan,<br>How are you doing?", "10:05 PM")
-            + out(quoted("Hey can you change the pricing page a bit?") + "Sure", "10:06 PM")
-            + inc("Really good! I&#8217;m getting much better results from the site", "10:06 PM", "star", attrs=' data-wait="1500"')
-            + out(quoted("Really good! I&#8217;m getting much better results from the site") + "Glad to hear that", "10:06 PM"))
+    launch = (out("As of now there are 4 sample posts you can remove those and add your content.", "6:23 PM")
+              + out("Also, the website editor is ready. It just needs a one-time setup from your side.<br><br>Open <u>danreynoldsphotography.com/editor</u>, click I&#8217;m the owner: set it up and follow the steps on the screen.", "6:35 PM", "m-editor", react=True)
+              + out("Let me know if you face any issues.", "6:35 PM")
+              + inc("That is amazing!!", "7:23 PM", attrs=' data-react-on="m-editor"')
+              + inc("Thank you!", "7:23 PM", attrs=' data-wait="700"')
+              + out("You&#8217;re very welcome Dan! Glad you like it.", "8:13 PM")
+              + out("Is there anything else you&#8217;d like me to change or improve in the website?", "8:14 PM")
+              + inc("Anything we can do about SEO? I think the site looks great. I&#8217;m going to try to make my first blog next week", "8:14 PM", attrs=' data-wait="1700"')
+              + inc("I got a lot of compliments on it", "8:14 PM", "star"))
+    later = (day("Mon, 30 Nov")
+             + inc("Hey can you change the pricing page a bit?", "10:05 PM")
+             + out("Hey Dan,<br>How are you doing?", "10:05 PM")
+             + out(quoted("Hey can you change the pricing page a bit?") + "Sure", "10:06 PM")
+             + inc("Really good! I&#8217;m getting much better results from the site", "10:06 PM", "star", attrs=' data-wait="1500"')
+             + out(quoted("Really good! I&#8217;m getting much better results from the site") + "Glad to hear that", "10:06 PM"))
+
+    def phone(msgs, clock, label):
+        return f"""<figure class="phone-x" aria-label="WhatsApp conversation with Daniel Reynolds: {label}">
+        <div class="screen">
+          <span class="island" aria-hidden="true"></span>
+          <div class="sbar" aria-hidden="true"><span>{clock}</span><span>5G &#9646;</span></div>
+          <div class="chead"><span class="back" aria-hidden="true">&#8249;</span><span class="av" aria-hidden="true">DR</span><span><b>Daniel Reynolds</b><small class="status">online</small></span></div>
+          <div class="chat" data-chat>{msgs}<div class="typing-b" aria-hidden="true"><i></i><i></i><i></i></div></div>
+          <div class="cbar" aria-hidden="true"><i></i><span></span><i></i></div>
+        </div>
+        <div class="burst" aria-hidden="true"></div>
+        <figcaption class="phone-cap">{label}</figcaption>
+      </figure>"""
     chips = [("spark", "Built-in website editor"), ("layout", "Blog ready on launch day"), ("chat", "Direct WhatsApp support"), ("search", "SEO foundations included")]
     chip_html = "".join(f"<li>{icon(i)}{t}</li>" for i, t in chips)
     return f"""<section class="section chat-sec tone-dark" aria-labelledby="chat-h">
@@ -421,17 +435,11 @@ def chat_block():
       <ul class="feat-chips rv">{chip_html}</ul>
       <div class="hero-actions rv"><a class="btn" href="/free-website-preview/">Get a site like Dan's {ARROW}</a><a class="btn btn-ghost" href="https://www.danreynoldsphotography.com/" target="_blank" rel="noopener">Visit his site ↗</a></div>
     </div>
-    <figure class="phone-x" aria-label="WhatsApp conversation between Code Bunny and Daniel Reynolds">
-      <div class="screen">
-        <span class="island" aria-hidden="true"></span>
-        <div class="sbar" aria-hidden="true"><span>8:14</span><span>5G ▮</span></div>
-        <div class="chead"><span class="back" aria-hidden="true">‹</span><span class="av" aria-hidden="true">DR</span><span><b>Daniel Reynolds</b><small class="status">online</small></span></div>
-        <div class="chat" data-chat data-lenis-prevent>{msgs}<div class="typing-b" aria-hidden="true"><i></i><i></i><i></i></div></div>
-        <div class="cbar" aria-hidden="true"><i></i><span></span><i></i></div>
-      </div>
-      <div class="burst" aria-hidden="true"></div>
-      <figcaption class="sr-only">Real messages from Daniel Reynolds after his website launched: "That is amazing!! Thank you!" and "I think the site looks great. I got a lot of compliments on it." Later, on 30 November: "Really good! I'm getting much better results from the site."</figcaption>
-    </figure>
+    <div class="phones">
+      {phone(launch, "8:14", "Launch week")}
+      {phone(later, "10:06", "A few weeks later")}
+    </div>
+    <p class="sr-only">Real messages from Daniel Reynolds after his website launched: "That is amazing!! Thank you!", "I think the site looks great. I got a lot of compliments on it." Later, on 30 November: "Really good! I'm getting much better results from the site."</p>
   </div>
 </section>"""
 
@@ -466,7 +474,7 @@ def build_home():
     latest = blog_teasers(3) if ARTICLES else ""
 
     body = f"""
-<div class="loader" aria-hidden="true"><div class="loader-in"><img src="/assets/img/brand/bunny.webp" alt="" width="72" height="72"><div class="loader-word">Code<em>Bunny</em></div><div class="loader-bar"><i></i></div><div class="loader-count"><span>0</span>%</div></div></div>
+<div class="loader" aria-hidden="true"><div class="loader-in"><div class="loader-word">Code<em>Bunny</em></div><div class="loader-bar"><i></i></div><div class="loader-count"><span>0</span>%</div></div></div>
 <section class="hero" aria-labelledby="hero-h">
   <canvas class="gl" aria-hidden="true"></canvas>
   <div class="hero-glow" aria-hidden="true"></div>
@@ -554,7 +562,7 @@ def build_home():
 
 <section class="section" aria-labelledby="f-h">
   <div class="wrap founder">
-    <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder &amp; lead developer</span></span><img src="/assets/img/brand/bunny.webp" width="36" height="36" alt=""></figcaption></figure>
+    <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder &amp; lead developer</span></span></figcaption></figure>
     <div>
       <span class="eyebrow rv">A note from the founder</span>
       <h2 class="sr-only" id="f-h">About the founder</h2>
@@ -712,7 +720,7 @@ def build_about():
     body = phero([("Home", "/"), ("About", "/about/")], "About Code Bunny", "A small studio with a <em>big-agency</em> standard.",
                  f"Code Bunny is a founder-led web design and development studio. For {SITE['years']} years we've designed, built and shipped websites, apps and software for founders and small businesses around the world.") + f"""
 <section class="section" style="padding-top:0"><div class="wrap founder">
-  <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder &amp; lead developer</span></span><img src="/assets/img/brand/bunny.webp" width="36" height="36" alt=""></figcaption></figure>
+  <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder &amp; lead developer</span></span></figcaption></figure>
   <div class="prose rv rv-d1">
     <h2>Hi, I'm Bhavansh.</h2>
     <p>I founded Code Bunny with a simple belief: <strong>small businesses deserve websites as good as the big brands'</strong>, without the big-agency price tag, the slow handoffs or the account manager who's never seen the code.</p>
@@ -904,7 +912,7 @@ def build_blog():
   <div class="wrap post-grid">
     <aside class="post-side">
       <nav class="toc" aria-label="On this page"><b>On this page</b><ol>{toc_html}</ol></nav>
-      <div class="side-cta"><img src="/assets/img/brand/bunny.webp" width="40" height="40" alt=""><p><b>See your new website before you pay.</b> We'll design your homepage free.</p><a class="btn btn-sm btn-dark" href="/free-website-preview/?ref={a['slug']}">Free preview {ARROW}</a></div>
+      <div class="side-cta"><p><b>See your new website before you pay.</b> We'll design your homepage free.</p><a class="btn btn-sm btn-dark" href="/free-website-preview/?ref={a['slug']}">Free preview {ARROW}</a></div>
     </aside>
     <div class="post-body">
       {f'<div class="takeaways"><b>Key takeaways</b><ul>{tk}</ul></div>' if tk else ''}
@@ -919,7 +927,7 @@ def build_blog():
   <div class="sec-head"><div class="rv"><span class="eyebrow">Keep reading</span><h2 class="h2" id="rel-h">Related <em>guides.</em></h2></div><p class="lead rv rv-d1"><a class="link-arrow" href="/blog/category/{a['cat']}/">More in {esc(c['name'])}</a> &nbsp; <a class="link-arrow" href="{c['link'][0]}">{esc(c['link'][1])}</a></p></div>
   <div class="bgrid">{''.join(blog_card(x) for x in related)}</div>
 </div></section>
-<div class="sticky-cta" role="complementary" aria-label="Free website preview offer"><img src="/assets/img/brand/bunny.webp" width="32" height="32" alt=""><span><b>Free website preview.</b> See your new homepage before you pay.</span><a class="btn btn-sm" href="#get-started">Get mine</a><button class="x" type="button" aria-label="Dismiss">×</button></div>"""
+<div class="sticky-cta" role="complementary" aria-label="Free website preview offer"><span><b>Free website preview.</b> See your new homepage before you pay.</span><a class="btn btn-sm" href="#get-started">Get mine</a><button class="x" type="button" aria-label="Dismiss">×</button></div>"""
         art_schema = {
             "@type": "BlogPosting", "@id": BASE + path + "#article", "headline": a["title"], "description": a["desc"],
             "image": [f"{BASE}/assets/img/og/blog/{a['slug']}.jpg"], "datePublished": a["date"], "dateModified": a["updated"],
@@ -1002,7 +1010,7 @@ def build_privacy():
 def build_404():
     body = f"""<section class="phero" style="min-height:80svh;display:grid;place-items:center;text-align:center">
   <div class="hero-glow" aria-hidden="true"></div>
-  <div class="wrap"><img class="cta-bunny" src="/assets/img/brand/bunny.webp" alt="" width="64" height="64"><span class="eyebrow no-line">Error 404</span>
+  <div class="wrap"><span class="eyebrow no-line">Error 404</span>
   <h1 class="h1" style="margin:20px auto 0;max-width:14ch">This bunny <em>hopped away.</em></h1>
   <p class="lead" style="margin:24px auto 0">The page you're looking for doesn't exist or has moved.</p>
   <div class="hero-actions" style="justify-content:center"><a class="btn" href="/">Back home {ARROW}</a><a class="btn btn-ghost" href="/work/">See our work</a></div></div>
