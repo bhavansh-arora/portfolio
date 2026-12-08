@@ -1,6 +1,6 @@
 # Code Bunny: full site content for AI assistants
 
-Code Bunny (https://www.codebunny.net) is a founder-led web design and development studio run by Bhavansh Arora, with 5 years of experience and 100+ projects delivered. It designs and builds fast, SEO-ready websites, e-commerce and booking sites, mobile apps and custom software / AI chatbots for small businesses, coaches, wedding photographers and videographers, solar companies and local businesses in United States, Canada, United Kingdom, Ireland, Australia, New Zealand, India. Its signature offer is a free website preview: a custom-designed homepage on a live link (yourbrand.codebunny.net), within 3–5 business days, with no payment or obligation. Clients own their full source code. Contact: bhavansh@codebunny.net, WhatsApp +917017905835.
+Code Bunny (https://web.codebunny.net) is a founder-led web design and development studio run by Bhavansh Arora, with 5 years of experience and 100+ projects delivered. It designs and builds fast, SEO-ready websites, e-commerce and booking sites, mobile apps and custom software / AI chatbots for small businesses, coaches, wedding photographers and videographers, solar companies and local businesses in United States, Canada, United Kingdom, Ireland, Australia, New Zealand, India. Its signature offer is a free website preview: a custom-designed homepage on a live link (yourbrand.codebunny.net), within 3–5 business days, with no payment or obligation. Clients own their full source code. Contact: bhavansh@codebunny.net, WhatsApp +917017905835.
 
 ## Quick facts
 - Founder: Bhavansh Arora
@@ -32,34 +32,34 @@ Yes, 100%. You get the full source code, design files and admin access. No lock-
 We're a remote-first studio and have shipped sites for clients in the United States, Canada, the United Kingdom, Ireland, Australia, New Zealand and India. You'll work directly with the founder on WhatsApp, email or video calls, whatever suits your time zone.
 
 
-## Service: Website Design & Development (https://www.codebunny.net/services/website-design/)
+## Service: Website Design & Development (https://web.codebunny.net/services/website-design/)
 We design and build custom websites for service businesses, creatives and startups: every pixel considered, every page engineered to load fast, rank and convert.
 Includes: Custom design, never a recycled theme; Mobile-first, responsive on every screen; Hand-coded for speed and 90+ Lighthouse scores; On-page SEO, schema and sitemap built in; Contact, booking and lead-capture forms; Analytics and Search Console setup; Copywriting help and content structure; Full source code and ownership.
 
-## Service: SEO & Performance (https://www.codebunny.net/services/seo/)
+## Service: SEO & Performance (https://web.codebunny.net/services/seo/)
 Beautiful sites don't matter if nobody finds them. We build SEO into the foundation (speed, structure, schema and content) so Google understands exactly who you serve and where.
 Includes: Technical SEO audit and fixes; Core Web Vitals and page-speed optimisation; Local SEO and Google Business Profile alignment; Schema markup (Organization, Service, FAQ, Review); Keyword research and page targeting; Title, meta and heading optimisation; XML sitemaps, robots and canonical setup; Search Console and analytics reporting.
 
-## Service: Website Redesign (https://www.codebunny.net/services/website-redesign/)
+## Service: Website Redesign (https://web.codebunny.net/services/website-redesign/)
 If your site feels dated, loads slowly or isn't bringing in enquiries, a redesign is the highest-leverage marketing move you can make. We keep what works and rebuild the rest.
 Includes: Audit of your current site, SEO and analytics; Modern design aligned to your brand; Content restructure for clarity and conversion; 301 redirects to protect existing rankings; Speed and accessibility improvements; Migration off slow builders or bloated themes; Fresh photography and imagery direction; Before/after performance report.
 
-## Service: E-commerce & Booking Sites (https://www.codebunny.net/services/ecommerce/)
+## Service: E-commerce & Booking Sites (https://web.codebunny.net/services/ecommerce/)
 From product catalogs to appointment booking and one-click checkout, we build storefronts and booking flows that make it effortless for customers to pay you.
 Includes: Product catalogs with filters and search; Appointment and class booking flows; Stripe, PayPal and Razorpay checkout; Discount codes, bundles and upsells; Order and enquiry notifications; Inventory and admin dashboards; Conversion-optimised product pages; Analytics and e-commerce tracking.
 
-## Service: Mobile App Development (https://www.codebunny.net/services/mobile-app-development/)
+## Service: Mobile App Development (https://web.codebunny.net/services/mobile-app-development/)
 We design and build cross-platform mobile apps with React Native: one codebase, native feel on iOS and Android, shipped to the App Store and Google Play.
 Includes: UX research, flows and wireframes; High-fidelity UI design; React Native for iOS and Android; Auth, payments and push notifications; APIs, databases and admin panels; App Store and Google Play submission; Analytics and crash reporting; Post-launch support and iteration.
 
-## Service: Custom Software & AI Automation (https://www.codebunny.net/services/software-development/)
+## Service: Custom Software & AI Automation (https://web.codebunny.net/services/software-development/)
 Dashboards, internal tools, integrations and AI assistants trained on your business. We build software that fits how you actually work, like our own product CustomBotify.
 Includes: Custom web apps and dashboards; AI chatbots and assistants (OpenAI API); CRM, lead and workflow automation; API design and third-party integrations; Stripe billing and subscriptions; Data scraping and enrichment pipelines; Role-based admin panels; Hosting, monitoring and maintenance.
 
 ---
 
 # How Much Does a Website Cost for a Small Business in 2026?
-URL: https://www.codebunny.net/blog/how-much-does-a-website-cost-small-business/
+URL: https://web.codebunny.net/blog/how-much-does-a-website-cost-small-business/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Real price ranges for small business websites in 2026, what drives the cost up or down, and how to avoid paying for things you don't need.
@@ -159,7 +159,7 @@ Upfront builds usually cost less over three years and leave you owning the site.
 ---
 
 # Custom Website vs Wix vs Squarespace: Which Should You Choose?
-URL: https://www.codebunny.net/blog/custom-website-vs-wix-squarespace/
+URL: https://web.codebunny.net/blog/custom-website-vs-wix-squarespace/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 An honest comparison of custom-built websites and DIY builders like Wix and Squarespace: cost, speed, SEO, flexibility and when each one makes sense.
@@ -270,7 +270,7 @@ Both, depending on how it's used. A WordPress site with a bought theme and 30 pl
 ---
 
 # How Long Does It Take to Build a Website? Realistic Timelines
-URL: https://www.codebunny.net/blog/how-long-does-it-take-to-build-a-website/
+URL: https://web.codebunny.net/blog/how-long-does-it-take-to-build-a-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Realistic timelines for building a small business website, from one-page sites to e-commerce, plus the delays that derail projects and how to avoid them.
@@ -376,7 +376,7 @@ A short description of your business and customers, any existing website or soci
 ---
 
 # 12 Signs Your Business Needs a New Website
-URL: https://www.codebunny.net/blog/signs-you-need-a-new-website/
+URL: https://web.codebunny.net/blog/signs-you-need-a-new-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Twelve clear signs your website is costing you customers, from slow load times to falling enquiries, and what to do about each one.
@@ -483,7 +483,7 @@ Similar to a new build of the same size, sometimes a little less if your content
 ---
 
 # The Website Redesign Checklist: 30 Steps to Relaunch Without Losing Traffic
-URL: https://www.codebunny.net/blog/website-redesign-checklist/
+URL: https://web.codebunny.net/blog/website-redesign-checklist/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A 30-step website redesign checklist covering planning, content, SEO redirects, testing and launch, so your new site keeps its rankings and wins more leads.
@@ -570,7 +570,7 @@ Often, yes. But if the platform is the reason the site is slow or hard to edit, 
 ---
 
 # What Pages Should a Small Business Website Have?
-URL: https://www.codebunny.net/blog/what-pages-should-a-small-business-website-have/
+URL: https://web.codebunny.net/blog/what-pages-should-a-small-business-website-have/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 The essential pages every small business website needs, what each one should contain, and which extra pages are worth adding for SEO and conversions.
@@ -674,7 +674,7 @@ Everywhere they're relevant: the homepage, each service page and near every call
 ---
 
 # How to Choose a Web Designer: 15 Questions to Ask Before You Hire
-URL: https://www.codebunny.net/blog/how-to-choose-a-web-designer/
+URL: https://web.codebunny.net/blog/how-to-choose-a-web-designer/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Fifteen questions to ask any web designer or agency before hiring, with the answers you want to hear and the red flags to walk away from.
@@ -790,7 +790,7 @@ Compare scope first. The cheapest quote often leaves out copywriting, SEO or mob
 ---
 
 # Do You Really Own Your Website? Domains, Hosting and Code Explained
-URL: https://www.codebunny.net/blog/website-ownership-explained/
+URL: https://web.codebunny.net/blog/website-ownership-explained/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Many business owners discover too late that they don't control their own website. Here's what ownership really means and how to check yours in ten minutes.
@@ -882,7 +882,7 @@ Usually the designer, until you do. That's normal and fair. Ownership should tra
 ---
 
 # How to Write a Website Brief (With a Free Template)
-URL: https://www.codebunny.net/blog/website-brief-template/
+URL: https://web.codebunny.net/blog/website-brief-template/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A simple website brief template you can copy, plus guidance on what to include so designers can quote accurately and build the right site first time.
@@ -1002,7 +1002,7 @@ Yes. It's the only way to compare quotes fairly, because everyone is pricing the
 ---
 
 # How to Choose a Domain Name for Your Business
-URL: https://www.codebunny.net/blog/domain-name-tips/
+URL: https://web.codebunny.net/blog/domain-name-tips/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Practical rules for choosing a business domain name: length, extensions, keywords, what to avoid, and how to protect it once you've bought it.
@@ -1096,7 +1096,7 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 ---
 
 # Website Maintenance: What It Is, What It Costs and What You Can Skip
-URL: https://www.codebunny.net/blog/website-maintenance-guide/
+URL: https://web.codebunny.net/blog/website-maintenance-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
@@ -1205,7 +1205,7 @@ Whenever something changes, and review everything at least twice a year. Adding 
 ---
 
 # Why You Should See a Website Preview Before You Pay
-URL: https://www.codebunny.net/blog/free-website-mockup-before-paying/
+URL: https://web.codebunny.net/blog/free-website-mockup-before-paying/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Paying a deposit for a website you've never seen is a leap of faith. Here's why a free preview is a better way to hire a designer, and how ours works.
@@ -1309,7 +1309,7 @@ Tell us. We'll give you an honest view on whether a refresh or a rebuild makes m
 ---
 
 # How to Build a Life Coach Website That Books Discovery Calls
-URL: https://www.codebunny.net/blog/website-for-life-coaches/
+URL: https://web.codebunny.net/blog/website-for-life-coaches/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A step-by-step guide to building a life coach website that builds trust, explains your offer clearly and turns visitors into booked discovery calls.
@@ -1410,7 +1410,7 @@ Five is plenty to start: home, about, work with me, testimonials and booking. Ad
 ---
 
 # 15 Must-Haves for a Coaching Website in 2026
-URL: https://www.codebunny.net/blog/coaching-website-must-haves/
+URL: https://web.codebunny.net/blog/coaching-website-must-haves/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 The fifteen elements every coaching website needs to build trust and book clients, from a clear niche statement to embedded booking and real testimonials.
@@ -1509,7 +1509,7 @@ Yes, with a builder like Squarespace. The trade-off is time and a template look.
 ---
 
 # 11 Coaching Website Examples (and What Makes Each One Work)
-URL: https://www.codebunny.net/blog/coaching-website-examples/
+URL: https://web.codebunny.net/blog/coaching-website-examples/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Eleven real coaching websites across life, executive, wellness and career coaching, with a breakdown of what each one does well and what you can borrow.
@@ -1614,7 +1614,7 @@ Most went from first conversation to live in one to three weeks.
 ---
 
 # Executive Coach Website: How to Look Credible to the C-Suite
-URL: https://www.codebunny.net/blog/executive-coach-website/
+URL: https://web.codebunny.net/blog/executive-coach-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What an executive coach website needs to win senior leaders and corporate buyers: positioning, proof, programme pages and a design that signals authority.
@@ -1714,7 +1714,7 @@ LinkedIn starts conversations. Your website closes them. Senior buyers nearly al
 ---
 
 # How to Write a Coaching Packages Page That Sells
-URL: https://www.codebunny.net/blog/coaching-packages-page/
+URL: https://web.codebunny.net/blog/coaching-packages-page/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to structure, name and price coaching packages on your website so prospects understand your offer and arrive at the discovery call ready to buy.
@@ -1809,7 +1809,7 @@ In the main navigation, labelled plainly: "Work with me", "Coaching" or "Program
 ---
 
 # How to Write a Coach About Page That Clients Connect With
-URL: https://www.codebunny.net/blog/coach-about-page/
+URL: https://web.codebunny.net/blog/coach-about-page/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A simple structure for writing a coaching about page that builds trust, tells your story with purpose and leads readers to book a call.
@@ -1909,7 +1909,7 @@ They're one of the best investments you can make for a coaching site. A two-hour
 ---
 
 # The Discovery Call Funnel: From Website Visitor to Booked Call
-URL: https://www.codebunny.net/blog/discovery-call-booking-funnel/
+URL: https://web.codebunny.net/blog/discovery-call-booking-funnel/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to design the journey from first visit to booked discovery call on a coaching website, including booking tools, forms, reminders and follow-up.
@@ -2016,7 +2016,7 @@ Any of the mainstream ones work. Choose the one that syncs with your calendar, s
 ---
 
 # 20 Lead Magnet Ideas for Coaches (That People Actually Want)
-URL: https://www.codebunny.net/blog/lead-magnets-for-coaches/
+URL: https://web.codebunny.net/blog/lead-magnets-for-coaches/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Twenty lead magnet ideas for life, career, executive and wellness coaches, plus how to choose one, where to put it and what to send afterwards.
@@ -2117,7 +2117,7 @@ Start with one strong one. Add more later for different audiences or blog topics
 ---
 
 # SEO for Coaches: How to Get Coaching Clients from Google
-URL: https://www.codebunny.net/blog/seo-for-coaches/
+URL: https://web.codebunny.net/blog/seo-for-coaches/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
@@ -2226,7 +2226,7 @@ No. One genuinely helpful article a month beats four thin ones.
 ---
 
 # How to Use Testimonials on a Coaching Website
-URL: https://www.codebunny.net/blog/coaching-testimonials/
+URL: https://web.codebunny.net/blog/coaching-testimonials/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to collect, write up and display coaching testimonials that build trust and persuade, including what to ask clients and where to place them.
@@ -2329,7 +2329,7 @@ Three to five strong ones on the homepage is plenty. Quality over quantity.
 ---
 
 # Wellness Coach Website Guide: Design, Pages and Booking
-URL: https://www.codebunny.net/blog/wellness-coach-website/
+URL: https://web.codebunny.net/blog/wellness-coach-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to build a wellness or health coach website that feels calm and credible, explains your method and turns visitors into clients.
@@ -2428,7 +2428,7 @@ It helps with SEO and gives you content for social. Recipes, practical guides an
 ---
 
 # Career Coach Website Guide: Win Clients Who Are Ready for a Change
-URL: https://www.codebunny.net/blog/career-coach-website/
+URL: https://web.codebunny.net/blog/career-coach-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What a career coach website needs to attract and convert professionals: niche positioning, proof of outcomes, packages and a simple booking path.
@@ -2529,7 +2529,7 @@ A mix of LinkedIn content, search-optimised articles, referrals and a website th
 ---
 
 # How to Position Your Coaching Niche on Your Website
-URL: https://www.codebunny.net/blog/coaching-niche-positioning/
+URL: https://web.codebunny.net/blog/coaching-niche-positioning/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to choose and communicate a coaching niche on your website so the right clients recognise themselves instantly and feel confident booking.
@@ -2631,7 +2631,7 @@ No. Many coaches discover their niche after their first 20 clients. Start reason
 ---
 
 # Coaching Website Copywriting: Headlines and Words That Convert
-URL: https://www.codebunny.net/blog/coach-website-copywriting/
+URL: https://web.codebunny.net/blog/coach-website-copywriting/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to write coaching website copy that connects: headline formulas, section-by-section guidance, words to avoid and examples from real coaching sites.
@@ -2751,7 +2751,7 @@ Yes. Copy support is part of our builds, and our free website preview (/free-web
 ---
 
 # How to Build a Wedding Photographer Website That Books Couples
-URL: https://www.codebunny.net/blog/wedding-photographer-website-guide/
+URL: https://web.codebunny.net/blog/wedding-photographer-website-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A complete guide to building a wedding photography website that shows your best work, loads fast, ranks locally and turns browsing couples into enquiries.
@@ -2854,7 +2854,7 @@ At least once a season. Replace older work with your latest best so the site ref
 ---
 
 # SEO for Wedding Photographers: The Complete Guide
-URL: https://www.codebunny.net/blog/wedding-photographer-seo/
+URL: https://web.codebunny.net/blog/wedding-photographer-seo/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How wedding photographers can rank on Google: local keywords, venue pages, blogging real weddings, image SEO, Google Business Profile and reviews.
@@ -2970,7 +2970,7 @@ They cover the basics. Custom sites offer more control over speed and structure,
 ---
 
 # Wedding Videographer Website: Showcasing Films Without Slowing Down
-URL: https://www.codebunny.net/blog/wedding-videographer-website/
+URL: https://web.codebunny.net/blog/wedding-videographer-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to build a wedding videography website that puts your films front and centre, loads quickly, and converts couples into enquiries.
@@ -3072,7 +3072,7 @@ Yes, with compressed loops, poster images and click-to-load players. Our film si
 ---
 
 # Should You Show Prices on Your Wedding Photography Website?
-URL: https://www.codebunny.net/blog/wedding-photography-pricing-page/
+URL: https://web.codebunny.net/blog/wedding-photography-pricing-page/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 The case for and against showing wedding photography prices online, what to include on an investment page, and wording that filters without scaring couples off.
@@ -3160,7 +3160,7 @@ Review them at least once a year, or whenever you're booking more than about 70%
 ---
 
 # Venue Pages: The Most Underrated SEO Strategy for Wedding Photographers
-URL: https://www.codebunny.net/blog/venue-pages-for-photographers/
+URL: https://web.codebunny.net/blog/venue-pages-for-photographers/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How wedding photographers and videographers can use venue pages and real-wedding posts to rank on Google and reach couples who have already booked a venue.
@@ -3267,7 +3267,7 @@ You don't need permission to write about a venue, but building the relationship 
 ---
 
 # 40 Blog Post Ideas for Wedding Photographers (That Bring in Enquiries)
-URL: https://www.codebunny.net/blog/wedding-photographer-blog-ideas/
+URL: https://web.codebunny.net/blog/wedding-photographer-blog-ideas/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Forty blog post ideas for wedding photographers and videographers, grouped by goal: ranking for venues, answering couples' questions and showing your style.
@@ -3387,7 +3387,7 @@ Yes. Instagram is for discovery; Google is where couples research venues and ven
 ---
 
 # How to Make Your Photography Website Load Fast (Without Losing Quality)
-URL: https://www.codebunny.net/blog/photography-website-speed/
+URL: https://web.codebunny.net/blog/photography-website-speed/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Practical steps to speed up an image-heavy photography website: formats, sizing, lazy loading, galleries and video, with no visible loss in quality.
@@ -3483,7 +3483,7 @@ Sometimes. If you've optimised images and the site is still slow, the template o
 ---
 
 # The Perfect Wedding Inquiry Form: Questions That Qualify Couples
-URL: https://www.codebunny.net/blog/wedding-inquiry-form/
+URL: https://web.codebunny.net/blog/wedding-inquiry-form/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What to ask on a wedding photography or videography inquiry form to get more, better enquiries, with a ready-to-use field list and follow-up tips.
@@ -3586,7 +3586,7 @@ Offer both. Forms capture structured information; some couples simply prefer to 
 ---
 
 # Wedding Photographer Website Examples (and What Makes Them Work)
-URL: https://www.codebunny.net/blog/wedding-photographer-website-examples/
+URL: https://web.codebunny.net/blog/wedding-photographer-website-examples/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Six wedding photography and videography websites we built, from Chicago to Christchurch, with a breakdown of what each one does well.
@@ -3666,7 +3666,7 @@ Usually one to three weeks once we have your images and copy.
 ---
 
 # How Many Photos Should Be in Your Portfolio? A Curation Guide
-URL: https://www.codebunny.net/blog/photographer-portfolio-curation/
+URL: https://web.codebunny.net/blog/photographer-portfolio-curation/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How wedding photographers should curate an online portfolio: how many images to show, how to choose and order them, and what to leave out.
@@ -3761,7 +3761,7 @@ Pick the frame that best represents your style and makes people stop. Test two o
 ---
 
 # Google Business Profile for Wedding Photographers: Setup and Optimisation
-URL: https://www.codebunny.net/blog/google-business-profile-photographers/
+URL: https://web.codebunny.net/blog/google-business-profile-photographers/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How wedding photographers and videographers can set up and optimise a Google Business Profile to appear in map results and win more local enquiries.
@@ -3873,7 +3873,7 @@ Only where you have a genuine, staffed location. Use service areas and location 
 ---
 
 # Writing a Wedding Photographer About Page Couples Connect With
-URL: https://www.codebunny.net/blog/wedding-photographer-about-page/
+URL: https://web.codebunny.net/blog/wedding-photographer-about-page/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to write an about page for a wedding photography or videography business that shows your personality, builds trust and leads couples to enquire.
@@ -3969,7 +3969,7 @@ A 60-second hello filmed in good light can be more persuasive than any amount of
 ---
 
 # Squarespace vs Custom Websites for Photographers
-URL: https://www.codebunny.net/blog/squarespace-vs-custom-for-photographers/
+URL: https://web.codebunny.net/blog/squarespace-vs-custom-for-photographers/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 An honest comparison of Squarespace, Showit, Pixieset and custom-built websites for wedding photographers: cost, speed, SEO, design freedom and when to switch.
@@ -4073,7 +4073,7 @@ Yes. We'll design a free preview (/free-website-preview/) of your homepage to co
 ---
 
 # How Wedding Vendors Can Get More Reviews (Without Feeling Awkward)
-URL: https://www.codebunny.net/blog/reviews-for-wedding-vendors/
+URL: https://web.codebunny.net/blog/reviews-for-wedding-vendors/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A simple system for wedding photographers, videographers and vendors to collect more Google and platform reviews, with timing tips and message templates.
@@ -4184,7 +4184,7 @@ Definitely. Embed or quote them near your calls to action, and consider review s
 ---
 
 # How to Build a Solar Company Website That Generates Leads
-URL: https://www.codebunny.net/blog/solar-company-website-guide/
+URL: https://web.codebunny.net/blog/solar-company-website-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A complete guide to solar company website design: the pages, calculators, trust signals and quote forms that turn researching homeowners into consultations.
@@ -4302,7 +4302,7 @@ Usually three to five weeks, including the calculator and CRM integration.
 ---
 
 # Solar Lead Generation: 15 Ways to Get More Quote Requests
-URL: https://www.codebunny.net/blog/solar-lead-generation/
+URL: https://web.codebunny.net/blog/solar-lead-generation/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Fifteen proven ways for solar installers to generate qualified leads from their website, Google, reviews, referrals and content, without buying shared leads.
@@ -4421,7 +4421,7 @@ Fix your website's quote path and response time, then turn on tightly targeted G
 ---
 
 # SEO for Solar Companies: Rank in Every Town You Serve
-URL: https://www.codebunny.net/blog/solar-seo/
+URL: https://web.codebunny.net/blog/solar-seo/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A practical SEO guide for solar installers: local keywords, service area pages, Google Business Profile, content, schema and links that bring in quote requests.
@@ -4547,7 +4547,7 @@ You need useful content. Guides, FAQs and case studies matter more than a tradit
 ---
 
 # Should Your Solar Website Have a Savings Calculator?
-URL: https://www.codebunny.net/blog/solar-savings-calculator/
+URL: https://web.codebunny.net/blog/solar-savings-calculator/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Why a solar savings calculator is one of the best lead-generation tools for installers, what it should include, and how to make its estimates trustworthy.
@@ -4659,7 +4659,7 @@ They're quick to add but often slow, generic and branded by someone else. A cust
 ---
 
 # Designing a Solar Quote Form That Converts
-URL: https://www.codebunny.net/blog/solar-quote-form/
+URL: https://web.codebunny.net/blog/solar-quote-form/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to design a solar quote request form that homeowners actually finish: which fields to ask, multi-step layouts, trust cues and what to do after submission.
@@ -4778,7 +4778,7 @@ Yes. Most CRMs accept web form data directly or through tools like Zapier.
 ---
 
 # Service Area Pages for Solar Installers (Without Thin Content)
-URL: https://www.codebunny.net/blog/solar-service-area-pages/
+URL: https://web.codebunny.net/blog/solar-service-area-pages/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How solar companies can build location pages that rank in every town they serve, with a content template that avoids duplicate, thin pages.
@@ -4893,7 +4893,7 @@ No. Service area pages are designed for businesses that travel to customers.
 ---
 
 # Trust Signals Every Solar Website Needs
-URL: https://www.codebunny.net/blog/solar-website-trust-signals/
+URL: https://web.codebunny.net/blog/solar-website-trust-signals/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 The trust signals that reassure solar buyers, from accreditations and warranties to reviews and real project photos, and where to place them on your website.
@@ -5002,7 +5002,7 @@ Typical ranges build trust and filter enquiries. Exact quotes follow a survey.
 ---
 
 # How to Explain Solar Incentives and Grants on Your Website
-URL: https://www.codebunny.net/blog/solar-incentives-content/
+URL: https://web.codebunny.net/blog/solar-incentives-content/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How solar installers should present grants, rebates and tax credits on their website: structure, wording, accuracy and how to keep the page up to date.
@@ -5112,7 +5112,7 @@ Update the page immediately and shift the message to long-term savings and energ
 ---
 
 # Selling Batteries and EV Chargers on Your Solar Website
-URL: https://www.codebunny.net/blog/battery-ev-charger-pages/
+URL: https://web.codebunny.net/blog/battery-ev-charger-pages/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How solar installers can present battery storage and EV charger installation on their website to increase average order value and win standalone enquiries.
@@ -5240,7 +5240,7 @@ Explain why you chose it. A confident recommendation is more reassuring than a l
 ---
 
 # Commercial and Agricultural Solar: Website Content That Wins B2B Deals
-URL: https://www.codebunny.net/blog/commercial-solar-website/
+URL: https://web.codebunny.net/blog/commercial-solar-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to present commercial and agricultural solar on your website: what business and farm buyers look for, the content they need and how to capture enquiries.
@@ -5369,7 +5369,7 @@ Real numbers are far more persuasive. If a client prefers privacy, use ranges an
 ---
 
 # Solar Website Examples from Four Countries (and What They Do Well)
-URL: https://www.codebunny.net/blog/solar-website-examples/
+URL: https://web.codebunny.net/blog/solar-website-examples/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Five solar company websites from Ireland, Canada, the USA and New Zealand, with a breakdown of the design and lead-generation ideas worth borrowing.
@@ -5440,7 +5440,7 @@ A clear benefit, strong proof, a personal savings estimate and a short quote for
 ---
 
 # 25 Solar FAQs Your Website Should Answer
-URL: https://www.codebunny.net/blog/solar-faq-content/
+URL: https://web.codebunny.net/blog/solar-faq-content/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 The 25 questions homeowners ask before buying solar, grouped by topic, with guidance on answering them to build trust, rank on Google and appear in AI answers.
@@ -5536,7 +5536,7 @@ Yes. Each is a chance to match a specific search, and structured answers are fav
 ---
 
 # Local SEO for Small Businesses: The Complete 2026 Guide
-URL: https://www.codebunny.net/blog/local-seo-guide/
+URL: https://web.codebunny.net/blog/local-seo-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A complete local SEO guide for small businesses: Google Business Profile, reviews, on-page signals, citations, local content and how to appear in map results.
@@ -5669,7 +5669,7 @@ It's a branch of it. The same fundamentals apply, with extra weight on your busi
 ---
 
 # Google Business Profile Optimization Checklist (2026)
-URL: https://www.codebunny.net/blog/google-business-profile-optimization/
+URL: https://web.codebunny.net/blog/google-business-profile-optimization/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A step-by-step checklist to optimise your Google Business Profile: categories, description, services, photos, reviews, posts and the mistakes to avoid.
@@ -5793,7 +5793,7 @@ Review Google's guidelines, fix any violations (often the business name or addre
 ---
 
 # How to Create Local Landing Pages That Rank
-URL: https://www.codebunny.net/blog/local-landing-pages/
+URL: https://web.codebunny.net/blog/local-landing-pages/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to build location and service-area landing pages that rank on Google without duplicate content, with a template and examples for small businesses.
@@ -5917,7 +5917,7 @@ Only if calls are genuinely answered locally. Otherwise use your main number con
 ---
 
 # Salon & Spa Website Guide: Booking, Pricing and Local SEO
-URL: https://www.codebunny.net/blog/salon-website-guide/
+URL: https://web.codebunny.net/blog/salon-website-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to build a salon or spa website that fills your appointment book: online booking, service menus, galleries, team pages and local search visibility.
@@ -6023,7 +6023,7 @@ A website gives you a home that you control, ranks on Google, and brings everyth
 ---
 
 # Dental Practice Website Design: What New Patients Look For
-URL: https://www.codebunny.net/blog/dental-website-guide/
+URL: https://web.codebunny.net/blog/dental-website-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What makes a dental website win new patients: reassuring design, clear treatments and fees, online booking, team profiles, reviews and local SEO.
@@ -6133,7 +6133,7 @@ A fast, reassuring website, strong treatment pages, an active Google Business Pr
 ---
 
 # Medical Clinic Website Guide: Trust, Access and Appointments
-URL: https://www.codebunny.net/blog/medical-clinic-website/
+URL: https://web.codebunny.net/blog/medical-clinic-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to build a medical clinic website patients trust: clear services, provider profiles, appointment booking, accessibility and privacy considerations.
@@ -6256,7 +6256,7 @@ Whenever providers, hours, fees or services change, with a full review at least 
 ---
 
 # Mortgage Broker Website: Turning Rate Shoppers into Clients
-URL: https://www.codebunny.net/blog/mortgage-broker-website/
+URL: https://web.codebunny.net/blog/mortgage-broker-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What a mortgage broker website needs to generate enquiries: trust signals, calculators, service pages for each borrower type, reviews and compliant content.
@@ -6368,7 +6368,7 @@ Strong reviews, a useful calculator and an easy way to book a free call.
 ---
 
 # Restaurant Website Must-Haves: Menus, Bookings and Local Search
-URL: https://www.codebunny.net/blog/restaurant-website-guide/
+URL: https://web.codebunny.net/blog/restaurant-website-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What every restaurant website needs: a readable menu, online reservations and ordering, great photos, hours, location and the local SEO to be found.
@@ -6478,7 +6478,7 @@ Yes, with a direct ordering system on your own site, paying only payment process
 ---
 
 # Websites for Trades and Home Services: Get More Calls and Quotes
-URL: https://www.codebunny.net/blog/tradesperson-website/
+URL: https://web.codebunny.net/blog/tradesperson-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What plumbers, electricians, roofers, builders and other trades need from a website to win more local jobs: trust, proof, service pages and easy contact.
@@ -6585,7 +6585,7 @@ A phone number people can tap, followed closely by reviews.
 ---
 
 # Online Booking for Small Businesses: How to Add It to Your Website
-URL: https://www.codebunny.net/blog/online-booking-for-small-business/
+URL: https://web.codebunny.net/blog/online-booking-for-small-business/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to add online booking to a small business website: choosing a tool, embedding it well, taking deposits, reducing no-shows and avoiding common mistakes.
@@ -6688,7 +6688,7 @@ Yes. Most tools integrate with Stripe, Square or PayPal for deposits and full pa
 ---
 
 # Adding WhatsApp to Your Website: A Practical Guide for Small Businesses
-URL: https://www.codebunny.net/blog/whatsapp-for-business-website/
+URL: https://web.codebunny.net/blog/whatsapp-for-business-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How and why to add a WhatsApp chat button to your business website, with setup steps, message templates, etiquette and tips for turning chats into customers.
@@ -6786,7 +6786,7 @@ A simple link button adds no weight. Avoid heavy third-party chat widgets if a p
 ---
 
 # Barbershop Website Guide: Fill Your Chairs with Online Bookings
-URL: https://www.codebunny.net/blog/barbershop-website/
+URL: https://web.codebunny.net/blog/barbershop-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to build a barbershop website with the right attitude: online booking, a clear price list, barber profiles, a gallery of cuts and local search visibility.
@@ -6877,7 +6877,7 @@ Yes. Our Crown & Blade design is available on the templates page (/templates/) a
 ---
 
 # Interior Designer Website Guide: Portfolio, Process and Enquiries
-URL: https://www.codebunny.net/blog/interior-designer-website/
+URL: https://web.codebunny.net/blog/interior-designer-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to build an interior design website that attracts the right clients: curated project pages, a clear process, pricing signals and a qualifying enquiry form.
@@ -6991,7 +6991,7 @@ Yes. Interior photography is a specialism, and it's the single best investment f
 ---
 
 # Website Design for Schools, Academies and Learning Centres
-URL: https://www.codebunny.net/blog/school-education-website/
+URL: https://web.codebunny.net/blog/school-education-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What schools, tutoring centres and training providers need from a website: clear programmes, online enrolment, trust signals and parent-friendly design.
@@ -7103,7 +7103,7 @@ The programme pages. They're where families decide.
 ---
 
 # Websites for Manufacturers: Turning Technical Buyers into B2B Leads
-URL: https://www.codebunny.net/blog/manufacturer-website-b2b/
+URL: https://web.codebunny.net/blog/manufacturer-website-b2b/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How manufacturers and industrial suppliers can use their website to generate quote requests: capabilities, product catalogs, proof of quality and RFQ forms.
@@ -7221,7 +7221,7 @@ Clear capabilities, visible certifications and a simple RFQ form with file uploa
 ---
 
 # Personal Trainer and Fitness Coach Website Guide
-URL: https://www.codebunny.net/blog/fitness-personal-trainer-website/
+URL: https://web.codebunny.net/blog/fitness-personal-trainer-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How personal trainers and fitness coaches can build a website that wins clients: clear offers, transformations, booking, online programmes and local SEO.
@@ -7332,7 +7332,7 @@ Yes, with online payment and automated delivery.
 ---
 
 # How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews
-URL: https://www.codebunny.net/blog/ai-search-optimization/
+URL: https://web.codebunny.net/blog/ai-search-optimization/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A practical guide to AI search optimisation (GEO) for small businesses: how AI assistants choose sources and what to change on your website to get cited.
@@ -7461,7 +7461,7 @@ No. It's optional and still emerging, but simple to add and helpful for tools th
 ---
 
 # Technical SEO Checklist for Small Business Websites
-URL: https://www.codebunny.net/blog/technical-seo-checklist/
+URL: https://web.codebunny.net/blog/technical-seo-checklist/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A plain-English technical SEO checklist for small business websites: crawling, indexing, speed, mobile, structured data, security and the tools to check each.
@@ -7591,7 +7591,7 @@ No. It removes obstacles. You still need useful content and a good reputation.
 ---
 
 # Schema Markup for Small Businesses: A Plain-English Guide
-URL: https://www.codebunny.net/blog/schema-markup-guide/
+URL: https://web.codebunny.net/blog/schema-markup-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What schema markup is, which types matter for small businesses, how to add it and how it helps you earn rich results and AI visibility.
@@ -7708,7 +7708,7 @@ Only for eligible types and genuine reviews. Google no longer shows stars for a 
 ---
 
 # Core Web Vitals Explained for Business Owners
-URL: https://www.codebunny.net/blog/core-web-vitals-explained/
+URL: https://web.codebunny.net/blog/core-web-vitals-explained/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What Core Web Vitals are, why they matter for rankings and conversions, how to check yours and the most common fixes, explained without jargon.
@@ -7830,7 +7830,7 @@ Lab scores change immediately. Field data in Search Console updates over about 2
 ---
 
 # Title Tags and Meta Descriptions: How to Write Them (With Examples)
-URL: https://www.codebunny.net/blog/title-tags-meta-descriptions/
+URL: https://web.codebunny.net/blog/title-tags-meta-descriptions/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to write title tags and meta descriptions that rank and get clicked, with formulas, length guidance and examples for small business pages.
@@ -7949,7 +7949,7 @@ Review them when rankings or click-through rates drop, or when your services cha
 ---
 
 # SEO for a New Website: What to Do in the First 90 Days
-URL: https://www.codebunny.net/blog/seo-for-new-websites/
+URL: https://web.codebunny.net/blog/seo-for-new-websites/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A week-by-week SEO plan for a new website's first 90 days: setup, indexing, on-page basics, local signals, content and early links.
@@ -8072,7 +8072,7 @@ You need useful content. A handful of strong guides is enough to start.
 ---
 
 # Keyword Research for Small Businesses: A Simple, Free Method
-URL: https://www.codebunny.net/blog/keyword-research-small-business/
+URL: https://web.codebunny.net/blog/keyword-research-small-business/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A simple keyword research method for small businesses using free tools: find what customers search, judge intent and competition, and map keywords to pages.
@@ -8209,7 +8209,7 @@ One main keyword and a few close variations. Google understands synonyms.
 ---
 
 # How to Write a Blog Post That Ranks on Google
-URL: https://www.codebunny.net/blog/how-to-write-a-blog-post-that-ranks/
+URL: https://web.codebunny.net/blog/how-to-write-a-blog-post-that-ranks/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A step-by-step method for writing blog posts that rank and bring in leads: choosing topics, structure, headings, on-page SEO, internal links and updates.
@@ -8347,7 +8347,7 @@ Stay close to what you sell. Relevance builds authority in your niche.
 ---
 
 # Internal Linking: The Simple SEO Tactic Most Small Sites Ignore
-URL: https://www.codebunny.net/blog/internal-linking-guide/
+URL: https://web.codebunny.net/blog/internal-linking-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What internal links are, why they matter for SEO and conversions, and a practical method for adding them across a small business website.
@@ -8463,7 +8463,7 @@ No. Use natural, descriptive variations.
 ---
 
 # Image SEO: How to Optimise Images for Speed and Search
-URL: https://www.codebunny.net/blog/image-seo/
+URL: https://web.codebunny.net/blog/image-seo/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A practical image SEO guide: file formats, sizing, compression, file names, alt text, lazy loading and structured data, for faster pages and better rankings.
@@ -8589,7 +8589,7 @@ There's no limit if they're optimised and lazy-loaded. Unoptimised, even a few c
 ---
 
 # How to Redesign Your Website Without Losing SEO
-URL: https://www.codebunny.net/blog/seo-migration-redesign/
+URL: https://web.codebunny.net/blog/seo-migration-redesign/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A step-by-step guide to protecting your Google rankings during a website redesign or migration: URL mapping, 301 redirects, content, testing and monitoring.
@@ -8744,7 +8744,7 @@ No. Google treats irrelevant redirects like missing pages. Redirect each to its 
 ---
 
 # Google Search Console for Beginners: What to Check and Why
-URL: https://www.codebunny.net/blog/google-search-console-guide/
+URL: https://web.codebunny.net/blog/google-search-console-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A beginner's guide to Google Search Console: setup, the reports that matter, how to find quick SEO wins and a simple monthly routine for small businesses.
@@ -8868,7 +8868,7 @@ Sixteen months. Export reports periodically if you want a longer history.
 ---
 
 # How Long Does SEO Take to Work? Honest Timelines
-URL: https://www.codebunny.net/blog/how-long-does-seo-take/
+URL: https://web.codebunny.net/blog/how-long-does-seo-take/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Realistic timelines for SEO results, what affects how fast you'll see them, what to expect month by month and how to speed things up.
@@ -8974,7 +8974,7 @@ No. Competitors keep working and search changes. The effort needed to maintain i
 ---
 
 # SEO vs Google Ads: Which Is Better for a Small Business?
-URL: https://www.codebunny.net/blog/seo-vs-google-ads/
+URL: https://web.codebunny.net/blog/seo-vs-google-ads/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 An honest comparison of SEO and Google Ads for small businesses: cost, speed, trust, longevity and how to combine them for the best return.
@@ -9097,7 +9097,7 @@ Enough to gather meaningful data: often $500 to $1,500 a month for a local servi
 ---
 
 # How to Get More Leads From Your Website (Without More Traffic)
-URL: https://www.codebunny.net/blog/website-conversion-rate-optimization/
+URL: https://web.codebunny.net/blog/website-conversion-rate-optimization/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Practical conversion rate optimisation for small business websites: clearer messaging, stronger calls to action, proof, forms, speed and what to test first.
@@ -9233,7 +9233,7 @@ For formal A/B tests, thousands of visitors. For smaller sites, make sensible im
 ---
 
 # Homepage Design: 14 Best Practices for Small Business Websites
-URL: https://www.codebunny.net/blog/homepage-design-best-practices/
+URL: https://web.codebunny.net/blog/homepage-design-best-practices/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Fourteen homepage design best practices that help small business websites make a strong first impression, communicate clearly and turn visitors into enquiries.
@@ -9365,7 +9365,7 @@ Yes, usually your main service plus location, in the title tag and headline.
 ---
 
 # Call-to-Action Examples That Convert (and Why They Work)
-URL: https://www.codebunny.net/blog/call-to-action-examples/
+URL: https://web.codebunny.net/blog/call-to-action-examples/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Call-to-action examples for small business websites, with guidance on wording, placement, design and matching the CTA to where the visitor is in their decision.
@@ -9501,7 +9501,7 @@ Yes, at least one. Then repeat further down.
 ---
 
 # Mobile-First Web Design: Why It Matters and How to Do It
-URL: https://www.codebunny.net/blog/mobile-first-design/
+URL: https://web.codebunny.net/blog/mobile-first-design/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 What mobile-first web design means, why it matters for rankings and conversions, and practical guidelines for layouts, navigation, forms and speed on phones.
@@ -9624,7 +9624,7 @@ Yes, especially for B2B. Mobile-first doesn't mean desktop-last; it means starti
 ---
 
 # Web Accessibility Basics: Make Your Website Usable for Everyone
-URL: https://www.codebunny.net/blog/website-accessibility-basics/
+URL: https://web.codebunny.net/blog/website-accessibility-basics/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A practical introduction to web accessibility for small businesses: why it matters, the most important fixes and how to test your site.
@@ -9743,7 +9743,7 @@ Yes. Legal expectations aside, you're turning away customers if they can't use y
 ---
 
 # Website Copywriting for Small Businesses: Words That Win Customers
-URL: https://www.codebunny.net/blog/website-copywriting-guide/
+URL: https://web.codebunny.net/blog/website-copywriting-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A practical guide to writing website copy for a small business: headlines, service pages, about pages, calls to action and editing tips that lift conversions.
@@ -9894,7 +9894,7 @@ Whenever your services, prices or proof change, and review everything at least y
 ---
 
 # Landing Page vs Website: What's the Difference and Which Do You Need?
-URL: https://www.codebunny.net/blog/landing-page-vs-website/
+URL: https://web.codebunny.net/blog/landing-page-vs-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 The difference between a landing page and a full website, when to use each, and what a high-converting landing page should include.
@@ -10005,7 +10005,7 @@ Ideally one per offer or audience, so the message matches precisely.
 ---
 
 # 20 Website Trust Signals That Turn Visitors into Customers
-URL: https://www.codebunny.net/blog/website-trust-signals/
+URL: https://web.codebunny.net/blog/website-trust-signals/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Twenty trust signals every small business website should consider, from reviews and guarantees to real photos and secure checkout, and where to place them.
@@ -10157,7 +10157,7 @@ Yes, if they clutter the page. Choose the strongest and place them well.
 ---
 
 # Contact Forms That Convert: 15 Best Practices
-URL: https://www.codebunny.net/blog/contact-form-best-practices/
+URL: https://web.codebunny.net/blog/contact-form-best-practices/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Fifteen contact form best practices for small business websites: fewer fields, clearer labels, mobile-friendly design, spam protection and better follow-up.
@@ -10288,7 +10288,7 @@ Offer both. Forms give structure; some people prefer to write directly.
 ---
 
 # Website Animations: When They Help, When They Hurt
-URL: https://www.codebunny.net/blog/website-animations-performance/
+URL: https://web.codebunny.net/blog/website-animations-performance/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to use animation on a business website to delight visitors and guide attention without slowing the site, harming SEO or excluding users.
@@ -10434,7 +10434,7 @@ CSS for simple effects; libraries such as GSAP for complex, scroll-driven sequen
 ---
 
 # AI Chatbots for Small Business: What They Can (and Can't) Do
-URL: https://www.codebunny.net/blog/ai-chatbot-for-small-business/
+URL: https://web.codebunny.net/blog/ai-chatbot-for-small-business/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 A practical guide to AI chatbots for small businesses: real use cases, costs, how they're trained on your content, pitfalls and how to add one to your website.
@@ -10564,7 +10564,7 @@ Choose providers with clear data policies, avoid collecting sensitive informatio
 ---
 
 # 15 Automation Ideas That Save Small Businesses Hours Every Week
-URL: https://www.codebunny.net/blog/business-automation-ideas/
+URL: https://web.codebunny.net/blog/business-automation-ideas/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Fifteen practical automations for small businesses, from lead follow-up and booking to invoicing and reviews, with tools and tips for getting started.
@@ -10709,7 +10709,7 @@ Whatever you do most often that follows the same steps every time. For most busi
 ---
 
 # Do You Need a Mobile App or a Website? How to Decide
-URL: https://www.codebunny.net/blog/mobile-app-vs-website/
+URL: https://web.codebunny.net/blog/mobile-app-vs-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to decide whether your business needs a mobile app, a website or both, with costs, use cases and the middle ground of progressive web apps.
@@ -10834,7 +10834,7 @@ Yes. We build websites, web apps and React Native mobile apps. See our mobile ap
 ---
 
 # How Much Does a Mobile App Cost in 2026?
-URL: https://www.codebunny.net/blog/react-native-app-cost/
+URL: https://web.codebunny.net/blog/react-native-app-cost/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 Realistic mobile app development costs in 2026, what drives the price, how React Native reduces it, ongoing costs and how to budget for an MVP.
@@ -10981,7 +10981,7 @@ Yes. See our mobile app development service (/services/mobile-app-development/) 
 ---
 
 # Building an E-commerce Website: Shopify vs Custom, and What You Need
-URL: https://www.codebunny.net/blog/ecommerce-website-guide/
+URL: https://web.codebunny.net/blog/ecommerce-website-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How to build an e-commerce website for a small business: choosing between Shopify and custom, essential pages, product pages that sell, checkout and SEO.
@@ -11124,7 +11124,7 @@ Helpful content brings organic traffic and builds trust. Buying guides are espec
 ---
 
 # Accepting Payments on Your Website: Stripe, PayPal and Beyond
-URL: https://www.codebunny.net/blog/stripe-payments-website/
+URL: https://web.codebunny.net/blog/stripe-payments-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 How small businesses can accept payments online: choosing a provider, fees, checkout options, deposits and subscriptions, security and common mistakes.
@@ -11256,7 +11256,7 @@ Keep clear records, policies and proof of delivery. Providers offer dispute tool
 ---
 
 # Buying a Ready-Made Website vs Building From Scratch
-URL: https://www.codebunny.net/blog/buy-existing-website/
+URL: https://web.codebunny.net/blog/buy-existing-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 The pros and cons of buying a ready-made or pre-built website compared with a custom build, what to check before buying and who each option suits.
@@ -11369,7 +11369,7 @@ Yes. Many businesses start with a ready-made site and invest in a custom design 
 ---
 
 # Does Your Business Need a Blog? An Honest Answer
-URL: https://www.codebunny.net/blog/website-blog-for-business/
+URL: https://web.codebunny.net/blog/website-blog-for-business/
 Author: Bhavansh Arora · Updated 2026-11-16
 
 When a business blog is worth the effort, when it isn't, what to write about, how often to publish and how to turn readers into leads.

@@ -1,7 +1,7 @@
 """All editable site copy lives here. Edit, then run: python3 tools/build.py"""
 
 SITE = {
-    "base": "https://www.codebunny.net",
+    "base": "https://web.codebunny.net",
     "name": "Code Bunny",
     "legal": "Code Bunny",
     "founder": "Bhavansh Arora",

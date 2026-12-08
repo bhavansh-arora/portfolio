@@ -27,4 +27,4 @@ User-agent: CCBot
 User-agent: Amazonbot
 Allow: /
 
-Sitemap: https://www.codebunny.net/sitemap.xml
+Sitemap: https://web.codebunny.net/sitemap.xml

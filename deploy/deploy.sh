@@ -11,4 +11,4 @@ KEY=$(python3 -c "import sys;sys.path.insert(0,'tools');from content import SITE
 URLS=$(python3 -c "import re;print(','.join('\"'+u+'\"' for u in re.findall(r'<loc>(.*?)</loc>',open('public/sitemap.xml').read())))")
 curl -s -o /dev/null -w "IndexNow ping: HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
   -H "Content-Type: application/json; charset=utf-8" \
-  -d "{\"host\":\"www.codebunny.net\",\"key\":\"$KEY\",\"keyLocation\":\"https://www.codebunny.net/$KEY.txt\",\"urlList\":[$URLS]}"
+  -d "{\"host\":\"web.codebunny.net\",\"key\":\"$KEY\",\"keyLocation\":\"https://web.codebunny.net/$KEY.txt\",\"urlList\":[$URLS]}"

@@ -2,7 +2,7 @@
 
 The Code Bunny studio website: a fast, static, SEO-first site with no framework and no build dependencies beyond Python 3.
 
-- **Live site:** https://www.codebunny.net, served from the VPS (45.195.129.15). This repo is cloned at `/opt/portfolio` on the server; the shared Caddy container `crm-caddy-1` serves `/opt/portfolio/public`.
+- **Live site:** https://web.codebunny.net, served from the VPS (45.195.129.15). This repo is cloned at `/opt/portfolio` on the server; the shared Caddy container `crm-caddy-1` serves `/opt/portfolio/public`.
 - **Web root:** `public/` is the complete built website
 - **Previous site:** preserved on the `old-site-2026-10` branch
 - **GitHub Pages:** `.github/workflows/deploy.yml` also publishes `public/` to Pages on every push to `main`, as a backup copy
@@ -94,7 +94,7 @@ Then `python3 tools/build.py`, and `node tools/og.js` (with the local server run
 
 ### After launch
 
-1. Add the site to [Google Search Console](https://search.google.com/search-console) and submit `https://www.codebunny.net/sitemap.xml`.
+1. Add the site to [Google Search Console](https://search.google.com/search-console) and submit `https://web.codebunny.net/sitemap.xml`.
 2. Do the same in Bing Webmaster Tools.
 3. Create or update the Google Business Profile with the same name, email and website.
 4. Optional: add GA4 (the contact form already fires a `generate_lead` event if `gtag` is present).

@@ -8,11 +8,11 @@
 # Deploy / update:  ./deploy/server-deploy.sh   (run on the server, see README)
 
 # Every other address forwards to the one main address (better for SEO than duplicate copies)
-codebunny.net, web.codebunny.net, portfolio.codebunny.net {
-	redir https://www.codebunny.net{uri} permanent
+codebunny.net, www.codebunny.net, portfolio.codebunny.net {
+	redir https://web.codebunny.net{uri} permanent
 }
 
-www.codebunny.net {
+web.codebunny.net {
 	root * /srv/portfolio/public
 	encode zstd gzip
 

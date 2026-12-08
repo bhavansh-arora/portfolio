@@ -1207,11 +1207,11 @@ def bust_images():
     """Append a content hash to every /assets/img/ URL in the built HTML, so browsers
     fetch an image again whenever it changes (images are cached for 30 days)."""
     import hashlib
-    rx = re.compile(r'((?:https://(?:www\.)?codebunny\.net)?/assets/img/[\w./-]+\.(?:webp|png|jpe?g|svg|gif|avif))(?![\w?])')
+    rx = re.compile(r'((?:https://(?:(?:www|web)\.)?codebunny\.net)?/assets/img/[\w./-]+\.(?:webp|png|jpe?g|svg|gif|avif))(?![\w?])')
 
     def ver(m):
         url = m.group(1)
-        rel = re.sub(r"^https://(?:www\.)?codebunny\.net", "", url)
+        rel = re.sub(r"^https://(?:(?:www|web)\.)?codebunny\.net", "", url)
         fp = os.path.join(OUT, rel.lstrip("/"))
         if fp not in _IMG_HASH:
             _IMG_HASH[fp] = hashlib.md5(open(fp, "rb").read()).hexdigest()[:10] if os.path.isfile(fp) else ""

@@ -499,5 +499,5 @@
   /* ---------------------------------------------------------------- misc */
   $$("[data-year]").forEach(function (el) { el.textContent = new Date().getFullYear(); });
   html.classList.add("ready");
-  if (w.console && console.log) console.log("%c🐇 Code Bunny", "font:600 20px Georgia;color:#c99e54", "\nLike what you see? Let's build yours → https://www.codebunny.net/free-website-preview/");
+  if (w.console && console.log) console.log("%c🐇 Code Bunny", "font:600 20px Georgia;color:#c99e54", "\nLike what you see? Let's build yours → https://web.codebunny.net/free-website-preview/");
 })();
