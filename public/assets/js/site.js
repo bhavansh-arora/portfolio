@@ -68,11 +68,15 @@
   }
   if (loader && html.classList.contains("is-loading") && fx) {
     var bar = $(".loader-bar i", loader), cnt = $(".loader-count span", loader), o = { v: 0 };
+    var finish = function () { html.classList.remove("is-loading"); try { sessionStorage.setItem("cbv", "1"); } catch (e) {} intro(); };
     G.timeline()
-      .to(o, { v: 100, duration: 1.25, ease: "power2.inOut", onUpdate: function () { cnt.textContent = Math.round(o.v); bar.style.transform = "scaleX(" + o.v / 100 + ")"; } })
-      .to(".loader-in", { y: -30, opacity: 0, duration: 0.45, ease: "power2.in" })
-      .to(loader, { clipPath: "inset(0 0 100% 0)", duration: 0.9, ease: "expo.inOut" }, "-=0.15")
-      .add(function () { html.classList.remove("is-loading"); try { sessionStorage.setItem("cbv", "1"); } catch (e) {} intro(); }, "-=0.55");
+      .from(".loader-word > *", { yPercent: 115, duration: 0.9, ease: "expo.out", stagger: 0.08 }, 0)
+      .from(".loader-tag", { opacity: 0, y: 12, duration: 0.6, ease: "power2.out" }, 0.35)
+      .to(o, { v: 100, duration: 1.2, ease: "power2.inOut", onUpdate: function () { cnt.textContent = String(Math.round(o.v)).padStart(3, "0"); bar.style.transform = "scaleX(" + o.v / 100 + ")"; } }, 0)
+      .to(".loader-in, .loader-count, .loader-bar", { yPercent: -60, opacity: 0, duration: 0.45, ease: "power3.in", stagger: 0.04 }, 1.25)
+      .to(".ld-black", { clipPath: "inset(0% 0% 100% 0%)", duration: 0.85, ease: "expo.inOut" }, 1.55)
+      .to(".ld-orange", { clipPath: "inset(0% 0% 100% 0%)", duration: 0.9, ease: "expo.inOut" }, 1.68)
+      .add(finish, 1.95);
   } else {
     html.classList.remove("is-loading");
     try { sessionStorage.setItem("cbv", "1"); } catch (e) {}
@@ -293,6 +297,14 @@
     }, { threshold: 0.5 });
     nums.forEach(function (n) { cio.observe(n); });
   }
+
+  /* ---------------------------------------------------------------- image fade-in */
+  $$(".wb-img img, .show-frame img, .ind-shot img, .mosaic img, .wcard .media img, .bcard img").forEach(function (im) {
+    if (im.complete && im.naturalWidth) return;
+    im.classList.add("lazy-fade");
+    var done = function () { im.classList.add("is-in"); };
+    im.addEventListener("load", done, { once: true }); im.addEventListener("error", done, { once: true });
+  });
 
   /* ---------------------------------------------------------------- bento bars */
   $$(".bx-bars").forEach(function (bx) {

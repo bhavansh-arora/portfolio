@@ -543,19 +543,20 @@ def build_home():
 
     names = [p["name"] for p in CLIENT_SITES]
     strip_html = "".join(f"<span>{esc(n)}</span>" for n in names)
-    feat = [P[s] for s in ["dan-reynolds-photography", "aristafilms", "ecohorizon", "highfifteen", "thrill-lands", "custombotify", "capturedbykatherine", "sunflow"]]
+    feat = [P[s] for s in ["dan-reynolds-photography", "aristafilms", "ecohorizon", "highfifteen", "thrill-lands", "capturedbykatherine", "custombotify"]]
     panels = ""
     for i, p in enumerate(feat):
+        big = i < 2
         ph = ""
-        if os.path.exists(os.path.join(OUT, "assets/img/work", p["slug"] + "-m.webp")):
-            ph = f'<div class="phone" aria-hidden="true"><img src="/assets/img/work/{p["slug"]}-m.webp" width="420" height="909" alt="" loading="lazy"></div>'
-        tags = "".join(f'<span class="tag">{esc(t)}</span>' for t in p["tags"])
-        panels += f"""<a class="hs-panel wcard{' sm' if i % 3 == 2 else ''}" href="{p['url']}" target="_blank" rel="noopener">
-  <div class="idx"><b>0{i+1}</b>/ {esc(CATS[p['cat']])}</div>
-  <div class="media">{img_srcset(p['slug'], '(max-width: 900px) 100vw, 62vw', alt=p['name'] + ' website by Code Bunny')}{ph}<span class="visit">{esc(p['domain'])} {icon('ext')}</span></div>
-  <div class="meta"><div><h3>{esc(p['name'])}</h3><p>{esc(p['blurb'])}</p><div class="tagrow">{tags}</div></div><span class="loc">{esc(p['location'])}</span></div>
+        if big and os.path.exists(os.path.join(OUT, "assets/img/work", p["slug"] + "-m.webp")):
+            ph = f'<span class="wb-phone" aria-hidden="true"><img src="/assets/img/work/{p["slug"]}-m.webp" width="420" height="909" alt="" loading="lazy"></span>'
+        tags = "".join(f'<span class="tag">{esc(t)}</span>' for t in p["tags"][:3]) if big else ""
+        size = "(max-width: 900px) 100vw, 58vw" if big else "(max-width: 900px) 100vw, 33vw"
+        panels += f"""<a class="wb wb-{'lg' if big else 'sm'} rv rv-d{i % 3}" href="{p['url']}" target="_blank" rel="noopener">
+  <span class="wb-media"><span class="chrome"><i></i><i></i><i></i><em>{esc(p['domain'])}</em></span><span class="wb-img">{img_srcset(p['slug'], size, alt=p['name'] + ' website by Code Bunny')}</span>{ph}<span class="wb-visit">Visit site {icon('ext')}</span></span>
+  <div class="wb-meta"><span class="wb-idx">0{i+1}</span><div class="wb-txt"><h3>{esc(p['name'])}</h3><span class="wb-sub">{esc(CATS[p['cat']])} &middot; {esc(p['location'])}</span>{f'<span class="wb-blurb">{esc(p["blurb"])}</span><span class="tagrow">{tags}</span>' if big else ''}</div></div>
 </a>"""
-    panels += f'<div class="hs-end"><span class="eyebrow no-line">{len(PROJECTS) - len(feat)} more</span><p class="h2">See every <em>live</em> site.</p><a class="btn" href="/work/">Full portfolio {ARROW}</a></div>'
+    panels += f"""<a class="wb wb-end rv rv-d2" href="/work/"><span class="wb-end-in"><span class="eyebrow no-line">{len(PROJECTS) - len(feat)} more live sites</span><span class="h2">See the <em>full</em> portfolio.</span><span class="btn">View all {len(PROJECTS)} projects {ARROW}</span></span></a>"""
 
     svc_img = {"website-design": "dan-reynolds-photography", "seo": "ecohorizon", "website-redesign": "co-allies", "ecommerce": "tpl-furniture", "mobile-app-development": "dancecart", "software-development": "custombotify"}
     svcs = "".join(f'<a class="svc rv" href="/services/{s["slug"]}/" data-img="/assets/img/work/{svc_img[s["slug"]]}-640.webp"><span class="num">0{i+1}</span><h3>{s["name"]}</h3><p>{s["card"]}</p><span class="go">{icon("arrow")}</span></a>' for i, s in enumerate(SERVICES))
@@ -563,7 +564,7 @@ def build_home():
     latest = blog_teasers(3) if ARTICLES else ""
 
     body = f"""
-<div class="loader" aria-hidden="true"><div class="loader-in"><div class="loader-word">Code<em>Bunny</em></div><div class="loader-bar"><i></i></div><div class="loader-count"><span>0</span>%</div></div></div>
+<div class="loader" aria-hidden="true"><span class="ld-orange"></span><span class="ld-black"></span><div class="loader-in"><div class="loader-word"><span>Code</span><em>Bunny</em></div><div class="loader-tag">Websites that win you clients</div></div><div class="loader-count"><span>0</span></div><div class="loader-bar"><i></i></div></div>
 <section class="hero" aria-labelledby="hero-h">
   <canvas class="gl" aria-hidden="true"></canvas>
   <div class="hero-glow" aria-hidden="true"></div>
@@ -617,12 +618,12 @@ def build_home():
   </div>
 </section>
 
-<section class="section hs" aria-labelledby="work-h" style="padding-bottom:0">
+<section class="section work-sec" aria-labelledby="work-h">
   <div class="wrap">
     <div class="sec-head"><div class="rv"><span class="eyebrow">Selected work</span><h2 class="h2" id="work-h">Real sites. Real businesses. <em>Live right now.</em></h2></div>
-    <div class="rv rv-d1"><p class="lead">Every project here is live on the web. Scroll through, then click any one and explore it yourself.</p><p style="margin-top:22px"><a class="link-arrow" href="/work/">View all {len(PROJECTS)} projects {icon('arrow')}</a></p></div></div>
+    <div class="rv rv-d1"><p class="lead">Every project here is live on the web. Click any one and explore it yourself.</p><p style="margin-top:22px"><a class="link-arrow" href="/work/">View all {len(PROJECTS)} projects {icon('arrow')}</a></p></div></div>
+    <div class="work-bento">{panels}</div>
   </div>
-  <div class="hs-pin"><div class="hs-track">{panels}</div><div class="hs-bar" aria-hidden="true"><i></i></div><div class="hs-counter" aria-hidden="true">01 / 0{len(feat)}</div></div>
 </section>
 
 {chat_block()}
