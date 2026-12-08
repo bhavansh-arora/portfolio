@@ -22,16 +22,22 @@
   }
 
   /* ---------------------------------------------------------------- nav + progress */
-  var nav = $(".nav"), prog = d.createElement("div");
+  var nav = $(".nav"), prog = d.createElement("div"), lastY = 0, drawer = null;
   prog.className = "progress"; prog.setAttribute("aria-hidden", "true"); d.body.appendChild(prog);
   function onScroll() {
     var y = w.scrollY, max = d.documentElement.scrollHeight - innerHeight;
-    if (nav) nav.classList.toggle("is-scrolled", y > 10);
+    if (nav) {
+      nav.classList.toggle("is-scrolled", y > 10);
+      var open = drawer && drawer.classList.contains("is-open");
+      nav.classList.toggle("is-hidden", !open && y > 480 && y > lastY + 2);
+      if (y < lastY - 2 || y < 480) nav.classList.remove("is-hidden");
+    }
+    lastY = y;
     prog.style.transform = "scaleX(" + (max > 0 ? y / max : 0) + ")";
   }
   w.addEventListener("scroll", onScroll, { passive: true }); onScroll();
 
-  var burger = $(".burger"), drawer = $("#drawer");
+  var burger = $(".burger"); drawer = $("#drawer");
   function setDrawer(open) {
     if (!burger || !drawer) return;
     burger.setAttribute("aria-expanded", open ? "true" : "false");
@@ -211,79 +217,20 @@
     if (d.fonts && d.fonts.ready) d.fonts.ready.then(function () { ST.refresh(); });
   }
 
-  /* ---------------------------------------------------------------- pointer toys */
-  if (fine && !reduce) {
-    var cur = d.createElement("div"); cur.className = "cursor"; cur.setAttribute("aria-hidden", "true"); cur.textContent = "Visit ↗";
-    d.body.appendChild(cur);
-    var x = innerWidth / 2, y = innerHeight / 2, cx = x, cy = y;
-    (function loop() { cx += (x - cx) * 0.22; cy += (y - cy) * 0.22; cur.style.translate = cx + "px " + cy + "px"; requestAnimationFrame(loop); })();
-    d.addEventListener("mousemove", function (e) { x = e.clientX; y = e.clientY; cur.classList.add("live"); }, { passive: true });
-    d.addEventListener("mouseleave", function () { cur.classList.remove("live"); });
-    d.addEventListener("mousedown", function () { cur.classList.add("down"); });
-    d.addEventListener("mouseup", function () { cur.classList.remove("down"); });
-    d.addEventListener("mouseover", function (e) {
-      var t = e.target;
-      var media = t.closest && t.closest(".wcard .media, .hs-panel .media, .tpl-media");
-      cur.classList.toggle("on", !!media);
-      cur.classList.toggle("link", !media && !!(t.closest && t.closest("a, button, summary, label, input, select, textarea")));
-    });
-
-    // magnetic buttons
-    $$(".btn, .svc .go, .burger, .wa").forEach(function (b) {
-      b.addEventListener("mousemove", function (e) {
-        var r = b.getBoundingClientRect(), mx = e.clientX - r.left - r.width / 2, my = e.clientY - r.top - r.height / 2;
-        b.style.translate = mx * 0.22 + "px " + my * 0.32 + "px";
-      });
-      b.addEventListener("mouseleave", function () { b.style.transition = "translate .6s cubic-bezier(.3,1.6,.5,1),transform .35s,box-shadow .35s,background .25s"; b.style.translate = "0 0"; setTimeout(function () { b.style.transition = ""; }, 600); });
-    });
-
-    // spotlight glow that follows the cursor on cards
-    $$(".card, .bx, .step, .quote, .aside-card, .form-card, .hs-end, .author-box, .side-cta, .takeaways").forEach(function (c) {
-      c.addEventListener("mousemove", function (e) {
-        var r = c.getBoundingClientRect();
-        c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
-      });
-      c.addEventListener("mouseleave", function () { c.style.removeProperty("--mx"); c.style.removeProperty("--my"); });
-    });
-
-    // 3D tilt + glare on project media
-    $$(".wcard .media, .tpl-media").forEach(function (m) {
-      m.addEventListener("mousemove", function (e) {
-        var r = m.getBoundingClientRect(), px = (e.clientX - r.left) / r.width, py = (e.clientY - r.top) / r.height;
-        m.style.setProperty("--mx", px * 100 + "%"); m.style.setProperty("--my", py * 100 + "%");
-        m.style.transform = "perspective(1200px) rotateY(" + (px - 0.5) * 6 + "deg) rotateX(" + (0.5 - py) * 6 + "deg)";
-      });
-      m.addEventListener("mouseleave", function () { m.style.transform = ""; });
-    });
-
-    // services: floating preview follows cursor
-    var svcs = $$(".svc[data-img]");
-    if (svcs.length) {
-      var fl = d.createElement("div"); fl.className = "svc-float"; fl.setAttribute("aria-hidden", "true");
-      svcs.forEach(function (s) { var im = d.createElement("img"); im.src = s.getAttribute("data-img"); im.alt = ""; im.loading = "lazy"; fl.appendChild(im); });
-      d.body.appendChild(fl);
-      var imgs = $$("img", fl), fx2 = 0, fy2 = 0, tx2 = 0, ty2 = 0;
-      (function l() { fx2 += (tx2 - fx2) * 0.12; fy2 += (ty2 - fy2) * 0.12; fl.style.translate = fx2 + "px " + fy2 + "px"; requestAnimationFrame(l); })();
-      svcs.forEach(function (s, i) {
-        s.addEventListener("mouseenter", function () { fl.classList.add("on"); imgs.forEach(function (im, j) { im.classList.toggle("on", i === j); }); });
-        s.addEventListener("mouseleave", function () { fl.classList.remove("on"); });
-        s.addEventListener("mousemove", function (e) { tx2 = e.clientX + 30; ty2 = e.clientY - 110; });
-      });
+  /* ---------------------------------------------------------------- nav: sliding indicator */
+  (function () {
+    var box = $(".nav-links"), ind = $(".nav-ind"); if (!box || !ind) return;
+    var links = $$("a", box), cur = $('a[aria-current="page"]', box);
+    function moveTo(a) {
+      if (!a) { ind.style.opacity = "0"; return; }
+      ind.style.opacity = "1"; ind.style.width = a.offsetWidth + "px"; ind.style.transform = "translateX(" + a.offsetLeft + "px)";
     }
-
-    // nav link text scramble
-    var glyphs = "!<>-_\\/[]{}=+*^?#01";
-    $$(".nav-links a").forEach(function (a) {
-      var orig = a.textContent, busy = false;
-      a.addEventListener("mouseenter", function () {
-        if (busy) return; busy = true; var f = 0;
-        (function s() {
-          a.textContent = orig.split("").map(function (ch, i) { return i < f / 2 ? orig[i] : glyphs[Math.floor(Math.random() * glyphs.length)]; }).join("");
-          if (f++ < orig.length * 2) requestAnimationFrame(s); else { a.textContent = orig; busy = false; }
-        })();
-      });
-    });
-  }
+    links.forEach(function (a) { a.addEventListener("mouseenter", function () { moveTo(a); }); a.addEventListener("focus", function () { moveTo(a); }); });
+    box.addEventListener("mouseleave", function () { moveTo(cur); });
+    moveTo(cur);
+    w.addEventListener("resize", function () { moveTo(cur); });
+    if (d.fonts && d.fonts.ready) d.fonts.ready.then(function () { moveTo(cur); });
+  })();
 
   /* ---------------------------------------------------------------- count up */
   var nums = $$("[data-count]");
