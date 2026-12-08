@@ -1572,3 +1572,7 @@ html.pt-reveal .pt-o{transform:translateY(-101%);transition:transform 1s cubic-b
 .ask-card p{margin:16px 0 18px;font-size:.94rem;line-height:1.55;color:var(--text-dim)}
 .ask-btns{display:flex;flex-wrap:wrap;align-items:center;gap:18px}
 @media (max-width:900px){.faq-wrap > div:first-child{position:static}}
+
+/* article cover: sits in the flow, never overlaps the contents/takeaways */
+.post-cover{margin-bottom:0!important}
+.section.post-wrap{padding-top:clamp(36px,4vw,56px)!important}
