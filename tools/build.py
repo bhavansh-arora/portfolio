@@ -229,7 +229,7 @@ def footer():
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
       </ul></div>
     </div>
-    <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join(f"<i>{c}</i>" for c in "CodeBunny")}</span><img class="foot-bunny" src="/assets/img/brand/bunny.webp" alt="" width="120" height="120" loading="lazy"></div>
+    <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join(f"<i>{c}</i>" for c in "CodeBunny")}</span></div>
     <div class="foot-bottom">
       <span>© <span data-year>{datetime.date.today().year}</span> Code Bunny. Web design &amp; development studio, founded by {SITE['founder']}.</span>
       <span><a href="/privacy/">Privacy</a> · <a href="/sitemap.xml">Sitemap</a></span>
@@ -307,18 +307,64 @@ def cta_block(title="Want to see your new website <em>before you pay?</em>", lea
 </section>"""
 
 
-def phero(trail, eyebrow, h1, lead, actions=""):
+def phero(trail, eyebrow, h1, lead, actions="", art=""):
     cr = "".join(f'<li><a href="{u}">{esc(n)}</a></li>' if i < len(trail) - 1 else f'<li aria-current="page">{esc(n)}</li>' for i, (n, u) in enumerate(trail))
-    return f"""<section class="phero">
-  <div class="hero-glow" aria-hidden="true"></div>
-  <div class="wrap">
-    <nav aria-label="Breadcrumb"><ol class="crumbs">{cr}</ol></nav>
+    copy = f"""<nav aria-label="Breadcrumb"><ol class="crumbs">{cr}</ol></nav>
     <span class="eyebrow fade-up">{eyebrow}</span>
     <h1 class="h1" style="margin-top:24px">{h1}</h1>
     <p class="lead fade-up d2">{lead}</p>
-    {f'<div class="hero-actions fade-up d3">{actions}</div>' if actions else ''}
+    {f'<div class="hero-actions fade-up d3">{actions}</div>' if actions else ''}"""
+    if art:
+        return f"""<section class="phero has-art">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap ph-grid">
+    <div class="ph-copy">{copy}</div>
+    {art}
   </div>
 </section>"""
+    return f"""<section class="phero">
+  <div class="hero-glow" aria-hidden="true"></div>
+  <div class="wrap">
+    {copy}
+  </div>
+</section>"""
+
+
+def ph_deck(frames, chips, live=True):
+    """Hero composition: three browser frames fanned in 3D, plus floating glass chips.
+    frames: [(img_src, domain)], chips: [(icon, bold, text)]."""
+    fr = ""
+    for i, (src, dom) in enumerate(frames[:3]):
+        badge = '<span class="ph-live"><i></i>Live</span>' if live and i == len(frames[:3]) - 1 else ""
+        fr += (f'<figure class="ph-f ph-f{i + 1}"><div class="ph-bar"><i></i><i></i><i></i><span>{esc(dom)}</span></div>'
+               f'<img src="{src}" width="640" height="400" alt="" loading="{"eager" if i == 2 else "lazy"}" decoding="async">{badge}</figure>')
+    ch = "".join(f'<div class="ph-chip ph-c{i + 1}"><span class="ic">{icon(a)}</span><span><b>{b}</b>{t}</span></div>' for i, (a, b, t) in enumerate(chips[:3]))
+    return f"""<div class="ph-art" aria-hidden="true">
+      <svg class="ph-rings" viewBox="0 0 600 600"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="210"/><circle cx="300" cy="300" r="130"/><circle class="ph-orbit" cx="300" cy="300" r="290"/></svg>
+      <div class="ph-deck">{fr}</div>{ch}
+    </div>"""
+
+
+def deck_blog(arts, chips):
+    return ph_deck([(f"/assets/img/blog/{a['slug']}-640.webp", "codebunny.net/blog") for a in arts], chips, live=False)
+
+
+def contact_art():
+    return f"""<div class="ph-art ph-art-contact">
+      <svg class="ph-rings" viewBox="0 0 600 600" aria-hidden="true"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="210"/><circle cx="300" cy="300" r="130"/><circle class="ph-orbit" cx="300" cy="300" r="290"/></svg>
+      <div class="ph-card">
+        <div class="ph-card-top"><img src="/assets/img/brand/bhavansh.webp" alt="Bhavansh Arora" width="72" height="72"><div><b>{SITE['founder']}</b><span>Founder &amp; lead developer</span></div></div>
+        <a class="ph-row" href="{WA}" target="_blank" rel="noopener"><span class="ic">{icon('chat')}</span><span><b>WhatsApp</b>Fastest way to reach me</span>{icon('arrow')}</a>
+        <a class="ph-row" href="mailto:{SITE['email']}"><span class="ic">{icon('mail')}</span><span><b>Email</b>{SITE['email']}</span>{icon('arrow')}</a>
+        <a class="ph-row" href="#form"><span class="ic">{icon('spark')}</span><span><b>Free preview form</b>60 seconds, just below</span>{icon('arrow')}</a>
+        <p class="ph-note"><i class="dot"></i>Usually replies within one business day</p>
+      </div>
+      <div class="ph-chip ph-c1" aria-hidden="true"><span class="ic">{icon('shield')}</span><span><b>No card</b>no contract</span></div>
+    </div>"""
+
+
+def deck_work(projs, chips):
+    return ph_deck([(f"/assets/img/work/{p['slug']}-640.webp", p["domain"]) for p in projs], chips)
 
 
 def checklist(items):
@@ -703,7 +749,9 @@ def build_work():
     cards = "".join(wcard(p, sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw") for p in order)
     items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "CreativeWork", "name": p["name"], "url": p["url"], "description": p["blurb"], "image": f"{BASE}/assets/img/work/{p['slug']}-1200.webp", "creator": {"@id": ORG_ID}, "genre": CATS[p["cat"]]}} for i, p in enumerate(order)]
     body = phero([("Home", "/"), ("Work", "/work/")], "Portfolio", f"{len(PROJECTS)} websites. <em>All live.</em>",
-                 "Coaching brands, wedding filmmakers, solar installers, clinics, schools and SaaS products in the US, Canada, the UK, Ireland, Australia, New Zealand and India. Filter by industry and click through to explore each one.") + f"""
+                 "Coaching brands, wedding filmmakers, solar installers, clinics, schools and SaaS products in the US, Canada, the UK, Ireland, Australia, New Zealand and India. Filter by industry and click through to explore each one.",
+                 art=deck_work([P["aristafilms"], P["ecohorizon"], P["dan-reynolds-photography"]],
+                               [("globe", f"{len(SITE['countries'])} countries", "clients worldwide"), ("check", f"{len(PROJECTS)} live sites", "click any to explore"), ("spark", "Hand-built", "no page builders")])) + f"""
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="filters" role="group" aria-label="Filter projects by industry">{chips}</div>
@@ -720,7 +768,9 @@ def build_services():
     cards = "".join(f'<a class="card rv rv-d{i%3}" href="/services/{s["slug"]}/"><span class="ic">{icon(s["icon"])}</span><h3>{s["name"]}</h3><p>{s["card"]}</p><span class="link-arrow" style="margin-top:auto;align-self:flex-start">Learn more</span></a>' for i, s in enumerate(SERVICES))
     body = phero([("Home", "/"), ("Services", "/services/")], "Services", "Design, build, rank. <em>Repeat.</em>",
                  "Six things we do exceptionally well, all aimed at the same goal: a website that brings you more customers.",
-                 f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>') + f"""
+                 f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>',
+                 art=deck_work([P["custombotify"], P["highfifteen"], P["thrill-lands"]],
+                               [("zap", "Design · Build · Rank", "one team, start to finish"), ("spark", "Free preview", "see it before you pay"), ("shield", "You own it", "code, design and accounts")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap"><div class="cards-3">{cards}</div></div></section>
 {process_block(light=True)}
 {faq_block(HOME_FAQ[1:5])}
@@ -734,7 +784,10 @@ def build_services():
         rel = [p for p in PROJECTS if p["cat"] in s["cats"]][:3]
         blocks = "".join(f'<div class="card rv rv-d{i}"><span class="kicker-num">0{i+1}</span><h3 class="h3" style="margin-top:8px">{b[0]}</h3><p>{b[1]}</p></div>' for i, b in enumerate(s["blocks"]))
         others = "".join(f'<a class="svc rv" href="/services/{o["slug"]}/"><span class="num">→</span><h3>{o["name"]}</h3><p>{o["card"]}</p><span class="go">{icon("arrow")}</span></a>' for o in SERVICES if o is not s)
-        body = phero(trail, s["name"], s["h1"], s["intro"], f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>') + f"""
+        pool = [p for p in PROJECTS if p["cat"] in s["cats"]]
+        deck = sorted(pool, key=lambda p: not p["featured"])[:3]
+        body = phero(trail, s["name"], s["h1"], s["intro"], f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>',
+                     art=deck_work(deck, [(s["icon"], esc(s["short"]), "built to bring in customers"), ("check", f"{len(pool)} live examples", "in the portfolio"), ("shield", "You own it", "full source code")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What's included</span><h2 class="h2" style="margin-top:22px">Everything you need. <em>Nothing you don't.</em></h2></div>
   <div class="rv rv-d1">{checklist(s['includes'])}</div>
@@ -758,7 +811,9 @@ def build_services():
 def build_industries():
     cards = "".join(ind_card(ind, i) for i, ind in enumerate(INDUSTRIES))
     body = phero([("Home", "/"), ("Industries", "/industries/")], "Industries", "Specialists, <em>not generalists.</em>",
-                 "We've built dozens of sites in a few industries, so we already know what your customers need to see before they book.") + f"""
+                 "We've built dozens of sites in a few industries, so we already know what your customers need to see before they book.",
+                 art=deck_work([P["ecohorizon"], P["aristafilms"], next(p for p in PROJECTS if p["cat"] == "coaching")],
+                               [("chat", "Coaches", "consultants and experts"), ("spark", "Photographers", "and wedding filmmakers"), ("zap", "Solar & local", "service businesses")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap"><div class="ind-grid">{cards}</div></div></section>
 {cta_block()}"""
     page("/industries/", body, title="Industries We Design Websites For", desc="Website design for coaches, wedding photographers and videographers, solar companies and local service businesses, by a studio that knows your customers.",
@@ -769,7 +824,9 @@ def build_industries():
         trail = [("Home", "/"), ("Industries", "/industries/"), (ind["name"], path)]
         rel = [p for p in PROJECTS if p["cat"] in ind["cats"]]
         feat = "".join(wcard(p, sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw") for p in rel)
-        body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"], f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {len(rel)} examples</a>') + f"""
+        deck = sorted(rel, key=lambda p: not p["featured"])[:3]
+        body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"], f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {len(rel)} examples</a>',
+                     art=deck_work(deck, [("check", f"{len(rel)} live sites", "in your industry"), ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What your site needs</span><h2 class="h2" style="margin-top:22px">Built around how <em>your customers</em> decide.</h2>
   <p class="lead" style="margin-top:22px">Every {ind['name'].lower().rstrip('s')} site we build starts from what's worked across our {len(rel)} live projects in your space.</p></div>
@@ -806,7 +863,8 @@ def build_templates():
             ("Can more than one person buy the same template?", "No. Each listed site is a unique asset and sells to one buyer only. The first serious offer wins.")]
     body = phero([("Home", "/"), ("Templates", "/templates/")], "Marketplace", "Skip the build. <em>Own it today.</em>",
                  f"{len(TEMPLATES)} niche-ready websites designed and built by Code Bunny. Source code, design assets and domain transfer with every sale, and each one sells to a single owner.",
-                 f'<a class="btn" href="#listings">Browse listings {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Want one custom?</a>') + f"""
+                 f'<a class="btn" href="#listings">Browse listings {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Want one custom?</a>',
+                 art=deck_work([P[t["slug"]] for t in TEMPLATES[:3]], [("shield", "One owner", "each site sells once"), ("check", "Source code", "and design assets"), ("zap", f"{len(TEMPLATES)} sites", "ready to launch")])) + f"""
 <section class="section" id="listings" style="padding-top:0"><div class="wrap">{rows}</div></section>
 {faq_block(faqs)}
 {cta_block('Don\'t see your niche? <em>We\'ll design it.</em>')}"""
@@ -830,7 +888,8 @@ def build_about():
     vals = "".join(f'<div class="card rv rv-d{i%3}"><span class="ic">{icon(a)}</span><h3>{b}</h3><p>{c}</p></div>' for i, (a, b, c) in enumerate(values))
     stack = ["HTML / CSS / JavaScript", "React", "Next.js", "React Native", "Node.js", "Python", "Tailwind CSS", "OpenAI API", "Stripe", "PostgreSQL", "MongoDB", "Vercel", "Caddy / Nginx", "Google Search Console", "GA4", "Figma"]
     body = phero([("Home", "/"), ("About", "/about/")], "About Code Bunny", "A small studio with a <em>big-agency</em> standard.",
-                 f"Code Bunny is a founder-led web design and development studio. For {SITE['years']} years we've designed, built and shipped websites, apps and software for founders and small businesses around the world.") + f"""
+                 f"Code Bunny is a founder-led web design and development studio. For {SITE['years']} years we've designed, built and shipped websites, apps and software for founders and small businesses around the world.",
+                 art=deck_work([P["launchmint"], P["thrill-lands"], P["custombotify"]], [("zap", f"{SITE['years']} years", "designing and shipping"), ("check", f"{SITE['projects_delivered']}+ projects", "delivered"), ("globe", f"{len(SITE['countries'])} countries", "and every time zone")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap founder">
   <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder &amp; lead developer</span></span></figcaption></figure>
   <div class="prose rv rv-d1">
@@ -866,7 +925,8 @@ def build_contact():
             ("Do I need to have content and photos ready?", "No. Send what you have. We can work from your current site, social profiles or a short call, and suggest imagery where needed."),
             ("Can I buy one of your ready-made sites?", "Yes. Choose “Start a project” and mention which template, or browse the <a href=\"/templates/\">templates page</a>.")]
     body = phero([("Home", "/"), ("Contact", "/contact/")], "Contact", "Let's build something <em>worth showing off.</em>",
-                 "Request your free website preview, ask for a quote, or just say hello. You'll hear back from the founder himself.") + f"""
+                 "Request your free website preview, ask for a quote, or just say hello. You'll hear back from the founder himself.",
+                 art=contact_art()) + f"""
 <section class="section" style="padding-top:0"><div class="wrap form-shell">{preview_form()}{preview_aside()}</div></section>
 {faq_block(faqs, light=True)}"""
     page("/contact/", body, title="Contact Code Bunny: Get a Free Website Preview", desc="Contact Code Bunny for a free website preview, a project quote or a ready-made site. Email, WhatsApp or the form. We reply within one business day.",
@@ -1060,7 +1120,8 @@ def build_blog():
         path = f"/blog/category/{key}/"
         trail = [("Home", "/"), ("Blog", "/blog/"), (c["name"], path)]
         body = phero(trail, "Blog", f"{esc(c['name'])}<em>.</em>", f"{c['desc']} {len(arts)} free guides.",
-                     f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="{c["link"][0]}">{esc(c["link"][1])}</a>') + f"""
+                     f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="{c["link"][0]}">{esc(c["link"][1])}</a>',
+                     art=deck_blog(arts[:3], [("check", f"{len(arts)} guides", "in this topic"), ("spark", "Free", "no email needed")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap">{cat_chips(key)}<div class="bgrid">{''.join(blog_card(a) for a in arts)}</div></div></section>
 {cta_block()}"""
         items = [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/blog/{a['slug']}/", "name": a["title"]} for i, a in enumerate(arts)]
@@ -1069,7 +1130,8 @@ def build_blog():
     # index
     feat = ARTICLES[0]
     body = phero([("Home", "/"), ("Blog", "/blog/")], "The Code Bunny blog", "Grow your business <em>online.</em>",
-                 f"{len(ARTICLES)} free, no-fluff guides on websites, SEO, AI search and getting more leads, from a studio with {len(CLIENT_SITES)} live sites in {len(SITE['countries'])} countries.") + f"""
+                 f"{len(ARTICLES)} free, no-fluff guides on websites, SEO, AI search and getting more leads, from a studio with {len(CLIENT_SITES)} live sites in {len(SITE['countries'])} countries.",
+                 art=deck_blog(ARTICLES[1:4], [("check", f"{len(ARTICLES)} guides", "free to read"), ("search", "SEO & AI search", "explained plainly"), ("zap", f"{len(BCATS)} topics", "pick yours")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap">
   <a class="bfeat rv" href="/blog/{feat['slug']}/">{cover(feat, big=True, eager=True)}<div><span class="bcat" style="--hue:{BCATS[feat['cat']]['hue']}">{esc(BCATS[feat['cat']]['name'])}</span><h2 class="h2">{esc(feat['title'])}</h2><p class="lead">{esc(feat['desc'])}</p><span class="link-arrow">Read the guide ({feat['minutes']} min)</span></div></a>
   <div class="blog-tools">{cat_chips(None)}<label class="bsearch"><span class="sr-only">Search articles</span>{icon('search')}<input type="search" placeholder="Search {len(ARTICLES)} articles…" data-blog-search></label></div>

@@ -88,7 +88,6 @@
       .fromTo(".ld-bunny", { scale: 0, rotate: -25 }, { scale: 1.45, rotate: 0, duration: 0.8, ease: "back.out(2.2)" }, 0.05)
       .fromTo(".ld-ring", { scale: 1.45 }, { scale: 1.45, duration: 0.01 }, 0)
       .to(o, { v: 100, duration: 1.05, ease: "power2.inOut", onUpdate: function () { ring.style.strokeDashoffset = C * (1 - o.v / 100); pct.textContent = String(Math.round(o.v)).padStart(3, "0"); } }, 0.1)
-      .to(".ld-bunny", { y: -14, duration: 0.22, ease: "power2.out", yoyo: true, repeat: 1 }, 0.95)
       .to(".ld-ring", { scale: 1.9, opacity: 0, duration: 0.45, ease: "power2.in" }, 1.2)
       .to(".ld-bunny", { scale: 1, duration: 0.8, ease: "expo.inOut" }, 1.3)
       .to(word, { width: wordW, marginLeft: gapW, duration: 0.85, ease: "expo.inOut" }, 1.3)
@@ -109,12 +108,9 @@
     var pt = $(".pt"); if (!pt) return;
     var label = $(".pt-label", pt), seen = {};
     var NAMES = { "": "Home", work: "Work", services: "Services", industries: "Industries", templates: "Templates", blog: "Blog", about: "About", contact: "Contact", "free-website-preview": "Free preview", privacy: "Privacy" };
-    function arrive() {
+    function arrive() {   // the reveal itself is pure CSS (starts at first paint); JS only tidies up
       if (!html.classList.contains("pt-in")) return;
-      setTimeout(function () {
-        html.classList.add("pt-reveal");
-        setTimeout(function () { html.classList.remove("pt-in", "pt-reveal"); }, 1500);
-      }, 420);
+      setTimeout(function () { html.classList.remove("pt-in", "pt-reveal"); }, 1700);
     }
     arrive();
     w.addEventListener("pageshow", function (e) { if (e.persisted) html.classList.remove("pt-out", "pt-in", "pt-reveal"); });
@@ -138,7 +134,9 @@
       try { sessionStorage.setItem("cbpt", label.textContent); } catch (err) {}
       html.classList.remove("pt-in", "pt-reveal");
       html.classList.add("pt-out");
-      setTimeout(function () { location.href = u.href; }, 1150);
+      setTimeout(function () { location.href = u.href; }, 950);
+      // failsafe: if the navigation never happens (blocked, offline, cancelled), lift the curtain again
+      setTimeout(function () { html.classList.remove("pt-out"); }, 7000);
     });
     function prefetch(e) {
       var a = e.target.closest && e.target.closest("a[href]"), u = a && eligible(a, { button: 0 });
@@ -272,17 +270,10 @@
       // reveal the footer from underneath the page when it fits in the viewport
       var fitFoot = function () { html.classList.toggle("foot-reveal", foot.offsetHeight <= innerHeight - 40 && innerWidth > 900); };
       fitFoot(); w.addEventListener("resize", fitFoot);
-      var chars = $$(".fb-word i", fb), bun = $(".foot-bunny", fb);
+      var chars = $$(".fb-word i", fb);
       G.set(chars, { yPercent: 105, rotate: 6, opacity: 0 });
-      G.set(bun, { scale: 0, rotate: -30, transformOrigin: "50% 100%" });
       G.timeline({ scrollTrigger: { trigger: fb, start: "top bottom", end: "bottom bottom", scrub: 0.8 } })
         .to(chars, { yPercent: 0, rotate: 0, opacity: 1, ease: "power3.out", stagger: 0.07, duration: 0.6 });
-      ST.create({ trigger: fb, start: "bottom bottom+=10", once: true, onEnter: function () {
-        G.timeline()
-          .to(bun, { scale: 1, rotate: 0, duration: 0.7, ease: "back.out(2.4)" })
-          .to(bun, { y: "-0.35em", duration: 0.22, ease: "power2.out", yoyo: true, repeat: 3 }, "+=0.05");
-      } });
-      fb.addEventListener("mouseenter", function () { G.fromTo(bun, { y: 0 }, { y: "-0.4em", duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }); });
       // links in the footer columns stagger in
       $$(".foot-top > *", foot).forEach(function (col, i) {
         G.from(col, { y: 40, opacity: 0, duration: 0.9, ease: "expo.out", delay: i * 0.08, scrollTrigger: { trigger: foot, start: "top 85%", once: true } });

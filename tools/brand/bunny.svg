@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 160 160">
+  <defs>
+    <radialGradient id="fur" cx=".5" cy=".38" r=".68"><stop offset="0" stop-color="#f7f5f7"/><stop offset=".62" stop-color="#dcd8dd"/><stop offset="1" stop-color="#a9a3ab"/></radialGradient>
+    <linearGradient id="ear" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#e9e6ea"/><stop offset="1" stop-color="#b8b2ba"/></linearGradient>
+    <linearGradient id="pink" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#f3c6d0"/><stop offset="1" stop-color="#d9919f"/></linearGradient>
+    <radialGradient id="eye" cx=".38" cy=".3" r=".8"><stop offset="0" stop-color="#4a4a52"/><stop offset=".55" stop-color="#16161a"/><stop offset="1" stop-color="#000"/></radialGradient>
+    <radialGradient id="muz" cx=".5" cy=".35" r=".7"><stop offset="0" stop-color="#ffffff"/><stop offset="1" stop-color="#ece9ed"/></radialGradient>
+  </defs>
+  <g transform="rotate(-9 54 48)"><ellipse cx="54" cy="44" rx="15.5" ry="38" fill="url(#ear)"/><ellipse cx="54" cy="47" rx="8" ry="28" fill="url(#pink)"/></g>
+  <g transform="rotate(9 106 48)"><ellipse cx="106" cy="44" rx="15.5" ry="38" fill="url(#ear)"/><ellipse cx="106" cy="47" rx="8" ry="28" fill="url(#pink)"/></g>
+  <path d="M80 60c30 0 54 17 56 44 2 26-22 46-56 46s-58-20-56-46c2-27 26-44 56-44z" fill="url(#fur)"/>
+  <path d="M80 64c4 0 6 6 7 18 1 9 4 18 7 32H66c3-14 6-23 7-32 1-12 3-18 7-18z" fill="#fff" opacity=".96"/>
+  <ellipse cx="80" cy="128" rx="30" ry="18" fill="url(#muz)"/>
+  <ellipse cx="57" cy="104" rx="8.6" ry="10.6" fill="url(#eye)"/><circle cx="54.2" cy="99.6" r="3" fill="#fff"/><circle cx="59.6" cy="108" r="1.2" fill="#fff" opacity=".7"/>
+  <ellipse cx="103" cy="104" rx="8.6" ry="10.6" fill="url(#eye)"/><circle cx="100.2" cy="99.6" r="3" fill="#fff"/><circle cx="105.6" cy="108" r="1.2" fill="#fff" opacity=".7"/>
+  <path d="M73.5 120.5c0-2.6 3-4 6.5-4s6.5 1.4 6.5 4c0 2.8-3.6 5.8-6.5 5.8s-6.5-3-6.5-5.8z" fill="url(#pink)"/>
+  <path d="M80 126.3v4.2M80 130.5c-1.8 3.4-6 4.4-8.6 2.2M80 130.5c1.8 3.4 6 4.4 8.6 2.2" fill="none" stroke="#7a6e78" stroke-width="1.7" stroke-linecap="round"/>
+  <g stroke="#b7b0b8" stroke-width="1" stroke-linecap="round" opacity=".8"><path d="M64 125l-26-3M64 129l-25 4M96 125l26-3M96 129l25 4"/></g>
+</svg>
