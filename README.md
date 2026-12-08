@@ -2,7 +2,7 @@
 
 The Code Bunny studio website: a fast, static, SEO-first site with no framework and no build dependencies beyond Python 3.
 
-- **Live site:** https://www.codebunny.net (served from the VPS by Caddy; see `deploy/`)
+- **Live site:** https://www.codebunny.net, served from the VPS (45.195.129.15). This repo is cloned at `/opt/portfolio` on the server; the shared Caddy container `crm-caddy-1` serves `/opt/portfolio/public`.
 - **Web root:** `public/` is the complete built website
 - **Previous site:** preserved on the `old-site-2026-10` branch
 - **GitHub Pages:** `.github/workflows/deploy.yml` also publishes `public/` to Pages on every push to `main`, as a backup copy
@@ -49,7 +49,8 @@ Switch by setting `SITE["theme"]` in `tools/content.py`, then run `python3 tools
 1. Change copy in `tools/content.py` (or add a project to `tools/projects.json`).
 2. Rebuild: `python3 tools/build.py`
 3. Preview: `cd public && python3 -m http.server 8080`, then open http://localhost:8080
-4. Deploy: `DEPLOY_HOST=user@your-vps ./deploy/deploy.sh`
+4. Commit and push to `main`
+5. Deploy, on the server: `bash /opt/portfolio/deploy/server-deploy.sh` (or from your computer: `DEPLOY_HOST=root@45.195.129.15 ./deploy/deploy.sh`). It pulls `main`, updates only the codebunny blocks in `/opt/crm/Caddyfile`, validates and reloads Caddy, and rolls everything back automatically if Caddy rejects the config.
 
 ### Writing a new article
 

@@ -1,19 +1,19 @@
-# Caddy config for codebunny.net (the static site in ./public).
+# Caddy config for codebunny.net. Reference copy: deploy/update-caddy.py applies it.
 #
-# On the VPS:
-#   sudo git clone https://github.com/bhavansh-arora/portfolio /var/www/codebunny-site
-#   (later updates: cd /var/www/codebunny-site && sudo git pull)
-# Then replace the existing codebunny.net / www.codebunny.net / web.codebunny.net
-# blocks in /etc/caddy/Caddyfile with the blocks below (leave any other sites alone),
-# and run:  sudo caddy validate --config /etc/caddy/Caddyfile && sudo systemctl reload caddy
+# Server layout (VPS 45.195.129.15):
+#   - Caddy runs in the Docker container crm-caddy-1 and serves every site on the server.
+#   - Its config is /opt/crm/Caddyfile on the host (mounted at /etc/caddy/Caddyfile).
+#   - This repo is cloned at /opt/portfolio (mounted at /srv/portfolio), so the site is /srv/portfolio/public.
+#
+# Deploy / update:  ./deploy/server-deploy.sh   (run on the server, see README)
 
 # Every other address forwards to the one main address (better for SEO than duplicate copies)
-codebunny.net, web.codebunny.net {
+codebunny.net, web.codebunny.net, portfolio.codebunny.net {
 	redir https://www.codebunny.net{uri} permanent
 }
 
 www.codebunny.net {
-	root * /var/www/codebunny-site/public
+	root * /srv/portfolio/public
 	encode zstd gzip
 
 	# Old URLs from the previous site -> new pages (keeps Google rankings + ?site= links)
@@ -35,7 +35,7 @@ www.codebunny.net {
 		Referrer-Policy strict-origin-when-cross-origin
 		X-Frame-Options SAMEORIGIN
 		Permissions-Policy "camera=(), microphone=(), geolocation=()"
-		Strict-Transport-Security "max-age=31536000; includeSubDomains"
+		Strict-Transport-Security "max-age=31536000"
 		-Server
 	}
 

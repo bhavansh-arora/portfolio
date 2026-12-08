@@ -1,14 +1,10 @@
 #!/usr/bin/env bash
-# Upload ./public to the VPS. Usage:
-#   DEPLOY_HOST=user@your-vps-ip ./deploy/deploy.sh
-# Optional: DEPLOY_PATH (default /var/www/codebunny-site/public, the folder the Caddyfile serves)
+# Deploy from your own computer:  DEPLOY_HOST=root@45.195.129.15 ./deploy/deploy.sh
+# Logs in to the server, publishes the latest main (deploy/server-deploy.sh), then pings IndexNow.
 set -euo pipefail
-: "${DEPLOY_HOST:?Set DEPLOY_HOST, e.g. DEPLOY_HOST=root@203.0.113.10}"
-DEPLOY_PATH="${DEPLOY_PATH:-/var/www/codebunny-site/public}"
+: "${DEPLOY_HOST:?Set DEPLOY_HOST, e.g. DEPLOY_HOST=root@45.195.129.15}"
 cd "$(dirname "$0")/.."
-python3 tools/build.py
-rsync -avz --delete --exclude '.DS_Store' public/ "$DEPLOY_HOST:$DEPLOY_PATH/"
-echo "Deployed to $DEPLOY_HOST:$DEPLOY_PATH. Reload Caddy if you changed the Caddyfile: ssh $DEPLOY_HOST 'sudo systemctl reload caddy'"
+ssh "$DEPLOY_HOST" 'bash /opt/portfolio/deploy/server-deploy.sh'
 
 # Tell Bing / Yandex / Seznam / Naver about every URL right away (IndexNow).
 KEY=$(python3 -c "import sys;sys.path.insert(0,'tools');from content import SITE;print(SITE['indexnow_key'])")
