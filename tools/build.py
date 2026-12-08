@@ -5,6 +5,7 @@
 
 No dependencies. Copy lives in tools/content.py and project data in tools/projects.json.
 """
+import math
 import datetime
 import html
 import json
@@ -271,7 +272,9 @@ def cta_block(title="Want to see your new website <em>before you pay?</em>", lea
     lead = lead or f"Tell us about your business and we'll design a live homepage preview, free, usually {SITE['preview_turnaround']}. No card. No contract. No pressure."
     return f"""<section class="cta tone-dark" aria-labelledby="cta-h">
   <span class="cta-halo" aria-hidden="true"></span>
+  <svg class="cta-orbit" viewBox="0 0 1000 1000" aria-hidden="true"><circle cx="500" cy="500" r="480"/><circle cx="500" cy="500" r="380"/><circle cx="500" cy="500" r="280"/><circle cx="500" cy="500" r="480" class="o-dot"/></svg>
   <div class="wrap">
+    {seal(cls="cta-seal")}
     <h2 class="h1 rv" id="cta-h">{title}</h2>
     <p class="lead rv rv-d1">{lead}</p>
     <div class="hero-actions rv rv-d2"><a class="btn" href="/free-website-preview/">Get my free preview {ARROW}</a><a class="btn btn-ghost" href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
@@ -366,8 +369,10 @@ def url_demo():
     imgs = "".join(f'<img src="/assets/img/work/{s}-1200.webp" width="1200" height="750" alt="" loading="lazy"{" class=on" if i == 0 else ""}>' for i, s in enumerate(demo))
     return f"""<div class="url-demo tone-dark rv" data-url-demo='{json.dumps(names)}' aria-hidden="true">
   <span class="badge-free">Free preview</span>
-  <div class="url-bar">{icon('lock', 'lock')}<span><span class="typed">yourbrand</span><span class="caret"></span><b>.codebunny.net</b></span></div>
-  <div class="frame">{imgs}</div>
+  <div class="url-bar">{icon('lock', 'lock')}<span><span class="typed">yourstudio</span><span class="caret"></span><b>.codebunny.net</b></span></div>
+  <div class="frame">{imgs}<span class="scan"></span></div>
+  <div class="ud-toast"><span class="ok">{icon('check')}</span><span><b>Your preview is live</b><em class="ud-url">yourbrand.codebunny.net</em></span></div>
+  <div class="ud-note"><b>3&ndash;5</b><span>business days<br>to your preview</span></div>
 </div>"""
 
 
@@ -380,6 +385,90 @@ def ind_card(ind, i=0):
             f'<img src="/assets/img/work/{ind["img"]}-640.webp" width="640" height="400" alt="{esc(shot["name"])} website by Code Bunny" loading="lazy"></span>'
             f'<span class="ind-body"><span class="count">{n} live sites</span><h3>{ind["name"]}</h3><p>{ind["card"]}</p>'
             f'<span class="link-arrow">Explore {icon("arrow")}</span></span></a>')
+
+
+def seal(text="Free website preview ✦ Designed before you pay ✦ ", href="/free-website-preview/", cls=""):
+    """Rotating circular text badge."""
+    return (f'<a class="seal {cls}" href="{href}" aria-label="Get a free website preview">'
+            f'<svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="seal-c{cls}" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>'
+            f'<circle cx="100" cy="100" r="98" class="seal-bg"/><circle cx="100" cy="100" r="58" class="seal-in"/>'
+            f'<text><textPath href="#seal-c{cls}" textLength="488">{text.upper()}</textPath></text></svg>'
+            f'<span class="seal-arrow">{icon("arrow")}</span></a>')
+
+
+def globe_svg():
+    """Wireframe globe with rotating meridians and glowing client pins (decorative)."""
+    r, cx, cy, tilt = 150, 170, 170, math.radians(18)
+    out = [f'<svg class="globe" viewBox="0 0 340 340" aria-hidden="true"><defs>'
+           f'<radialGradient id="gl-sh" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#2a241f"/><stop offset=".6" stop-color="#14120f"/><stop offset="1" stop-color="#0b0a09"/></radialGradient>'
+           f'<linearGradient id="gl-arc" x1="0" x2="1"><stop offset="0" stop-color="#ffb565" stop-opacity="0"/><stop offset=".5" stop-color="#ffb565"/><stop offset="1" stop-color="#f29228" stop-opacity="0"/></linearGradient></defs>'
+           f'<circle cx="{cx}" cy="{cy}" r="{r + 14}" class="g-halo"/><circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#gl-sh)" class="g-edge"/>']
+    for lat in (-60, -30, 0, 30, 60):
+        la = math.radians(lat)
+        out.append(f'<ellipse cx="{cx}" cy="{cy - r * math.sin(la) * math.cos(tilt):.1f}" rx="{r * math.cos(la):.1f}" ry="{r * math.cos(la) * math.sin(tilt):.1f}" class="g-line"/>')
+    for k in range(6):
+        vals = ";".join(f"{abs(r * math.sin(math.radians(k * 30 + t * 5))):.1f}" for t in range(7))
+        out.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{vals.split(";")[0]}" ry="{r}" class="g-line"><animate attributeName="rx" values="{vals}" dur="5s" repeatCount="indefinite"/></ellipse>')
+    pins = [(96, 128), (128, 108), (196, 96), (204, 104), (262, 214), (290, 238), (244, 160)]  # US, CA, UK, IE, AU, NZ, IN
+    hub = pins[-1]
+    for (x, y) in pins[:-1]:
+        mx, my = (x + hub[0]) / 2, min(y, hub[1]) - 46
+        out.append(f'<path d="M{hub[0]},{hub[1]} Q{mx},{my} {x},{y}" class="g-arc"/>')
+    for i, (x, y) in enumerate(pins):
+        out.append(f'<circle cx="{x}" cy="{y}" r="9" class="g-ping" style="animation-delay:{i * .45:.2f}s"/><circle cx="{x}" cy="{y}" r="3.6" class="g-pin"/>')
+    out.append('</svg>')
+    return "".join(out)
+
+
+def bento():
+    thumbs = ["dan-reynolds-photography", "highfifteen", "ecohorizon", "aristafilms", "sunflow", "capturedbykatherine"]
+    mosaic = "".join(f'<img src="/assets/img/work/{t}-640.webp" width="640" height="400" alt="" loading="lazy">' for t in thumbs)
+    bars = "".join(f'<i style="--h:{h}%;--d:{k * 60}ms"></i>' for k, h in enumerate([22, 30, 26, 41, 38, 52, 49, 63, 70, 66, 84, 100]))
+    years = "".join(f'<li><b>{y}</b><span>{t}</span></li>' for y, t in [
+        ("2021", "First client sites"), ("2023", "CustomBotify launches"), ("2025", "Thrill Lands"), ("2026", "Code Bunny studio")])
+    countries = " &middot; ".join(SITE["countries"])
+    return f"""<section class="section bento-sec" aria-labelledby="bn-h">
+  <div class="wrap">
+    <div class="sec-head"><div class="rv"><span class="eyebrow">The studio at a glance</span><h2 class="h2" id="bn-h">Small studio. <em>Serious output.</em></h2></div>
+    <p class="lead rv rv-d1">Five years of shipping websites, apps and products for businesses on four continents, with one person accountable for every pixel.</p></div>
+    <div class="bento">
+      <article class="bx bx-globe rv">
+        {globe_svg()}
+        <div class="bx-txt"><b class="bx-num"><span data-count="{len(SITE['countries'])}">{len(SITE['countries'])}</span></b><h3>Countries, one studio</h3><p>{countries}</p></div>
+      </article>
+      <article class="bx bx-bars rv rv-d1">
+        <div class="bx-txt"><b class="bx-num"><span data-count="{SITE['projects_delivered']}">{SITE['projects_delivered']}</span><sup>+</sup></b><h3>Projects delivered</h3><p>Websites, stores, apps and internal tools, from first sketch to launch.</p></div>
+        <div class="bars" aria-hidden="true">{bars}</div>
+      </article>
+      <article class="bx bx-years rv rv-d2">
+        <b class="bx-num"><span data-count="{SITE['years']}">{SITE['years']}</span><sup>yrs</sup></b><h3>Shipping real products</h3>
+        <ol class="tl">{years}</ol>
+      </article>
+      <article class="bx bx-serp rv rv-d1">
+        <div class="serp" aria-hidden="true">
+          <div class="serp-q"><span class="g">G</span><span>wedding photographer chicago</span><i></i></div>
+          <div class="serp-r"><span class="fav"></span><div><small>danreynoldsphotography.com</small><b>Dan Reynolds Photography | Chicago Wedding Photographer</b><p>Documentary wedding photography and film for couples who want their day to feel like a story&hellip;</p></div></div>
+          <div class="serp-ai"><span>&#10022; AI overview</span><p>&hellip;photographers like <u>Dan Reynolds Photography</u> offer documentary-style coverage across Chicago and Peoria.</p></div>
+        </div>
+        <div class="bx-txt"><h3>Built to be found</h3><p>Schema, speed and content structured for Google and the AI answer engines.</p></div>
+      </article>
+      <article class="bx bx-mosaic rv rv-d2">
+        <div class="mosaic" aria-hidden="true">{mosaic}</div>
+        <div class="bx-txt"><b class="bx-num"><span data-count="{len(CLIENT_SITES)}">{len(CLIENT_SITES)}</span></b><h3>Live sites to explore</h3><a class="link-arrow" href="/work/">See them all {icon('arrow')}</a></div>
+      </article>
+    </div>
+  </div>
+</section>"""
+
+
+def ribbons():
+    words = ["Web design", "Development", "SEO", "AI search", "E-commerce", "Mobile apps", "Automation", "Free previews"]
+    a = "".join(f"<span>{w}</span>" for w in words)
+    b = "".join(f"<span>{w}</span>" for w in reversed(words))
+    return f"""<div class="ribbons" aria-hidden="true">
+  <div class="ribbon r-a"><div class="ribbon-track">{a}{a}{a}</div></div>
+  <div class="ribbon r-b"><div class="ribbon-track">{b}{b}{b}</div></div>
+</div>"""
 
 
 def chat_block():
@@ -478,11 +567,15 @@ def build_home():
 <section class="hero" aria-labelledby="hero-h">
   <canvas class="gl" aria-hidden="true"></canvas>
   <div class="hero-glow" aria-hidden="true"></div>
+  <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap hero-copy">
     <span class="eyebrow fade-up">Web design &amp; development studio</span>
     <h1 class="h1" id="hero-h"><span class="line"><span>Websites that</span></span><span class="line"><span>win you <em>clients.</em></span></span></h1>
     <p class="hero-aside fade-up" aria-hidden="true"><svg viewBox="0 0 64 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="--len:90"><path d="M2 4c14 2 30 10 40 20M42 24l-2-10M42 24l-10-1"/></svg><span>and a lot of compliments</span><svg class="scribble" viewBox="0 0 200 14" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="--len:240"><path d="M2 9c40-6 80-7 120-4 25 2 50 3 76-1"/></svg></p>
     <div class="hero-visual" aria-hidden="true">
+      <svg class="hv-rings" viewBox="0 0 600 600"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="230"/><circle cx="300" cy="300" r="170"/><circle cx="300" cy="300" r="110" class="d"/></svg>
+      <div class="hv-launch"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" class="t"/><circle cx="22" cy="22" r="18" class="p"/></svg><span><b>~2 weeks</b>from call to launch</span></div>
+      <div class="hv-seo"><span class="g-dot"></span><span><b>SEO-ready</b>schema &middot; speed &middot; AI search</span></div>
       <div class="hv-browser"><span class="chrome"><i></i><i></i><i></i><em>danreynoldsphotography.com</em></span><img src="/assets/img/work/dan-reynolds-photography-1200.webp" width="1200" height="750" alt="" fetchpriority="high"></div>
       <div class="hv-phone"><img src="/assets/img/work/dan-reynolds-photography-m.webp" width="420" height="909" alt=""></div>
       <div class="hv-chip"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>&ldquo;I got a lot of compliments on it.&rdquo;</b><span>Daniel Reynolds &middot; Wedding photographer, Chicago</span></div>
@@ -493,6 +586,7 @@ def build_home():
         <p class="lead fade-up">Code Bunny designs and builds fast, SEO-ready websites for coaches, photographers, solar companies and local businesses. {len(CLIENT_SITES)} live sites across {len(SITE['countries'])} countries, and we'll design yours before you pay a cent.</p>
         <div class="hero-actions fade-up d2"><a class="btn" href="/free-website-preview/">Get a free website preview {ARROW}</a><a class="btn btn-ghost" href="/work/">See our work</a></div>
         <p class="hero-note fade-up d3"><span class="dot" aria-hidden="true"></span>Now taking 3 new projects this month</p>
+        {seal(cls="hero-seal")}
       </div>
       <div class="hero-stats fade-up d3" aria-label="Studio at a glance">
         <div><b>{SITE['projects_delivered']}+</b><span>projects delivered</span></div>
@@ -533,14 +627,9 @@ def build_home():
 
 {chat_block()}
 
-<section class="section-tight" aria-label="Studio numbers">
-  <div class="wrap"><div class="numbers rv">
-    <div><b data-count="{SITE['projects_delivered']}">{SITE['projects_delivered']}<sup>+</sup></b><span>Projects delivered for founders and small businesses</span></div>
-    <div><b data-count="{len(CLIENT_SITES)}">{len(CLIENT_SITES)}</b><span>Client sites and products live in this portfolio</span></div>
-    <div><b data-count="{len(SITE['countries'])}">{len(SITE['countries'])}</b><span>Countries, from Hawaii to Bengaluru</span></div>
-    <div><b data-count="{SITE['years']}">{SITE['years']}<sup>yrs</sup></b><span>Building and shipping real products</span></div>
-  </div></div>
-</section>
+{ribbons()}
+
+{bento()}
 
 <section class="section" aria-labelledby="svc-h">
   <div class="wrap">

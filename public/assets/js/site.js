@@ -234,7 +234,7 @@
     });
 
     // spotlight glow that follows the cursor on cards
-    $$(".card, .step, .quote, .aside-card, .form-card, .hs-end, .author-box, .side-cta, .takeaways").forEach(function (c) {
+    $$(".card, .bx, .step, .quote, .aside-card, .form-card, .hs-end, .author-box, .side-cta, .takeaways").forEach(function (c) {
       c.addEventListener("mousemove", function (e) {
         var r = c.getBoundingClientRect();
         c.style.setProperty("--mx", (e.clientX - r.left) + "px"); c.style.setProperty("--my", (e.clientY - r.top) + "px");
@@ -294,6 +294,12 @@
     nums.forEach(function (n) { cio.observe(n); });
   }
 
+  /* ---------------------------------------------------------------- bento bars */
+  $$(".bx-bars").forEach(function (bx) {
+    if (!("IntersectionObserver" in w) || reduce) return bx.classList.add("in");
+    new IntersectionObserver(function (es, ob) { if (es[0].isIntersecting) { bx.classList.add("in"); ob.disconnect(); } }, { threshold: 0.4 }).observe(bx);
+  });
+
   /* ---------------------------------------------------------------- WhatsApp chat playback */
   (function () {
     var chats = $$("[data-chat]");
@@ -315,7 +321,7 @@
       phone.classList.add("live");
       (function next() {
         if (i >= items.length) { phone.classList.remove("live"); return setTimeout(done, 500); }
-        var m = items[i++], inc = m.classList.contains("in"), wait = +(m.getAttribute("data-wait") || (inc ? 1100 : 650));
+        var m = items[i++], inc = m.classList.contains("in"), wait = inc ? 260 : 170;
         if (inc) { typing.classList.add("on"); if (status) { status.textContent = "typing\u2026"; status.classList.add("typing"); } }
         setTimeout(function () {
           typing.classList.remove("on"); if (status) { status.textContent = "online"; status.classList.remove("typing"); }
@@ -332,8 +338,7 @@
     new IntersectionObserver(function (es, ob) {
       if (!es[0].isIntersecting || played) return;
       played = true; ob.disconnect();
-      var k = 0;
-      (function nextChat() { if (k < chats.length) playChat(chats[k++], nextChat); })();
+      chats.forEach(function (c, k) { setTimeout(function () { playChat(c, function () {}); }, k * 450); });
     }, { threshold: 0.2 }).observe(chats[0].closest(".phone-x"));
   })();
 
@@ -365,19 +370,26 @@
         var j = 0; (function add() { if (j <= s.length) { typed.textContent = s.slice(0, j++); setTimeout(add, 55); } else cb(); })();
       })();
     }
+    var url = $(".ud-url", demo), cur = 0;
     function next() {
-      imgs.forEach(function (im) { im.classList.remove("on"); });
       demo.classList.add("building");
       typeName(names[i], function () {
         setTimeout(function () {
-          demo.classList.remove("building"); imgs[i].classList.add("on");
-          i = (i + 1) % names.length; setTimeout(next, 3000);
-        }, reduce ? 0 : 700);
+          demo.classList.remove("building");
+          imgs.forEach(function (im) { im.classList.remove("prev"); });
+          if (imgs[cur] !== imgs[i]) { imgs[cur].classList.remove("on"); imgs[cur].classList.add("prev"); }
+          imgs[i].classList.add("on"); cur = i;
+          if (url) url.textContent = names[i] + ".codebunny.net";
+          demo.classList.remove("wiping"); void demo.offsetWidth; demo.classList.add("wiping");
+          i = (i + 1) % names.length; setTimeout(next, 3200);
+        }, reduce ? 0 : 500);
       });
     }
     if (!imgs.length) return;
-    if (reduce) { imgs[0].classList.add("on"); return; }
-    new IntersectionObserver(function (es, ob) { if (es[0].isIntersecting && !started) { started = true; ob.disconnect(); next(); } }, { threshold: 0.3 }).observe(demo);
+    imgs[0].classList.add("on");
+    if (reduce) return;
+    i = 1;
+    new IntersectionObserver(function (es, ob) { if (es[0].isIntersecting && !started) { started = true; ob.disconnect(); setTimeout(next, 1400); } }, { threshold: 0.3 }).observe(demo);
   });
 
   /* ---------------------------------------------------------------- bunny easter egg */
