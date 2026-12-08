@@ -1576,3 +1576,44 @@ html.pt-reveal .pt-o{transform:translateY(-101%);transition:transform 1s cubic-b
 /* article cover: sits in the flow, never overlaps the contents/takeaways */
 .post-cover{margin-bottom:0!important}
 .section.post-wrap{padding-top:clamp(36px,4vw,56px)!important}
+
+/* ---------- seal: only the ring spins; arrow stays centred in the disc ---------- */
+.seal .seal-arrow svg{position:static;inset:auto;width:20px;height:20px;animation:none;transform:rotate(-45deg);overflow:visible}
+.seal:hover .seal-arrow svg{animation:none}
+
+/* ---------- footer v2: revealed from under the page, gradient letters rise, bunny hops in ---------- */
+html.foot-reveal main{position:relative;z-index:2;background:#0b0a09;box-shadow:0 50px 80px -20px rgba(0,0,0,.85)}
+html.foot-reveal main::after{content:"";position:absolute;left:0;right:0;bottom:0;height:1px;background:linear-gradient(90deg,transparent,rgba(242,146,40,.55),transparent)}
+html.foot-reveal .footer{position:sticky;bottom:0;z-index:1}
+.foot-big{display:flex;justify-content:center;align-items:flex-end;gap:.04em;background:none!important;-webkit-text-stroke:0!important;color:inherit;overflow:hidden;padding:.06em 0 .2em;margin-bottom:-.06em}
+.fb-word{display:flex}
+.fb-word i{display:inline-block;font-style:normal;background:linear-gradient(180deg,#ffd29a 0%,#f29228 48%,#a8410c 100%);-webkit-background-clip:text;background-clip:text;color:transparent;will-change:transform}
+.fb-word i:nth-child(-n+4){background:linear-gradient(180deg,#f6f1ea 0%,rgba(246,241,234,.55) 100%);-webkit-background-clip:text;background-clip:text}
+.foot-bunny{width:.42em;height:.42em;margin:0 0 .62em .06em;flex:none;filter:drop-shadow(0 .05em .12em rgba(242,146,40,.45));cursor:pointer}
+.foot-big{overflow:visible}
+.fb-word{overflow:hidden;padding:.08em .03em .22em;margin-bottom:-.2em}
+.fb-word{padding:.08em .14em .24em .04em;margin:0 -.1em -.2em -.04em}
+.fb-word i{padding:.06em .1em .22em;margin:-.06em -.1em -.22em}
+.fb-word{overflow:visible;clip-path:inset(-1em -1em 0 -1em)}
+.fb-word i:last-child{padding-right:.3em;margin-right:-.3em}
+
+/* ---------- page transition v3: one ink curtain with a glowing ember edge (no full-screen orange flash) ---------- */
+.pt-o{display:none!important}
+.pt-k::before,.pt-k::after{content:"";position:absolute;left:0;right:0;height:3px;background:linear-gradient(90deg,#ff6a1a,#f29228 40%,#ffc27a);box-shadow:0 0 18px 2px rgba(242,146,40,.75),0 0 60px 8px rgba(242,146,40,.25)}
+.pt-k::before{top:0}
+.pt-k::after{bottom:0}
+html.pt-out .pt-k{transition:transform .85s cubic-bezier(.76,0,.24,1)}
+html.pt-reveal .pt-k{transition:transform 1s cubic-bezier(.76,0,.24,1) .05s}
+html.pt-in .pt-mark img,html.pt-out .pt-mark img{animation:hop .9s cubic-bezier(.3,0,.3,1) infinite}
+html.pt-in .pt-label::before{content:var(--ptl,"")}
+html.pt-in .pt-label{font-size:clamp(2.6rem,6vw,4.6rem)}
+
+/* ---------- tighter still: smaller section gaps, template rows fill their height ---------- */
+.section{padding-block:clamp(36px,4vw,56px)}
+.section-tight{padding-block:clamp(28px,3vw,40px)}
+.cta{padding-block:clamp(48px,5vw,72px)}
+.sec-head{margin-bottom:clamp(20px,2.4vw,32px)}
+.tpl{align-items:stretch;padding-block:clamp(28px,3vw,40px)}
+.tpl-media{aspect-ratio:auto;min-height:340px;height:100%}
+.tpl-media img{height:100%}
+@media (max-width:860px){.tpl-media{aspect-ratio:16/10;min-height:0;height:auto}}

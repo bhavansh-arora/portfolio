@@ -121,11 +121,11 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
     pre = f'<link rel="preload" as="image" href="{preload_img}" fetchpriority="high">' if preload_img else ""
     home = "true" if path == "/" else "false"
     boot = ('<script>(function(h){h.className=h.className.replace("no-js","js");try{var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,ss=sessionStorage,pt=ss.getItem("cbpt");'
-            'if(pt!==null){ss.removeItem("cbpt");if(!rm){h.classList.add("pt-in");h.setAttribute("data-pt",pt)}}'
+            'if(pt!==null){ss.removeItem("cbpt");if(!rm){h.classList.add("pt-in");h.setAttribute("data-pt",pt);h.style.setProperty("--ptl",\'"\'+pt.replace(/["\\\\]/g,"")+\'"\')}}'
             'else{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(!rm&&!(n&&n.type==="back_forward")&&(' + home + '||!ss.getItem("cbv")))h.classList.add("is-loading")}'
             '}catch(e){}})(document.documentElement)</script>')
     return f"""<!doctype html>
-<html lang="en" class="no-js" data-theme="{SITE.get('theme', 'heritage')}">
+<html lang="en" class="no-js" data-theme="{SITE.get('theme', 'heritage')}" style="background:#0b0a09">
 <head>
 <meta charset="utf-8">
 {boot}
@@ -221,7 +221,7 @@ def footer():
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
       </ul></div>
     </div>
-    <div class="foot-big" aria-hidden="true">CodeBunny</div>
+    <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join(f"<i>{c}</i>" for c in "CodeBunny")}</span><img class="foot-bunny" src="/assets/img/brand/bunny.webp" alt="" width="120" height="120" loading="lazy"></div>
     <div class="foot-bottom">
       <span>© <span data-year>{datetime.date.today().year}</span> Code Bunny. Web design &amp; development studio, founded by {SITE['founder']}.</span>
       <span><a href="/privacy/">Privacy</a> · <a href="/sitemap.xml">Sitemap</a></span>
@@ -353,7 +353,7 @@ def preview_form(heading=True):
     <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Jane Smith"></div>
     <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required placeholder="jane@yourbusiness.com"></div>
     <div class="field"><label for="f-business">Business name</label><input id="f-business" name="business" autocomplete="organization" required placeholder="Smith Studio"></div>
-    <div class="field"><label for="f-phone">Phone / WhatsApp <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 123 4567"></div>
+    <div class="field"><label for="f-phone">Phone / WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required minlength="7" pattern="([^0-9]*[0-9]){{7,}}[^0-9]*" title="Please enter a phone or WhatsApp number, including country code" placeholder="+1 555 123 4567"></div>
     <div class="field"><label for="f-site">Current website <span class="opt">(if any)</span></label><input id="f-site" name="current_website" type="text" inputmode="url" placeholder="yourbusiness.com"></div>
     <div class="field"><label for="f-ind">Industry</label><select id="f-ind" name="industry">{ind_opts}</select></div>
     <div class="field full" data-project-only><label for="f-svc">What do you need?</label><select id="f-svc" name="service">{svc_opts}</select></div>
@@ -402,12 +402,12 @@ def ind_card(ind, i=0):
             f'<span class="link-arrow">Explore {icon("arrow")}</span></span></a>')
 
 
-def seal(text="Free website preview ✦ Designed before you pay ✦ ", href="/free-website-preview/", cls=""):
+def seal(text="Free website preview ✦ Designed before you pay ✦", href="/free-website-preview/", cls=""):
     """Rotating circular text badge."""
     return (f'<a class="seal {cls}" href="{href}" aria-label="Get a free website preview">'
             f'<svg viewBox="0 0 200 200" aria-hidden="true"><defs><path id="seal-c{cls}" d="M100,100 m-78,0 a78,78 0 1,1 156,0 a78,78 0 1,1 -156,0"/></defs>'
             f'<circle cx="100" cy="100" r="98" class="seal-bg"/><circle cx="100" cy="100" r="58" class="seal-in"/>'
-            f'<text><textPath href="#seal-c{cls}" textLength="488">{text.upper()}</textPath></text></svg>'
+            f'<text><textPath href="#seal-c{cls}" textLength="470" lengthAdjust="spacing">{text.upper()}</textPath></text></svg>'
             f'<span class="seal-arrow">{icon("arrow")}</span></a>')
 
 

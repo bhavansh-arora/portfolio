@@ -111,7 +111,6 @@
     var NAMES = { "": "Home", work: "Work", services: "Services", industries: "Industries", templates: "Templates", blog: "Blog", about: "About", contact: "Contact", "free-website-preview": "Free preview", privacy: "Privacy" };
     function arrive() {
       if (!html.classList.contains("pt-in")) return;
-      label.textContent = html.getAttribute("data-pt") || "";
       setTimeout(function () {
         html.classList.add("pt-reveal");
         setTimeout(function () { html.classList.remove("pt-in", "pt-reveal"); }, 1500);
@@ -268,8 +267,27 @@
     });
 
     // footer word fills with orange
-    var fb = $(".foot-big");
-    if (fb) G.to(fb, { "--p": "100%", ease: "none", scrollTrigger: { trigger: fb, start: "top bottom", end: "bottom 85%", scrub: true } });
+    var fb = $(".foot-big"), foot = $(".footer");
+    if (fb && foot) {
+      // reveal the footer from underneath the page when it fits in the viewport
+      var fitFoot = function () { html.classList.toggle("foot-reveal", foot.offsetHeight <= innerHeight - 40 && innerWidth > 900); };
+      fitFoot(); w.addEventListener("resize", fitFoot);
+      var chars = $$(".fb-word i", fb), bun = $(".foot-bunny", fb);
+      G.set(chars, { yPercent: 105, rotate: 6, opacity: 0 });
+      G.set(bun, { scale: 0, rotate: -30, transformOrigin: "50% 100%" });
+      G.timeline({ scrollTrigger: { trigger: fb, start: "top bottom", end: "bottom bottom", scrub: 0.8 } })
+        .to(chars, { yPercent: 0, rotate: 0, opacity: 1, ease: "power3.out", stagger: 0.07, duration: 0.6 });
+      ST.create({ trigger: fb, start: "bottom bottom+=10", once: true, onEnter: function () {
+        G.timeline()
+          .to(bun, { scale: 1, rotate: 0, duration: 0.7, ease: "back.out(2.4)" })
+          .to(bun, { y: "-0.35em", duration: 0.22, ease: "power2.out", yoyo: true, repeat: 3 }, "+=0.05");
+      } });
+      fb.addEventListener("mouseenter", function () { G.fromTo(bun, { y: 0 }, { y: "-0.4em", duration: 0.2, ease: "power2.out", yoyo: true, repeat: 1 }); });
+      // links in the footer columns stagger in
+      $$(".foot-top > *", foot).forEach(function (col, i) {
+        G.from(col, { y: 40, opacity: 0, duration: 0.9, ease: "expo.out", delay: i * 0.08, scrollTrigger: { trigger: foot, start: "top 85%", once: true } });
+      });
+    }
 
     // CTA glow breathes with scroll
     $$(".cta").forEach(function (c) { G.fromTo(c, { "--s": 0.6 }, { "--s": 1, scrollTrigger: { trigger: c, start: "top bottom", end: "center center", scrub: true } }); });

@@ -1,8 +1,8 @@
 <!doctype html>
-<html lang="en" class="no-js" data-theme="dark">
+<html lang="en" class="no-js" data-theme="dark" style="background:#0b0a09">
 <head>
 <meta charset="utf-8">
-<script>(function(h){h.className=h.className.replace("no-js","js");try{var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,ss=sessionStorage,pt=ss.getItem("cbpt");if(pt!==null){ss.removeItem("cbpt");if(!rm){h.classList.add("pt-in");h.setAttribute("data-pt",pt)}}else{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(!rm&&!(n&&n.type==="back_forward")&&(false||!ss.getItem("cbv")))h.classList.add("is-loading")}}catch(e){}})(document.documentElement)</script>
+<script>(function(h){h.className=h.className.replace("no-js","js");try{var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,ss=sessionStorage,pt=ss.getItem("cbpt");if(pt!==null){ss.removeItem("cbpt");if(!rm){h.classList.add("pt-in");h.setAttribute("data-pt",pt);h.style.setProperty("--ptl",'"'+pt.replace(/["\\]/g,"")+'"')}}else{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(!rm&&!(n&&n.type==="back_forward")&&(false||!ss.getItem("cbv")))h.classList.add("is-loading")}}catch(e){}})(document.documentElement)</script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Personal Trainer and Fitness Coach Website Guide</title>
 <meta name="description" content="How personal trainers and fitness coaches can build a website that wins clients: clear offers, transformations, booking, online programmes and local SEO.">
@@ -34,7 +34,7 @@
 <link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="preload" href="/assets/js/vendor/gsap.min.js" as="script">
-<link rel="stylesheet" href="/assets/css/site.css?v=202612081431">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612081458">
 <link rel="alternate" type="application/rss+xml" title="Code Bunny Blog" href="https://www.codebunny.net/blog/feed.xml">
 <meta property="article:published_time" content="2026-11-16T09:00:00+00:00">
 <meta property="article:modified_time" content="2026-11-16T09:00:00+00:00">
@@ -157,7 +157,7 @@
     <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Jane Smith"></div>
     <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required placeholder="jane@yourbusiness.com"></div>
     <div class="field"><label for="f-business">Business name</label><input id="f-business" name="business" autocomplete="organization" required placeholder="Smith Studio"></div>
-    <div class="field"><label for="f-phone">Phone / WhatsApp <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" placeholder="+1 555 123 4567"></div>
+    <div class="field"><label for="f-phone">Phone / WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required minlength="7" pattern="([^0-9]*[0-9]){7,}[^0-9]*" title="Please enter a phone or WhatsApp number, including country code" placeholder="+1 555 123 4567"></div>
     <div class="field"><label for="f-site">Current website <span class="opt">(if any)</span></label><input id="f-site" name="current_website" type="text" inputmode="url" placeholder="yourbusiness.com"></div>
     <div class="field"><label for="f-ind">Industry</label><select id="f-ind" name="industry"><option>Coaching / consulting</option><option>Photography / videography</option><option>Solar / energy</option><option>Salon / spa / beauty</option><option>Health / medical / dental</option><option>Finance / mortgage / legal</option><option>Education / training</option><option>Restaurant / food</option><option>Trades / home services</option><option>E-commerce / retail</option><option>SaaS / startup</option><option>Other</option></select></div>
     <div class="field full" data-project-only><label for="f-svc">What do you need?</label><select id="f-svc" name="service"><option>New website</option><option>Website redesign</option><option>SEO</option><option>E-commerce / booking site</option><option>Mobile app</option><option>Custom software / AI chatbot</option><option>Free website &amp; SEO audit</option><option>Buy a ready-made site</option><option>Something else</option></select></div>
@@ -209,7 +209,7 @@
         <li><a href="https://wa.me/917017905835?text=Hi%20Bhavansh%2C%20I%20found%20Code%20Bunny%20online%20and%20wanted%20to%20chat." target="_blank" rel="noopener">WhatsApp</a></li>
       </ul></div>
     </div>
-    <div class="foot-big" aria-hidden="true">CodeBunny</div>
+    <div class="foot-big" aria-hidden="true"><span class="fb-word"><i>C</i><i>o</i><i>d</i><i>e</i><i>B</i><i>u</i><i>n</i><i>n</i><i>y</i></span><img class="foot-bunny" src="/assets/img/brand/bunny.webp?v=f8f744c0f0" alt="" width="120" height="120" loading="lazy"></div>
     <div class="foot-bottom">
       <span>© <span data-year>2026</span> Code Bunny. Web design &amp; development studio, founded by Bhavansh Arora.</span>
       <span><a href="/privacy/">Privacy</a> · <a href="/sitemap.xml">Sitemap</a></span>
@@ -222,6 +222,6 @@
 <script src="/assets/js/vendor/SplitText.min.js" defer></script>
 <script src="/assets/js/vendor/Flip.min.js" defer></script>
 <script src="/assets/js/vendor/lenis.min.js" defer></script>
-<script src="/assets/js/site.js?v=202612081431" defer></script>
+<script src="/assets/js/site.js?v=202612081458" defer></script>
 </body>
 </html>
