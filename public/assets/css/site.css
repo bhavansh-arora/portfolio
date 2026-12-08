@@ -863,3 +863,10 @@ html[data-theme="forest"]{
 }
 .gl.on{opacity:.55}
 @media (max-width:760px){.gl.on{opacity:.35}}
+
+/* chat: date divider, quoted replies, follow-up quote */
+.msg.day{align-self:center;max-width:none;background:rgba(255,255,255,.72);color:#4a3c32;font-size:.66rem;font-weight:600;letter-spacing:.02em;padding:4px 10px;border-radius:8px;box-shadow:none;margin:10px 0 4px}
+.msg .q{display:block;background:rgba(0,0,0,.16);border-left:3px solid rgba(255,255,255,.75);border-radius:8px;padding:6px 9px;margin:0 0 6px;font-size:.74rem;line-height:1.3;opacity:.92}
+.msg .q b{display:block;font-size:.7rem;margin-bottom:2px}
+.chat-follow{font-family:var(--serif);font-size:clamp(1.35rem,2.2vw,1.8rem);line-height:1.2;color:var(--text-dim);margin-top:22px;max-width:30ch}
+.chat-follow em{color:var(--brand-hi);font-style:italic}

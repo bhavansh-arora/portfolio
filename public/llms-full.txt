@@ -10,7 +10,7 @@ Code Bunny (https://www.codebunny.net) is a founder-led web design and developme
 - Typical timeline: landing pages and small business sites in 1–2 weeks
 - Ownership: clients receive full source code and accounts
 - Notable work: Dan Reynolds Photography (danreynoldsphotography.com), Mark Arista Films, Eco Horizon, High Fifteen, CustomBotify, Thrill Lands
-- Client feedback: "I think the site looks great. I got a lot of compliments on it." (Daniel Reynolds, Dan Reynolds Photography)
+- Client feedback: "I think the site looks great. I got a lot of compliments on it." and later "I'm getting much better results from the site." (Daniel Reynolds, Dan Reynolds Photography)
 
 ## Frequently asked questions
 ### Is the free website preview really free?
