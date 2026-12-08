@@ -26,7 +26,8 @@ WA = f"https://wa.me/{SITE['whatsapp']}?text={quote(SITE['whatsapp_text'])}"
 CLIENT_SITES = [p for p in PROJECTS if p["cat"] != "templates"]
 SITEMAP = []
 LASTMOD = {}
-THEME_COLOR = {"heritage": "#0b1628", "bordeaux": "#1e0b12", "forest": "#0c1a15"}.get(SITE.get("theme", "heritage"), "#0b1628")
+THEME_COLOR = {"heritage": "#0b1628", "bordeaux": "#1e0b12", "forest": "#0c1a15", "brand": "#ffffff"}.get(SITE.get("theme", "heritage"), "#0b1628")
+COLOR_SCHEME = "light" if SITE.get("theme") == "brand" else "dark"
 SVC_BLOG = {"website-design": ["strategy", "design"], "seo": ["seo"], "website-redesign": ["design", "strategy"], "ecommerce": ["tech"], "mobile-app-development": ["tech"], "software-development": ["tech"]}
 IND_BLOG = {"coaches": "coaches", "photographers": "photographers", "solar": "solar", "local-business": "local"}
 ARTICLES = load_articles()
@@ -131,7 +132,7 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <meta name="robots" content="{'noindex, follow' if noindex else 'index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1'}">
 <meta name="author" content="{SITE['founder']}">
 <meta name="theme-color" content="{THEME_COLOR}">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="{COLOR_SCHEME}">
 <meta property="og:type" content="{og_type}">
 <meta property="og:site_name" content="Code Bunny">
 <meta property="og:locale" content="en_US">
@@ -193,7 +194,7 @@ def nav(active):
 def footer():
     svc = "".join(f'<li><a href="/services/{s["slug"]}/">{s["name"]}</a></li>' for s in SERVICES)
     ind = "".join(f'<li><a href="/industries/{i["slug"]}/">{i["name"]}</a></li>' for i in INDUSTRIES)
-    return f"""<footer class="footer" role="contentinfo">
+    return f"""<footer class="footer tone-dark" role="contentinfo">
   <div class="wrap">
     <div class="foot-top">
       <div>
@@ -268,7 +269,7 @@ def faq_block(faqs, light=False, title="Questions, <em>answered.</em>", eyebrow=
 
 def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None):
     lead = lead or f"Tell us about your business and we'll design a live homepage preview, free, usually {SITE['preview_turnaround']}. No card. No contract. No pressure."
-    return f"""<section class="cta" aria-labelledby="cta-h">
+    return f"""<section class="cta tone-dark" aria-labelledby="cta-h">
   <span class="cta-halo" aria-hidden="true"></span>
   <div class="wrap">
     <img class="cta-bunny" src="/assets/img/brand/bunny.webp" alt="" width="64" height="64" loading="lazy">
@@ -362,7 +363,7 @@ def url_demo():
     demo = ["dan-reynolds-photography", "highfifteen", "ecohorizon", "aristafilms", "mdj-mortgages"]
     names = ["yourstudio", "yourcoaching", "yoursolar", "yourfilms", "yourbrand"]
     imgs = "".join(f'<img src="/assets/img/work/{s}-1200.webp" width="1200" height="750" alt="" loading="lazy"{" class=on" if i == 0 else ""}>' for i, s in enumerate(demo))
-    return f"""<div class="url-demo rv" data-url-demo='{json.dumps(names)}' aria-hidden="true">
+    return f"""<div class="url-demo tone-dark rv" data-url-demo='{json.dumps(names)}' aria-hidden="true">
   <span class="badge-free">Free preview</span>
   <div class="url-bar">{icon('lock', 'lock')}<span><span class="typed">yourbrand</span><span class="caret"></span><b>.codebunny.net</b></span></div>
   <div class="frame">{imgs}</div>
@@ -370,6 +371,16 @@ def url_demo():
 
 
 # --------------------------------------------------------------------------- pages
+def ind_card(ind, i=0):
+    n = sum(1 for p in PROJECTS if p["cat"] in ind["cats"])
+    shot = P[ind["img"]]
+    return (f'<a class="ind rv rv-d{i % 4}" href="/industries/{ind["slug"]}/">'
+            f'<span class="ind-shot"><span class="chrome"><i></i><i></i><i></i><em>{esc(shot["domain"])}</em></span>'
+            f'<img src="/assets/img/work/{ind["img"]}-640.webp" width="640" height="400" alt="{esc(shot["name"])} website by Code Bunny" loading="lazy"></span>'
+            f'<span class="ind-body"><span class="count">{n} live sites</span><h3>{ind["name"]}</h3><p>{ind["card"]}</p>'
+            f'<span class="link-arrow">Explore {icon("arrow")}</span></span></a>')
+
+
 def chat_block():
     """Real WhatsApp messages from Dan Reynolds (Dan Reynolds Photography), replayed as you scroll."""
     tick = '<svg class="ticks" viewBox="0 0 18 11" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M1 6l3.5 3.5L11 2M7 9.5L8 10.5 16.5 2"/></svg>'
@@ -399,7 +410,7 @@ def chat_block():
             + out(quoted("Really good! I&#8217;m getting much better results from the site") + "Glad to hear that", "10:06 PM"))
     chips = [("spark", "Built-in website editor"), ("layout", "Blog ready on launch day"), ("chat", "Direct WhatsApp support"), ("search", "SEO foundations included")]
     chip_html = "".join(f"<li>{icon(i)}{t}</li>" for i, t in chips)
-    return f"""<section class="section chat-sec" aria-labelledby="chat-h">
+    return f"""<section class="section chat-sec tone-dark" aria-labelledby="chat-h">
   <div class="wrap chat-grid">
     <div>
       <span class="eyebrow rv">Straight from WhatsApp</span>
@@ -426,12 +437,12 @@ def chat_block():
 
 
 def build_home():
-    wall_slugs = [p["slug"] for p in CLIENT_SITES] + [p["slug"] for p in PROJECTS if p["cat"] == "templates"]
-    row1, row2 = wall_slugs[0::2], wall_slugs[1::2]
-
-    def row(slugs, cls=""):
-        cells = "".join(f'<div class="shot"><div class="chrome"><i></i><i></i><i></i></div><img src="/assets/img/work/{s}-640.webp" width="640" height="400" alt="" {"" if i < 4 else "loading=lazy"}></div>' for i, s in enumerate(slugs))
-        return f'<div class="wall-row {cls}">{cells}{cells}</div>'
+    show_slugs = ["dan-reynolds-photography", "ecohorizon", "highfifteen", "aristafilms", "capturedbykatherine", "sunflow",
+                  "polish", "thrill-lands", "mdj-mortgages", "carolest-pierre", "liveinflowcoaching", "jackalbert", "alphavisuals", "ibrefrigeration"]
+    show = "".join(
+        f'<figure class="show-card"><span class="show-frame"><span class="chrome"><i></i><i></i><i></i><em>{esc(P[s_]["domain"])}</em></span>'
+        f'<img src="/assets/img/work/{s_}-640.webp" width="640" height="400" alt="{esc(P[s_]["name"])} website" {"" if k < 5 else "loading=lazy"}></span>'
+        f'<figcaption><b>{esc(P[s_]["name"])}</b><span>{esc(CATS[P[s_]["cat"]])}</span></figcaption></figure>' for k, s_ in enumerate(show_slugs))
 
     names = [p["name"] for p in CLIENT_SITES]
     strip_html = "".join(f"<span>{esc(n)}</span>" for n in names)
@@ -451,10 +462,7 @@ def build_home():
 
     svc_img = {"website-design": "dan-reynolds-photography", "seo": "ecohorizon", "website-redesign": "co-allies", "ecommerce": "tpl-furniture", "mobile-app-development": "dancecart", "software-development": "custombotify"}
     svcs = "".join(f'<a class="svc rv" href="/services/{s["slug"]}/" data-img="/assets/img/work/{svc_img[s["slug"]]}-640.webp"><span class="num">0{i+1}</span><h3>{s["name"]}</h3><p>{s["card"]}</p><span class="go">{icon("arrow")}</span></a>' for i, s in enumerate(SERVICES))
-    inds = ""
-    for i, ind in enumerate(INDUSTRIES):
-        n = sum(1 for p in PROJECTS if p["cat"] in ind["cats"])
-        inds += f'<a class="ind rv rv-d{i}" href="/industries/{ind["slug"]}/"><img src="/assets/img/work/{ind["img"]}-640.webp" width="640" height="400" alt="" loading="lazy"><span class="count">{n} live sites</span><h3>{ind["name"]}</h3><p>{ind["card"]}</p><span class="link-arrow">Explore {icon("arrow")}</span></a>'
+    inds = "".join(ind_card(ind, i) for i, ind in enumerate(INDUSTRIES))
     latest = blog_teasers(3) if ARTICLES else ""
 
     body = f"""
@@ -466,6 +474,12 @@ def build_home():
     <span class="eyebrow fade-up">Web design &amp; development studio</span>
     <h1 class="h1" id="hero-h"><span class="line"><span>Websites that</span></span><span class="line"><span>win you <em>clients.</em></span></span></h1>
     <p class="hero-aside fade-up" aria-hidden="true"><svg viewBox="0 0 64 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="--len:90"><path d="M2 4c14 2 30 10 40 20M42 24l-2-10M42 24l-10-1"/></svg><span>and a lot of compliments</span><svg class="scribble" viewBox="0 0 200 14" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="--len:240"><path d="M2 9c40-6 80-7 120-4 25 2 50 3 76-1"/></svg></p>
+    <div class="hero-visual" aria-hidden="true">
+      <div class="hv-browser"><span class="chrome"><i></i><i></i><i></i><em>danreynoldsphotography.com</em></span><img src="/assets/img/work/dan-reynolds-photography-1200.webp" width="1200" height="750" alt="" fetchpriority="high"></div>
+      <div class="hv-phone"><img src="/assets/img/work/dan-reynolds-photography-m.webp" width="420" height="909" alt=""></div>
+      <div class="hv-chip"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>&ldquo;I got a lot of compliments on it.&rdquo;</b><span>Daniel Reynolds &middot; Wedding photographer, Chicago</span></div>
+      <div class="hv-badge"><b>{SITE['projects_delivered']}+</b><span>projects delivered</span></div>
+    </div>
     <div class="hero-row">
       <div>
         <p class="lead fade-up">Code Bunny designs and builds fast, SEO-ready websites for coaches, photographers, solar companies and local businesses. {len(CLIENT_SITES)} live sites across {len(SITE['countries'])} countries, and we'll design yours before you pay a cent.</p>
@@ -478,7 +492,7 @@ def build_home():
       </div>
     </div>
   </div>
-  <div class="wall" aria-hidden="true"><div class="wall-plane">{row(row1)}{row(row2, 'rev')}</div></div>
+  <div class="showcase" aria-label="Recent client websites"><div class="show-track">{show}<span class="show-dup" aria-hidden="true">{show}</span></div></div>
 </section>
 
 <div class="strip" aria-label="Some of our clients"><div class="strip-track">{strip_html}{strip_html}</div></div>
@@ -622,10 +636,7 @@ def build_services():
 
 
 def build_industries():
-    cards = ""
-    for i, ind in enumerate(INDUSTRIES):
-        n = sum(1 for p in PROJECTS if p["cat"] in ind["cats"])
-        cards += f'<a class="ind rv rv-d{i}" href="/industries/{ind["slug"]}/"><img src="/assets/img/work/{ind["img"]}-640.webp" width="640" height="400" alt="" loading="lazy"><span class="count">{n} live sites</span><h3>{ind["name"]}</h3><p>{ind["card"]}</p><span class="link-arrow">Explore</span></a>'
+    cards = "".join(ind_card(ind, i) for i, ind in enumerate(INDUSTRIES))
     body = phero([("Home", "/"), ("Industries", "/industries/")], "Industries", "Specialists, <em>not generalists.</em>",
                  "We've built dozens of sites in a few industries, so we already know what your customers need to see before they book.") + f"""
 <section class="section" style="padding-top:0"><div class="wrap"><div class="ind-grid">{cards}</div></div></section>
@@ -842,7 +853,7 @@ def shortcode_for(a):
                 "solar": ("Want a solar site that brings in quotes?", "We'll design your new homepage, with calculator, incentives and quote form, free and with no obligation."),
                 "local": ("Want more calls and bookings from Google?", "We'll design a new homepage for your business on a live link, free. If you love it, we build the rest."),
             }.get(cat, ("See your new website before you pay", "Tell us about your business and we'll design a custom homepage on a live link, free. No card, no contract."))
-            return (f'<aside class="inline-cta"><div><span class="eyebrow no-line">Free website preview</span><p class="ic-t">{lines[0]}</p><p>{lines[1]}</p></div>'
+            return (f'<aside class="inline-cta tone-dark"><div><span class="eyebrow no-line">Free website preview</span><p class="ic-t">{lines[0]}</p><p>{lines[1]}</p></div>'
                     f'<a class="btn" href="/free-website-preview/?ref={a["slug"]}">Get my free preview {ARROW}</a></aside>')
         if code == "audit":
             return (f'<aside class="inline-cta alt"><div><span class="eyebrow no-line">Free SEO check</span><p class="ic-t">Not sure what\'s holding your site back?</p><p>Send us your URL and we\'ll reply with the top fixes for speed, SEO and conversions. Free, written by a human.</p></div>'
@@ -1021,7 +1032,7 @@ def build_meta_files():
     robots += "".join(f"User-agent: {b}\n" for b in ai_bots) + "Allow: /\n\n" + f"Sitemap: {BASE}/sitemap.xml\n"
     open(os.path.join(OUT, "robots.txt"), "w").write(robots)
     open(os.path.join(OUT, f"{SITE['indexnow_key']}.txt"), "w").write(SITE["indexnow_key"])
-    open(os.path.join(OUT, "site.webmanifest"), "w").write(json.dumps({"name": "Code Bunny", "short_name": "Code Bunny", "start_url": "/", "display": "standalone", "background_color": "#0b1628", "theme_color": "#0b1628",
+    open(os.path.join(OUT, "site.webmanifest"), "w").write(json.dumps({"name": "Code Bunny", "short_name": "Code Bunny", "start_url": "/", "display": "standalone", "background_color": THEME_COLOR, "theme_color": THEME_COLOR,
                                                                        "icons": [{"src": "/icon-192.png", "sizes": "192x192", "type": "image/png"}, {"src": "/icon-512.png", "sizes": "512x512", "type": "image/png"}]}, indent=2))
 
     about = (f"Code Bunny ({BASE}) is a founder-led web design and development studio run by {SITE['founder']}, with {SITE['years']} years of experience and "

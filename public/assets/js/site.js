@@ -139,9 +139,9 @@
     }
 
     // image reveals + parallax
-    $$(".wcard .media, .tpl-media, .founder-photo, .ind").forEach(function (m) {
+    $$(".wcard .media, .tpl-media, .founder-photo").forEach(function (m) {
       var img = $("img", m);
-      G.fromTo(m, { clipPath: "inset(14% 8% 14% 8% round 28px)" }, { clipPath: "inset(0% 0% 0% 0% round 24px)", duration: 1.4, ease: "expo.out", scrollTrigger: { trigger: m, start: "top 90%", once: true } });
+      G.fromTo(m, { clipPath: "inset(14% 8% 14% 8% round 28px)" }, { clipPath: "inset(0% 0% 0% 0% round 14px)", duration: 1.4, ease: "expo.out", clearProps: "clipPath", scrollTrigger: { trigger: m, start: "top 90%", once: true } });
       if (img) G.fromTo(img, { scale: 1.25 }, { scale: 1, duration: 1.8, ease: "expo.out", scrollTrigger: { trigger: m, start: "top 90%", once: true } });
     });
 
