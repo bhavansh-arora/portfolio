@@ -18,7 +18,7 @@ SITE = {
     "theme": "dark",
     "preview_turnaround": "within 3–5 business days",
     # IndexNow (Bing, Yandex, Seznam, Naver): instant indexing pings. Key file is published at /<key>.txt
-    "indexnow_key": "048a2b05d4253bfbe1c8dd75fd24d0b3",
+    "indexnow_key": "0983c42c781b465db6700957701acb4e",
 }
 
 CATS = {
