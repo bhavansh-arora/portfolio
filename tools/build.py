@@ -556,19 +556,14 @@ def chat_block():
         return f'<span class="q"><b>Daniel Reynolds</b>{text}</span>'
     def day(label):
         return f'<div class="msg day" data-wait="1100">{label}</div>'
-    launch = (out("As of now there are 4 sample posts you can remove those and add your content.", "6:23 PM")
-              + out("Also, the website editor is ready. It just needs a one-time setup from your side.<br><br>Open <u>danreynoldsphotography.com/editor</u>, click I&#8217;m the owner: set it up and follow the steps on the screen.", "6:35 PM", "m-editor", react=True)
-              + out("Let me know if you face any issues.", "6:35 PM")
-              + inc("That is amazing!!", "7:23 PM", attrs=' data-react-on="m-editor"')
+    launch = (inc("That is amazing!!", "7:23 PM")
               + inc("Thank you!", "7:23 PM", attrs=' data-wait="700"')
               + out("You&#8217;re very welcome Dan! Glad you like it.", "8:13 PM")
               + out("Is there anything else you&#8217;d like me to change or improve in the website?", "8:14 PM")
-              + inc("Anything we can do about SEO? I think the site looks great. I&#8217;m going to try to make my first blog next week", "8:14 PM", attrs=' data-wait="1700"')
+              + inc("I think the site looks great.", "8:14 PM", attrs=' data-wait="1500"')
               + inc("I got a lot of compliments on it", "8:14 PM", "star"))
     later = (day("Mon, 30 Nov")
-             + inc("Hey can you change the pricing page a bit?", "10:05 PM")
              + out("Hey Dan,<br>How are you doing?", "10:05 PM")
-             + out(quoted("Hey can you change the pricing page a bit?") + "Sure", "10:06 PM")
              + inc("Really good! I&#8217;m getting much better results from the site", "10:06 PM", "star", attrs=' data-wait="1500"')
              + out(quoted("Really good! I&#8217;m getting much better results from the site") + "Glad to hear that", "10:06 PM"))
 
@@ -593,7 +588,7 @@ def chat_block():
       <h2 class="chat-quote" id="chat-h">&ldquo;I got a lot of <em>compliments</em> on it.&rdquo;</h2>
       <div class="chat-who rv"><span class="av" aria-hidden="true">DR</span><span><b>Daniel Reynolds</b><span>Dan Reynolds Photography · Chicago &amp; Peoria, Illinois</span></span></div>
       <p class="chat-follow rv">And when he checked in later: <em>&ldquo;I&#8217;m getting much better results from the site.&rdquo;</em></p>
-      <p class="lead rv" style="margin-top:28px">Dan's site launched with a built-in editor and a blog, so he can publish his own wedding stories without waiting on a developer. We stayed one message away the whole time. First came the compliments, then the results.</p>
+      <p class="lead rv" style="margin-top:28px">A built-in editor and blog from day one, and a builder one WhatsApp message away. First came the compliments, then the results.</p>
       <ul class="feat-chips rv">{chip_html}</ul>
       <div class="hero-actions rv"><a class="btn" href="/free-website-preview/">Get a site like Dan's {ARROW}</a><a class="btn btn-ghost" href="https://www.danreynoldsphotography.com/" target="_blank" rel="noopener">Visit his site ↗</a></div>
     </div>
@@ -601,7 +596,7 @@ def chat_block():
       {phone(launch, "8:14", "Launch week")}
       {phone(later, "10:06", "A few weeks later")}
     </div>
-    <p class="sr-only">Real messages from Daniel Reynolds after his website launched: "That is amazing!! Thank you!", "I think the site looks great. I got a lot of compliments on it." Later, on 30 November: "Really good! I'm getting much better results from the site."</p>
+    <p class="sr-only">Real messages from Daniel Reynolds after his website launched: "That is amazing!! Thank you!", "I think the site looks great. I got a lot of compliments on it." Later, on 30 November: "Really good! I&#8217;m getting much better results from the site."</p>
   </div>
 </section>"""
 

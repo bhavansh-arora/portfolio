@@ -1710,3 +1710,9 @@ html.pt-out .pt-mark{transition:opacity .3s .45s,transform .5s cubic-bezier(.16,
 }
 @media (prefers-reduced-motion:reduce){.ph-f,.ph-chip,.ph-card{animation:none}.ph-rings .ph-orbit{animation:none}}
 .ph-card-top span{display:block;line-height:1.4}
+
+/* Dan chat: shorter, phone-proportioned mockups */
+.phones .phone-x{width:290px}
+.phones .phone-x:nth-child(2){margin-top:90px}
+.phones .chat{padding-bottom:40px}
+@media (max-width:1180px){.phones .phone-x{width:265px}}
