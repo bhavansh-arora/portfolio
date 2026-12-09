@@ -1,0 +1,117 @@
+# Interior Designer Website Guide: Portfolio, Process and Enquiries
+
+Source: https://web.codebunny.net/blog/interior-designer-website/
+Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
+Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+
+> How to build an interior design website that attracts the right clients: curated project pages, a clear process, pricing signals and a qualifying enquiry form.
+
+## Key takeaways
+- Your portfolio is the product; show fewer, better projects with a story
+- Explain your process and services so clients know what working with you involves
+- A qualifying enquiry form saves time on poor-fit leads
+- The site's own design must reflect your taste
+
+An interior designer's website is judged twice: once for the work it shows and once for how the site itself looks and feels. If the typography is clumsy or the layout crowded, visitors assume your interiors are too. The site is part of the portfolio.
+
+## Lead with your best room
+
+One beautiful image, a line about your style and where you work, and a clear way to enquire. "Rooms that feel like you, only better."
+
+## Project pages, not just a gallery
+
+A grid of images shows taste. Project pages show thinking. For each project include:
+
+- Project type, location and scope
+- The brief and the client's goals
+- Your concept and key decisions
+- 10 to 20 photographs, including details
+- Before and afters where you have them
+- Floor plans, mood boards or sketches
+- Credits for trades and suppliers
+- A client quote
+
+Five to ten strong projects beat thirty thin ones.
+
+## Explain your services
+
+Clients often don't know what an interior designer actually does or how fees work.
+
+- Full-service design
+- Design consultation
+- E-design or remote packages
+- Kitchen and bathroom design
+- Commercial and hospitality
+- Styling and staging
+
+For each: what's included, who it suits and how it's priced (fixed fee, percentage, hourly).
+
+## Show your process
+
+Four or five steps from first conversation to installation: consultation, concept, design development, procurement, installation. It reassures clients that there's a plan.
+
+## Pricing signals
+
+You may not publish fees, but indicate scale: "Full-service projects typically begin at..." or "We work on projects with budgets from...". It filters enquiries and saves awkward conversations.
+
+## A qualifying enquiry form
+
+Ask:
+
+- Project type and location
+- Scope (rooms or square footage)
+- Timeline
+- Approximate budget range
+- How they found you
+- A few lines about what they want
+
+Budget dropdowns feel less intrusive than an open box. See contact forms that convert (/blog/contact-form-best-practices/).
+
+## About you
+
+Your background, philosophy and a good portrait. Clients invite you into their homes; they want to know who you are.
+
+## Press and recognition
+
+Publications, awards and features, shown as logos.
+
+## Design principles for a designer's site
+
+- **Generous white space**
+- **Refined typography**
+- **Large, high-quality images,** optimised for speed (image SEO (/blog/image-seo/))
+- **Restrained colour** that lets the work lead
+- **Subtle motion**
+
+## SEO for interior designers
+
+- "Interior designer [city]" in titles and headings
+- Project pages naming the neighbourhood and property type
+- A Google Business Profile with project photos
+- Articles answering client questions: "how much does an interior designer cost?", "how long does a renovation take?"
+- Pinterest, which drives significant traffic in this field
+
+See the local SEO guide (/blog/local-seo-guide/).
+
+## E-commerce and furniture
+
+If you sell furniture or homewares, a catalog with filters and checkout can sit alongside the portfolio. Our Velmora furniture design shows how a storefront can still feel editorial.
+
+## A ready-made option
+
+Atelier Interiors, our portfolio-first interior design site with a lead-qualifying enquiry form, is available on the templates page (/templates/).
+
+## Frequently asked questions
+
+### How many projects should I show?
+Five to ten of your best, each with its own page.
+
+### Should I include prices?
+A starting point or typical range helps attract clients with realistic budgets.
+
+### Do I need professional photography?
+Yes. Interior photography is a specialism, and it's the single best investment for your portfolio.
+
+---
+
+Code Bunny is a founder-led web design and development studio. Get a free website preview: https://web.codebunny.net/free-website-preview/

@@ -80,7 +80,7 @@ ORG_ID = BASE + "/#org"
 def org_graph():
     return [
         {
-            "@type": "Organization", "@id": ORG_ID, "name": SITE["name"], "url": BASE + "/",
+            "@type": "Organization", "@id": ORG_ID, "name": SITE["name"], "alternateName": ["CodeBunny", "Code Bunny Studio"], "url": BASE + "/",
             "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png", "width": 512, "height": 512},
             "image": BASE + "/assets/img/og/og-default.jpg",
             "email": SITE["email"],
@@ -92,7 +92,7 @@ def org_graph():
             "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": SITE["email"], "telephone": "+" + SITE["whatsapp"], "availableLanguage": ["English", "Hindi"]}],
             "makesOffer": [{"@type": "Offer", "itemOffered": {"@type": "Service", "@id": f"{BASE}/services/{s['slug']}/#service", "name": s["name"]}} for s in SERVICES],
         },
-        {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": SITE["name"], "publisher": {"@id": ORG_ID}, "inLanguage": "en"},
+        {"@type": "WebSite", "@id": BASE + "/#website", "url": BASE + "/", "name": SITE["name"], "alternateName": "CodeBunny", "publisher": {"@id": ORG_ID}, "inLanguage": "en"},
     ]
 
 
@@ -180,12 +180,12 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <body>
 <div class="loader" aria-hidden="true"><span class="ld-orange"></span><span class="ld-black"></span>
   <div class="ld-stage">
-    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="" width="281" height="52"></span></div>
+    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny bunny logo" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="Code Bunny wordmark" width="281" height="52"></span></div>
     <div class="ld-tag"><span>Web design</span><i></i><span>Development</span><i></i><span>SEO</span></div>
   </div>
   <div class="ld-pct"><span>000</span></div>
 </div>
-<div class="pt" aria-hidden="true"><span class="pt-o"></span><span class="pt-k"></span><div class="pt-mark"><img src="/assets/img/brand/bunny.webp" alt="" width="56" height="56"><span class="pt-label"></span></div></div>
+<div class="pt" aria-hidden="true"><span class="pt-o"></span><span class="pt-k"></span><div class="pt-mark"><img src="/assets/img/brand/bunny.webp" alt="Code Bunny bunny logo" width="56" height="56"><span class="pt-label"></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
 """
 
@@ -196,7 +196,7 @@ def nav(active):
     return f"""<header class="nav" role="banner">
   <div class="wrap nav-inner">
     <a href="/" class="brand" aria-label="Code Bunny home">
-      <img class="bunny" src="/assets/img/brand/bunny.webp" alt="" width="34" height="34">
+      <img class="bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny bunny logo" width="34" height="34">
       <img class="wordmark" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="118" height="22">
     </a>
     <nav class="nav-links" aria-label="Main">{links}</nav>
@@ -271,7 +271,7 @@ def img_srcset(slug, sizes="(max-width: 860px) 100vw, 50vw", eager=False, alt=""
 def wcard(p, cls="", sizes="(max-width: 860px) 100vw, 50vw", phone=False, eager=False):
     ph = ""
     if phone and os.path.exists(os.path.join(OUT, "assets/img/work", p["slug"] + "-m.webp")):
-        ph = f'<div class="phone" aria-hidden="true"><img src="/assets/img/work/{p["slug"]}-m.webp" width="420" height="909" alt="" loading="lazy"></div>'
+        ph = f'<div class="phone" aria-hidden="true"><img src="/assets/img/work/{p["slug"]}-m.webp" width="420" height="909" alt="{esc(p['name'])} website on a mobile phone" loading="lazy"></div>'
     tags = "".join(f'<span class="tag">{esc(t)}</span>' for t in p["tags"])
     alt = f'{p["name"]} website homepage designed and built by Code Bunny'
     return f"""<a class="wcard {cls} rv" href="{p['url']}" target="_blank" rel="noopener" data-cat="{p['cat']}">
@@ -338,10 +338,12 @@ def ph_deck(frames, chips, live=True):
     """Hero composition: three browser frames fanned in 3D, plus floating glass chips.
     frames: [(img_src, domain)], chips: [(icon, bold, text)]."""
     fr = ""
-    for i, (src, dom) in enumerate(frames[:3]):
+    for i, fr_ in enumerate(frames[:3]):
+        src, dom = fr_[0], fr_[1]
+        alt = fr_[2] if len(fr_) > 2 else f"Screenshot of {dom}"
         badge = '<span class="ph-live"><i></i>Live</span>' if live and i == len(frames[:3]) - 1 else ""
         fr += (f'<figure class="ph-f ph-f{i + 1}"><div class="ph-bar"><i></i><i></i><i></i><span>{esc(dom)}</span></div>'
-               f'<img src="{src}" width="640" height="400" alt="" loading="{"eager" if i == 2 else "lazy"}" decoding="async">{badge}</figure>')
+               f'<img src="{src}" width="640" height="400" alt="{esc(alt)}" loading="{"eager" if i == 2 else "lazy"}" decoding="async">{badge}</figure>')
     ch = "".join(f'<div class="ph-chip ph-c{i + 1}"><span class="ic">{icon(a)}</span><span><b>{b}</b>{t}</span></div>' for i, (a, b, t) in enumerate(chips[:3]))
     return f"""<div class="ph-art" aria-hidden="true">
       <svg class="ph-rings" viewBox="0 0 600 600"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="210"/><circle cx="300" cy="300" r="130"/><circle class="ph-orbit" cx="300" cy="300" r="290"/></svg>
@@ -350,7 +352,7 @@ def ph_deck(frames, chips, live=True):
 
 
 def deck_blog(arts, chips):
-    return ph_deck([(f"/assets/img/blog/{a['slug']}-640.webp", "codebunny.net/blog") for a in arts], chips, live=False)
+    return ph_deck([(f"/assets/img/blog/{a['slug']}-640.webp", "codebunny.net/blog", f"Diagram: {a['title']}") for a in arts], chips, live=False)
 
 
 def contact_art():
@@ -368,7 +370,7 @@ def contact_art():
 
 
 def deck_work(projs, chips):
-    return ph_deck([(f"/assets/img/work/{p['slug']}-640.webp", p["domain"]) for p in projs], chips)
+    return ph_deck([(f"/assets/img/work/{p['slug']}-640.webp", p["domain"], f"{p['name']} website homepage, designed by Code Bunny") for p in projs], chips)
 
 
 def checklist(items):
@@ -439,7 +441,7 @@ def preview_aside():
 def url_demo():
     demo = ["dan-reynolds-photography", "highfifteen", "ecohorizon", "aristafilms", "mdj-mortgages"]
     names = ["yourstudio", "yourcoaching", "yoursolar", "yourfilms", "yourbrand"]
-    imgs = "".join(f'<img src="/assets/img/work/{s}-1200.webp" width="1200" height="750" alt="" loading="lazy"{" class=on" if i == 0 else ""}>' for i, s in enumerate(demo))
+    imgs = "".join(f'<img src="/assets/img/work/{s}-1200.webp" width="1200" height="750" alt="{esc(P[s]['name'])} homepage, an example of a Code Bunny website preview" loading="lazy"{" class=on" if i == 0 else ""}>' for i, s in enumerate(demo))
     return f"""<div class="url-demo tone-dark rv" data-url-demo='{json.dumps(names)}' aria-hidden="true">
   <span class="badge-free">Free preview</span>
   <div class="url-bar">{icon('lock', 'lock')}<span><span class="typed">yourstudio</span><span class="caret"></span><b>.codebunny.net</b></span></div>
@@ -495,7 +497,7 @@ def globe_svg():
 
 def bento():
     thumbs = ["dan-reynolds-photography", "highfifteen", "ecohorizon", "aristafilms", "sunflow", "capturedbykatherine"]
-    mosaic = "".join(f'<img src="/assets/img/work/{t}-640.webp" width="640" height="400" alt="" loading="lazy">' for t in thumbs)
+    mosaic = "".join(f'<img src="/assets/img/work/{t}-640.webp" width="640" height="400" alt="{esc(P[t]['name'])} website designed by Code Bunny" loading="lazy">' for t in thumbs)
     bars = "".join(f'<i style="--h:{h}%;--d:{k * 60}ms"></i>' for k, h in enumerate([22, 30, 26, 41, 38, 52, 49, 63, 70, 66, 84, 100]))
     years = "".join(f'<li><b>{y}</b><span>{t}</span></li>' for y, t in [
         ("2021", "First client sites"), ("2023", "CustomBotify launches"), ("2025", "Thrill Lands"), ("2026", "Code Bunny studio")])
@@ -617,7 +619,7 @@ def build_home():
         big = i < 2
         ph = ""
         if big and os.path.exists(os.path.join(OUT, "assets/img/work", p["slug"] + "-m.webp")):
-            ph = f'<span class="wb-phone" aria-hidden="true"><img src="/assets/img/work/{p["slug"]}-m.webp" width="420" height="909" alt="" loading="lazy"></span>'
+            ph = f'<span class="wb-phone" aria-hidden="true"><img src="/assets/img/work/{p["slug"]}-m.webp" width="420" height="909" alt="{esc(p['name'])} website on a mobile phone" loading="lazy"></span>'
         tags = "".join(f'<span class="tag">{esc(t)}</span>' for t in p["tags"][:3]) if big else ""
         size = "(max-width: 900px) 100vw, 58vw" if big else "(max-width: 900px) 100vw, 33vw"
         panels += f"""<a class="wb wb-{'lg' if big else 'sm'} rv rv-d{i % 3}" href="{p['url']}" target="_blank" rel="noopener">
@@ -644,8 +646,8 @@ def build_home():
       <svg class="hv-rings" viewBox="0 0 600 600"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="230"/><circle cx="300" cy="300" r="170"/><circle cx="300" cy="300" r="110" class="d"/></svg>
       <div class="hv-launch"><svg viewBox="0 0 44 44"><circle cx="22" cy="22" r="18" class="t"/><circle cx="22" cy="22" r="18" class="p"/></svg><span><b>~2 weeks</b>from call to launch</span></div>
       <div class="hv-seo"><span class="g-dot"></span><span><b>SEO-ready</b>schema &middot; speed &middot; AI search</span></div>
-      <div class="hv-browser"><span class="chrome"><i></i><i></i><i></i><em>danreynoldsphotography.com</em></span><img src="/assets/img/work/dan-reynolds-photography-1200.webp" width="1200" height="750" alt="" fetchpriority="high"></div>
-      <div class="hv-phone"><img src="/assets/img/work/dan-reynolds-photography-m.webp" width="420" height="909" alt=""></div>
+      <div class="hv-browser"><span class="chrome"><i></i><i></i><i></i><em>danreynoldsphotography.com</em></span><img src="/assets/img/work/dan-reynolds-photography-1200.webp" width="1200" height="750" alt="Dan Reynolds Photography wedding photographer website on desktop, designed and built by Code Bunny" fetchpriority="high"></div>
+      <div class="hv-phone"><img src="/assets/img/work/dan-reynolds-photography-m.webp" width="420" height="909" alt="Dan Reynolds Photography website on a mobile phone"></div>
       <div class="hv-chip"><span class="stars">&#9733;&#9733;&#9733;&#9733;&#9733;</span><b>&ldquo;I got a lot of compliments on it.&rdquo;</b><span>Daniel Reynolds &middot; Wedding photographer, Chicago</span></div>
       <div class="hv-badge"><b>{SITE['projects_delivered']}+</b><span>projects delivered</span></div>
     </div>
@@ -1072,7 +1074,7 @@ def build_blog():
     <a class="bcat" style="--hue:{c['hue']}" href="/blog/category/{a['cat']}/">{esc(c['name'])}</a>
     <h1 class="h1 post-title">{esc(a['title'])}</h1>
     <p class="lead">{esc(a['desc'])}</p>
-    <div class="byline"><img src="/assets/img/brand/bhavansh.webp" width="44" height="44" alt=""><span>By <a href="/about/" rel="author">{SITE['founder']}</a>, founder of Code Bunny<br><time datetime="{a['updated']}">Updated {pretty_date(a['updated'])}</time> · {a['minutes']} min read</span></div>
+    <div class="byline"><img src="/assets/img/brand/bhavansh.webp" width="44" height="44" alt="Bhavansh Arora, founder of Code Bunny"><span>By <a href="/about/" rel="author">{SITE['founder']}</a>, founder of Code Bunny<br><time datetime="{a['updated']}">Updated {pretty_date(a['updated'])}</time> · {a['minutes']} min read</span></div>
   </div>
 </header>
 <div class="wrap wrap-mid post-cover">{cover(a, big=True, eager=True)}</div>
@@ -1111,6 +1113,7 @@ def build_blog():
         schema = [crumbs_schema(trail), art_schema] + ([faq_schema([(q, ans) for q, ans in faqs])] if faqs else [])
         extra = (f'<meta property="article:published_time" content="{a["date"]}T09:00:00+00:00">\n<meta property="article:modified_time" content="{a["updated"]}T09:00:00+00:00">\n'
                  f'<meta property="article:author" content="{BASE}/about/">\n<meta property="article:section" content="{esc(c["name"])}">\n' + "".join(f'<meta property="article:tag" content="{esc(k)}">\n' for k in a["kw"]))
+        extra += f'<link rel="alternate" type="text/markdown" title="Markdown version" href="{BASE}{path}index.md">\n'
         extra += (f'<meta name="twitter:label1" content="Written by">\n<meta name="twitter:data1" content="{SITE["founder"]}">\n'
                   f'<meta name="twitter:label2" content="Reading time">\n<meta name="twitter:data2" content="{a["minutes"]} min read">\n')
         page(path, body, title=a["seo"], og_title=a["title"], desc=a["desc"], schema=schema, active="/blog/", og_image=f"blog/{a['slug']}.jpg", og_type="article", extra_meta=extra)
@@ -1182,7 +1185,7 @@ def build_privacy():
   <h2>Who processes it</h2><p>Form submissions are delivered to our inbox through <a href="https://formsubmit.co" rel="noopener">FormSubmit</a>. Our site is hosted on our own server. Links to WhatsApp open WhatsApp's own service, which has its own privacy policy.</p>
   <h2>Your rights</h2><p>You can ask us to see, correct or delete the information you've sent us at any time. Email <a href="mailto:{SITE['email']}">{SITE['email']}</a>.</p>
 </div></section>"""
-    page("/privacy/", body, title="Privacy Policy", desc="How Code Bunny collects, uses and protects the information you share through our website forms and WhatsApp, in short, plain English.", schema=[crumbs_schema([("Home", "/"), ("Privacy", "/privacy/")])])
+    page("/privacy/", body, title="Privacy Policy: How We Handle Your Data", desc="How Code Bunny collects, uses and protects the information you share through our website forms and WhatsApp, in short, plain English.", schema=[crumbs_schema([("Home", "/"), ("Privacy", "/privacy/")])])
 
 
 def build_404():
@@ -1257,8 +1260,10 @@ def build_meta_files():
     open(os.path.join(OUT, "sitemap.xml"), "w").write(f'<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">{urls}</urlset>\n')
 
     ai_bots = ["GPTBot", "OAI-SearchBot", "ChatGPT-User", "ClaudeBot", "Claude-SearchBot", "Claude-User", "anthropic-ai", "PerplexityBot", "Perplexity-User",
-               "Google-Extended", "GoogleOther", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "meta-externalagent", "MistralAI-User", "YouBot", "CCBot", "Amazonbot"]
-    robots = "# Code Bunny welcomes search engines and AI assistants.\n# Summaries for AI: /llms.txt  ·  Full text: /llms-full.txt\n\nUser-agent: *\nAllow: /\nDisallow: /404.html\n\n"
+               "Google-Extended", "GoogleOther", "Applebot", "Applebot-Extended", "Bingbot", "DuckAssistBot", "meta-externalagent", "Meta-ExternalFetcher",
+               "MistralAI-User", "YouBot", "CCBot", "Amazonbot", "cohere-ai", "Diffbot", "Timpibot", "PhindBot", "KagiBot"]
+    robots = ("# Code Bunny welcomes search engines and AI assistants.\n# Summaries for AI: /llms.txt  ·  Full text: /llms-full.txt\n"
+              "# Every guide is also available as plain markdown: /blog/<slug>/index.md\n\nUser-agent: *\nAllow: /\nDisallow: /404.html\n\n")
     robots += "".join(f"User-agent: {b}\n" for b in ai_bots) + "Allow: /\n\n" + f"Sitemap: {BASE}/sitemap.xml\n"
     open(os.path.join(OUT, "robots.txt"), "w").write(robots)
     open(os.path.join(OUT, f"{SITE['indexnow_key']}.txt"), "w").write(SITE["indexnow_key"])
@@ -1298,6 +1303,17 @@ def build_meta_files():
             full += ["Key takeaways:"] + [f"- {t}" for t in a["takeaways"]] + [""]
         full.append(plain_md(a["body"]))
     open(os.path.join(OUT, "llms-full.txt"), "w").write("\n".join(full) + "\n")
+
+    for a in ARTICLES:
+        c = BCATS[a["cat"]]
+        md = [f"# {a['title']}", "",
+              f"Source: {BASE}/blog/{a['slug']}/", f"Author: {SITE['founder']}, founder of Code Bunny ({BASE}/about/)",
+              f"Published: {a['date']} · Updated: {a['updated']} · Topic: {c['name']} · {a['minutes']} min read", "", f"> {a['desc']}", ""]
+        if a["takeaways"]:
+            md += ["## Key takeaways"] + [f"- {t}" for t in a["takeaways"]] + [""]
+        md += [plain_md(a["body"]), "", "---", "",
+               f"Code Bunny is a founder-led web design and development studio. Get a free website preview: {BASE}/free-website-preview/"]
+        open(os.path.join(OUT, "blog", a["slug"], "index.md"), "w").write("\n".join(md) + "\n")
 
 
 if __name__ == "__main__":

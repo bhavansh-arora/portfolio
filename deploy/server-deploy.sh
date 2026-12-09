@@ -45,3 +45,15 @@ if ! cmp -s "$LIVE" "$HOST_CADDYFILE"; then
 fi
 echo
 echo "Deployed: $($G log --oneline -1)"
+
+# Tell IndexNow engines (Bing, Yandex, Seznam, Naver) about every URL so new and changed pages get crawled fast.
+# Bing's index also feeds ChatGPT search, Copilot and DuckDuckGo. A failed ping never fails the deploy.
+KEY=$(cd "$SITE/tools" && python3 -c "from content import SITE;print(SITE['indexnow_key'])")
+HOSTNAME_=$(cd "$SITE/tools" && python3 -c "from content import SITE;print(SITE['base'].split('//')[1])")
+python3 - "$SITE/public/sitemap.xml" "$KEY" "$HOSTNAME_" > "$WORK/indexnow.json" <<'PY'
+import json, re, sys
+urls = re.findall(r"<loc>(.*?)</loc>", open(sys.argv[1]).read())
+print(json.dumps({"host": sys.argv[3], "key": sys.argv[2], "keyLocation": f"https://{sys.argv[3]}/{sys.argv[2]}.txt", "urlList": urls}))
+PY
+curl -s -o /dev/null -w "IndexNow ping: HTTP %{http_code}\n" -X POST https://api.indexnow.org/indexnow \
+  -H "Content-Type: application/json; charset=utf-8" --data @"$WORK/indexnow.json" || echo "IndexNow ping skipped (network)"

@@ -29,6 +29,10 @@ web.codebunny.net {
 	header @images Cache-Control "public, max-age=2592000"
 	@html path / *.html */
 	header @html Cache-Control "public, max-age=0, must-revalidate"
+	@md path *.md /llms.txt /llms-full.txt
+	header @md Cache-Control "public, max-age=3600"
+	@mdtype path *.md
+	header @mdtype Content-Type "text/markdown; charset=utf-8"
 
 	header {
 		X-Content-Type-Options nosniff
