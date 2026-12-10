@@ -152,18 +152,29 @@
     gl.uniform3fv(gl.getUniformLocation(pr, "cO"), v3("--gl-a", [0.79, 0.62, 0.33]));
     gl.uniform3fv(gl.getUniformLocation(pr, "cH"), v3("--gl-b", [0.95, 0.86, 0.64]));
     var mx = 0.72, my = 0.62, tx = mx, ty = my, vis = true, t0 = performance.now();
-    function size() { var s = Math.min(devicePixelRatio || 1, 1.5) * 0.5; c.width = c.clientWidth * s; c.height = c.clientHeight * s; gl.viewport(0, 0, c.width, c.height); }
+    function size() { var s = 0.4; c.width = Math.max(1, Math.round(c.clientWidth * s)); c.height = Math.max(1, Math.round(c.clientHeight * s)); gl.viewport(0, 0, c.width, c.height); }
     size(); w.addEventListener("resize", size);
     c.parentElement.addEventListener("mousemove", function (e) { var r = c.getBoundingClientRect(); tx = (e.clientX - r.left) / r.width; ty = 1 - (e.clientY - r.top) / r.height; });
-    new IntersectionObserver(function (es) { vis = es[0].isIntersecting; if (vis) loop(); }).observe(c);
-    function loop() {
-      if (!vis) return;
-      mx += (tx - mx) * 0.04; my += (ty - my) * 0.04;
-      gl.uniform2f(uR, c.width, c.height); gl.uniform1f(uT, (performance.now() - t0) / 1000); gl.uniform2f(uM, mx, my);
-      gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
-      requestAnimationFrame(loop);
+    // one loop only, ~30fps, paused off-screen or in a background tab, and started only after the
+    // welcome animation has finished so it never competes with it for the GPU or main thread
+    var raf = 0, last = 0, started = false;
+    function run() { return started && vis && !d.hidden; }
+    function kick() { if (!raf && run()) raf = requestAnimationFrame(loop); }
+    function loop(now) {
+      raf = 0; if (!run()) return;
+      if (now - last >= 33) {
+        last = now;
+        mx += (tx - mx) * 0.08; my += (ty - my) * 0.08;
+        gl.uniform2f(uR, c.width, c.height); gl.uniform1f(uT, (now - t0) / 1000); gl.uniform2f(uM, mx, my);
+        gl.drawArrays(gl.TRIANGLE_STRIP, 0, 4);
+      }
+      kick();
     }
-    loop(); c.classList.add("on");
+    new IntersectionObserver(function (es) { vis = es[0].isIntersecting; kick(); }).observe(c);
+    d.addEventListener("visibilitychange", kick);
+    function start() { started = true; c.classList.add("on"); kick(); }
+    var wait = html.classList.contains("ld") ? Math.max(0, 3500 - performance.now()) : 300;
+    setTimeout(function () { if (w.requestIdleCallback) requestIdleCallback(start, { timeout: 1200 }); else start(); }, wait);
   })();
 
   /* ---------------------------------------------------------------- GSAP scroll effects */

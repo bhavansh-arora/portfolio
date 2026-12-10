@@ -1768,3 +1768,26 @@ html.ld .fade-up.d3{animation-delay:3.3s}
 html.is-loading .nav .brand{opacity:1}
 html.ld .nav .brand{animation:ldBrand .6s ease 2.85s both}
 @keyframes ldBrand{from{opacity:0}to{opacity:1}}
+
+/* ---------- welcome animation v5: every moving part is transform/opacity only, so it runs on the
+   compositor and keeps playing smoothly even while the page is still busy loading scripts ---------- */
+html.ld .loader .ld-orange,html.ld .loader .ld-black{clip-path:none;will-change:transform}
+html.ld .loader .ld-black{animation:ldSlide .9s cubic-bezier(.87,0,.13,1) 2.35s forwards}
+html.ld .loader .ld-orange{animation:ldSlide .95s cubic-bezier(.87,0,.13,1) 2.45s forwards}
+@keyframes ldSlide{from{transform:translate3d(0,0,0)}to{transform:translate3d(0,101%,0)}}
+/* ring: a glowing arc that spins in, then opens out (no stroke drawing) */
+html.ld .loader .ld-ring .p{stroke-dasharray:250 352;stroke-dashoffset:0;animation:none}
+html.ld .loader .ld-ring{opacity:0;will-change:transform,opacity;animation:ldSpin 1.65s cubic-bezier(.45,.05,.35,1) .05s forwards}
+@keyframes ldSpin{0%{opacity:0;transform:scale(1.25) rotate(-120deg)}12%{opacity:1}70%{opacity:1;transform:scale(1.45) rotate(250deg)}100%{opacity:0;transform:scale(1.9) rotate(380deg)}}
+/* wordmark: the bunny slides left while the word slides out from behind it (no width animation) */
+html.ld .loader .ld-wclip{width:calc(108px * var(--k));margin-left:calc(10px * var(--k));overflow:hidden;animation:none}
+html.ld .loader .ld-word{transform:translate3d(-101%,0,0);will-change:transform;animation:ldWordIn .85s cubic-bezier(.87,0,.13,1) 1.3s forwards!important}
+@keyframes ldWordIn{to{transform:translate3d(0,0,0)}}
+html.ld .loader .ld-bwrap{transform:translate3d(calc(59px * var(--k)),0,0);will-change:transform;animation:ldBunSlide .85s cubic-bezier(.87,0,.13,1) 1.3s forwards}
+@keyframes ldBunSlide{to{transform:translate3d(0,0,0)}}
+/* progress: a hairline bar instead of a number counter */
+html.ld .loader .ld-pct span{display:block;width:120px;height:1px;background:rgba(246,241,234,.14);overflow:hidden;animation:none;counter-reset:none}
+html.ld .loader .ld-pct span::after{content:"";display:block;height:100%;background:linear-gradient(90deg,#ffc27a,#f29228,#ff6a1a);transform:scaleX(0);transform-origin:left;animation:ldBar 1.05s cubic-bezier(.65,0,.35,1) .1s forwards}
+@keyframes ldBar{to{transform:scaleX(1)}}
+html.ld .loader .ld-lock{animation:ldLockOut2 .85s cubic-bezier(.87,0,.13,1) 2.3s forwards}
+@keyframes ldLockOut2{to{opacity:0;transform:translate3d(0,-6vh,0) scale(.82)}}
