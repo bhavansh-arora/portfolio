@@ -59,47 +59,21 @@
     rv.forEach(function (el) { io.observe(el); });
   } else rv.forEach(function (el) { el.classList.add("in"); });
 
-  /* ---------------------------------------------------------------- preloader */
-  var loader = $(".loader");
+  /* ---------------------------------------------------------------- preloader
+     The welcome animation and the hero headline are pure CSS, keyed to the "ld" class the head
+     script sets before first paint. They start instantly and finish on time even if scripts are
+     slow, blocked or fail. JS only tidies up afterwards. */
   function intro() {
-    if (!fx) return;
-    var h1 = $(".hero h1");
-    if (h1 && Split) {
-      $$(".line > span", h1).forEach(function (s) { s.style.animation = "none"; s.style.transform = "none"; });
-      var sp = new Split(h1, { type: "chars", charsClass: "char" });
-      G.from(sp.chars, { yPercent: 110, rotateX: -80, opacity: 0, transformOrigin: "50% 100%", stagger: 0.022, duration: 1.1, ease: "expo.out", delay: 0.05, onComplete: function () { sp.revert(); } });
-    }
     var aside = $(".hero-aside");
     if (aside) setTimeout(function () { aside.classList.add("drawn"); }, 900);
   }
-  if (loader && html.classList.contains("is-loading") && fx) {
-    var pct = $(".ld-pct span", loader), o = { v: 0 }, ring = $(".ld-ring .p", loader), C = 2 * Math.PI * 56;
-    var bw = $(".ld-bwrap", loader), word = $(".ld-wclip", loader), lock = $(".ld-lock", loader);
-    var wordW = $(".ld-word", loader).offsetWidth, gapW = bw.offsetWidth / 3;
-    ring.style.strokeDasharray = C; ring.style.strokeDashoffset = C;
-    var finish = function () { html.classList.remove("is-loading"); try { sessionStorage.setItem("cbv", "1"); } catch (e) {} intro(); };
-    var fly = function () {   // lock-up flies into the nav logo
-      var nb = $(".nav .brand .bunny"), lb = $(".ld-bunny", loader);
-      if (!nb || !lb) return;
-      var r1 = lb.getBoundingClientRect(), r2 = nb.getBoundingClientRect(), k = r2.width / r1.width;
-      G.to(lock, { x: "+=" + (r2.left - r1.left), y: "+=" + (r2.top - r1.top), scale: k, transformOrigin: "0% 0%", duration: 0.95, ease: "expo.inOut" });
-    };
-    G.timeline()
-      .fromTo(".ld-bunny", { scale: 0, rotate: -25 }, { scale: 1.45, rotate: 0, duration: 0.8, ease: "back.out(2.2)" }, 0.05)
-      .fromTo(".ld-ring", { scale: 1.45 }, { scale: 1.45, duration: 0.01 }, 0)
-      .to(o, { v: 100, duration: 1.05, ease: "power2.inOut", onUpdate: function () { ring.style.strokeDashoffset = C * (1 - o.v / 100); pct.textContent = String(Math.round(o.v)).padStart(3, "0"); } }, 0.1)
-      .to(".ld-ring", { scale: 1.9, opacity: 0, duration: 0.45, ease: "power2.in" }, 1.2)
-      .to(".ld-bunny", { scale: 1, duration: 0.8, ease: "expo.inOut" }, 1.3)
-      .to(word, { width: wordW, marginLeft: gapW, duration: 0.85, ease: "expo.inOut" }, 1.3)
-      .from(".ld-tag > *", { y: 14, opacity: 0, duration: 0.5, ease: "power3.out", stagger: 0.05 }, 1.6)
-      .to(".ld-tag, .ld-pct", { opacity: 0, y: -10, duration: 0.35, ease: "power2.in" }, 2.25)
-      .add(fly, 2.3)
-      .to(".ld-black", { clipPath: "inset(100% 0% 0% 0%)", duration: 0.9, ease: "expo.inOut" }, 2.35)
-      .to(".ld-orange", { clipPath: "inset(100% 0% 0% 0%)", duration: 0.95, ease: "expo.inOut" }, 2.45)
-      .add(finish, 3.3);
+  var since = function () { return w.performance && performance.now ? performance.now() : 0; };
+  try { sessionStorage.setItem("cbv", "1"); } catch (e) {}
+  if (html.classList.contains("ld")) {
+    setTimeout(function () { html.classList.remove("is-loading"); }, Math.max(0, 3500 - since()));
+    if ($(".hero")) setTimeout(intro, Math.max(0, 2900 - since()));
   } else {
     html.classList.remove("is-loading");
-    try { sessionStorage.setItem("cbv", "1"); } catch (e) {}
     if ($(".hero")) intro();
   }
 

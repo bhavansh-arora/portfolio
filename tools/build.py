@@ -122,7 +122,7 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
     home = "true" if path == "/" else "false"
     boot = ('<script>(function(h){h.className=h.className.replace("no-js","js");try{var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,ss=sessionStorage,pt=ss.getItem("cbpt");'
             'if(pt!==null){ss.removeItem("cbpt");if(!rm){h.classList.add("pt-in");h.setAttribute("data-pt",pt);h.style.setProperty("--ptl",\'"\'+pt.replace(/["\\\\]/g,"")+\'"\')}}'
-            'else{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(!rm&&!(n&&n.type==="back_forward")&&(' + home + '||!ss.getItem("cbv")))h.classList.add("is-loading")}'
+            'else{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(!rm&&!(n&&n.type==="back_forward")&&(' + home + '||!ss.getItem("cbv")))h.classList.add("is-loading","ld")}'
             '}catch(e){}})(document.documentElement)</script>')
     return f"""<!doctype html>
 <html lang="en" class="no-js" data-theme="{SITE.get('theme', 'heritage')}" style="background:#0b0a09">
@@ -167,6 +167,8 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
 <link rel="apple-touch-icon" href="/apple-touch-icon.png">
 <link rel="manifest" href="/site.webmanifest">
+<link rel="preload" href="/assets/img/brand/bunny.webp" as="image">
+<link rel="preload" href="/assets/img/brand/wordmark.webp" as="image">
 <link rel="preload" href="/assets/fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
@@ -183,7 +185,7 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
     <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny bunny logo" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="Code Bunny wordmark" width="281" height="52"></span></div>
     <div class="ld-tag"><span>Web design</span><i></i><span>Development</span><i></i><span>SEO</span></div>
   </div>
-  <div class="ld-pct"><span>000</span></div>
+  <div class="ld-pct"><span></span></div>
 </div>
 <div class="pt" aria-hidden="true"><span class="pt-o"></span><span class="pt-k"></span><div class="pt-mark"><img src="/assets/img/brand/bunny.webp" alt="Code Bunny bunny logo" width="56" height="56"><span class="pt-label"></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
