@@ -32,6 +32,28 @@ rollback() {
 }
 
 $G pull --ff-only
+
+# Lead receiver for the contact forms (deploy/leads.py), in its own small container on Caddy's network.
+# Leads + mail settings live in /opt/portfolio-leads (outside the repo, survives redeploys).
+# A problem here is reported but never blocks the site deploy.
+start_leads() {
+  local dir=/opt/portfolio-leads net
+  mkdir -p "$dir" && chmod 700 "$dir"
+  net=$(docker inspect -f '{{range $k, $v := .NetworkSettings.Networks}}{{println $k}}{{end}}' "$CONTAINER" | grep -v '^$' | head -1)
+  if [ -z "$net" ] || [ "$net" = "bridge" ] || [ "$net" = "host" ]; then
+    net=codebunny
+    docker network inspect "$net" >/dev/null 2>&1 || docker network create "$net" >/dev/null
+    docker network connect "$net" "$CONTAINER" 2>/dev/null || true
+  fi
+  docker rm -f cb-leads >/dev/null 2>&1 || true
+  docker run -d --name cb-leads --restart unless-stopped --network "$net" --memory 128m \
+    -v "$SITE/deploy:/app:ro" -v "$dir:/data" python:3.12-alpine python -u /app/leads.py >/dev/null
+  sleep 2
+  docker exec cb-leads wget -qO- http://127.0.0.1:8787/ >/dev/null && echo "Lead receiver running (cb-leads on network $net)."
+  [ -f "$dir/smtp.env" ] || echo "NOTE: leads are being saved, but no mail settings yet. Create $dir/smtp.env (see README) to get them by email."
+}
+start_leads || echo "!! Lead receiver did not start; the site still deployed. Check: docker logs cb-leads"
+
 python3 "$SITE/deploy/update-caddy.py" "$LIVE"
 docker exec -i "$CONTAINER" sh -c 'cat > /etc/caddy/Caddyfile' < "$LIVE"
 docker exec "$CONTAINER" caddy validate --config /etc/caddy/Caddyfile --adapter caddyfile || rollback

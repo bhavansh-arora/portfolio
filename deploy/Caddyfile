@@ -43,6 +43,11 @@ web.codebunny.net {
 		-Server
 	}
 
+	# Contact forms -> lead receiver (deploy/leads.py in the cb-leads container)
+	reverse_proxy /api/lead cb-leads:8787 {
+		header_up X-Forwarded-For {remote_host}
+	}
+
 	file_server
 
 	handle_errors {

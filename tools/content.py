@@ -6,8 +6,6 @@ SITE = {
     "legal": "Code Bunny",
     "founder": "Bhavansh Arora",
     "email": "bhavansh@codebunny.net",
-    # Inbox that form submissions are delivered to (via formsubmit.co, same as the old site).
-    "form_inbox": "bhavansharora21@gmail.com",
     "whatsapp": "917017905835",
     "whatsapp_text": "Hi Bhavansh, I found Code Bunny online and wanted to chat.",
     "years": 5,

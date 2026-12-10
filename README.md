@@ -101,4 +101,4 @@ Then `python3 tools/build.py`, and `node tools/og.js` (with the local server run
 
 ## Contact form
 
-Submissions go through [FormSubmit](https://formsubmit.co) to the inbox in `SITE["form_inbox"]` (`tools/content.py`), the same setup as the previous site. Two modes: **Free website preview** (default) and **Start a project**. Links like `/contact/?site=beauty.codebunny.net` pre-fill a purchase enquiry.
+Submissions POST to `/api/lead`, a small receiver on our own server (`deploy/leads.py`, run in the `cb-leads` container by `deploy/server-deploy.sh`). It saves every enquiry to `/opt/portfolio-leads/leads.jsonl` before replying, then emails it using the settings in `/opt/portfolio-leads/smtp.env`, retrying every minute until delivery succeeds. Two modes: **Free website preview** (default) and **Start a project**. Links like `/contact/?site=beauty.codebunny.net` pre-fill a purchase enquiry.

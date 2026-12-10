@@ -405,7 +405,7 @@ def process_block(light=False):
 def preview_form(heading=True):
     ind_opts = "".join(f"<option>{esc(v)}</option>" for v in ["Coaching / consulting", "Photography / videography", "Solar / energy", "Salon / spa / beauty", "Health / medical / dental", "Finance / mortgage / legal", "Education / training", "Restaurant / food", "Trades / home services", "E-commerce / retail", "SaaS / startup", "Other"])
     svc_opts = "".join(f"<option>{esc(v)}</option>" for v in ["New website", "Website redesign", "SEO", "E-commerce / booking site", "Mobile app", "Custom software / AI chatbot", "Free website & SEO audit", "Buy a ready-made site", "Something else"])
-    return f"""<form class="form-card" data-form action="https://formsubmit.co/ajax/{SITE['form_inbox']}" method="POST" novalidate>
+    return f"""<form class="form-card" data-form action="/api/lead" method="POST" novalidate>
   {'<h2 class="h3" style="margin-bottom:8px">Tell us about your business</h2><p class="muted" style="margin-bottom:26px">Takes about 60 seconds. We reply personally.</p>' if heading else ''}
   <fieldset class="seg" style="border:0;margin:0 0 28px;min-width:0"><legend class="sr-only">What would you like?</legend>
     <label><input type="radio" name="request" value="Free website preview" checked><span><b>Free website preview</b><small>See your new homepage first</small></span></label>
@@ -1184,7 +1184,7 @@ def build_privacy():
 <section class="section" style="padding-top:0"><div class="wrap wrap-narrow prose">
   <h2>What we collect</h2><p>When you use our contact or free-preview form we collect what you type in: your name, email, business name and, optionally, your phone number, website and message. We don't use tracking cookies on this site.</p>
   <h2>How we use it</h2><p>Only to reply to your enquiry, prepare your free preview or quote, and deliver work you've asked for. We never sell or rent your information.</p>
-  <h2>Who processes it</h2><p>Form submissions are delivered to our inbox through <a href="https://formsubmit.co" rel="noopener">FormSubmit</a>. Our site is hosted on our own server. Links to WhatsApp open WhatsApp's own service, which has its own privacy policy.</p>
+  <h2>Who processes it</h2><p>Form submissions are received and stored on our own server and emailed to our inbox. Our site is hosted on that same server. Links to WhatsApp open WhatsApp's own service, which has its own privacy policy.</p>
   <h2>Your rights</h2><p>You can ask us to see, correct or delete the information you've sent us at any time. Email <a href="mailto:{SITE['email']}">{SITE['email']}</a>.</p>
 </div></section>"""
     page("/privacy/", body, title="Privacy Policy: How We Handle Your Data", desc="How Code Bunny collects, uses and protects the information you share through our website forms and WhatsApp, in short, plain English.", schema=[crumbs_schema([("Home", "/"), ("Privacy", "/privacy/")])])

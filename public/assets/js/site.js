@@ -426,11 +426,16 @@
       if ($('[name="_honey"]', form).value) return;
       var data = Object.fromEntries(new FormData(form));
       data._subject = (form.getAttribute("data-mode") === "preview" ? "🐇 Free preview request — " : "🐇 New project enquiry — ") + (data.business || data.name || "");
-      data._template = "table"; data._captcha = "false"; data.page = location.href;
+      data.page = location.href;
       var label = btn.innerHTML; btn.disabled = true; btn.innerHTML = "Sending…";
       status.className = "form-status"; status.textContent = "";
-      fetch(form.getAttribute("action"), { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) })
+      // never spin forever: give up after 20s and offer a pre-filled email instead
+      var ctl = w.AbortController ? new AbortController() : null, timer = setTimeout(function () { if (ctl) ctl.abort(); }, 20000);
+      var mailBody = Object.keys(data).filter(function (k) { return k.charAt(0) !== "_" && data[k]; }).map(function (k) { return k + ": " + data[k]; }).join("\n");
+      var mailHref = "mailto:bhavansh@codebunny.net?subject=" + encodeURIComponent(data._subject) + "&body=" + encodeURIComponent(mailBody);
+      fetch(form.getAttribute("action"), { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data), signal: ctl ? ctl.signal : undefined })
         .then(function (r) { return r.ok ? r.json() : Promise.reject(r); })
+        .then(function (j) { if (!j || !j.ok) throw new Error("not ok"); })
         .then(function () {
           status.className = "form-status ok";
           status.textContent = form.getAttribute("data-mode") === "preview"
@@ -441,9 +446,10 @@
         })
         .catch(function () {
           status.className = "form-status err";
-          status.innerHTML = 'Something went wrong sending that. Please email <a href="mailto:bhavansh@codebunny.net">bhavansh@codebunny.net</a> or message us on WhatsApp.';
+          status.innerHTML = 'Sorry, that didn\'t go through. <a class="mail-fallback" style="text-decoration:underline">Send it by email instead</a> (your answers are already filled in) or message us on WhatsApp.';
+          var a = $(".mail-fallback", status); if (a) a.href = mailHref;
         })
-        .finally(function () { btn.disabled = false; btn.innerHTML = label; });
+        .finally(function () { clearTimeout(timer); btn.disabled = false; btn.innerHTML = label; });
     });
   });
 
