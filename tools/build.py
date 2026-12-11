@@ -473,30 +473,6 @@ def seal(text="Free website preview ✦ Designed before you pay ✦", href="/fre
             f'<span class="seal-arrow">{icon("arrow")}</span></a>')
 
 
-def globe_svg():
-    """Wireframe globe with rotating meridians and glowing client pins (decorative)."""
-    r, cx, cy, tilt = 150, 170, 170, math.radians(18)
-    out = [f'<svg class="globe" viewBox="0 0 340 340" aria-hidden="true"><defs>'
-           f'<radialGradient id="gl-sh" cx="38%" cy="32%" r="75%"><stop offset="0" stop-color="#2a241f"/><stop offset=".6" stop-color="#14120f"/><stop offset="1" stop-color="#0b0a09"/></radialGradient>'
-           f'<linearGradient id="gl-arc" x1="0" x2="1"><stop offset="0" stop-color="#ffb565" stop-opacity="0"/><stop offset=".5" stop-color="#ffb565"/><stop offset="1" stop-color="#f29228" stop-opacity="0"/></linearGradient></defs>'
-           f'<circle cx="{cx}" cy="{cy}" r="{r + 14}" class="g-halo"/><circle cx="{cx}" cy="{cy}" r="{r}" fill="url(#gl-sh)" class="g-edge"/>']
-    for lat in (-60, -30, 0, 30, 60):
-        la = math.radians(lat)
-        out.append(f'<ellipse cx="{cx}" cy="{cy - r * math.sin(la) * math.cos(tilt):.1f}" rx="{r * math.cos(la):.1f}" ry="{r * math.cos(la) * math.sin(tilt):.1f}" class="g-line"/>')
-    for k in range(6):
-        vals = ";".join(f"{abs(r * math.sin(math.radians(k * 30 + t * 5))):.1f}" for t in range(7))
-        out.append(f'<ellipse cx="{cx}" cy="{cy}" rx="{vals.split(";")[0]}" ry="{r}" class="g-line"><animate attributeName="rx" values="{vals}" dur="5s" repeatCount="indefinite"/></ellipse>')
-    pins = [(96, 128), (128, 108), (196, 96), (204, 104), (262, 214), (290, 238), (244, 160)]  # US, CA, UK, IE, AU, NZ, IN
-    hub = pins[-1]
-    for (x, y) in pins[:-1]:
-        mx, my = (x + hub[0]) / 2, min(y, hub[1]) - 46
-        out.append(f'<path d="M{hub[0]},{hub[1]} Q{mx},{my} {x},{y}" class="g-arc"/>')
-    for i, (x, y) in enumerate(pins):
-        out.append(f'<circle cx="{x}" cy="{y}" r="9" class="g-ping" style="animation-delay:{i * .45:.2f}s"/><circle cx="{x}" cy="{y}" r="3.6" class="g-pin"/>')
-    out.append('</svg>')
-    return "".join(out)
-
-
 def bento():
     thumbs = ["dan-reynolds-photography", "highfifteen", "ecohorizon", "aristafilms", "sunflow", "capturedbykatherine"]
     mosaic = "".join(f'<img src="/assets/img/work/{t}-640.webp" width="640" height="400" alt="{esc(P[t]['name'])} website designed by Code Bunny" loading="lazy">' for t in thumbs)
@@ -510,7 +486,7 @@ def bento():
     <p class="lead rv rv-d1">Five years of shipping websites, apps and products for businesses on four continents, with one person accountable for every pixel.</p></div>
     <div class="bento">
       <article class="bx bx-globe rv">
-        {globe_svg()}
+        <div class="globe-wrap" aria-hidden="true"><canvas class="globe-c"></canvas></div>
         <div class="bx-txt"><b class="bx-num"><span data-count="{len(SITE['countries'])}">{len(SITE['countries'])}</span></b><h3>Countries, one studio</h3><p>{countries}</p></div>
       </article>
       <article class="bx bx-bars rv rv-d1">

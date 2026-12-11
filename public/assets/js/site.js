@@ -177,6 +177,154 @@
     setTimeout(function () { if (w.requestIdleCallback) requestIdleCallback(start, { timeout: 1200 }); else start(); }, wait);
   })();
 
+  /* ---------------------------------------------------------------- bento globe
+     A dotted Earth (Natural Earth land, see tools/globe_dots.py) that turns slowly, with every
+     client country at its real position and arcs flying out from the studio in India.
+     Canvas 2D, ~30fps, only while on screen; drag to spin; one still frame for reduced motion. */
+  (function globe() {
+    var wrap = $(".globe-wrap"), c = wrap && $(".globe-c", wrap); if (!c || !c.getContext) return;
+    var x2d = c.getContext("2d"), D = Math.PI / 180, dpr = 1, W = 0, H = 0, R = 0, cx = 0, cy = 0;
+    function vec(lat, lon) { lat *= D; lon *= D; return [Math.cos(lat) * Math.sin(lon), Math.sin(lat), Math.cos(lat) * Math.cos(lon)]; }
+    // [name, lat, lon, label side]  (the studio is the first entry)
+    var places = [["India", 22.5, 79, 1], ["United States", 39.5, -98.5, 1], ["Canada", 57, -104, 1], ["United Kingdom", 53.5, -1.8, 1],
+                  ["Ireland", 53.2, -8, -1], ["Australia", -25.5, 134, 1], ["New Zealand", -41.5, 173, 1]];
+    var short = { "United States": "USA", "United Kingdom": "UK", "New Zealand": "NZ" };
+    var pins = places.map(function (p) { return { name: short[p[0]] || p[0], v: vec(p[1], p[2]), side: p[3] }; });
+    var hub = pins[0].v, arcs = pins.slice(1).map(function (p) {
+      var b = p.v, dot = hub[0] * b[0] + hub[1] * b[1] + hub[2] * b[2], om = Math.acos(Math.max(-1, Math.min(1, dot))), so = Math.sin(om), pts = [];
+      for (var i = 0; i <= 56; i++) {
+        var t = i / 56, a1 = Math.sin((1 - t) * om) / so, a2 = Math.sin(t * om) / so, h = 1 + 0.16 * (om / Math.PI) * Math.sin(Math.PI * t);
+        pts.push([(a1 * hub[0] + a2 * b[0]) * h, (a1 * hub[1] + a2 * b[1]) * h, (a1 * hub[2] + a2 * b[2]) * h]);
+      }
+      return pts;
+    });
+    // graticule: meridians every 30 degrees, parallels at +-60, +-30, 0
+    var grat = [], k, j;
+    for (k = -180; k < 180; k += 30) { var m = []; for (j = -90; j <= 90; j += 5) m.push(vec(j, k)); grat.push(m); }
+    for (k = -60; k <= 60; k += 30) { var q = []; for (j = -180; j <= 180; j += 5) q.push(vec(k, j)); grat.push(q); }
+    var land = null;  // Float32Array of unit vectors, loaded lazily
+    function loadLand() {
+      if (land || loadLand.busy) return; loadLand.busy = 1;
+      var tag = $('script[src*="site.js"]'), v = tag && (tag.getAttribute("src").split("v=")[1] || "");
+      var sc = d.createElement("script"); sc.src = "/assets/js/globe-dots.js" + (v ? "?v=" + v : ""); sc.async = true;
+      sc.onload = function () {
+        var rows = w.CB_GLOBE_DOTS || [], out = [];
+        rows.forEach(function (r) {
+          var bin = atob(r[2]), n = r[1];
+          for (var i = 0; i < bin.length; i++) out.push.apply(out, vec(r[0], -180 + (bin.charCodeAt(i) + 0.5) * 360 / n));
+        });
+        land = new Float32Array(out); landIn = now(); draw();
+      };
+      d.head.appendChild(sc);
+    }
+    var lon0 = 45, lat0 = 20, spin = -6, vel = 0, dragging = false, lastX = 0, t0 = now(), landIn = 0, cosL, sinL, cosT, sinT;
+    function now() { return w.performance ? performance.now() : Date.now(); }
+    function prep() { var l = -lon0 * D, t = lat0 * D; cosL = Math.cos(l); sinL = Math.sin(l); cosT = Math.cos(t); sinT = Math.sin(t); }
+    // rotate a globe-frame point into view space: [screenX, screenY, depth]
+    function P(v, o) {
+      var x = v[0] * cosL - v[2] * sinL, z1 = v[0] * sinL + v[2] * cosL, y = v[1] * cosT - z1 * sinT, z = v[1] * sinT + z1 * cosT;
+      o[0] = cx + R * x; o[1] = cy - R * y; o[2] = z; o[3] = x * x + y * y; return o;
+    }
+    var tmp = [0, 0, 0, 0], tmp2 = [0, 0, 0, 0], font = (getComputedStyle(d.body).fontFamily || "system-ui");
+    function size() {
+      dpr = Math.min(w.devicePixelRatio || 1, 2);
+      W = wrap.clientWidth; H = wrap.clientHeight; if (!W || !H) return;
+      c.width = Math.round(W * dpr); c.height = Math.round(H * dpr);
+      R = Math.min(W / 2 * 0.96, H / 2 * 0.86) * dpr; cx = c.width / 2; cy = c.height / 2 + R * 0.04;
+      draw();
+    }
+    function draw() {
+      if (!R) return;
+      var g = x2d, t = (now() - t0) / 1000, i, n, a;
+      prep(); g.clearRect(0, 0, c.width, c.height);
+      // glow behind the planet
+      var hal = g.createRadialGradient(cx, cy, R * 0.85, cx, cy, R * 1.3);
+      hal.addColorStop(0, "rgba(242,146,40,.16)"); hal.addColorStop(1, "rgba(242,146,40,0)");
+      g.fillStyle = hal; g.beginPath(); g.arc(cx, cy, R * 1.3, 0, 7); g.fill();
+      // body
+      var body = g.createRadialGradient(cx - R * 0.35, cy - R * 0.4, R * 0.1, cx, cy, R * 1.05);
+      body.addColorStop(0, "#2a221c"); body.addColorStop(0.55, "#15110f"); body.addColorStop(1, "#0b0a09");
+      g.fillStyle = body; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.fill();
+      // graticule (front half only)
+      g.lineWidth = 0.8 * dpr; g.strokeStyle = "rgba(255,236,214,.07)"; g.beginPath();
+      grat.forEach(function (line) {
+        var on = false;
+        line.forEach(function (v) { P(v, tmp); if (tmp[2] > 0) { if (on) g.lineTo(tmp[0], tmp[1]); else g.moveTo(tmp[0], tmp[1]); on = true; } else on = false; });
+      });
+      g.stroke();
+      // land dots, dimmer toward the edge, in a few alpha batches
+      if (land) {
+        var fade = Math.min(1, (now() - landIn) / 700), rd = R * 0.0078, buckets = [[], [], [], [], []], v3 = [0, 0, 0];
+        for (i = 0, n = land.length; i < n; i += 3) {
+          v3[0] = land[i]; v3[1] = land[i + 1]; v3[2] = land[i + 2]; P(v3, tmp);
+          if (tmp[2] > 0.04) buckets[Math.min(4, (tmp[2] * 5) | 0)].push(tmp[0], tmp[1]);
+        }
+        buckets.forEach(function (b, bi) {
+          if (!b.length) return;
+          g.fillStyle = "rgba(255,224,190," + ((0.14 + bi * 0.13) * fade).toFixed(3) + ")"; g.beginPath();
+          for (var q = 0; q < b.length; q += 2) { g.moveTo(b[q] + rd, b[q + 1]); g.arc(b[q], b[q + 1], rd, 0, 6.3); }
+          g.fill();
+        });
+      }
+      // rim light
+      g.lineWidth = 1 * dpr; g.strokeStyle = "rgba(255,236,214,.13)"; g.beginPath(); g.arc(cx, cy, R, 0, 7); g.stroke();
+      // flight arcs from the studio, with a travelling spark on each
+      g.lineCap = "round";
+      arcs.forEach(function (pts, ai) {
+        g.setLineDash([3 * dpr, 5 * dpr]); g.lineDashOffset = -t * 14 * dpr; g.lineWidth = 1.2 * dpr; g.strokeStyle = "rgba(255,181,101,.55)";
+        g.beginPath(); var on = false;
+        for (var q = 0; q < pts.length; q++) {
+          P(pts[q], tmp); var vis = tmp[2] > 0 || tmp[3] > 1.0005;
+          if (vis) { if (on) g.lineTo(tmp[0], tmp[1]); else g.moveTo(tmp[0], tmp[1]); on = true; } else on = false;
+        }
+        g.stroke(); g.setLineDash([]);
+        var ph = ((t / 2.8) + ai * 0.19) % 1; P(pts[Math.round(ph * (pts.length - 1))], tmp);
+        if (tmp[2] > 0 || tmp[3] > 1.0005) {
+          var sp = g.createRadialGradient(tmp[0], tmp[1], 0, tmp[0], tmp[1], 7 * dpr);
+          sp.addColorStop(0, "rgba(255,214,160,.95)"); sp.addColorStop(1, "rgba(242,146,40,0)");
+          g.fillStyle = sp; g.beginPath(); g.arc(tmp[0], tmp[1], 7 * dpr, 0, 7); g.fill();
+        }
+      });
+      // pins + labels
+      g.font = "500 " + (11 * dpr) + "px " + font; g.textBaseline = "middle";
+      pins.forEach(function (p, pi) {
+        P(p.v, tmp2); if (tmp2[2] <= 0.02) return;
+        a = Math.min(1, tmp2[2] / 0.25); var x = tmp2[0], y = tmp2[1], big = pi === 0, ph = ((t + pi * 0.45) / 2.6) % 1;
+        g.strokeStyle = "rgba(242,146,40," + ((1 - ph) * 0.7 * a).toFixed(3) + ")"; g.lineWidth = 1.2 * dpr;
+        g.beginPath(); g.arc(x, y, (4 + ph * (big ? 16 : 11)) * dpr, 0, 7); g.stroke();
+        var gl = g.createRadialGradient(x, y, 0, x, y, 10 * dpr); gl.addColorStop(0, "rgba(242,146,40," + (0.5 * a) + ")"); gl.addColorStop(1, "rgba(242,146,40,0)");
+        g.fillStyle = gl; g.beginPath(); g.arc(x, y, 10 * dpr, 0, 7); g.fill();
+        g.fillStyle = "rgba(255,198,130," + a + ")"; g.beginPath(); g.arc(x, y, (big ? 4 : 3) * dpr, 0, 7); g.fill();
+        if (a > 0.35) {
+          g.fillStyle = "rgba(246,241,234," + (0.82 * a).toFixed(3) + ")"; g.textAlign = p.side > 0 ? "left" : "right";
+          g.fillText(p.name, x + p.side * 9 * dpr, y);
+        }
+      });
+    }
+    var vis = false, raf = 0, last = 0, prev = 0, still = reduce;
+    function tick(ts) {
+      raf = 0; if (!vis || d.hidden) return;
+      if (ts - last >= 33) {
+        var dt = prev ? Math.min(0.1, (ts - prev) / 1000) : 0; prev = ts; last = ts;
+        if (!dragging) { lon0 += (spin + vel) * dt; vel *= Math.pow(0.04, dt); }
+        draw();
+      }
+      raf = requestAnimationFrame(tick);
+    }
+    function kick() { prev = 0; if (!raf && vis && !still && !d.hidden) raf = requestAnimationFrame(tick); }
+    new IntersectionObserver(function (es) { vis = es[0].isIntersecting; if (vis) { loadLand(); kick(); } }, { rootMargin: "200px" }).observe(wrap);
+    d.addEventListener("visibilitychange", kick);
+    if (w.ResizeObserver) new ResizeObserver(size).observe(wrap); else w.addEventListener("resize", size);
+    size();
+    // drag to spin (horizontal only, so vertical page scrolling still works on phones)
+    wrap.addEventListener("pointerdown", function (e) { dragging = true; lastX = e.clientX; vel = 0; try { wrap.setPointerCapture(e.pointerId); } catch (er) {} });
+    wrap.addEventListener("pointermove", function (e) {
+      if (!dragging) return; var dx = e.clientX - lastX; lastX = e.clientX;
+      lon0 -= dx * 0.35; vel = -dx * 6; if (still) draw();
+    });
+    ["pointerup", "pointercancel"].forEach(function (ev) { wrap.addEventListener(ev, function () { dragging = false; }); });
+  })();
+
   /* ---------------------------------------------------------------- GSAP scroll effects */
   if (fx) {
     // split-line heading reveals
