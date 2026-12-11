@@ -726,6 +726,8 @@ def build_work():
         f'<button class="chip" data-filter="{k}" aria-pressed="false">{v}<span class="n">{counts[k]}</span></button>' for k, v in CATS.items() if counts[k])
     order = sorted(PROJECTS, key=lambda p: (not p["featured"], list(CATS).index(p["cat"])))
     cards = "".join(wcard(p, sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw") for p in order)
+    # CreativeWork, not Product: these sell by enquiry with no listed price, and Google rejects a Product
+    # without offers/review/aggregateRating ("Product snippets" error in Search Console).
     items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "CreativeWork", "name": p["name"], "url": p["url"], "description": p["blurb"], "image": f"{BASE}/assets/img/work/{p['slug']}-1200.webp", "creator": {"@id": ORG_ID}, "genre": CATS[p["cat"]]}} for i, p in enumerate(order)]
     body = phero([("Home", "/"), ("Work", "/work/")], "Portfolio", f"{len(PROJECTS)} websites. <em>All live.</em>",
                  "Coaching brands, wedding filmmakers, solar installers, clinics, schools and SaaS products in the US, Canada, the UK, Ireland, Australia, New Zealand and India. Filter by industry and click through to explore each one.",
@@ -847,7 +849,9 @@ def build_templates():
 <section class="section" id="listings" style="padding-top:0"><div class="wrap">{rows}</div></section>
 {faq_block(faqs)}
 {cta_block('Don\'t see your niche? <em>We\'ll design it.</em>')}"""
-    items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "Product", "name": f"{t['key']} website template: {P[t['slug']]['name']}", "description": t["desc"], "image": f"{BASE}/assets/img/work/{t['slug']}-1200.webp", "brand": {"@type": "Brand", "name": "Code Bunny"}, "url": P[t["slug"]]["url"]}} for i, t in enumerate(TEMPLATES)]
+    # CreativeWork, not Product: these sell by enquiry with no listed price, and Google rejects a Product
+    # without offers/review/aggregateRating ("Product snippets" error in Search Console).
+    items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "CreativeWork", "name": f"{t['key']} website template: {P[t['slug']]['name']}", "description": t["desc"], "image": f"{BASE}/assets/img/work/{t['slug']}-1200.webp", "creator": {"@id": f"{BASE}/#org"}, "url": P[t["slug"]]["url"]}} for i, t in enumerate(TEMPLATES)]
     page("/templates/", body, title="Ready-Made Websites for Sale", desc="Buy a ready-made, professionally designed website for salons, clinics, dentists, interiors, furniture, events, solar or manufacturing. Source code included.",
          schema=[crumbs_schema([("Home", "/"), ("Templates", "/templates/")]), {"@type": "ItemList", "itemListElement": items}, faq_schema(faqs)], active="/templates/")
 
