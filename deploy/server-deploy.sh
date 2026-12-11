@@ -37,19 +37,27 @@ $G pull --ff-only
 # Leads + mail settings live in /opt/portfolio-leads (outside the repo, survives redeploys).
 # A problem here is reported but never blocks the site deploy.
 start_leads() {
-  local dir=/opt/portfolio-leads net
+  local dir=/opt/portfolio-leads nets net first
   mkdir -p "$dir" && chmod 700 "$dir"
-  net=$(docker inspect -f '{{range $k, $v := .NetworkSettings.Networks}}{{println $k}}{{end}}' "$CONTAINER" | grep -v '^$' | head -1)
-  if [ -z "$net" ] || [ "$net" = "bridge" ] || [ "$net" = "host" ]; then
-    net=codebunny
-    docker network inspect "$net" >/dev/null 2>&1 || docker network create "$net" >/dev/null
-    docker network connect "$net" "$CONTAINER" 2>/dev/null || true
+  nets=$(docker inspect -f '{{range $k, $v := .NetworkSettings.Networks}}{{println $k}}{{end}}' "$CONTAINER" | grep -v '^$' || true)
+  # a user-defined network gives name lookup (cb-leads:8787); the default bridge and host mode don't
+  first=$(echo "$nets" | grep -vx 'bridge\|host\|none' | head -1)
+  if [ -z "$first" ]; then
+    first=codebunny
+    docker network inspect "$first" >/dev/null 2>&1 || docker network create "$first" >/dev/null
+    docker network connect "$first" "$CONTAINER" 2>/dev/null || true
   fi
   docker rm -f cb-leads >/dev/null 2>&1 || true
-  docker run -d --name cb-leads --restart unless-stopped --network "$net" --memory 128m \
+  # also published on the host's loopback only, for a Caddy that runs with host networking
+  docker run -d --name cb-leads --restart unless-stopped --network "$first" -p 127.0.0.1:18787:8787 --memory 128m \
     -v "$SITE/deploy:/app:ro" -v "$dir:/data" python:3.12-alpine python -u /app/leads.py >/dev/null
-  sleep 2
-  docker exec cb-leads wget -qO- http://127.0.0.1:8787/ >/dev/null && echo "Lead receiver running (cb-leads on network $net)."
+  for net in $(echo "$nets" | grep -vx "bridge\|host\|none\|$first"); do docker network connect "$net" cb-leads 2>/dev/null || true; done
+  sleep 3
+  if [ "$(docker inspect -f '{{.State.Running}}' cb-leads 2>/dev/null)" = "true" ]; then
+    echo "Lead receiver running (cb-leads; Caddy networks: $(echo $nets))."
+  else
+    echo "!! Lead receiver is not running. Its log:"; docker logs --tail 30 cb-leads 2>&1 || true
+  fi
   [ -f "$dir/smtp.env" ] || echo "NOTE: leads are being saved, but no mail settings yet. Create $dir/smtp.env (see README) to get them by email."
 }
 start_leads || echo "!! Lead receiver did not start; the site still deployed. Check: docker logs cb-leads"
@@ -67,6 +75,20 @@ if ! cmp -s "$LIVE" "$HOST_CADDYFILE"; then
 fi
 echo
 echo "Deployed: $($G log --oneline -1)"
+
+# Contact form check, end to end through Caddy (a GET stores nothing)
+sleep 1
+CODE=$(curl -s -o /dev/null -w '%{http_code}' --resolve web.codebunny.net:443:127.0.0.1 https://web.codebunny.net/api/lead || echo 000)
+if [ "$CODE" = "200" ]; then
+  echo "Contact form endpoint: OK"
+else
+  echo "!! Contact form endpoint answered HTTP $CODE. Diagnostics:"
+  docker ps -a --filter name=cb-leads --format '   cb-leads: {{.Status}} {{.Networks}} {{.Ports}}'
+  echo "   Caddy network mode: $(docker inspect -f '{{.HostConfig.NetworkMode}}' "$CONTAINER")"
+  echo "   from Caddy by name: $(docker exec "$CONTAINER" wget -qO- -T 3 http://cb-leads:8787/ 2>&1 | head -c 120)"
+  echo "   from host loopback: $(curl -s -m 3 http://127.0.0.1:18787/ 2>&1 | head -c 120)"
+  docker logs --tail 15 cb-leads 2>&1 | sed 's/^/   log: /'
+fi
 
 # Tell IndexNow engines (Bing, Yandex, Seznam, Naver) about every URL so new and changed pages get crawled fast.
 # Bing's index also feeds ChatGPT search, Copilot and DuckDuckGo. A failed ping never fails the deploy.
