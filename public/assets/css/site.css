@@ -1808,3 +1808,12 @@ html.ld .loader .ld-lock{animation:ldLockOut2 .85s cubic-bezier(.87,0,.13,1) 2.3
   .bx-globe{min-height:0}
   .globe-wrap{flex:none;aspect-ratio:1/1;min-height:0}
 }
+
+/* optional form fields, tucked away to keep the free-preview form short */
+.more-fields{border:1px dashed var(--line-2);border-radius:12px;padding:14px 16px}
+.more-fields summary{cursor:pointer;font-size:.92rem;color:var(--text-dim)}
+.more-fields summary .opt{color:var(--text-faint)}
+.more-fields[open] summary{margin-bottom:16px}
+.inline-cta .ic-act{display:grid;gap:10px;justify-items:start}
+.inline-cta .ic-act small{font-size:.82rem;opacity:.8}
+.inline-cta .ic-act small a{text-decoration:underline}

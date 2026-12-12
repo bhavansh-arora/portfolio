@@ -559,12 +559,13 @@
   /* ---------------------------------------------------------------- forms */
   $$("form[data-form]").forEach(function (form) {
     var params = new URLSearchParams(location.search), modeInputs = $$('input[name="request"]', form);
-    function setMode() { var v = $('input[name="request"]:checked', form); form.setAttribute("data-mode", v && v.value.indexOf("preview") > -1 ? "preview" : "project"); }
+    function setMode() { var v = $('input[name="request"]:checked', form); form.setAttribute("data-mode", v && v.value.indexOf("preview") > -1 ? "preview" : "project"); var mf = $(".more-fields", form); if (mf && form.getAttribute("data-mode") === "project") mf.open = true; }
     modeInputs.forEach(function (r) { r.addEventListener("change", setMode); });
     var site = params.get("site"), interest = params.get("interest"), svc = $('[name="service"]', form), msg = $('[name="message"]', form);
     if (site && modeInputs[1]) { modeInputs[1].checked = true; if (svc) svc.value = "Buy a ready-made site"; if (msg && !msg.value) msg.value = "Hi! I'm interested in buying " + site + ". "; }
     if ((interest === "build" || interest === "audit") && modeInputs[1]) { modeInputs[1].checked = true; if (interest === "audit" && svc) svc.value = "Free website & SEO audit"; }
     if (interest === "preview" && modeInputs[0]) modeInputs[0].checked = true;
+    var more = $(".more-fields", form); if (more && (site || interest === "audit")) more.open = true;
     var src = $('[name="source"]', form); if (src) src.value = location.pathname;
     setMode();
     var status = $(".form-status", form), btn = $('button[type="submit"]', form);

@@ -307,7 +307,7 @@ def cta_block(title="Want to see your new website <em>before you pay?</em>", lea
     <h2 class="h1 rv" id="cta-h">{title}</h2>
     <p class="lead rv rv-d1">{lead}</p>
     <div class="hero-actions rv rv-d2"><a class="btn" href="/free-website-preview/">Get my free preview {ARROW}</a><a class="btn btn-ghost" href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
-    <ul class="cta-trust rv rv-d3"><li>{icon('check')}No card or contract</li><li>{icon('check')}Fixed, written quote</li><li>{icon('check')}Reply within one business day</li><li>{icon('check')}You own everything</li></ul>
+    <ul class="cta-trust rv rv-d3"><li>{icon('check')}Websites from {SITE['price_from']}</li><li>{icon('check')}No card or contract</li><li>{icon('check')}Fixed, written quote</li><li>{icon('check')}Reply within one business day</li><li>{icon('check')}You own everything</li></ul>
     <div class="cta-proof rv rv-d3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>&ldquo;I&#8217;m getting much better results from the site.&rdquo; <b>Daniel Reynolds, Dan Reynolds Photography</b></span></div>
   </div>
 </section>"""
@@ -354,7 +354,7 @@ def ph_deck(frames, chips, live=True):
 
 
 def deck_blog(arts, chips):
-    return ph_deck([(f"/assets/img/blog/{a['slug']}-640.webp", "codebunny.net/blog", f"Diagram: {a['title']}") for a in arts], chips, live=False)
+    return ph_deck([(f"/assets/img/blog/{a['slug']}-640.webp", "codebunny.net/blog", diagram_alt(a)) for a in arts if has_diagram(a)], chips, live=False)
 
 
 def contact_art():
@@ -415,11 +415,13 @@ def preview_form(heading=True):
     <div class="field"><label for="f-name">Your name</label><input id="f-name" name="name" autocomplete="name" required placeholder="Jane Smith"></div>
     <div class="field"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required placeholder="jane@yourbusiness.com"></div>
     <div class="field"><label for="f-business">Business name</label><input id="f-business" name="business" autocomplete="organization" required placeholder="Smith Studio"></div>
-    <div class="field"><label for="f-phone">Phone / WhatsApp</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required minlength="7" pattern="([^0-9]*[0-9]){{7,}}[^0-9]*" title="Please enter a phone or WhatsApp number, including country code" placeholder="+1 555 123 4567"></div>
     <div class="field"><label for="f-site">Current website <span class="opt">(if any)</span></label><input id="f-site" name="current_website" type="text" inputmode="url" placeholder="yourbusiness.com"></div>
-    <div class="field"><label for="f-ind">Industry</label><select id="f-ind" name="industry">{ind_opts}</select></div>
-    <div class="field full" data-project-only><label for="f-svc">What do you need?</label><select id="f-svc" name="service">{svc_opts}</select></div>
-    <div class="field full"><label for="f-msg">Anything we should know? <span class="opt">(optional)</span></label><textarea id="f-msg" name="message" placeholder="Who are your ideal customers? Any sites you love? Colours, must-haves, deadlines…"></textarea></div>
+    <details class="more-fields full"><summary>Add phone, industry or notes <span class="opt">(optional)</span></summary><div class="fgrid">
+      <div class="field"><label for="f-phone">Phone / WhatsApp <span class="opt">(optional)</span></label><input id="f-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" pattern="([^0-9]*[0-9]){{7,}}[^0-9]*" title="Please enter a phone or WhatsApp number, including country code" placeholder="+1 555 123 4567"></div>
+      <div class="field"><label for="f-ind">Industry</label><select id="f-ind" name="industry">{ind_opts}</select></div>
+      <div class="field full" data-project-only><label for="f-svc">What do you need?</label><select id="f-svc" name="service">{svc_opts}</select></div>
+      <div class="field full"><label for="f-msg">Anything we should know? <span class="opt">(optional)</span></label><textarea id="f-msg" name="message" placeholder="Who are your ideal customers? Any sites you love? Colours, must-haves, deadlines…"></textarea></div>
+    </div></details>
   </div>
   <input type="hidden" name="source" value="">
   <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
@@ -432,6 +434,7 @@ def preview_form(heading=True):
 def preview_aside():
     return f"""<aside>
   <div class="aside-card"><h3>What you get, <em class="serif-em">free</em></h3>{checklist(['A custom-designed homepage for your business', 'Hosted on a live, private link you can share', 'Mobile and desktop versions', 'Your logo, colours and real services', f'Delivered {SITE["preview_turnaround"]}', 'Zero obligation to continue'])}</div>
+  <div class="aside-card"><h3>Websites from {SITE['price_from']}</h3>{checklist(SITE['price_includes'])}</div>
   <div class="aside-card"><h3>Prefer to talk?</h3>
     <a class="contact-line" href="mailto:{SITE['email']}"><span class="ic">{icon('mail')}</span><span><small>Email</small>{SITE['email']}</span></a>
     <a class="contact-line" href="{WA}" target="_blank" rel="noopener"><span class="ic">{WA_SVG}</span><span><small>WhatsApp</small>+{SITE['whatsapp'][:2]} {SITE['whatsapp'][2:7]} {SITE['whatsapp'][7:]}</span></a>
@@ -806,11 +809,11 @@ def build_industries():
         rel = [p for p in PROJECTS if p["cat"] in ind["cats"]]
         feat = "".join(wcard(p, sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw") for p in rel)
         deck = sorted(rel, key=lambda p: not p["featured"])[:3]
-        body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"], f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {len(rel)} examples</a>',
+        body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {len(rel)} examples</a>',
                      art=deck_work(deck, [("check", f"{len(rel)} live sites", "in your industry"), ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What your site needs</span><h2 class="h2" style="margin-top:22px">Built around how <em>your customers</em> decide.</h2>
-  <p class="lead" style="margin-top:22px">Every {ind['name'].lower().rstrip('s')} site we build starts from what's worked across our {len(rel)} live projects in your space.</p></div>
+  <p class="lead" style="margin-top:22px">Every {ind['one']} site we build starts from what's worked across our {len(rel)} live projects in your space.</p></div>
   <div class="rv rv-d1">{checklist(ind['needs'])}</div>
 </div></section>
 {chat_block() if ind['slug'] == 'photographers' else ''}
@@ -970,12 +973,34 @@ def pick_shot(a):
     return shots[sum(map(ord, a["slug"])) % len(shots)]
 
 
+def diagram_alt(a):
+    """Describe what the cover diagram shows: it is drawn from the article's own section headings."""
+    heads = [re.sub(r"[*`]", "", h).strip() for h in re.findall(r"^## (.+)$", a["body"], re.M)
+             if not re.search(r"frequently asked|budget|\$", h, re.I)][:4]
+    alt = f"Diagram for {a['title']}"
+    return alt + (": " + "; ".join(heads) if heads else "")
+
+
+def has_diagram(a):
+    return os.path.exists(os.path.join(OUT, "assets/img/blog", f"{a['slug']}-640.webp"))
+
+
+def has_og(a):
+    return os.path.exists(os.path.join(OUT, "assets/img/og/blog", f"{a['slug']}.jpg"))
+
+
 def cover(a, big=False, eager=False):
     c = BCATS[a["cat"]]
     w = 1200 if big else 640
     load = 'fetchpriority="high"' if eager else 'loading="lazy" decoding="async"'
+    if not has_diagram(a):
+        # New article whose diagram hasn't been rendered yet (node tools/diagrams.js): show a related live site instead.
+        s_ = pick_shot(a)
+        return (f'<div class="cover art{" big" if big else ""}" style="--hue:{c["hue"]}">'
+                f'<img src="/assets/img/work/{s_}-{w}.webp" width="{w}" height="{w * 10 // 16}" alt="{esc(P[s_]["name"])} website by Code Bunny, illustrating {esc(a["title"])}" {load}>'
+                f'<span class="cover-cat">{esc(c["short"])}</span></div>')
     return (f'<div class="cover art{" big" if big else ""}" style="--hue:{c["hue"]}">'
-            f'<img src="/assets/img/blog/{a["slug"]}-{w}.webp" width="{w}" height="{w * 10 // 16}" alt="Diagram: {esc(a["title"])}" {load}>'
+            f'<img src="/assets/img/blog/{a["slug"]}-{w}.webp" width="{w}" height="{w * 10 // 16}" alt="{esc(diagram_alt(a))}" {load}>'
             f'<span class="cover-cat">{esc(c["short"])}</span></div>')
 
 
@@ -1006,6 +1031,10 @@ def shortcode_for(a):
     cat = a["cat"]
 
     def sc(code):
+        if code == "cta" and cat == "tech":
+            return (f'<aside class="inline-cta tone-dark"><div><span class="eyebrow no-line">Custom software &amp; automation</span><p class="ic-t">Want this built for your business?</p>'
+                    f'<p>Tell us what you\'d like to automate or build, from an AI chatbot to a custom dashboard, booking system or app, and we\'ll reply with a plan and a fixed, written quote.</p></div>'
+                    f'<div class="ic-act"><a class="btn" href="/contact/?interest=build&amp;ref={a["slug"]}">Talk about your project {ARROW}</a><small><a href="/services/software-development/">Custom software &amp; AI</a> · <a href="/services/mobile-app-development/">Mobile apps</a></small></div></aside>')
         if code == "cta":
             lines = {
                 "coaches": ("Want a coaching site that books calls?", "We'll design your new homepage, with your offer, your story and a booking button that works, free, before you pay anything."),
@@ -1014,7 +1043,7 @@ def shortcode_for(a):
                 "local": ("Want more calls and bookings from Google?", "We'll design a new homepage for your business on a live link, free. If you love it, we build the rest."),
             }.get(cat, ("See your new website before you pay", "Tell us about your business and we'll design a custom homepage on a live link, free. No card, no contract."))
             return (f'<aside class="inline-cta tone-dark"><div><span class="eyebrow no-line">Free website preview</span><p class="ic-t">{lines[0]}</p><p>{lines[1]}</p></div>'
-                    f'<a class="btn" href="/free-website-preview/?ref={a["slug"]}">Get my free preview {ARROW}</a></aside>')
+                    f'<div class="ic-act"><a class="btn" href="/free-website-preview/?ref={a["slug"]}">Get my free preview {ARROW}</a><small>Websites from {SITE["price_from"]} · <a href="{BCATS[cat]["link"][0]}">{esc(BCATS[cat]["link"][1])}</a></small></div></aside>')
         if code == "audit":
             return (f'<aside class="inline-cta alt"><div><span class="eyebrow no-line">Free SEO check</span><p class="ic-t">Not sure what\'s holding your site back?</p><p>Send us your URL and we\'ll reply with the top fixes for speed, SEO and conversions. Free, written by a human.</p></div>'
                     f'<a class="btn" href="/contact/?interest=audit">Get my free audit {ARROW}</a></aside>')
@@ -1029,7 +1058,7 @@ def article_form():
     return f"""<section class="section article-end" id="get-started" aria-labelledby="ae-h">
   <div class="wrap">
     <div class="sec-head"><div class="rv"><span class="eyebrow">Your turn</span><h2 class="h2" id="ae-h">Rather have us <em>do it for you?</em></h2></div>
-    <p class="lead rv rv-d1">Tell us about your business and we'll design your new homepage on a live link, free, {SITE['preview_turnaround']}. No card, no contract.</p></div>
+    <p class="lead rv rv-d1">Tell us about your business and we'll design your new homepage on a live link, free, {SITE['preview_turnaround']}. No card, no contract. Need a custom tool, app or automation instead? <a class="link-arrow" href="/services/software-development/">See custom software &amp; AI</a></p></div>
     <div class="form-shell">{preview_form(heading=False)}{preview_aside()}</div>
   </div>
 </section>"""
@@ -1082,7 +1111,7 @@ def build_blog():
 <div class="sticky-cta" role="complementary" aria-label="Free website preview offer"><span><b>Free website preview.</b> See your new homepage before you pay.</span><a class="btn btn-sm" href="#get-started">Get mine</a><button class="x" type="button" aria-label="Dismiss">×</button></div>"""
         art_schema = {
             "@type": "BlogPosting", "@id": BASE + path + "#article", "headline": a["title"], "description": a["desc"],
-            "image": [f"{BASE}/assets/img/og/blog/{a['slug']}.jpg"], "datePublished": a["date"], "dateModified": a["updated"],
+            "image": [f"{BASE}/assets/img/og/blog/{a['slug']}.jpg" if has_og(a) else f"{BASE}/assets/img/og/og-default.jpg"], "datePublished": a["date"], "dateModified": a["updated"],
             "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/"},
             "publisher": {"@id": ORG_ID}, "mainEntityOfPage": {"@id": BASE + path + "#webpage"}, "articleSection": c["name"],
             "keywords": a["kw"], "wordCount": a["words"], "inLanguage": "en", "isAccessibleForFree": True,
@@ -1098,7 +1127,7 @@ def build_blog():
         extra += f'<link rel="alternate" type="text/markdown" title="Markdown version" href="{BASE}{path}index.md">\n'
         extra += (f'<meta name="twitter:label1" content="Written by">\n<meta name="twitter:data1" content="{SITE["founder"]}">\n'
                   f'<meta name="twitter:label2" content="Reading time">\n<meta name="twitter:data2" content="{a["minutes"]} min read">\n')
-        page(path, body, title=a["seo"], og_title=a["title"], desc=a["desc"], schema=schema, active="/blog/", og_image=f"blog/{a['slug']}.jpg", og_type="article", extra_meta=extra)
+        page(path, body, title=a["seo"], og_title=a["title"], desc=a["desc"], schema=schema, active="/blog/", og_image=f"blog/{a['slug']}.jpg" if has_og(a) else "og-default.jpg", og_type="article", extra_meta=extra)
         LASTMOD[path] = a["updated"]
         feed_items.append(a)
 

@@ -15,6 +15,9 @@ SITE = {
     # "heritage" (Oxford navy + gold), "bordeaux" (claret + gold), "forest" (racing green + brass)
     "theme": "dark",
     "preview_turnaround": "within 3–5 business days",
+    # Public starting price, shown as "from" on CTAs, industry pages and the cost FAQ. Bigger builds are quoted.
+    "price_from": "$699",
+    "price_includes": ["One year of hosting", "One year of maintenance", "On-page SEO", "Customised to your brand", "A site editor so you can change text and photos"],
     # IndexNow (Bing, Yandex, Seznam, Naver): instant indexing pings. Key file is published at /<key>.txt
     "indexnow_key": "0983c42c781b465db6700957701acb4e",
 }
@@ -40,7 +43,7 @@ HOME_FAQ = [
     ("Is the free website preview really free?",
      "Yes. Tell us about your business and we'll design a live homepage preview on a private link like <em>yourbrand.codebunny.net</em>. There's no payment, no card and no contract. If you love it, we quote the full build. If not, you walk away and owe nothing."),
     ("How much does a website cost?",
-     "Every project is quoted on scope. A focused one-page site costs far less than a multi-page site with booking, payments or a custom dashboard. You get a fixed, written price before any work starts, and the free preview lets you see the quality before you spend anything."),
+     "Websites start from $699, including one year of hosting and maintenance, on-page SEO, customisation to your brand and a site editor. Every project is quoted on scope: a focused small business site costs far less than a multi-page site with booking, payments or a custom dashboard. You get a fixed, written price before any work starts, and the free preview lets you see the quality before you spend anything."),
     ("How long does it take to build a website?",
      "Most landing pages and small business sites go live in 1–2 weeks. Larger multi-page builds, e-commerce stores and web apps are scoped individually, and you'll get a clear timeline with your quote."),
     ("Will my website rank on Google?",
@@ -134,7 +137,7 @@ SERVICES = [
 
 INDUSTRIES = [
     {
-        "slug": "coaches", "name": "Coaches & Consultants", "cats": ["coaching"], "img": "highfifteen",
+        "slug": "coaches", "one": "coaching", "name": "Coaches & Consultants", "cats": ["coaching"], "img": "highfifteen",
         "title": "Website Design for Coaches & Consultants",
         "desc": "Websites for life coaches, executive coaches and consultants that build trust and fill your calendar with discovery calls. See 11 live coaching sites.",
         "h1": "Coaching websites that <em>fill your calendar.</em>",
@@ -144,7 +147,7 @@ INDUSTRIES = [
         "faq": [("Can you integrate my booking calendar?", "Yes: Calendly, TidyCal, Acuity, Google Calendar booking pages or a custom form."), ("I don't have professional photos. Is that a problem?", "Not at all. We design around what you have and can recommend tasteful imagery until you do a shoot."), ("Can you help me explain my offer?", "Yes. We help shape your positioning, signature method and programme pages as part of the build.")],
     },
     {
-        "slug": "photographers", "name": "Wedding Photographers & Videographers", "cats": ["weddings"], "img": "dan-reynolds-photography",
+        "slug": "photographers", "one": "wedding photography", "name": "Wedding Photographers & Videographers", "cats": ["weddings"], "img": "dan-reynolds-photography",
         "title": "Websites for Wedding Photographers & Videographers",
         "desc": "Cinematic websites for wedding photographers and filmmakers that showcase your work, rank locally and book more couples. Portfolio sites by Code Bunny.",
         "h1": "Portfolio sites that <em>book the date.</em>",
@@ -154,7 +157,7 @@ INDUSTRIES = [
         "faq": [("Will my photos lose quality?", "No. We serve modern formats (WebP/AVIF) at the right size for each screen, so images stay crisp and load fast."), ("Can you embed my films?", "Yes: Vimeo, YouTube or self-hosted video with lightweight players and poster frames."), ("Do you build venue and location pages?", "Yes. Venue and real-wedding pages are one of the best ways for photographers to rank locally.")],
     },
     {
-        "slug": "solar", "name": "Solar & Energy Companies", "cats": ["energy"], "img": "ecohorizon",
+        "slug": "solar", "one": "solar", "name": "Solar & Energy Companies", "cats": ["energy"], "img": "ecohorizon",
         "title": "Website Design for Solar Companies & Installers",
         "desc": "Lead-generation websites for solar installers, battery and EV-charging companies, with savings calculators, grant info and quote forms. By Code Bunny.",
         "h1": "Solar websites that <em>generate quotes,</em> not just traffic.",
@@ -164,7 +167,7 @@ INDUSTRIES = [
         "faq": [("Can you build a solar savings calculator?", "Yes. See the Heliora template, which includes a ZIP-code savings and emissions estimator."), ("Can the quote form send leads to my CRM?", "Yes: HubSpot, GoHighLevel, Pipedrive, email or a Google Sheet."), ("Do you do service-area pages?", "Yes. Town and county pages are key for local solar SEO and we build them properly, not as thin duplicates.")],
     },
     {
-        "slug": "local-business", "name": "Local & Service Businesses", "cats": ["local", "education"], "img": "carolest-pierre",
+        "slug": "local-business", "one": "local business", "name": "Local & Service Businesses", "cats": ["local", "education"], "img": "carolest-pierre",
         "title": "Website Design for Local & Small Businesses",
         "desc": "Websites for salons, clinics, mortgage brokers, schools and local service businesses that rank in Google Maps and turn searches into calls and bookings.",
         "h1": "Be the business <em>locals find first.</em>",
