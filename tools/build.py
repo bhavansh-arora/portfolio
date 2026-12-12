@@ -182,12 +182,12 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <body>
 <div class="loader" aria-hidden="true"><span class="ld-orange"></span><span class="ld-black"></span>
   <div class="ld-stage">
-    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny bunny logo" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="Code Bunny wordmark" width="281" height="52"></span></div>
+    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="" width="281" height="52"></span></div>
     <div class="ld-tag"><span>Web design</span><i></i><span>Development</span><i></i><span>SEO</span></div>
   </div>
   <div class="ld-pct"><span></span></div>
 </div>
-<div class="pt" aria-hidden="true"><span class="pt-o"></span><span class="pt-k"></span><div class="pt-mark"><img src="/assets/img/brand/bunny.webp" alt="Code Bunny bunny logo" width="56" height="56"><span class="pt-label"></span></div></div>
+<div class="pt" aria-hidden="true"><span class="pt-o"></span><span class="pt-k"></span><div class="pt-mark"><img src="/assets/img/brand/bunny.webp" alt="" width="56" height="56"><span class="pt-label"></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
 """
 
@@ -198,7 +198,7 @@ def nav(active):
     return f"""<header class="nav" role="banner">
   <div class="wrap nav-inner">
     <a href="/" class="brand" aria-label="Code Bunny home">
-      <img class="bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny bunny logo" width="34" height="34">
+      <img class="bunny" src="/assets/img/brand/bunny.webp" alt="" width="34" height="34">
       <img class="wordmark" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="118" height="22">
     </a>
     <nav class="nav-links" aria-label="Main">{links}</nav>
@@ -297,7 +297,8 @@ def faq_block(faqs, light=False, title="Questions, <em>answered.</em>", eyebrow=
 </section>"""
 
 
-def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None):
+def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None, proof=True):
+    proof_html = ('<div class="cta-proof rv rv-d3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>&ldquo;I&#8217;m getting much better results from the site.&rdquo; <b>Daniel Reynolds, Dan Reynolds Photography</b></span></div>') if proof else ""
     lead = lead or f"Tell us about your business and we'll design a live homepage preview, free, usually {SITE['preview_turnaround']}. No card. No contract. No pressure."
     return f"""<section class="cta tone-dark" aria-labelledby="cta-h">
   <span class="cta-halo" aria-hidden="true"></span>
@@ -308,7 +309,7 @@ def cta_block(title="Want to see your new website <em>before you pay?</em>", lea
     <p class="lead rv rv-d1">{lead}</p>
     <div class="hero-actions rv rv-d2"><a class="btn" href="/free-website-preview/">Get my free preview {ARROW}</a><a class="btn btn-ghost" href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
     <ul class="cta-trust rv rv-d3"><li>{icon('check')}Websites from {SITE['price_from']}</li><li>{icon('check')}No card or contract</li><li>{icon('check')}Fixed, written quote</li><li>{icon('check')}Reply within one business day</li><li>{icon('check')}You own everything</li></ul>
-    <div class="cta-proof rv rv-d3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>&ldquo;I&#8217;m getting much better results from the site.&rdquo; <b>Daniel Reynolds, Dan Reynolds Photography</b></span></div>
+    {proof_html}
   </div>
 </section>"""
 
@@ -848,7 +849,7 @@ def build_industries():
 {process_block(light=True)}
 {related_guides([ind.get('blog') or IND_BLOG[ind['slug']]], "Free guides for <em>" + esc(ind['name'].lower()) + ".</em>")}
 {faq_block(ind['faq'])}
-{cta_block()}"""
+{cta_block(proof=ind['slug'] in ('photographers', 'video-production'))}"""
         svc_schema = {"@type": "Service", "name": ind["title"], "serviceType": "Website design", "description": ind["desc"], "provider": {"@id": ORG_ID}, "audience": {"@type": "BusinessAudience", "name": ind["name"]}, "url": BASE + path}
         page(path, body, title=ind["title"], desc=ind["desc"], schema=[crumbs_schema(trail), svc_schema, faq_schema(ind["faq"])], active="/industries/")
 
@@ -1166,7 +1167,7 @@ def build_blog():
                      f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="{c["link"][0]}">{esc(c["link"][1])}</a>',
                      art=deck_blog(arts[:3], [("check", f"{len(arts)} guides", "in this topic"), ("spark", "Free", "no email needed")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap">{cat_chips(key)}<div class="bgrid">{''.join(blog_card(a) for a in arts)}</div></div></section>
-{cta_block()}"""
+{cta_block(proof=key in ('photographers', 'design', 'strategy', 'local', 'seo'))}"""
         items = [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/blog/{a['slug']}/", "name": a["title"]} for i, a in enumerate(arts)]
         page(path, body, title=f"{c['name']}: Guides & Articles", desc=f"{c['desc']} {len(arts)} free, practical guides from Code Bunny."[:158], schema=[crumbs_schema(trail), {"@type": "CollectionPage", "name": c["name"], "mainEntity": {"@type": "ItemList", "itemListElement": items}}], active="/blog/")
 
