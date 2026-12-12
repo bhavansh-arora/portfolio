@@ -103,6 +103,8 @@
 - [Career Coach Website Guide: Win Clients Who Are Ready for a Change](https://web.codebunny.net/blog/career-coach-website/): What a career coach website needs to attract and convert professionals: niche positioning, proof of outcomes, packages and a simple booking path.
 - [How to Position Your Coaching Niche on Your Website](https://web.codebunny.net/blog/coaching-niche-positioning/): How to choose and communicate a coaching niche on your website so the right clients recognise themselves instantly and feel confident booking.
 - [Coaching Website Copywriting: Headlines and Words That Convert](https://web.codebunny.net/blog/coach-website-copywriting/): How to write coaching website copy that connects: headline formulas, section-by-section guidance, words to avoid and examples from real coaching sites.
+- [Consultant Website: What to Include to Win More Clients](https://web.codebunny.net/blog/consultant-website/): What an independent consultant or small advisory firm's website needs to win the first meeting: positioning, case studies, engagement options and an easy booking step.
+- [How Much Does a Coaching Website Cost in 2026?](https://web.codebunny.net/blog/coaching-website-cost/): What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked discovery calls.
 
 ## Guides: Photographers & Filmmakers
 - [How to Build a Wedding Photographer Website That Books Couples](https://web.codebunny.net/blog/wedding-photographer-website-guide/): A complete guide to building a wedding photography website that shows your best work, loads fast, ranks locally and turns browsing couples into enquiries.
@@ -119,6 +121,7 @@
 - [Writing a Wedding Photographer About Page Couples Connect With](https://web.codebunny.net/blog/wedding-photographer-about-page/): How to write an about page for a wedding photography or videography business that shows your personality, builds trust and leads couples to enquire.
 - [Squarespace vs Custom Websites for Photographers](https://web.codebunny.net/blog/squarespace-vs-custom-for-photographers/): An honest comparison of Squarespace, Showit, Pixieset and custom-built websites for wedding photographers: cost, speed, SEO, design freedom and when to switch.
 - [How Wedding Vendors Can Get More Reviews (Without Feeling Awkward)](https://web.codebunny.net/blog/reviews-for-wedding-vendors/): A simple system for wedding photographers, videographers and vendors to collect more Google and platform reviews, with timing tips and message templates.
+- [Video Production Company Website: How to Turn Your Reel into Enquiries](https://web.codebunny.net/blog/video-production-company-website/): How to build a video production or media company website that loads fast, shows the right films to the right buyers and brings in enquiries you can quote.
 
 ## Guides: Solar & Energy
 - [How to Build a Solar Company Website That Generates Leads](https://web.codebunny.net/blog/solar-company-website-guide/): A complete guide to solar company website design: the pages, calculators, trust signals and quote forms that turn researching homeowners into consultations.
@@ -193,6 +196,7 @@
 - [Accepting Payments on Your Website: Stripe, PayPal and Beyond](https://web.codebunny.net/blog/stripe-payments-website/): How small businesses can accept payments online: choosing a provider, fees, checkout options, deposits and subscriptions, security and common mistakes.
 - [Buying a Ready-Made Website vs Building From Scratch](https://web.codebunny.net/blog/buy-existing-website/): The pros and cons of buying a ready-made or pre-built website compared with a custom build, what to check before buying and who each option suits.
 - [Does Your Business Need a Blog? An Honest Answer](https://web.codebunny.net/blog/website-blog-for-business/): When a business blog is worth the effort, when it isn't, what to write about, how often to publish and how to turn readers into leads.
+- [Custom Software vs Off-the-Shelf Tools: When Should a Small Business Build Its Own?](https://web.codebunny.net/blog/custom-software-vs-off-the-shelf/): When off-the-shelf tools are enough, when custom software or automation pays for itself, and how to scope a small first build without overspending.
 
 ## Optional
 - [Full text of every guide](https://web.codebunny.net/llms-full.txt)

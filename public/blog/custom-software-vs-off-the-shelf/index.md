@@ -1,0 +1,91 @@
+# Custom Software vs Off-the-Shelf Tools: When Should a Small Business Build Its Own?
+
+Source: https://web.codebunny.net/blog/custom-software-vs-off-the-shelf/
+Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
+Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Apps, AI & E-commerce · 3 min read
+
+> When off-the-shelf tools are enough, when custom software or automation pays for itself, and how to scope a small first build without overspending.
+
+## Key takeaways
+- Start with off-the-shelf tools; build only where they force workarounds that cost hours every week
+- The best first build is usually a small automation or internal tool, not a whole platform
+- Add up the hours a workaround costs before you decide what a build is worth
+- Own the code and the data, whoever builds it
+
+Small businesses run on subscriptions: a CRM, a booking tool, a spreadsheet, an email platform, an accounting app. Most of the time that's the right call. But at some point the gaps between those tools start costing real hours, and someone asks: should we just build our own?
+
+We build custom software and AI automation (/services/software-development/) for small businesses, and we run our own software products too. Here's how to decide.
+
+## When off-the-shelf is the right answer
+
+Buy, don't build, when:
+
+- The tool does 80% of what you need and the other 20% is nice to have
+- Many businesses like yours use it happily
+- The monthly cost is small next to your team's time
+- You'd be rebuilding something mature, like accounting or email marketing
+
+Custom software isn't a badge of honour. If a $30 a month tool fits, use it.
+
+## The signs you've outgrown your tools
+
+- Someone copies data between two systems every day
+- You run the business from a spreadsheet nobody else understands
+- You pay for three tools to do one job, and they don't talk to each other
+- Customers ask for something (a portal, a quote, a status update) that you have to do by hand
+- You've hit a limit on a plan and the next tier costs far more than you'd use
+
+Each of these is a workaround. Workarounds cost hours every week, and hours add up.
+
+## Count the cost of the workaround
+
+Before you decide what a build is worth, put a number on the problem:
+
+1. How many hours a week does the workaround take?
+2. Who does it, and what's an hour of their time worth?
+3. What mistakes does it cause, and what do they cost?
+
+If someone spends five hours a week re-typing orders, that's over 250 hours a year. A small automation that removes it can pay for itself within months.
+
+## Start small: automation before platforms
+
+The best first build is rarely a whole new system. It's usually one of these:
+
+- **An integration** that moves data between tools you already use
+- **An automation** that sends the reminder, the invoice or the report without anyone touching it
+- **An AI chatbot** that answers the questions your team answers every day. See AI chatbots for small business (/blog/ai-chatbot-for-small-business/)
+- **An internal tool or dashboard** that replaces the spreadsheet
+- **A customer portal** for quotes, bookings or order status
+
+Small builds are quicker to deliver, cheaper to get wrong and teach you what the bigger system should be, if you ever need one. For ideas, see business automation ideas (/blog/business-automation-ideas/).
+
+## How to scope a first build
+
+- Write down the one job it must do, in a sentence
+- List what it connects to
+- Decide who uses it, and on what device
+- Agree what "done" looks like before anyone writes code
+- Ask for a fixed quote for that scope, not an open-ended estimate
+
+## Own the code and the data
+
+Whoever builds it, make sure you get the source code, the accounts and your data. If the developer disappears, you should be able to hand everything to someone else. See website ownership explained (/blog/website-ownership-explained/); the same rules apply to software.
+
+## What we build
+
+We build automations, AI chatbots, dashboards, portals, web apps and mobile apps for small businesses, with a fixed, written quote for each scope. CustomBotify, our own no-code AI chatbot builder, runs on software we wrote and maintain:
+
+## Frequently asked questions
+
+### Is custom software expensive?
+It depends on scope. A single automation or integration costs far less than a full platform. Start with the smallest build that removes a real workaround.
+
+### Can you connect the tools we already use?
+Usually, yes: CRMs, Google Workspace, Stripe, Airtable, WhatsApp and most tools with an API.
+
+### Who owns the software you build?
+You do: full source code, accounts and data.
+
+---
+
+Code Bunny is a founder-led web design and development studio. Get a free website preview: https://web.codebunny.net/free-website-preview/

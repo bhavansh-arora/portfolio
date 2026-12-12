@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/online-booking-for-small-business/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-12 · Topic: Local Business · 3 min read
 
 > How to add online booking to a small business website: choosing a tool, embedding it well, taking deposits, reducing no-shows and avoiding common mistakes.
 
@@ -89,6 +89,17 @@ Off-the-shelf tools suit most businesses. A custom flow makes sense when you nee
 ## Measure it
 
 Track how many visitors start a booking and how many complete it. If many abandon, shorten the flow or reconsider the deposit amount.
+
+## How to know it's working
+
+Booking online should mean fewer calls and more appointments. Check these numbers a month after launch:
+
+- **Share of bookings made online** compared with by phone
+- **Drop-off between viewing a service and confirming a booking.** A big drop usually means too many steps or a surprise fee
+- **No-show rate** before and after reminders were switched on
+- **Time your team spends on the phone** taking bookings
+
+If online bookings are low, look first at where the button is. A booking link hidden in the menu gets far fewer clicks than one in the header of every page. For salons and spas, see salon and spa websites (/industries/salons-spas/); for clinics, see dental and clinic websites (/industries/dentists-clinics/).
 
 ## Frequently asked questions
 

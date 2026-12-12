@@ -1,0 +1,80 @@
+# How Much Does a Coaching Website Cost in 2026?
+
+Source: https://web.codebunny.net/blog/coaching-website-cost/
+Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
+Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Websites for Coaches · 3 min read
+
+> What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked discovery calls.
+
+## Key takeaways
+- A coaching website can cost nothing but your time or several thousand dollars, depending on who builds it
+- Kajabi and similar platforms bundle courses and email, but you pay every month and the site can feel templated
+- What matters is how many discovery calls the site books, not the number of pages
+- Code Bunny coaching websites start from $699, including a year of hosting and maintenance
+
+Every coach reaches the point where the free template isn't good enough any more. Then comes the question: how much should a proper coaching website cost?
+
+We design websites for coaches (/industries/coaches/), and we've built eleven live coaching sites. Here's an honest breakdown of the options and what each one gets you.
+
+## The short answer
+
+| Option | Typical upfront cost | Ongoing cost | Best for |
+|---|---|---|---|
+| DIY on Wix, Squarespace or Carrd | $0 plus your time | A monthly plan | Brand-new coaches testing an offer |
+| All-in-one platforms like Kajabi | $0 upfront | A monthly subscription | Coaches selling courses and memberships |
+| A freelancer with a template | $500 to $2,500 | Hosting | A tidy site on a budget |
+| A small studio, custom design | $700 to $8,000 | Hosting and care | Coaches who want a premium personal brand |
+| A branding agency | $8,000+ | Retainer | Established names with a big launch |
+
+These are typical ranges, not quotes. Always check what's included in the first year.
+
+## What changes the price
+
+**Your positioning and copy.** The biggest difference between a site that books calls and one that doesn't is usually the words. If the builder helps shape your offer, signature method and page copy, it costs more and it's worth more. See how to write coaching website copy (/blog/coach-website-copywriting/).
+
+**Programme and package pages.** A page for each programme that explains who it's for, what happens and what it costs pre-sells the discovery call. See coaching packages pages (/blog/coaching-packages-page/).
+
+**Booking and payments.** Linking Calendly is quick. Paid sessions, deposits or a members' area take more work.
+
+**Lead magnets and email.** A free guide or quiz with email capture adds a little to the build and a lot to how many not-ready-yet visitors you keep. See lead magnets for coaches (/blog/lead-magnets-for-coaches/).
+
+**Photos.** A short professional shoot changes how premium the site feels more than any design choice.
+
+## Kajabi, Squarespace or custom?
+
+All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO.
+
+A custom site gives you a personal brand that feels like you, loads fast and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to Squarespace vs custom (/blog/custom-website-vs-wix-squarespace/) compares them in detail.
+
+## Judge the price in discovery calls
+
+The useful question isn't "what does it cost?" but "how many calls does it need to book to pay for itself?"
+
+If one new client is worth a few hundred dollars or more to you, a site that books one or two extra discovery calls a month pays for itself quickly. A cheaper site that books none costs more in the end.
+
+## What a coaching website from Code Bunny costs
+
+Our coaching websites start from **$699**, with a fixed written quote. That includes:
+
+- One year of hosting and maintenance
+- On-page SEO
+- A design customised to your brand and personality
+- A site editor, so you can update text and photos yourself
+- A free homepage preview on a live link before you pay anything
+
+Courses, memberships and paid booking flows are quoted on top when you need them.
+
+## Frequently asked questions
+
+### How much does a life coach website cost?
+From nothing for a DIY template to several thousand dollars for a custom design. Code Bunny coaching sites start from $699.
+
+### Is Kajabi enough as a coaching website?
+It works well for selling courses. Many coaches use a custom site for their brand and booking, and Kajabi for the course itself.
+
+### How long does a coaching website take?
+About two weeks for a standard site once your copy and photos are ready.
+
+---
+
+Code Bunny is a founder-led web design and development studio. Get a free website preview: https://web.codebunny.net/free-website-preview/

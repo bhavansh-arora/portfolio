@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/barbershop-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-12 · Topic: Local Business · 3 min read
 
 > How to build a barbershop website with the right attitude: online booking, a clear price list, barber profiles, a gallery of cuts and local search visibility.
 
@@ -77,6 +77,12 @@ Nearly every visitor is on a phone, often coming from Instagram. Big buttons, fa
 ## Instagram and your website
 
 Instagram shows the work. The website turns interest into bookings and shows up on Google. Link them: booking link in your bio, feed highlights on your site.
+
+## What a barbershop website costs
+
+A DIY builder costs little upfront but takes your evenings, and most templates look the same as the shop down the road. A small studio will usually charge from a few hundred to a couple of thousand dollars for a custom site with booking connected.
+
+Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
 
 ## Frequently asked questions
 

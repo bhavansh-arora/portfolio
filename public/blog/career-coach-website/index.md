@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/career-coach-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-12 · Topic: Websites for Coaches · 3 min read
 
 > What a career coach website needs to attract and convert professionals: niche positioning, proof of outcomes, packages and a simple booking path.
 
@@ -87,6 +87,12 @@ Embed a calendar, ask two questions (current role and what they want to change),
 ## B2B: outplacement and corporate programmes
 
 If you work with employers, add a separate page for organisations with case studies, the outcomes you measure and an enquiry form for HR. Corporate buyers need different proof from individual clients.
+
+## What a career coaching website costs
+
+A career coach can start with a simple, clear site: a homepage that names who you help, a page per service, an about page that matches your LinkedIn, and a booking link. That's enough to start converting the people who find you through LinkedIn and referrals.
+
+Expect to pay from a few hundred dollars for a template to a few thousand for a custom personal brand. Code Bunny coaching sites start from $699, including a year of hosting and maintenance. See how much a coaching website costs (/blog/coaching-website-cost/) for the full comparison, and if you also sell to companies, our consultant website guide (/blog/consultant-website/) covers B2B buyers.
 
 ## Frequently asked questions
 

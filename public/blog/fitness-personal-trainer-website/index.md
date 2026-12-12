@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/fitness-personal-trainer-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-12 · Topic: Local Business · 3 min read
 
 > How personal trainers and fitness coaches can build a website that wins clients: clear offers, transformations, booking, online programmes and local SEO.
 
@@ -97,6 +97,17 @@ Energetic and confident, with strong photography. High contrast, bold type and p
 - Terms for online programmes
 - Privacy policy
 - Consent for before-and-after images
+
+## A simple launch plan
+
+You don't need everything on day one. A good order is:
+
+1. **Week 1:** homepage, one page per offer, an about page and a booking link
+2. **Week 2:** transformations with client permission, reviews, and your Google Business Profile linked
+3. **Month 2:** a lead magnet such as a free starter plan, and a short email sequence
+4. **Month 3 onwards:** one helpful article or video a month answering what clients ask you in the gym
+
+Each step makes the next one work better. A site with clear offers and a booking button will out-earn a beautiful site with neither. If you also sell programmes online, see custom software and apps (/services/software-development/) for member areas and payments.
 
 ## Frequently asked questions
 

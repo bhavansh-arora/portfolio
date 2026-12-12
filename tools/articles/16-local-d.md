@@ -115,6 +115,7 @@ desc: What schools, tutoring centres and training providers need from a website:
 cat: local
 kw: school website design, education website, learning centre website, tutoring website, training academy website
 takeaways: Parents and students want programmes, outcomes, fees and how to enrol, fast | Online enrolment and payment remove friction for busy families | Show real classrooms, teachers and student work | Separate paths for different audiences keep the site easy to navigate
+updated: 2026-12-12
 ---
 An education website serves several audiences at once: parents comparing options, students checking what they'll learn, schools or employers looking for a provider, and existing families looking for dates and forms. The best ones give each group a short, obvious path.
 
@@ -209,6 +210,12 @@ Larger providers may need student logins, learning management or credentialing. 
 
 [[work:steamie,vinc-lab]]
 
+## What it costs, and what to build first
+
+A small learning centre can start with a clear site: programmes, fees, teachers, an enrolment form and a calendar. Online payments, waitlists and parent portals can come later.
+
+Budget for three things: the build, a year of hosting and updates, and someone keeping term dates and fees current. Out-of-date dates are the fastest way to lose a parent's trust. Code Bunny education sites start from $699 with a site editor so you can update dates and fees yourself; enrolment portals and dashboards are quoted separately. See our [education websites](/industries/education/), including Dance Cart's online enrolment.
+
 ## Frequently asked questions
 
 ### Can parents pay fees online?
@@ -227,6 +234,7 @@ desc: How manufacturers and industrial suppliers can use their website to genera
 cat: local
 kw: manufacturer website, industrial website design, b2b manufacturing lead generation, product catalog website
 takeaways: Engineers and buyers want specifications, capabilities and proof of quality | An easy request-for-quote flow with file upload is the key conversion | Certifications, tolerances and case studies build confidence | Product and capability pages bring in specific, high-value searches
+updated: 2026-12-12
 ---
 Industrial buyers do most of their research online before speaking to a supplier. They're looking for evidence: can you make this part, to this tolerance, in this material, at this volume, by this date? A manufacturing website that answers those questions clearly wins the request for quote.
 
@@ -325,6 +333,18 @@ Industrial doesn't have to mean dated. A precise, modern design signals a precis
 
 Torvane Manufacturing, our CNC and manufacturing site with a CAD-upload quote flow, is available on the [templates page](/templates/).
 
+## Where to start if your current site is old
+
+Many manufacturers run on a site built ten years ago. You don't have to replace everything at once:
+
+1. **Capabilities and industries pages first.** They answer the first question buyers ask
+2. **A proper request-for-quote form** with file upload
+3. **The top 10 to 20 products** as catalogue pages with specs
+4. **Certifications and factory photos** on the homepage
+5. **The rest of the catalogue** in batches
+
+Each step gives buyers more reasons to send you a quote request instead of a competitor. Code Bunny manufacturing sites start from $699, and catalogue integrations with your ERP or inventory are scoped separately. See [manufacturing and B2B websites](/industries/manufacturing/).
+
 ## Frequently asked questions
 
 ### Should manufacturers show prices?
@@ -342,6 +362,7 @@ desc: How personal trainers and fitness coaches can build a website that wins cl
 cat: local
 kw: personal trainer website, fitness coach website, fitness website design, online coaching website
 takeaways: Lead with the result your clients want, not your certifications | Transformations and testimonials are your strongest proof | Offer one clear first step, such as a free consultation or trial session | Online programmes and memberships can be sold directly from your site
+updated: 2026-12-12
 ---
 Personal training is sold on belief: the client has to believe change is possible for them and that you're the person to get them there. Your website builds that belief with proof, personality and a simple way to start.
 
@@ -432,6 +453,17 @@ Energetic and confident, with strong photography. High contrast, bold type and p
 - Terms for online programmes
 - Privacy policy
 - Consent for before-and-after images
+
+## A simple launch plan
+
+You don't need everything on day one. A good order is:
+
+1. **Week 1:** homepage, one page per offer, an about page and a booking link
+2. **Week 2:** transformations with client permission, reviews, and your Google Business Profile linked
+3. **Month 2:** a lead magnet such as a free starter plan, and a short email sequence
+4. **Month 3 onwards:** one helpful article or video a month answering what clients ask you in the gym
+
+Each step makes the next one work better. A site with clear offers and a booking button will out-earn a beautiful site with neither. If you also sell programmes online, see [custom software and apps](/services/software-development/) for member areas and payments.
 
 ## Frequently asked questions
 

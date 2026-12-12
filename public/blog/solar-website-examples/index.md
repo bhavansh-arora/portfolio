@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/solar-website-examples/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Solar & Energy · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-12 · Topic: Solar & Energy · 3 min read
 
 > Five solar company websites from Ireland, Canada, the USA and New Zealand, with a breakdown of the design and lead-generation ideas worth borrowing.
 
@@ -57,6 +57,12 @@ A premium lead-generation design with a ZIP-code savings and emissions calculato
 ## How to use these examples
 
 Decide which approach fits your market. Is your edge local roots, grant expertise, premium products or breadth of services? Lead with that. Then make sure the essentials from how to build a solar company website (/blog/solar-company-website-guide/) are covered.
+
+## What these sites cost
+
+Sites like these come from a small studio, not a big agency. A custom solar site usually costs $700 to $10,000 depending on calculators, grant journeys and how many towns need their own page. Code Bunny solar sites start from $699, including a year of hosting and maintenance, on-page SEO and a site editor. The full breakdown is in how much does a solar company website cost? (/blog/solar-company-website-cost/)
+
+If your current site gets visitors but few quotes, run it against the 12 signs your solar website is losing quotes (/blog/solar-website-losing-quotes/) before you decide whether to fix it or rebuild it.
 
 ## Frequently asked questions
 

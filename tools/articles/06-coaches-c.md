@@ -101,6 +101,7 @@ desc: What a career coach website needs to attract and convert professionals: ni
 cat: coaches
 kw: career coach website, career coaching website, career transition coach, job search coach website
 takeaways: Career clients want tangible outcomes, so lead with results | Niche by industry, career stage or transition type | LinkedIn drives most traffic, so your site must match your profile | Show a clear process from first call to new role
+updated: 2026-12-12
 ---
 Career coaching clients are usually motivated and measurable. They want a new role, a promotion, a pivot or the confidence to ask for more. That makes your website easier to write than most coaching sites, as long as you're specific.
 
@@ -181,6 +182,12 @@ Embed a calendar, ask two questions (current role and what they want to change),
 ## B2B: outplacement and corporate programmes
 
 If you work with employers, add a separate page for organisations with case studies, the outcomes you measure and an enquiry form for HR. Corporate buyers need different proof from individual clients.
+
+## What a career coaching website costs
+
+A career coach can start with a simple, clear site: a homepage that names who you help, a page per service, an about page that matches your LinkedIn, and a booking link. That's enough to start converting the people who find you through LinkedIn and referrals.
+
+Expect to pay from a few hundred dollars for a template to a few thousand for a custom personal brand. Code Bunny coaching sites start from $699, including a year of hosting and maintenance. See [how much a coaching website costs](/blog/coaching-website-cost/) for the full comparison, and if you also sell to companies, our [consultant website guide](/blog/consultant-website/) covers B2B buyers.
 
 ## Frequently asked questions
 

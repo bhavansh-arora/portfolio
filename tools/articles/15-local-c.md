@@ -107,6 +107,7 @@ desc: How to add online booking to a small business website: choosing a tool, em
 cat: local
 kw: online booking system, add booking to website, appointment scheduling small business, online appointments
 takeaways: Online booking captures customers outside business hours | Choose a tool that fits your industry and syncs with your calendar | Embed booking on your own site and keep the path to two or three taps | Deposits and automated reminders cut no-shows significantly
+updated: 2026-12-12
 ---
 A large share of appointments are booked outside working hours, when nobody's answering the phone. Online booking means those customers can commit there and then, while you're with a client, at dinner or asleep.
 
@@ -189,6 +190,17 @@ Off-the-shelf tools suit most businesses. A custom flow makes sense when you nee
 ## Measure it
 
 Track how many visitors start a booking and how many complete it. If many abandon, shorten the flow or reconsider the deposit amount.
+
+## How to know it's working
+
+Booking online should mean fewer calls and more appointments. Check these numbers a month after launch:
+
+- **Share of bookings made online** compared with by phone
+- **Drop-off between viewing a service and confirming a booking.** A big drop usually means too many steps or a surprise fee
+- **No-show rate** before and after reminders were switched on
+- **Time your team spends on the phone** taking bookings
+
+If online bookings are low, look first at where the button is. A booking link hidden in the menu gets far fewer clicks than one in the header of every page. For salons and spas, see [salon and spa websites](/industries/salons-spas/); for clinics, see [dental and clinic websites](/industries/dentists-clinics/).
 
 ## Frequently asked questions
 
@@ -301,6 +313,7 @@ desc: How to build a barbershop website with the right attitude: online booking,
 cat: local
 kw: barbershop website, barber website design, barber shop online booking, barbershop marketing
 takeaways: Booking, prices and location are what clients need most | A strong visual identity sets a barbershop apart | Barber profiles with their own booking links help clients find their person | Google Business Profile reviews bring in walk-ins and new regulars
+updated: 2026-12-12
 ---
 A barbershop is a brand as much as a service. The best shops have a look, a sound and a feel, and their website should carry it. It also has to do the practical job: let someone book a fade at 11pm on a Sunday for Tuesday afternoon.
 
@@ -371,6 +384,12 @@ Nearly every visitor is on a phone, often coming from Instagram. Big buttons, fa
 ## Instagram and your website
 
 Instagram shows the work. The website turns interest into bookings and shows up on Google. Link them: booking link in your bio, feed highlights on your site.
+
+## What a barbershop website costs
+
+A DIY builder costs little upfront but takes your evenings, and most templates look the same as the shop down the road. A small studio will usually charge from a few hundred to a couple of thousand dollars for a custom site with booking connected.
+
+Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our [salon and barbershop websites](/industries/salons-spas/) for real and sample designs.
 
 ## Frequently asked questions
 

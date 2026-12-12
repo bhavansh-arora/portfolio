@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/school-education-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-12 · Topic: Local Business · 3 min read
 
 > What schools, tutoring centres and training providers need from a website: clear programmes, online enrolment, trust signals and parent-friendly design.
 
@@ -98,6 +98,12 @@ Friendly and energetic for younger audiences; calm and credible for professional
 ## Portals and platforms
 
 Larger providers may need student logins, learning management or credentialing. That's custom software territory; see our software development service (/services/software-development/).
+
+## What it costs, and what to build first
+
+A small learning centre can start with a clear site: programmes, fees, teachers, an enrolment form and a calendar. Online payments, waitlists and parent portals can come later.
+
+Budget for three things: the build, a year of hosting and updates, and someone keeping term dates and fees current. Out-of-date dates are the fastest way to lose a parent's trust. Code Bunny education sites start from $699 with a site editor so you can update dates and fees yourself; enrolment portals and dashboards are quoted separately. See our education websites (/industries/education/), including Dance Cart's online enrolment.
 
 ## Frequently asked questions
 

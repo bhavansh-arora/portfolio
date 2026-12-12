@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/manufacturer-website-b2b/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-12 · Topic: Local Business · 3 min read
 
 > How manufacturers and industrial suppliers can use their website to generate quote requests: capabilities, product catalogs, proof of quality and RFQ forms.
 
@@ -104,6 +104,18 @@ Industrial doesn't have to mean dated. A precise, modern design signals a precis
 ## A ready-made option
 
 Torvane Manufacturing, our CNC and manufacturing site with a CAD-upload quote flow, is available on the templates page (/templates/).
+
+## Where to start if your current site is old
+
+Many manufacturers run on a site built ten years ago. You don't have to replace everything at once:
+
+1. **Capabilities and industries pages first.** They answer the first question buyers ask
+2. **A proper request-for-quote form** with file upload
+3. **The top 10 to 20 products** as catalogue pages with specs
+4. **Certifications and factory photos** on the homepage
+5. **The rest of the catalogue** in batches
+
+Each step gives buyers more reasons to send you a quote request instead of a competitor. Code Bunny manufacturing sites start from $699, and catalogue integrations with your ERP or inventory are scoped separately. See manufacturing and B2B websites (/industries/manufacturing/).
 
 ## Frequently asked questions
 
