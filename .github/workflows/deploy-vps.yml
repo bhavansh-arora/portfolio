@@ -16,6 +16,8 @@ on:
   push:
     branches: ["main"]
   workflow_dispatch:
+  # Lets publish-scheduled.yml deploy right after it commits a rebuild (its push can't trigger this file).
+  workflow_call:
 
 permissions:
   contents: read

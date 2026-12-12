@@ -11,7 +11,7 @@ Article file format (several articles per file):
     date: 2026-11-16            (optional)
     ---
     Markdown body. Supports ## / ###, paragraphs, - lists, 1. lists, > callouts,
-    **bold**, *italic*, [links](/url), `code`, | tables |, and shortcodes:
+    **bold**, *italic*, [links](/url), `code`, ``` fenced blocks ```, | tables |, and shortcodes:
       [[cta]]                 inline free-preview call to action
       [[audit]]               inline free SEO audit call to action
       [[work:slug,slug]]      embed live portfolio projects
@@ -103,6 +103,13 @@ def render(body, shortcode):
         ln = lines[i].rstrip()
         if not ln.strip():
             flush(); i += 1; continue
+        if ln.startswith("```"):
+            flush()
+            code, i = [], i + 1
+            while i < len(lines) and not lines[i].rstrip().startswith("```"):
+                code.append(lines[i].rstrip()); i += 1
+            out.append('<pre class="code-block"><code>' + html.escape("\n".join(code), quote=False) + "</code></pre>")
+            i += 1; continue
         m = re.match(r"^\[\[(.+?)\]\]$", ln.strip())
         if m:
             flush(); out.append(shortcode(m.group(1))); i += 1; continue

@@ -32,7 +32,10 @@ THEME_COLOR = {"heritage": "#0b1628", "bordeaux": "#1e0b12", "forest": "#0c1a15"
 COLOR_SCHEME = "light" if SITE.get("theme") == "brand" else "dark"
 SVC_BLOG = {"website-design": ["strategy", "design"], "seo": ["seo"], "website-redesign": ["design", "strategy"], "ecommerce": ["tech"], "mobile-app-development": ["tech"], "software-development": ["tech"]}
 IND_BLOG = {"coaches": "coaches", "photographers": "photographers", "solar": "solar", "local-business": "local"}
-ARTICLES = load_articles()
+# Articles dated in the future stay out of every page, feed and sitemap until that day (UTC).
+# .github/workflows/publish-scheduled.yml rebuilds and deploys each morning when one comes due.
+ALL_ARTICLES = load_articles()
+ARTICLES = [a for a in ALL_ARTICLES if a["date"] <= datetime.datetime.now(datetime.timezone.utc).date().isoformat()]
 
 esc = html.escape
 
@@ -1189,7 +1192,10 @@ def build_blog():
 </div></section>
 {cta_block()}"""
     blog_schema = {"@type": "Blog", "@id": BASE + "/blog/#blog", "name": "Code Bunny Blog", "url": BASE + "/blog/", "publisher": {"@id": ORG_ID}, "inLanguage": "en",
-                   "blogPost": [{"@type": "BlogPosting", "headline": a["title"], "url": f"{BASE}/blog/{a['slug']}/", "datePublished": a["date"]} for a in ARTICLES]}
+                   "blogPost": [{"@type": "BlogPosting", "@id": f"{BASE}/blog/{a['slug']}/#article", "headline": a["title"], "url": f"{BASE}/blog/{a['slug']}/",
+                                "image": f"{BASE}/assets/img/og/blog/{a['slug']}.jpg" if has_og(a) else f"{BASE}/assets/img/og/og-default.jpg",
+                                "datePublished": a["date"], "dateModified": a["updated"],
+                                "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/"}} for a in ARTICLES]}
     page("/blog/", body, title="Blog: Website, SEO & Lead Generation Guides", desc=f"{len(ARTICLES)} free, practical guides on small business websites, SEO, AI search, web design and lead generation from the Code Bunny studio.", schema=[crumbs_schema([("Home", "/"), ("Blog", "/blog/")]), blog_schema], active="/blog/")
 
     # RSS

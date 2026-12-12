@@ -1,0 +1,67 @@
+name: Publish scheduled articles
+
+# Articles in tools/articles/*.md with a future `date:` are left out of the site until that day (UTC).
+# Every morning this checks whether one has come due. If so it rebuilds public/, commits it and
+# deploys to the VPS. On days with nothing due it does nothing, so there are no empty commits.
+
+on:
+  schedule:
+    - cron: "17 6 * * *"   # 06:17 UTC daily (late night in the US, midday in India)
+  workflow_dispatch:
+
+concurrency:
+  group: "publish-scheduled"
+  cancel-in-progress: false
+
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: write
+    outputs:
+      changed: ${{ steps.commit.outputs.changed }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+
+      - name: Find articles that are due but not live yet
+        id: due
+        run: |
+          cd tools
+          python3 - <<'PY' >> "$GITHUB_OUTPUT"
+          import datetime, os
+          from blog import load_articles
+          today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+          due = [a["slug"] for a in load_articles()
+                 if a["date"] <= today and not os.path.exists(f"../public/blog/{a['slug']}/index.html")]
+          print("slugs=" + " ".join(due))
+          print("any=" + ("true" if due else "false"))
+          PY
+
+      - name: Rebuild the site
+        if: steps.due.outputs.any == 'true'
+        run: |
+          echo "Publishing: ${{ steps.due.outputs.slugs }}"
+          python3 tools/build.py
+
+      - name: Commit and push
+        id: commit
+        if: steps.due.outputs.any == 'true'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A public
+          if git diff --cached --quiet; then
+            echo "changed=false" >> "$GITHUB_OUTPUT"; exit 0
+          fi
+          git commit -q -m "Publish scheduled articles: ${{ steps.due.outputs.slugs }}"
+          git push origin HEAD:main
+          echo "changed=true" >> "$GITHUB_OUTPUT"
+
+  deploy:
+    needs: publish
+    if: needs.publish.outputs.changed == 'true'
+    uses: ./.github/workflows/deploy-vps.yml
+    secrets: inherit
