@@ -1902,3 +1902,4 @@ html[data-theme="brand"].foot-reveal main{background:var(--ink);box-shadow:0 50p
 
 /* inner-page hero compositions: lighter shadows around the dark frames */
 html[data-theme="brand"] .ph-f3{box-shadow:0 50px 90px -40px rgba(60,40,20,.5),0 0 0 1px rgba(242,146,40,.12)}
+html[data-theme="brand"] .seal .seal-bg{fill:rgba(var(--ink-rgb),.88);stroke:rgba(242,146,40,.45)}
