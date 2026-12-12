@@ -63,7 +63,7 @@ Choose stories from clients who fit the niche. People look for someone like them
 
 ### Your content
 
-Articles, lead magnets and social posts all speak to the same person.
+Articles, lead magnets (/blog/lead-magnets-for-coaches/) and social posts all speak to the same person.
 
 ## Examples of clear positioning
 
@@ -78,13 +78,13 @@ You won't. Niching is about marketing focus, not a rule about who you can work w
 ## How to find your niche
 
 1. **Look at your best clients.** Who did you love working with and get great results for? What did they have in common?
-2. **Look at your own story.** Many coaches serve a past version of themselves.
+2. **Look at your own story.** Many coaches (/industries/coaches/) serve a past version of themselves.
 3. **Check demand.** Are people searching for it and paying for it?
 4. **Test.** Change your headline and LinkedIn bio for 90 days and see who shows up.
 
 ## Signs your positioning is working
 
-- Discovery calls start with "I read your site and it felt like you were describing me"
+- Discovery calls (/blog/discovery-call-booking-funnel/) start with "I read your site and it felt like you were describing me"
 - Referrals arrive pre-sold
 - You stop competing on price
 - Writing content gets easier

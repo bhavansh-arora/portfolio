@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 - Each film deserves a page with the story, the venue and stills
 - Explain your packages and deliverables clearly because couples don't know film jargon
 
-Film is the most emotional medium a wedding vendor has, and the hardest to present online. Video files are heavy, autoplay is unreliable and a single badly embedded player can add seconds to your load time. Get it right, though, and nothing sells better.
+Film is the most emotional medium a wedding vendor has, and the hardest to present online. Video files are heavy, autoplay is unreliable and a single badly embedded player can add seconds to your load time (/blog/core-web-vitals-explained/). Get it right, though, and nothing sells better.
 
 ## The hero: motion without the wait
 
@@ -48,7 +48,7 @@ Don't just list embeds on one page. Give your best films their own pages with:
 - A handful of stills (frame grabs work beautifully)
 - A call to action
 
-These pages rank for venue searches the same way photographers' blog posts do. See venue pages (/blog/venue-pages-for-photographers/).
+These pages rank for venue searches the same way photographers (/industries/photographers/)' blog posts do. See venue pages (/blog/venue-pages-for-photographers/).
 
 ## Explain what couples are buying
 
@@ -80,8 +80,8 @@ Never autoplay audio. Let couples choose. On film pages, mention that the film i
 - Homepage targeting "[city] wedding videographer"
 - Film pages with venue names
 - Text on every page: Google can't watch your film
-- Video schema markup so films can appear in video results
-- A Google Business Profile with reviews
+- Video schema markup (/blog/schema-markup-guide/) so films can appear in video results
+- A Google Business Profile (/blog/google-business-profile-optimization/) with reviews
 
 The principles in SEO for wedding photographers (/blog/wedding-photographer-seo/) apply almost exactly.
 

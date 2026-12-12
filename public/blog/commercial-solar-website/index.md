@@ -37,7 +37,7 @@ Total kW or MW installed, number of commercial clients, sectors served, accredit
 
 ### Who it's for
 
-Manufacturing, warehousing, retail, hospitality, offices, schools. Short sections or tabs for each, with relevant examples.
+Manufacturing, warehousing, retail, hospitality, offices, schools (/industries/education/). Short sections or tabs for each, with relevant examples.
 
 ### The financial case
 
@@ -114,7 +114,7 @@ If you develop solar farms or work with landowners, that's a third audience with
 
 ## SEO for commercial solar
 
-Target "commercial solar installers [region]", "solar for farms [country]" and sector terms like "solar for warehouses". Volume is lower than residential, but each lead is worth far more. See SEO for solar companies (/blog/solar-seo/).
+Target "commercial solar installers (/industries/solar/) [region]", "solar for farms [country]" and sector terms like "solar for warehouses". Volume is lower than residential, but each lead is worth far more. See SEO for solar companies (/blog/solar-seo/).
 
 ## Frequently asked questions
 

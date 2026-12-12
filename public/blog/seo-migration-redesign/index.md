@@ -68,8 +68,8 @@ For pages that rank:
 
 ### 8. Carry over technical elements
 
-- Title tags and meta descriptions
-- Schema markup
+- Title tags (/blog/title-tags-meta-descriptions/) and meta descriptions
+- Schema markup (/blog/schema-markup-guide/)
 - Canonical tags
 - Image alt text
 - Analytics and tag manager code
@@ -112,7 +112,7 @@ Fix 404s by adding missing redirects.
 
 ### 16. Update external links you control
 
-Google Business Profile, social profiles, directory listings, email signatures.
+Google Business Profile (/blog/google-business-profile-optimization/), social profiles, directory listings, email signatures.
 
 ### 17. Compare with benchmarks
 

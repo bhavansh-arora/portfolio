@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3
 - Showing a price or starting price improves the quality of enquiries
 - Every package should end with the same call to action
 
-Your packages page (often called "Work with me") is where interest turns into intent. Done well, it means people arrive at the discovery call already knowing what they want. Done badly, it's a list of session counts that leaves them more confused than before.
+Your packages page (often called "Work with me") is where interest turns into intent. Done well, it means people arrive at the discovery call (/blog/discovery-call-booking-funnel/) already knowing what they want. Done badly, it's a list of session counts that leaves them more confused than before.
 
 ## Sell the outcome, then the logistics
 
@@ -70,7 +70,7 @@ Whatever you choose, never make visitors feel foolish for asking. "Investment is
 3. A "how it works" strip: call, choose, start
 4. Testimonials
 5. FAQ
-6. Final call to action
+6. Final call to action (/blog/call-to-action-examples/)
 
 You can see tiered offers presented clearly on sites like these:
 
@@ -88,7 +88,7 @@ You can see tiered offers presented clearly on sites like these:
 Usually not as your main offer. Transformation takes time, and single sessions attract people who aren't committed. A paid one-off "intensive" can work as an entry point.
 
 ### How do I price coaching packages?
-Start from the value of the outcome to your client and what comparable coaches in your niche charge, then test. Raising prices as demand grows is normal.
+Start from the value of the outcome to your client and what comparable coaches (/industries/coaches/) in your niche charge, then test. Raising prices as demand grows is normal.
 
 ### Where should the packages page sit in my menu?
 In the main navigation, labelled plainly: "Work with me", "Coaching" or "Programmes".

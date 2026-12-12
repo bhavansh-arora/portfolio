@@ -74,7 +74,7 @@ Your profile and website reinforce each other. Make sure your site:
 
 - States your location in the title and headline
 - Has matching contact details in the footer
-- Includes local business schema ([schema guide](/blog/schema-markup-guide/))
+- Includes [local business](/industries/local-business/) schema ([schema guide](/blog/schema-markup-guide/))
 - Has pages for the areas you serve
 
 ## What moves you up the map
@@ -104,7 +104,7 @@ No. Service-area businesses are fully supported. Hide your address and list wher
 More than your nearest competitors, with a steady flow of new ones. Recency matters as much as total count.
 
 ### Can I have profiles in several cities?
-Only where you have a genuine, staffed location. Use service areas and location pages on your site for the rest.
+Only where you have a genuine, staffed location. Use service areas and [location pages](/blog/local-landing-pages/) on your site for the rest.
 
 === wedding-photographer-about-page
 title: Writing a Wedding Photographer About Page Couples Connect With
@@ -113,7 +113,7 @@ cat: photographers
 kw: wedding photographer about page, photographer bio, about page photography website, how to write photographer about me
 takeaways: Couples are choosing a person to spend their wedding day with, so show them one | Lead with how you work and what it feels like, then your story | Use real photos of you, ideally at work | End with an invitation to get in touch
 ---
-A couple can find a hundred photographers whose work they like. They book the one they'd be happy to have beside them for twelve hours on the most emotional day of their lives. Your about page is where that choice gets made.
+A couple can find a hundred [photographers](/industries/photographers/) whose work they like. They book the one they'd be happy to have beside them for twelve hours on the most emotional day of their lives. Your about page is where that choice gets made.
 
 ## What couples want to know
 
@@ -186,7 +186,7 @@ Three steps from enquiry to gallery remove uncertainty:
 - A life story in chronological order
 - Gear lists
 - Third-person bios for a one-person business
-- No call to action
+- No [call to action](/blog/call-to-action-examples/)
 
 ## Frequently asked questions
 
@@ -206,7 +206,7 @@ cat: photographers
 kw: squarespace for photographers, showit vs custom website, photography website platform, custom website for photographers
 takeaways: Templates are a sensible start when you're new and still finding your style | Custom wins on speed, uniqueness and SEO control, which matter most in competitive cities | The biggest cost of a template is looking like everyone else | Switching platforms is safe if redirects are handled properly
 ---
-Most wedding photographers start on Squarespace, Showit, Pixieset or a similar builder, and for good reason: they're affordable, attractive and quick to set up. The question isn't whether they're good. It's whether they're still the right tool once your business depends on standing out.
+Most [wedding photographers](/industries/photographers/) start on [Squarespace](/blog/custom-website-vs-wix-squarespace/), Showit, Pixieset or a similar builder, and for good reason: they're affordable, attractive and quick to set up. The question isn't whether they're good. It's whether they're still the right tool once your business depends on standing out.
 
 ## The quick comparison
 
@@ -233,7 +233,7 @@ If you're in your first couple of seasons, use a template and spend your money o
 
 ### Sameness
 
-Popular photography templates are used by thousands of studios. When a couple has five tabs open and three share a layout, your work has to do all the differentiating.
+Popular photography [templates](/templates/) are used by thousands of studios. When a couple has five tabs open and three share a layout, your work has to do all the differentiating.
 
 ### Speed
 
@@ -281,7 +281,7 @@ Moving platforms is safe when done properly:
 1. List every existing URL
 2. Redirect each to its new equivalent
 3. Keep page titles and content that already rank
-4. Resubmit your sitemap in Search Console
+4. Resubmit your sitemap in [Search Console](/blog/google-search-console-guide/)
 
 Full process in [how to redesign without losing SEO](/blog/seo-migration-redesign/).
 
@@ -298,7 +298,7 @@ Showit offers more design freedom; Squarespace is simpler. Both are solid templa
 A site that's faster, more distinctive and better optimised usually converts more visitors. The work still has to be good.
 
 ### Can I see what custom would look like before deciding?
-Yes. We'll design a [free preview](/free-website-preview/) of your homepage to compare with your current site.
+Yes. We'll design a [free preview](/free-website-preview/) of [your homepage](/blog/homepage-design-best-practices/) to compare with your current site.
 
 === reviews-for-wedding-vendors
 title: How Wedding Vendors Can Get More Reviews (Without Feeling Awkward)
@@ -341,7 +341,7 @@ Not six months later when the glow has faded.
 
 ### 1. Get your direct link
 
-In your Google Business Profile, choose "Ask for reviews" and copy the short link. It opens the review box directly.
+In your [Google Business Profile](/blog/google-business-profile-optimization/), choose "Ask for reviews" and copy the short link. It opens the review box directly.
 
 ### 2. Send a personal message
 
@@ -387,7 +387,7 @@ A calm reply to a critical review often builds more trust than a perfect record.
 - Screenshot heartfelt messages (with permission)
 - Share on Instagram stories
 
-Sometimes the most convincing review is a casual one. After we launched Dan Reynolds Photography's site, his WhatsApp said simply: "I got a lot of compliments on it." We put it on our homepage.
+Sometimes the most convincing review is a casual one. After we launched Dan Reynolds Photography's site, his [WhatsApp](/blog/whatsapp-for-business-website/) said simply: "I got a lot of compliments on it." We put it on our homepage.
 
 ## What not to do
 
@@ -405,4 +405,4 @@ More than the competitors who appear next to you in the map results, with new on
 Yes. A friendly anniversary message is a natural moment to ask.
 
 ### Should reviews go on my website?
-Definitely. Embed or quote them near your calls to action, and consider review schema so search engines understand them.
+Definitely. Embed or quote them near your [calls to action](/blog/call-to-action-examples/), and consider review schema so search engines understand them.

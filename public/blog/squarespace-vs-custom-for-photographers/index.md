@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 - The biggest cost of a template is looking like everyone else
 - Switching platforms is safe if redirects are handled properly
 
-Most wedding photographers start on Squarespace, Showit, Pixieset or a similar builder, and for good reason: they're affordable, attractive and quick to set up. The question isn't whether they're good. It's whether they're still the right tool once your business depends on standing out.
+Most wedding photographers (/industries/photographers/) start on Squarespace (/blog/custom-website-vs-wix-squarespace/), Showit, Pixieset or a similar builder, and for good reason: they're affordable, attractive and quick to set up. The question isn't whether they're good. It's whether they're still the right tool once your business depends on standing out.
 
 ## The quick comparison
 
@@ -39,7 +39,7 @@ If you're in your first couple of seasons, use a template and spend your money o
 
 ### Sameness
 
-Popular photography templates are used by thousands of studios. When a couple has five tabs open and three share a layout, your work has to do all the differentiating.
+Popular photography templates (/templates/) are used by thousands of studios. When a couple has five tabs open and three share a layout, your work has to do all the differentiating.
 
 ### Speed
 
@@ -83,7 +83,7 @@ Moving platforms is safe when done properly:
 1. List every existing URL
 2. Redirect each to its new equivalent
 3. Keep page titles and content that already rank
-4. Resubmit your sitemap in Search Console
+4. Resubmit your sitemap in Search Console (/blog/google-search-console-guide/)
 
 Full process in how to redesign without losing SEO (/blog/seo-migration-redesign/).
 
@@ -100,7 +100,7 @@ Showit offers more design freedom; Squarespace is simpler. Both are solid templa
 A site that's faster, more distinctive and better optimised usually converts more visitors. The work still has to be good.
 
 ### Can I see what custom would look like before deciding?
-Yes. We'll design a free preview (/free-website-preview/) of your homepage to compare with your current site.
+Yes. We'll design a free preview (/free-website-preview/) of your homepage (/blog/homepage-design-best-practices/) to compare with your current site.
 
 ---
 

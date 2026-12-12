@@ -19,7 +19,7 @@ That's why venue pages are the best-kept secret in wedding SEO.
 ## Why they work
 
 - **High intent.** These couples are booking vendors now.
-- **Low competition.** Hundreds of photographers fight for "Chicago wedding photographer". A handful compete for each venue.
+- **Low competition.** Hundreds of photographers (/industries/photographers/) fight for "Chicago wedding photographer". A handful compete for each venue.
 - **Relevance.** Seeing their actual venue through your lens is the most persuasive portfolio possible.
 - **Relationships.** Venues love and share good content about themselves.
 
@@ -59,7 +59,7 @@ Aim for 600 to 1,200 words of genuinely useful advice. This is what separates a 
 - Venue name and town in the first paragraph
 - Descriptive image file names and alt text (image SEO guide (/blog/image-seo/))
 - A link to the venue's own website
-- Internal links to and from related posts
+- Internal links (/blog/internal-linking-guide/) to and from related posts
 - Fast loading despite many images (photography website speed (/blog/photography-website-speed/))
 
 ## Getting links and referrals from the page

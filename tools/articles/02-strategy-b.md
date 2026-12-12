@@ -13,8 +13,8 @@ Work through it in order. Each phase builds on the one before.
 ## Phase 1: Before you touch anything
 
 1. **Write down the goal.** "Look more modern" isn't a goal. "Increase enquiries from 6 to 15 a month" is.
-2. **Benchmark current performance.** Record monthly visitors, enquiries, top landing pages and conversion rate from your analytics.
-3. **Export your rankings.** In Google Search Console, export the queries and pages report for the last 12 months. These are the pages you must protect.
+2. **Benchmark current performance.** Record monthly visitors, enquiries, top [landing pages](/blog/landing-page-vs-website/) and conversion rate from your analytics.
+3. **Export your rankings.** In Google [Search Console](/blog/google-search-console-guide/), export the queries and pages report for the last 12 months. These are the pages you must protect.
 4. **Crawl the existing site.** Use a free tool like Screaming Frog (up to 500 URLs) to list every URL, title and meta description.
 5. **List what works.** Pages that rank, copy that converts, photos customers mention. Keep them.
 6. **List what doesn't.** Confusing navigation, dead pages, outdated services.
@@ -31,7 +31,7 @@ Work through it in order. Each phase builds on the one before.
 ## Phase 3: Content and design
 
 13. **Rewrite the homepage headline.** It should say what you do, for whom and where, in one line.
-14. **Give every page one job.** One primary call to action per page.
+14. **Give every page one job.** One primary [call to action](/blog/call-to-action-examples/) per page.
 15. **Update proof.** Fresh testimonials, current review counts, recent work.
 16. **Keep ranking content.** If a page ranks, improve its copy rather than replacing it wholesale.
 17. **Optimise images.** Export in WebP at the size they'll be displayed. Our [image SEO guide](/blog/image-seo/) covers this.
@@ -96,7 +96,7 @@ Here's what to include, in priority order.
 
 ### 1. Home
 
-Your homepage has about five seconds to answer three questions: what do you do, who is it for, and what should I do next? It needs a clear headline, one strong image, proof you're trustworthy and a prominent call to action. Everything else is supporting detail. We break it down in [homepage design best practices](/blog/homepage-design-best-practices/).
+Your homepage has about five seconds to answer three questions: what do you do, who is it for, and what should I do next? It needs a clear headline, one strong image, proof you're trustworthy and a prominent [call to action](/blog/call-to-action-examples/). Everything else is supporting detail. We break it down in [homepage design best practices](/blog/homepage-design-best-practices/).
 
 ### 2. About
 
@@ -251,7 +251,7 @@ Hosting, maintenance, licences. Ask for all recurring fees in writing and what h
 
 ### 13. How will the site be optimised for search?
 
-Listen for specifics: page speed, title tags, schema markup, redirects from your old site, Search Console setup. "We do SEO" isn't an answer. Use our [technical SEO checklist](/blog/technical-seo-checklist/) to judge what you're told.
+Listen for specifics: [page speed](/blog/core-web-vitals-explained/), [title tags](/blog/title-tags-meta-descriptions/), [schema markup](/blog/schema-markup-guide/), redirects from your old site, Search Console setup. "We do SEO" isn't an answer. Use our [technical SEO checklist](/blog/technical-seo-checklist/) to judge what you're told.
 
 ### 14. Can I update the site myself?
 
@@ -319,7 +319,7 @@ Hosting is the server where your website's files live. You don't need to own a s
 
 ### 3. The code and design
 
-When you pay for a custom website, your contract should say you own the finished work: the code, the design files and any custom graphics. Some agencies license it to you instead, meaning you can use it only while you keep paying them.
+When you pay for a [custom website](/services/website-design/), your contract should say you own the finished work: the code, the design files and any custom graphics. Some agencies license it to you instead, meaning you can use it only while you keep paying them.
 
 ### 4. The content
 

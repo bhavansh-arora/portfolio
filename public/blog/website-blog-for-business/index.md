@@ -20,7 +20,7 @@ Here's how to tell which you are.
 
 ### Bring search traffic
 
-Each article can rank for questions your customers ask. A solar installer's guide to local grants. A photographer's guide to a wedding venue. A coach's article on changing careers at 40. People find the article, then find you.
+Each article can rank for questions your customers ask. A solar installer (/industries/solar/)'s guide to local grants. A photographer's guide to a wedding venue. A coach's article on changing careers at 40. People find the article, then find you.
 
 ### Build trust before the sale
 
@@ -36,7 +36,7 @@ AI assistants draw on clear, authoritative content when answering questions. Use
 
 ### Strengthen your whole site
 
-More relevant pages, more internal links, more reasons for other sites to link to you.
+More relevant pages, more internal links (/blog/internal-linking-guide/), more reasons for other sites to link to you.
 
 ## When a blog is worth it
 
@@ -100,12 +100,12 @@ Full method in how to write a blog post that ranks (/blog/how-to-write-a-blog-po
 
 Traffic alone doesn't pay the bills.
 
-- A relevant call to action in every post
-- A lead magnet for readers who aren't ready
+- A relevant call to action (/blog/call-to-action-examples/) in every post
+- A lead magnet (/blog/lead-magnets-for-coaches/) for readers who aren't ready
 - Clear links to service pages
 - A simple form at the end
 
-Every article on this site ends with an invitation to get a free website preview, because that's the next logical step for our readers.
+Every article on this site ends with an invitation to get a free website preview (/free-website-preview/), because that's the next logical step for our readers.
 
 ## Who writes it?
 

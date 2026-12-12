@@ -148,7 +148,7 @@ Your Google Business Profile is often the first thing a customer sees: before yo
 - [ ] **Secondary categories:** up to nine, only if they truly apply
 - [ ] **Address or service area:** hide your address if customers don't visit
 - [ ] **Phone number:** a local number that's answered
-- [ ] **Website:** your homepage, or the most relevant page for that location
+- [ ] **Website:** [your homepage](/blog/homepage-design-best-practices/), or the most relevant page for that location
 - [ ] **Hours:** including holidays and special hours
 - [ ] **Appointment or booking link**
 
@@ -168,7 +168,7 @@ Your Google Business Profile is often the first thing a customer sees: before yo
 
 ## Attributes
 
-- [ ] Accessibility, payment options, ownership attributes, amenities
+- [ ] [Accessibility](/blog/website-accessibility-basics/), payment options, ownership attributes, amenities
 - [ ] Anything customers filter by: "wheelchair accessible", "online appointments"
 
 ## Photos and video
@@ -211,7 +211,7 @@ Businesses with plenty of recent, real photos get more clicks, calls and directi
 ## Connect it to your website
 
 - [ ] Name, address and phone on your site match the profile exactly
-- [ ] Local business schema on your site ([how](/blog/schema-markup-guide/))
+- [ ] [Local business](/industries/local-business/) schema on your site ([how](/blog/schema-markup-guide/))
 - [ ] Embed the Google map on your contact page
 - [ ] Link to your profile from your site and ask for reviews there
 
@@ -252,7 +252,7 @@ cat: local
 kw: local landing pages, location pages seo, service area pages, city landing pages
 takeaways: Each page must offer something unique and useful about that location | Combine service and location in the title, heading and opening paragraph | Local proof, such as projects, reviews and photos, is what separates ranking pages from doorway pages | Start small with your most valuable areas
 ---
-If you serve more than one town, a single homepage can't rank everywhere. Local landing pages give each area its own page to match searches like "roof repair Peoria" or "life coach Vancouver". The catch: Google has seen millions of lazy versions and filters them out. Yours need to be genuinely useful.
+If you serve more than one town, a single homepage can't rank everywhere. Local [landing pages](/blog/landing-page-vs-website/) give each area its own page to match searches like "roof repair Peoria" or "life coach Vancouver". The catch: Google has seen millions of lazy versions and filters them out. Yours need to be genuinely useful.
 
 ## When you need them
 
@@ -344,7 +344,7 @@ Larger businesses sometimes build pages for every service in every location. Tha
 If you have several physical branches, each needs:
 
 - Its own page with unique content, team and photos
-- Its own Google Business Profile linking to that page
+- Its own [Google Business Profile](/blog/google-business-profile-optimization/) linking to that page
 - Its own reviews
 
 ## Measure

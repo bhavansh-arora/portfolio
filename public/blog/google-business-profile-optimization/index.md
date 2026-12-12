@@ -27,7 +27,7 @@ Your Google Business Profile is often the first thing a customer sees: before yo
 - [ ] **Secondary categories:** up to nine, only if they truly apply
 - [ ] **Address or service area:** hide your address if customers don't visit
 - [ ] **Phone number:** a local number that's answered
-- [ ] **Website:** your homepage, or the most relevant page for that location
+- [ ] **Website:** your homepage (/blog/homepage-design-best-practices/), or the most relevant page for that location
 - [ ] **Hours:** including holidays and special hours
 - [ ] **Appointment or booking link**
 
@@ -47,7 +47,7 @@ Your Google Business Profile is often the first thing a customer sees: before yo
 
 ## Attributes
 
-- [ ] Accessibility, payment options, ownership attributes, amenities
+- [ ] Accessibility (/blog/website-accessibility-basics/), payment options, ownership attributes, amenities
 - [ ] Anything customers filter by: "wheelchair accessible", "online appointments"
 
 ## Photos and video
@@ -88,7 +88,7 @@ Businesses with plenty of recent, real photos get more clicks, calls and directi
 ## Connect it to your website
 
 - [ ] Name, address and phone on your site match the profile exactly
-- [ ] Local business schema on your site (how (/blog/schema-markup-guide/))
+- [ ] Local business (/industries/local-business/) schema on your site (how (/blog/schema-markup-guide/))
 - [ ] Embed the Google map on your contact page
 - [ ] Link to your profile from your site and ask for reviews there
 

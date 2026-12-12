@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min r
 - Local proof, such as projects, reviews and photos, is what separates ranking pages from doorway pages
 - Start small with your most valuable areas
 
-If you serve more than one town, a single homepage can't rank everywhere. Local landing pages give each area its own page to match searches like "roof repair Peoria" or "life coach Vancouver". The catch: Google has seen millions of lazy versions and filters them out. Yours need to be genuinely useful.
+If you serve more than one town, a single homepage can't rank everywhere. Local landing pages (/blog/landing-page-vs-website/) give each area its own page to match searches like "roof repair Peoria" or "life coach Vancouver". The catch: Google has seen millions of lazy versions and filters them out. Yours need to be genuinely useful.
 
 ## When you need them
 
@@ -102,7 +102,7 @@ Larger businesses sometimes build pages for every service in every location. Tha
 If you have several physical branches, each needs:
 
 - Its own page with unique content, team and photos
-- Its own Google Business Profile linking to that page
+- Its own Google Business Profile (/blog/google-business-profile-optimization/) linking to that page
 - Its own reviews
 
 ## Measure

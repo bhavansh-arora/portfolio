@@ -32,13 +32,13 @@ It's one of the clearest signals to Google about what a page is about, and it's 
 
 - "Wedding Photographer in Chicago & Peoria | Dan Reynolds Photography"
 - "Emergency Plumber in Leeds, 24/7 Callouts | Harbour Plumbing"
-- "Website Design for Coaches | Code Bunny"
+- "Website Design for Coaches (/industries/coaches/) | Code Bunny"
 
 **Rules:**
 
 - **Under about 60 characters,** so it doesn't get cut off
 - **Main keyword near the start**
-- **Location** for local businesses
+- **Location** for local businesses (/industries/local-business/)
 - **Unique** for every page
 - **Readable.** Write for people, not a list of keywords.
 - **Brand at the end,** except on the homepage where it can lead
@@ -62,7 +62,7 @@ They don't influence rankings directly. They influence clicks, and more clicks m
 
 ### How to write them
 
-**Formula:** What the page offers + a reason to choose you + a call to action
+**Formula:** What the page offers + a reason to choose you + a call to action (/blog/call-to-action-examples/)
 
 - "Award-winning mortgage advice in Basingstoke for first-time buyers, remortgages and the self-employed. Free first consultation. 5.0 on Google from 186 reviews."
 - "Custom-designed, hand-coded websites that load fast and rank on Google. Get a free homepage preview from Code Bunny."
@@ -91,7 +91,7 @@ Google sometimes rewrites descriptions to match the search. A well-written one i
 ## How to check your current tags
 
 - Search `site:yourdomain.com` and scan the results
-- In Search Console, review pages with high impressions and low click-through rate; their titles and descriptions need work
+- In Search Console (/blog/google-search-console-guide/), review pages with high impressions and low click-through rate; their titles and descriptions need work
 - Use a crawler like Screaming Frog to list every title and description and spot duplicates or missing ones
 
 ## Improve click-through rate
@@ -104,7 +104,7 @@ Your on-page H1 should be closely related to the title tag but doesn't need to b
 
 ## Don't forget social sharing
 
-Open Graph tags control how your page looks when shared on Facebook, LinkedIn, WhatsApp and elsewhere: title, description and image. Set them alongside your SEO tags.
+Open Graph tags control how your page looks when shared on Facebook, LinkedIn, WhatsApp (/blog/whatsapp-for-business-website/) and elsewhere: title, description and image. Set them alongside your SEO tags.
 
 ## Frequently asked questions
 

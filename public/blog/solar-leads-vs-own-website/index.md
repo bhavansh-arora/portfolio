@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/solar-leads-vs-own-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Solar & Energy · 3 min read
+Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Solar & Energy · 4 min read
 
 > Shared solar leads cost $25 to $150 and exclusive ones up to $300. Here's how to compare that with leads from your own website, with a worked example.
 
@@ -41,7 +41,7 @@ Prices vary by state or region, how fresh the lead is, and how much the seller h
 
 Your website has an upfront cost and a small running cost, then every quote request it brings in is yours alone. The person has read your pages, seen your installs and chosen to contact you, so they usually arrive warmer than a bought lead.
 
-The catch is time. A new site takes a few months to rank for local searches like "solar installers [your town]", and it needs the right pages to do it: a page per service area, real reviews, a complete Google Business Profile and a quote form that's easy to finish. See solar lead generation: 15 ways to get more quote requests (/blog/solar-lead-generation/).
+The catch is time. A new site takes a few months to rank for local searches like "solar installers [your town]", and it needs the right pages to do it: a page per service area, real reviews, a complete Google Business Profile (/blog/google-business-profile-optimization/) and a quote form (/blog/solar-quote-form/) that's easy to finish. See solar lead generation: 15 ways to get more quote requests (/blog/solar-lead-generation/).
 
 ## A worked example
 

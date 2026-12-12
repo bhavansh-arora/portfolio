@@ -12,7 +12,7 @@ Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Apps, AI & E-commerce · 
 - Add up the hours a workaround costs before you decide what a build is worth
 - Own the code and the data, whoever builds it
 
-Small businesses run on subscriptions: a CRM, a booking tool, a spreadsheet, an email platform, an accounting app. Most of the time that's the right call. But at some point the gaps between those tools start costing real hours, and someone asks: should we just build our own?
+Small businesses run on subscriptions: a CRM, a booking tool (/blog/online-booking-for-small-business/), a spreadsheet, an email platform, an accounting app. Most of the time that's the right call. But at some point the gaps between those tools start costing real hours, and someone asks: should we just build our own?
 
 We build custom software and AI automation (/services/software-development/) for small businesses, and we run our own software products too. Here's how to decide.
 
@@ -81,7 +81,7 @@ We build automations, AI chatbots, dashboards, portals, web apps and mobile apps
 It depends on scope. A single automation or integration costs far less than a full platform. Start with the smallest build that removes a real workaround.
 
 ### Can you connect the tools we already use?
-Usually, yes: CRMs, Google Workspace, Stripe, Airtable, WhatsApp and most tools with an API.
+Usually, yes: CRMs, Google Workspace, Stripe (/blog/stripe-payments-website/), Airtable, WhatsApp (/blog/whatsapp-for-business-website/) and most tools with an API.
 
 ### Who owns the software you build?
 You do: full source code, accounts and data.

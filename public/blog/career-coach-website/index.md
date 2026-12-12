@@ -74,7 +74,7 @@ Each ranks on Google, shares well on LinkedIn and ends with an invitation to boo
 
 ## Lead magnets that work
 
-- CV or LinkedIn headline templates
+- CV or LinkedIn headline templates (/templates/)
 - A "stay or go" decision worksheet
 - Interview question bank
 - Salary negotiation scripts
@@ -86,7 +86,7 @@ Embed a calendar, ask two questions (current role and what they want to change),
 
 ## B2B: outplacement and corporate programmes
 
-If you work with employers, add a separate page for organisations with case studies, the outcomes you measure and an enquiry form for HR. Corporate buyers need different proof from individual clients.
+If you work with employers, add a separate page for organisations with case studies, the outcomes you measure and an enquiry form (/blog/contact-form-best-practices/) for HR. Corporate buyers need different proof from individual clients.
 
 ## What a career coaching website costs
 

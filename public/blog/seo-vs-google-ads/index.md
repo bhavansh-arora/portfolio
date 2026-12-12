@@ -91,7 +91,7 @@ They reinforce each other.
 
 ## Don't forget Local Services Ads and Maps
 
-For local businesses, Google's map results and Local Services Ads (where available) often sit above everything. A strong Google Business Profile (/blog/google-business-profile-optimization/) is essential either way.
+For local businesses (/industries/local-business/), Google's map results and Local Services Ads (where available) often sit above everything. A strong Google Business Profile (/blog/google-business-profile-optimization/) is essential either way.
 
 ## The thing both depend on
 
@@ -99,7 +99,7 @@ A click is only worth something if the page converts. Sending expensive traffic 
 
 Before spending more on traffic, make sure your site:
 
-- Loads fast on mobile
+- Loads fast (/blog/core-web-vitals-explained/) on mobile
 - Says clearly what you do and where
 - Shows proof
 - Has an obvious next step
@@ -108,7 +108,7 @@ See how to get more leads from your website (/blog/website-conversion-rate-optim
 
 ## Landing pages for ads
 
-Send ad clicks to a focused page that matches the ad, not your homepage. See landing page vs website (/blog/landing-page-vs-website/).
+Send ad clicks to a focused page that matches the ad, not your homepage (/blog/homepage-design-best-practices/). See landing page vs website (/blog/landing-page-vs-website/).
 
 ## Frequently asked questions
 

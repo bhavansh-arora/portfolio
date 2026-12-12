@@ -34,7 +34,7 @@ A call to action is the moment your website asks for something. Get it wrong and
 
 ### Add reassurance
 
-- Get a free website preview (no card required)
+- Get a free website preview (/free-website-preview/) (no card required)
 - Book a call (30 minutes, no pressure)
 - Request a quote (reply within 24 hours)
 
@@ -118,7 +118,7 @@ Change one element at a time (wording, colour, position) and compare enquiries o
 
 - **Forms** are CTAs: label them with what the visitor gets
 - **Phone numbers:** "Call us now on..." with tap-to-call
-- **WhatsApp:** "Message us on WhatsApp"
+- **WhatsApp:** "Message us on WhatsApp (/blog/whatsapp-for-business-website/)"
 - **Exit offers:** a gentle prompt for a guide before someone leaves
 
 For the bigger picture, see how to get more leads from your website (/blog/website-conversion-rate-optimization/).

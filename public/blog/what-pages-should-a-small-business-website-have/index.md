@@ -20,7 +20,7 @@ Here's what to include, in priority order.
 
 ### 1. Home
 
-Your homepage has about five seconds to answer three questions: what do you do, who is it for, and what should I do next? It needs a clear headline, one strong image, proof you're trustworthy and a prominent call to action. Everything else is supporting detail. We break it down in homepage design best practices (/blog/homepage-design-best-practices/).
+Your homepage has about five seconds to answer three questions: what do you do, who is it for, and what should I do next? It needs a clear headline, one strong image, proof you're trustworthy and a prominent call to action (/blog/call-to-action-examples/). Everything else is supporting detail. We break it down in homepage design best practices (/blog/homepage-design-best-practices/).
 
 ### 2. About
 

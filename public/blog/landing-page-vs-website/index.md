@@ -41,11 +41,11 @@ For nearly every established business, a website is the foundation.
 
 - You're running Google, Facebook or Instagram ads
 - You're launching a product, event or promotion
-- You're promoting a lead magnet or webinar
+- You're promoting a lead magnet (/blog/lead-magnets-for-coaches/) or webinar
 - You want to test an offer quickly
 - You're a new business validating an idea
 
-Sending ad traffic to your homepage wastes money. A homepage offers ten paths; a landing page offers one.
+Sending ad traffic to your homepage (/blog/homepage-design-best-practices/) wastes money. A homepage offers ten paths; a landing page offers one.
 
 ## Anatomy of a high-converting landing page
 

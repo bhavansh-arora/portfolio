@@ -59,7 +59,7 @@ Some people call. Some prefer a form. Many would rather message. Offer phone, fo
 
 ## 6. Speed up
 
-Each extra second of load time loses visitors, especially on mobile. Compress images, remove unneeded scripts and test on a real phone. See Core Web Vitals explained (/blog/core-web-vitals-explained/).
+Each extra second of load time loses visitors, especially on mobile. Compress images (/blog/image-seo/), remove unneeded scripts and test on a real phone. See Core Web Vitals explained (/blog/core-web-vitals-explained/).
 
 ## 7. Design for thumbs
 

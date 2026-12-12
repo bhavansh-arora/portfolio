@@ -26,7 +26,7 @@ The words you link with (anchor text) tell Google what the destination page is a
 
 ### Authority
 
-Links pass value. Your homepage usually has the most authority; linking from it to key pages shares that strength.
+Links pass value. Your homepage (/blog/homepage-design-best-practices/) usually has the most authority; linking from it to key pages shares that strength.
 
 ### Visitors
 
@@ -58,11 +58,11 @@ Decide which pages matter most (usually service pages and your contact or bookin
 
 ### 3. Link from strong pages
 
-In Search Console or analytics, find your most visited pages. Add links from them to pages you want to boost.
+In Search Console (/blog/google-search-console-guide/) or analytics, find your most visited pages. Add links from them to pages you want to boost.
 
 ### 4. Connect related content
 
-Group pages into topics. A solar installer might have a main "solar panels" page linked to and from pages on batteries, grants, costs and FAQs. This "hub and spoke" structure shows depth on a topic.
+Group pages into topics. A solar installer (/industries/solar/) might have a main "solar panels" page linked to and from pages on batteries, grants, costs and FAQs. This "hub and spoke" structure shows depth on a topic.
 
 ### 5. Add links when you publish
 

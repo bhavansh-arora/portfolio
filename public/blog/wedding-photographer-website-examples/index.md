@@ -12,13 +12,13 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 - All make it effortless to enquire from any page
 - Fast loading is designed in, not bolted on
 
-Templates have made wedding photography sites look increasingly alike. These six, all built by Code Bunny, show how much room there is to be distinctive while staying fast and easy to book.
+Templates (/templates/) have made wedding photography sites look increasingly alike. These six, all built by Code Bunny, show how much room there is to be distinctive while staying fast and easy to book.
 
 ## 1. Dan Reynolds Photography — Chicago & Peoria, Illinois
 
-A husband-and-wife photo and film team ranked among the top photographers in Illinois. The homepage opens with a golden-hour frame and the line "Moments you'll see again", then moves through portfolio, films and investment.
+A husband-and-wife photo and film team ranked among the top photographers (/industries/photographers/) in Illinois. The homepage opens with a golden-hour frame and the line "Moments you'll see again", then moves through portfolio, films and investment.
 
-**What works:** photo and film presented as one experience; a built-in editor and blog so the team can publish their own stories; location in the first line for local SEO.
+**What works:** photo and film presented as one experience; a built-in editor and blog so the team can publish their own stories; location in the first line for local SEO (/blog/local-seo-guide/).
 
 After launch, Dan told us: "I think the site looks great. I got a lot of compliments on it."
 
@@ -73,7 +73,7 @@ For the principles behind them, read how to build a wedding photographer website
 No, they're custom-coded, which is why they look distinct and load quickly.
 
 ### Can you build something like this for me?
-Yes. Tell us which you like and we'll design a free preview (/free-website-preview/) of your homepage.
+Yes. Tell us which you like and we'll design a free preview (/free-website-preview/) of your homepage (/blog/homepage-design-best-practices/).
 
 ### How long does a photography site take to build?
 Usually one to three weeks once we have your images and copy.

@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3
 - Promote it in your hero, mid-page and footer
 - Follow up with a short email series that leads to a discovery call
 
-Most people who visit your coaching website aren't ready to book a call today. A lead magnet gives them a useful first step and gives you permission to keep in touch until they are.
+Most people who visit your coaching website (/industries/coaches/) aren't ready to book a call today. A lead magnet gives them a useful first step and gives you permission to keep in touch until they are.
 
 The best ones share three traits: they're specific, they're quick to consume, and they give a real result.
 

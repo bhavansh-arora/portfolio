@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Website Strategy & Costs 
 - A clear brief and one decision-maker can halve the timeline
 - E-commerce and custom features add weeks, not days
 
-The honest answer: anywhere from a few days to a few months. A one-page site for a coach is a very different project from a 200-product online store. What matters more than the average is understanding which parts take time, and which of those you control.
+The honest answer: anywhere from a few days to a few months. A one-page site for a coach is a very different project from a 200-product online store (/services/ecommerce/). What matters more than the average is understanding which parts take time, and which of those you control.
 
 ## Typical timelines by project type
 
@@ -35,7 +35,7 @@ A conversation about your business, customers, competitors and goals. The output
 
 ### 2. Design (3 to 7 days)
 
-The homepage usually comes first because it sets the visual language for everything else. Once that direction is approved, inner pages follow quickly. At Code Bunny this is where our free website preview (/free-website-preview/) fits: we design your homepage on a live link before you've committed, so the riskiest decision is made early.
+The homepage usually comes first because it sets the visual language for everything else. Once that direction is approved, inner pages follow quickly. At Code Bunny this is where our free website preview (/free-website-preview/) fits: we design your homepage (/blog/homepage-design-best-practices/) on a live link before you've committed, so the riskiest decision is made early.
 
 ### 3. Build (1 to 3 weeks)
 
@@ -43,7 +43,7 @@ Design becomes working pages: responsive layouts, forms, animations, integration
 
 ### 4. Launch (2 to 4 days)
 
-Testing on real devices, connecting the domain, setting up analytics and Search Console, redirecting old URLs and submitting the sitemap. It's tempting to rush this. Don't: a broken form on launch day costs real enquiries.
+Testing on real devices, connecting the domain, setting up analytics and Search Console (/blog/google-search-console-guide/), redirecting old URLs and submitting the sitemap. It's tempting to rush this. Don't: a broken form on launch day costs real enquiries.
 
 ## What actually causes delays
 

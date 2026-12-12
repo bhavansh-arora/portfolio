@@ -104,7 +104,7 @@ You don't need everything on day one. A good order is:
 
 1. **Week 1:** homepage, one page per offer, an about page and a booking link
 2. **Week 2:** transformations with client permission, reviews, and your Google Business Profile linked
-3. **Month 2:** a lead magnet such as a free starter plan, and a short email sequence
+3. **Month 2:** a lead magnet (/blog/lead-magnets-for-coaches/) such as a free starter plan, and a short email sequence
 4. **Month 3 onwards:** one helpful article or video a month answering what clients ask you in the gym
 
 Each step makes the next one work better. A site with clear offers and a booking button will out-earn a beautiful site with neither. If you also sell programmes online, see custom software and apps (/services/software-development/) for member areas and payments.

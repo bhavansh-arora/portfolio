@@ -85,7 +85,7 @@ Here are the typical ranges we see across the market in 2026 for a small busines
 | Custom design by a small studio | $2,500 to $10,000 | Established businesses that need leads |
 | Agency build with strategy and content | $10,000 to $50,000+ | Larger companies with complex needs |
 
-Most established small businesses (a coaching practice, a salon, a solar installer, a wedding photographer) land in the third row. That's the range where you get custom design, proper SEO foundations and someone thinking about conversion, without paying for a room full of account managers.
+Most established small businesses (a coaching practice, a salon, a solar installer (/industries/solar/), a wedding photographer) land in the third row. That's the range where you get custom design, proper SEO foundations and someone thinking about conversion, without paying for a room full of account managers.
 
 ## What actually drives the cost
 
@@ -100,7 +100,7 @@ A template gives you someone else's layout with your logo dropped in. Custom des
 A five-page site that only displays information is simple. The cost rises when the site has to *do* things:
 
 - Online booking or appointment requests
-- Payments, deposits or a full online store
+- Payments, deposits or a full online store (/services/ecommerce/)
 - Calculators, quizzes or quote builders
 - Member areas, courses or client portals
 - Integrations with your CRM, calendar or email platform
@@ -113,7 +113,7 @@ Someone has to write the words and source the images. If you supply polished cop
 
 ### 4. SEO depth
 
-Every decent build should include the basics: fast pages, clean structure, title tags, a sitemap. Deeper work costs extra: keyword research, location pages, schema markup, and migrating an old site without losing rankings. If you rely on Google for leads, read our technical SEO checklist (/blog/technical-seo-checklist/) before you sign anything.
+Every decent build should include the basics: fast pages, clean structure, title tags (/blog/title-tags-meta-descriptions/), a sitemap. Deeper work costs extra: keyword research, location pages, schema markup (/blog/schema-markup-guide/), and migrating an old site without losing rankings. If you rely on Google for leads, read our technical SEO checklist (/blog/technical-seo-checklist/) before you sign anything.
 
 ### 5. Who you hire
 
@@ -151,7 +151,7 @@ If one new client is worth $2,000 to you, a site that converts even one extra vi
 Yes. Builders like Wix and Google Sites have free plans, but they show ads, use a subdomain and limit features. They're fine for testing an idea, not for a business that wants to look established.
 
 ### Why do quotes for the same website vary so much?
-Because the scope behind them differs. One quote may be a template with your logo; another includes strategy, copywriting, custom design and SEO. Ask each provider to list exactly what's included and compare like for like.
+Because the scope behind them differs. One quote may be a template with your logo; another includes strategy, copywriting (/blog/website-copywriting-guide/), custom design and SEO. Ask each provider to list exactly what's included and compare like for like.
 
 ### Should I pay monthly or upfront?
 Upfront builds usually cost less over three years and leave you owning the site. "Website as a service" monthly plans lower the barrier but often mean you're renting, and lose the site if you stop paying. Check the contract.
@@ -222,7 +222,7 @@ On a builder, your site lives on their platform under their terms. If they raise
 
 ## The hidden cost of DIY: your time
 
-A builder's sticker price ignores the biggest cost. Business owners typically spend 30 to 60 hours building their own site, then more hours every month fiddling with it. If your time is worth $75 an hour, that "free" website cost $3,000 before you count the leads a generic site didn't convert.
+A builder's sticker price ignores the biggest cost. Business owners typically spend 30 to 60 hours building their own site, then more hours every month fiddling with it. If your time is worth $75 an hour, that "free" website cost (/blog/how-much-does-a-website-cost-small-business/) $3,000 before you count the leads a generic site didn't convert.
 
 The question isn't whether you *can* build it yourself. It's whether that's the best use of your week.
 
@@ -254,12 +254,12 @@ Ask yourself three questions:
 2. **What's one new customer worth?** If the answer is more than a few hundred dollars, a better-converting site pays for itself quickly.
 3. **Do you want to spend your evenings on this?** Be honest.
 
-If you're on the fence, the lowest-risk way to decide is to see what custom would look like for your business. Our free website preview (/free-website-preview/) exists for exactly this: we design your homepage on a live link, you compare it with what you have, and you decide with real evidence.
+If you're on the fence, the lowest-risk way to decide is to see what custom would look like for your business. Our free website preview (/free-website-preview/) exists for exactly this: we design your homepage (/blog/homepage-design-best-practices/) on a live link, you compare it with what you have, and you decide with real evidence.
 
 ## Frequently asked questions
 
 ### Is Wix or Squarespace bad for SEO?
-No. Both cover the fundamentals and plenty of builder sites rank well. They offer less control over speed and advanced technical SEO, which matters more in competitive markets.
+No. Both cover the fundamentals and plenty of builder sites rank well. They offer less control over speed and advanced technical SEO (/blog/technical-seo-checklist/), which matters more in competitive markets.
 
 ### Can I move from Squarespace to a custom site later?
 Yes. Your content can be migrated and your URLs redirected so you keep your rankings. Read how to redesign without losing SEO (/blog/seo-migration-redesign/) before you switch.
@@ -281,7 +281,7 @@ Key takeaways:
 - A clear brief and one decision-maker can halve the timeline
 - E-commerce and custom features add weeks, not days
 
-The honest answer: anywhere from a few days to a few months. A one-page site for a coach is a very different project from a 200-product online store. What matters more than the average is understanding which parts take time, and which of those you control.
+The honest answer: anywhere from a few days to a few months. A one-page site for a coach is a very different project from a 200-product online store (/services/ecommerce/). What matters more than the average is understanding which parts take time, and which of those you control.
 
 ## Typical timelines by project type
 
@@ -304,7 +304,7 @@ A conversation about your business, customers, competitors and goals. The output
 
 ### 2. Design (3 to 7 days)
 
-The homepage usually comes first because it sets the visual language for everything else. Once that direction is approved, inner pages follow quickly. At Code Bunny this is where our free website preview (/free-website-preview/) fits: we design your homepage on a live link before you've committed, so the riskiest decision is made early.
+The homepage usually comes first because it sets the visual language for everything else. Once that direction is approved, inner pages follow quickly. At Code Bunny this is where our free website preview (/free-website-preview/) fits: we design your homepage (/blog/homepage-design-best-practices/) on a live link before you've committed, so the riskiest decision is made early.
 
 ### 3. Build (1 to 3 weeks)
 
@@ -312,7 +312,7 @@ Design becomes working pages: responsive layouts, forms, animations, integration
 
 ### 4. Launch (2 to 4 days)
 
-Testing on real devices, connecting the domain, setting up analytics and Search Console, redirecting old URLs and submitting the sitemap. It's tempting to rush this. Don't: a broken form on launch day costs real enquiries.
+Testing on real devices, connecting the domain, setting up analytics and Search Console (/blog/google-search-console-guide/), redirecting old URLs and submitting the sitemap. It's tempting to rush this. Don't: a broken form on launch day costs real enquiries.
 
 ## What actually causes delays
 
@@ -429,7 +429,7 @@ A high bounce rate on your homepage usually means a mismatch: people expected on
 
 ## 10. It isn't secure
 
-No padlock in the address bar (HTTPS) means browsers show a "Not secure" warning. That alone will stop people filling in your contact form. Outdated plugins are a related risk: they're the most common way small business sites get hacked.
+No padlock in the address bar (HTTPS) means browsers show a "Not secure" warning. That alone will stop people filling in your contact form (/blog/contact-form-best-practices/). Outdated plugins are a related risk: they're the most common way small business sites get hacked.
 
 ## 11. Your competitors' sites are better
 
@@ -443,7 +443,7 @@ A discontinued builder, a theme that hasn't been updated since 2019, or code wri
 
 Not every problem needs a new website.
 
-**Repair** when the design is fine but specific things are broken: slow images, a missing call to action, outdated copy. These are often a few days' work.
+**Repair** when the design is fine but specific things are broken: slow images, a missing call to action (/blog/call-to-action-examples/), outdated copy. These are often a few days' work.
 
 **Redesign** when the structure and platform are sound but the look and messaging are tired.
 
@@ -457,7 +457,7 @@ A new site should never cost you the traffic you already have. Before anything i
 
 - Every old URL should redirect to its new equivalent
 - Page titles and content that rank well should be kept or improved
-- Analytics and Search Console should stay connected
+- Analytics and Search Console (/blog/google-search-console-guide/) should stay connected
 - The new site should be tested on real phones
 
 Our website redesign checklist (/blog/website-redesign-checklist/) walks through all 30 steps, and how to redesign without losing SEO (/blog/seo-migration-redesign/) covers the redirects in detail.
@@ -501,8 +501,8 @@ Work through it in order. Each phase builds on the one before.
 ## Phase 1: Before you touch anything
 
 1. **Write down the goal.** "Look more modern" isn't a goal. "Increase enquiries from 6 to 15 a month" is.
-2. **Benchmark current performance.** Record monthly visitors, enquiries, top landing pages and conversion rate from your analytics.
-3. **Export your rankings.** In Google Search Console, export the queries and pages report for the last 12 months. These are the pages you must protect.
+2. **Benchmark current performance.** Record monthly visitors, enquiries, top landing pages (/blog/landing-page-vs-website/) and conversion rate from your analytics.
+3. **Export your rankings.** In Google Search Console (/blog/google-search-console-guide/), export the queries and pages report for the last 12 months. These are the pages you must protect.
 4. **Crawl the existing site.** Use a free tool like Screaming Frog (up to 500 URLs) to list every URL, title and meta description.
 5. **List what works.** Pages that rank, copy that converts, photos customers mention. Keep them.
 6. **List what doesn't.** Confusing navigation, dead pages, outdated services.
@@ -519,7 +519,7 @@ Work through it in order. Each phase builds on the one before.
 ## Phase 3: Content and design
 
 13. **Rewrite the homepage headline.** It should say what you do, for whom and where, in one line.
-14. **Give every page one job.** One primary call to action per page.
+14. **Give every page one job.** One primary call to action (/blog/call-to-action-examples/) per page.
 15. **Update proof.** Fresh testimonials, current review counts, recent work.
 16. **Keep ranking content.** If a page ranks, improve its copy rather than replacing it wholesale.
 17. **Optimise images.** Export in WebP at the size they'll be displayed. Our image SEO guide (/blog/image-seo/) covers this.
@@ -589,7 +589,7 @@ Here's what to include, in priority order.
 
 ### 1. Home
 
-Your homepage has about five seconds to answer three questions: what do you do, who is it for, and what should I do next? It needs a clear headline, one strong image, proof you're trustworthy and a prominent call to action. Everything else is supporting detail. We break it down in homepage design best practices (/blog/homepage-design-best-practices/).
+Your homepage has about five seconds to answer three questions: what do you do, who is it for, and what should I do next? It needs a clear headline, one strong image, proof you're trustworthy and a prominent call to action (/blog/call-to-action-examples/). Everything else is supporting detail. We break it down in homepage design best practices (/blog/homepage-design-best-practices/).
 
 ### 2. About
 
@@ -747,7 +747,7 @@ Hosting, maintenance, licences. Ask for all recurring fees in writing and what h
 
 ### 13. How will the site be optimised for search?
 
-Listen for specifics: page speed, title tags, schema markup, redirects from your old site, Search Console setup. "We do SEO" isn't an answer. Use our technical SEO checklist (/blog/technical-seo-checklist/) to judge what you're told.
+Listen for specifics: page speed (/blog/core-web-vitals-explained/), title tags (/blog/title-tags-meta-descriptions/), schema markup (/blog/schema-markup-guide/), redirects from your old site, Search Console setup. "We do SEO" isn't an answer. Use our technical SEO checklist (/blog/technical-seo-checklist/) to judge what you're told.
 
 ### 14. Can I update the site myself?
 
@@ -821,7 +821,7 @@ Hosting is the server where your website's files live. You don't need to own a s
 
 ### 3. The code and design
 
-When you pay for a custom website, your contract should say you own the finished work: the code, the design files and any custom graphics. Some agencies license it to you instead, meaning you can use it only while you keep paying them.
+When you pay for a custom website (/services/website-design/), your contract should say you own the finished work: the code, the design files and any custom graphics. Some agencies license it to you instead, meaning you can use it only while you keep paying them.
 
 ### 4. The content
 
@@ -1076,7 +1076,7 @@ Use a mainstream registrar: Namecheap, Cloudflare, Porkbun, GoDaddy or Google Wo
 - Add a verb: `getharbour.com`, `visitharbour.com`, `hello` or `try`
 - Add what you do: `harbourdentalcare.com`
 - Use your country extension
-- Check if it's for sale, but be cautious: premium domains can cost thousands and rarely justify it for a local business
+- Check if it's for sale, but be cautious: premium domains can cost thousands and rarely justify it for a local business (/industries/local-business/)
 
 ## Domain and email
 
@@ -1113,7 +1113,7 @@ A website isn't finished at launch. Like a shop, it needs someone to sweep the f
 
 ### Security and updates
 
-Any site built on software (WordPress, plugins, e-commerce platforms) needs regular updates to patch security holes. Out-of-date plugins are the most common way small business websites get hacked.
+Any site built on software (WordPress, plugins, e-commerce (/services/ecommerce/) platforms) needs regular updates to patch security holes. Out-of-date plugins are the most common way small business websites get hacked.
 
 ### Backups
 
@@ -1163,7 +1163,7 @@ If your "maintenance" fee is really just hosting with a markup, ask for the list
 1. **Open the site on your phone.** Does everything look right?
 2. **Submit your own contact form.** Did the email arrive?
 3. **Check Search Console** for new errors. Our Search Console guide (/blog/google-search-console-guide/) shows where to look.
-4. **Run PageSpeed Insights** on your homepage.
+4. **Run PageSpeed Insights** on your homepage (/blog/homepage-design-best-practices/).
 5. **Read your homepage** as if you were a customer. Is anything out of date?
 6. **Confirm a recent backup exists.**
 7. **Check your domain's renewal date.**
@@ -1322,11 +1322,11 @@ Key takeaways:
 
 People don't hire a life coach the way they buy a product. They hire someone they trust with the parts of their life that aren't working. Your website has to earn that trust quickly, then make the next step (a free call) feel safe and easy.
 
-We've built coaching sites for life, executive, wellness, career and relationship coaches in five countries. This is what the ones that book calls have in common.
+We've built coaching sites for life, executive, wellness, career and relationship coaches (/industries/coaches/) in five countries. This is what the ones that book calls have in common.
 
 ## Start with one goal
 
-Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action, repeated consistently.
+Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action (/blog/call-to-action-examples/), repeated consistently.
 
 Before you design anything, decide what that call is named (First Step call, clarity call, chemistry session), how long it is, and how people book it.
 
@@ -1477,7 +1477,7 @@ A slow site loses people before they've read your headline. Aim for under two se
 
 ## 14. SEO foundations
 
-A page per service, your location if you coach locally, proper title tags and a few genuinely helpful articles. Start with SEO for coaches (/blog/seo-for-coaches/).
+A page per service, your location if you coach locally, proper title tags (/blog/title-tags-meta-descriptions/) and a few genuinely helpful articles. Start with SEO for coaches (/blog/seo-for-coaches/).
 
 ## 15. A privacy policy and clear contact details
 
@@ -1504,7 +1504,7 @@ The homepage, because it decides whether anyone sees the rest. After that, your 
 Not on day one. It becomes valuable when you want steady traffic from Google and something to share on social.
 
 ### Can I build a coaching website myself?
-Yes, with a builder like Squarespace. The trade-off is time and a template look. If you'd like to compare, we'll design a free preview (/free-website-preview/) of a custom homepage for you.
+Yes, with a builder like Squarespace (/blog/custom-website-vs-wix-squarespace/). The trade-off is time and a template look. If you'd like to compare, we'll design a free preview (/free-website-preview/) of a custom homepage for you.
 
 ---
 
@@ -1532,7 +1532,7 @@ High Fifteen helps senior leaders build inclusive, high-performing cultures. The
 
 Whole-person life coaching presented with natural imagery and a gentle palette. The "First Step call" is on every screen.
 
-**Borrow this:** give your discovery call a name that fits your brand.
+**Borrow this:** give your discovery call (/blog/discovery-call-booking-funnel/) a name that fits your brand.
 
 ## 3. Co-Allies: sensitive topics handled with care
 
@@ -1606,7 +1606,7 @@ Pick two or three you're drawn to and note *what* you like: the layout, the tone
 Yes. Tell us which you like and we'll design a free preview (/free-website-preview/) of your own homepage in a similar spirit.
 
 ### What platform are these built on?
-They're custom-coded, which is why they're fast and don't look like templates.
+They're custom-coded, which is why they're fast and don't look like templates (/templates/).
 
 ### How long did each take?
 Most went from first conversation to live in one to three weeks.
@@ -1672,7 +1672,7 @@ Articles, a TEDx talk, podcast appearances, a book. These show you have a point 
 - **Case studies**
 - **About** with career history
 - **Insights** (articles)
-- **Contact:** a short enquiry form and a calendar link
+- **Contact:** a short enquiry form (/blog/contact-form-best-practices/) and a calendar link
 
 ## Here are three in the wild
 
@@ -1694,7 +1694,7 @@ Mention confidentiality explicitly. It matters at this level.
 
 ## Should you show pricing?
 
-Most executive coaches don't publish exact fees, because engagements are scoped individually. A line such as "Engagements typically run six months and start from £X" still helps qualify enquiries. For structuring your offers, see how to write a coaching packages page (/blog/coaching-packages-page/).
+Most executive coaches (/industries/coaches/) don't publish exact fees, because engagements are scoped individually. A line such as "Engagements typically run six months and start from £X" still helps qualify enquiries. For structuring your offers, see how to write a coaching packages page (/blog/coaching-packages-page/).
 
 ## SEO for executive coaches
 
@@ -1725,7 +1725,7 @@ Key takeaways:
 - Showing a price or starting price improves the quality of enquiries
 - Every package should end with the same call to action
 
-Your packages page (often called "Work with me") is where interest turns into intent. Done well, it means people arrive at the discovery call already knowing what they want. Done badly, it's a list of session counts that leaves them more confused than before.
+Your packages page (often called "Work with me") is where interest turns into intent. Done well, it means people arrive at the discovery call (/blog/discovery-call-booking-funnel/) already knowing what they want. Done badly, it's a list of session counts that leaves them more confused than before.
 
 ## Sell the outcome, then the logistics
 
@@ -1783,7 +1783,7 @@ Whatever you choose, never make visitors feel foolish for asking. "Investment is
 3. A "how it works" strip: call, choose, start
 4. Testimonials
 5. FAQ
-6. Final call to action
+6. Final call to action (/blog/call-to-action-examples/)
 
 You can see tiered offers presented clearly on sites like these:
 
@@ -1801,7 +1801,7 @@ You can see tiered offers presented clearly on sites like these:
 Usually not as your main offer. Transformation takes time, and single sessions attract people who aren't committed. A paid one-off "intensive" can work as an entry point.
 
 ### How do I price coaching packages?
-Start from the value of the outcome to your client and what comparable coaches in your niche charge, then test. Raising prices as demand grows is normal.
+Start from the value of the outcome to your client and what comparable coaches (/industries/coaches/) in your niche charge, then test. Raising prices as demand grows is normal.
 
 ### Where should the packages page sit in my menu?
 In the main navigation, labelled plainly: "Work with me", "Coaching" or "Programmes".
@@ -1859,7 +1859,7 @@ End with what to do now: "If this sounds familiar, let's talk. Book a free 30-mi
 
 ## Voice: write like you speak
 
-Write in first person, in the tone you'd use on a discovery call. Read it aloud. If you wouldn't say a sentence to a client's face, rewrite it.
+Write in first person, in the tone you'd use on a discovery call (/blog/discovery-call-booking-funnel/). Read it aloud. If you wouldn't say a sentence to a client's face, rewrite it.
 
 Avoid:
 
@@ -1889,7 +1889,7 @@ These coaching sites handle the "about" story with warmth and purpose:
 - **The full CV.** Nobody needs your 2009 job title.
 - **No photo.**
 - **No call to action.** An about page with no next step is a dead end.
-- **Hiding it.** Link to it from your homepage and main menu.
+- **Hiding it.** Link to it from your homepage (/blog/homepage-design-best-practices/) and main menu.
 
 ## A separate speaker bio
 
@@ -1920,7 +1920,7 @@ Key takeaways:
 - Ask two or three qualifying questions, no more
 - Automated confirmations and reminders cut no-shows sharply
 
-Every coaching website is, underneath, a funnel with one output: a booked call with a good-fit prospect. Each unnecessary step between "this person gets me" and "I'm in your calendar" loses a share of people. Here's how to build the path so fewer drop out.
+Every coaching website (/industries/coaches/) is, underneath, a funnel with one output: a booked call with a good-fit prospect. Each unnecessary step between "this person gets me" and "I'm in your calendar" loses a share of people. Here's how to build the path so fewer drop out.
 
 ## The five stages
 
@@ -1934,7 +1934,7 @@ Your website's job is to move people through each stage without friction.
 
 ## Stage 1 and 2: the first screen
 
-The top of your homepage needs a client-focused headline, one supporting sentence and a booking button. If visitors have to scroll to find out what you do, many won't. See coaching website copywriting (/blog/coach-website-copywriting/).
+The top of your homepage (/blog/homepage-design-best-practices/) needs a client-focused headline, one supporting sentence and a booking button. If visitors have to scroll to find out what you do, many won't. See coaching website copywriting (/blog/coach-website-copywriting/).
 
 ## Stage 3: trust
 
@@ -1998,7 +1998,7 @@ Track three numbers each month:
 | Bookings ÷ booking page visitors | Is the booking page convincing? |
 | Clients ÷ calls held | Is the call converting? |
 
-If lots of people reach the booking page but few book, simplify the page. If few reach it, your homepage and calls to action need work.
+If lots of people reach the booking page but few book, simplify the page. If few reach it, your homepage and calls to action (/blog/call-to-action-examples/) need work.
 
 ## See it in action
 
@@ -2027,7 +2027,7 @@ Key takeaways:
 - Promote it in your hero, mid-page and footer
 - Follow up with a short email series that leads to a discovery call
 
-Most people who visit your coaching website aren't ready to book a call today. A lead magnet gives them a useful first step and gives you permission to keep in touch until they are.
+Most people who visit your coaching website (/industries/coaches/) aren't ready to book a call today. A lead magnet gives them a useful first step and gives you permission to keep in touch until they are.
 
 The best ones share three traits: they're specific, they're quick to consume, and they give a real result.
 
@@ -2128,7 +2128,7 @@ Key takeaways:
 - Helpful articles answering client questions bring steady traffic
 - Clear, well-structured pages also help you appear in ChatGPT and Google AI answers
 
-Most coaches rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
+Most coaches (/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
 You don't need to become an SEO expert. You need to do a handful of things well.
 
@@ -2153,19 +2153,19 @@ On each page include:
 - How it works
 - Testimonials specific to that service
 - FAQs
-- A booking call to action
+- A booking call to action (/blog/call-to-action-examples/)
 
 Read title tags and meta descriptions (/blog/title-tags-meta-descriptions/) to get the basics right.
 
 ## Step 2: claim your location
 
-Even if you work on Zoom, many clients prefer someone "local". Mention your city and region on your homepage, contact page and footer, and set up a Google Business Profile. You can hide your home address and list a service area. Our Google Business Profile checklist (/blog/google-business-profile-optimization/) walks through it.
+Even if you work on Zoom, many clients prefer someone "local". Mention your city and region on your homepage (/blog/homepage-design-best-practices/), contact page and footer, and set up a Google Business Profile. You can hide your home address and list a service area. Our Google Business Profile checklist (/blog/google-business-profile-optimization/) walks through it.
 
 Then ask happy clients for Google reviews. They influence both rankings and trust.
 
 ## Step 3: write what your clients are Googling
 
-List the ten questions you hear most on discovery calls. Each is an article:
+List the ten questions you hear most on discovery calls (/blog/discovery-call-booking-funnel/). Each is an article:
 
 - "How do I know if I need a career coach?"
 - "What happens in a life coaching session?"
@@ -2192,7 +2192,7 @@ Links from other sites tell Google you're trusted. Good sources for coaches:
 - Podcast guest appearances
 - Guest articles for industry publications
 - Local business associations
-- Collaborations with therapists, HR consultants and other coaches
+- Collaborations with therapists, HR consultants (/industries/consultants/) and other coaches
 
 ## Getting found in AI search
 
@@ -2286,7 +2286,7 @@ Named testimonials with photos are most powerful, but an honest anonymous one be
 - **Screenshots** of messages, with permission
 - **Google reviews** for extra credibility and SEO
 
-Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a WhatsApp from a client that simply says: "I got a lot of compliments on it."
+Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a WhatsApp (/blog/whatsapp-for-business-website/) from a client that simply says: "I got a lot of compliments on it."
 
 ## Where to put them
 
@@ -2369,7 +2369,7 @@ Clients want to know there's a plan. Name your approach and show the steps. Last
 
 ## Pages to include
 
-- **Home:** who you help, the change you offer, proof and a call to action
+- **Home:** who you help, the change you offer, proof and a call to action (/blog/call-to-action-examples/)
 - **About:** your own wellness story and credentials
 - **Programmes:** clear options with what's included
 - **Success stories**
@@ -2408,7 +2408,7 @@ Offer a free introductory call with an embedded calendar. For wellness, a short 
 
 ## Selling programmes online
 
-If you sell a group programme or course, your site can take payment directly through Stripe or connect to a course platform. Make the path short: programme page, pay, welcome email with next steps.
+If you sell a group programme or course, your site can take payment directly through Stripe (/blog/stripe-payments-website/) or connect to a course platform. Make the path short: programme page, pay, welcome email with next steps.
 
 ## SEO for wellness coaches
 
@@ -2417,7 +2417,7 @@ People search for help with specific struggles: "burnout coach", "health coach f
 ## Frequently asked questions
 
 ### Should I show prices on a wellness coaching site?
-A starting price helps set expectations. Many wellness coaches share full pricing for programmes and discuss bespoke options on a call.
+A starting price helps set expectations. Many wellness coaches (/industries/coaches/) share full pricing for programmes and discuss bespoke options on a call.
 
 ### Can I sell supplements or products on my site?
 Yes, with an online shop, but be careful about claims and check local regulations.
@@ -2501,7 +2501,7 @@ Each ranks on Google, shares well on LinkedIn and ends with an invitation to boo
 
 ## Lead magnets that work
 
-- CV or LinkedIn headline templates
+- CV or LinkedIn headline templates (/templates/)
 - A "stay or go" decision worksheet
 - Interview question bank
 - Salary negotiation scripts
@@ -2513,7 +2513,7 @@ Embed a calendar, ask two questions (current role and what they want to change),
 
 ## B2B: outplacement and corporate programmes
 
-If you work with employers, add a separate page for organisations with case studies, the outcomes you measure and an enquiry form for HR. Corporate buyers need different proof from individual clients.
+If you work with employers, add a separate page for organisations with case studies, the outcomes you measure and an enquiry form (/blog/contact-form-best-practices/) for HR. Corporate buyers need different proof from individual clients.
 
 ## What a career coaching website costs
 
@@ -2597,7 +2597,7 @@ Choose stories from clients who fit the niche. People look for someone like them
 
 ### Your content
 
-Articles, lead magnets and social posts all speak to the same person.
+Articles, lead magnets (/blog/lead-magnets-for-coaches/) and social posts all speak to the same person.
 
 ## Examples of clear positioning
 
@@ -2612,13 +2612,13 @@ You won't. Niching is about marketing focus, not a rule about who you can work w
 ## How to find your niche
 
 1. **Look at your best clients.** Who did you love working with and get great results for? What did they have in common?
-2. **Look at your own story.** Many coaches serve a past version of themselves.
+2. **Look at your own story.** Many coaches (/industries/coaches/) serve a past version of themselves.
 3. **Check demand.** Are people searching for it and paying for it?
 4. **Test.** Change your headline and LinkedIn bio for 90 days and see who shows up.
 
 ## Signs your positioning is working
 
-- Discovery calls start with "I read your site and it felt like you were describing me"
+- Discovery calls (/blog/discovery-call-booking-funnel/) start with "I read your site and it felt like you were describing me"
 - Referrals arrive pre-sold
 - You stop competing on price
 - Writing content gets easier
@@ -2658,7 +2658,7 @@ Picture a real client, ideally your favourite one. Write as if you're sending th
 
 ## Rule two: use their words
 
-Go through discovery call notes, emails and testimonials. Collect the exact phrases clients use: "I feel like I'm treading water", "I know I'm capable of more". Those phrases are your copy. They'll outperform anything you invent.
+Go through discovery call (/blog/discovery-call-booking-funnel/) notes, emails and testimonials. Collect the exact phrases clients use: "I feel like I'm treading water", "I know I'm capable of more". Those phrases are your copy. They'll outperform anything you invent.
 
 ## Headline formulas that work
 
@@ -2770,11 +2770,11 @@ Key takeaways:
 
 A wedding photographer's website has one of the hardest jobs on the internet. It has to be beautiful enough to make a couple fall for your work, fast enough that they don't leave while it loads, and clear enough that they know how to hire you. Most manage one of the three.
 
-We've built sites for wedding photographers and filmmakers in Chicago, Hawaii, Brisbane, Denver, Ottawa and Christchurch. Here's what consistently works.
+We've built sites for wedding photographers (/industries/photographers/) and filmmakers in Chicago, Hawaii, Brisbane, Denver, Ottawa and Christchurch. Here's what consistently works.
 
 ## The first screen
 
-When a couple lands on your homepage, they should see, without scrolling:
+When a couple lands on your homepage (/blog/homepage-design-best-practices/), they should see, without scrolling:
 
 1. **One stunning image or short film clip.** Your single best frame, not a slideshow of twelve.
 2. **Who you are and where you work.** "Chicago & Peoria wedding photographer."
@@ -2818,7 +2818,7 @@ Couples search for "[city] wedding photographer" and "[venue name] wedding photo
 - Put your location in your homepage title and headline
 - Create a page for each area you serve
 - Blog real weddings with the venue name in the title
-- Set up and maintain a Google Business Profile
+- Set up and maintain a Google Business Profile (/blog/google-business-profile-optimization/)
 - Collect Google reviews
 
 Our full guide: SEO for wedding photographers (/blog/wedding-photographer-seo/).
@@ -2844,7 +2844,7 @@ Put an enquiry button in the header on every page. On mobile, make it sticky. An
 
 ## Template or custom?
 
-Squarespace, Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same templates, load faster, and rank better. We compare them in Squarespace vs custom websites for photographers (/blog/squarespace-vs-custom-for-photographers/).
+Squarespace (/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same templates (/templates/), load faster, and rank better. We compare them in Squarespace vs custom websites for photographers (/blog/squarespace-vs-custom-for-photographers/).
 
 ## Frequently asked questions
 
@@ -2871,7 +2871,7 @@ Key takeaways:
 - Image file names, alt text and compression all matter
 - A complete Google Business Profile with reviews puts you in the map results
 
-Instagram shows your work to people who already follow you. Google shows it to couples who are actively looking to book. For many wedding photographers, search is the single biggest source of enquiries, and it's work that keeps paying for years.
+Instagram shows your work to people who already follow you. Google shows it to couples who are actively looking to book. For many wedding photographers (/industries/photographers/), search is the single biggest source of enquiries, and it's work that keeps paying for years.
 
 ## How couples search
 
@@ -2905,7 +2905,7 @@ For each wedding you blog:
 - 300+ words telling the story of the day and mentioning the venue, town and vendors
 - 30 to 60 well-optimised images
 - Links to the venue and other vendors
-- A call to action for couples marrying there
+- A call to action (/blog/call-to-action-examples/) for couples marrying there
 
 We go deeper in venue pages for wedding photographers (/blog/venue-pages-for-photographers/).
 
@@ -2944,7 +2944,7 @@ A beautiful site that's slow or broken on mobile won't rank. Check:
 - Mobile PageSpeed score
 - HTTPS
 - One H1 per page
-- An XML sitemap submitted in Search Console
+- An XML sitemap submitted in Search Console (/blog/google-search-console-guide/)
 - No broken links
 
 Our technical SEO checklist (/blog/technical-seo-checklist/) lists everything.
@@ -2987,7 +2987,7 @@ Key takeaways:
 - Each film deserves a page with the story, the venue and stills
 - Explain your packages and deliverables clearly because couples don't know film jargon
 
-Film is the most emotional medium a wedding vendor has, and the hardest to present online. Video files are heavy, autoplay is unreliable and a single badly embedded player can add seconds to your load time. Get it right, though, and nothing sells better.
+Film is the most emotional medium a wedding vendor has, and the hardest to present online. Video files are heavy, autoplay is unreliable and a single badly embedded player can add seconds to your load time (/blog/core-web-vitals-explained/). Get it right, though, and nothing sells better.
 
 ## The hero: motion without the wait
 
@@ -3023,7 +3023,7 @@ Don't just list embeds on one page. Give your best films their own pages with:
 - A handful of stills (frame grabs work beautifully)
 - A call to action
 
-These pages rank for venue searches the same way photographers' blog posts do. See venue pages (/blog/venue-pages-for-photographers/).
+These pages rank for venue searches the same way photographers (/industries/photographers/)' blog posts do. See venue pages (/blog/venue-pages-for-photographers/).
 
 ## Explain what couples are buying
 
@@ -3055,8 +3055,8 @@ Never autoplay audio. Let couples choose. On film pages, mention that the film i
 - Homepage targeting "[city] wedding videographer"
 - Film pages with venue names
 - Text on every page: Google can't watch your film
-- Video schema markup so films can appear in video results
-- A Google Business Profile with reviews
+- Video schema markup (/blog/schema-markup-guide/) so films can appear in video results
+- A Google Business Profile (/blog/google-business-profile-optimization/) with reviews
 
 The principles in SEO for wedding photographers (/blog/wedding-photographer-seo/) apply almost exactly.
 
@@ -3089,7 +3089,7 @@ Key takeaways:
 - Present price alongside what's included and why it's worth it
 - Follow pricing with proof and an easy way to enquire
 
-Few questions divide wedding photographers like this one. One camp says publishing prices scares couples away before they've fallen for your work. The other says hiding them wastes everyone's time. After building sites for photographers and filmmakers across six countries, here's where we land.
+Few questions divide wedding photographers (/industries/photographers/) like this one. One camp says publishing prices scares couples away before they've fallen for your work. The other says hiding them wastes everyone's time. After building sites for photographers and filmmakers across six countries, here's where we land.
 
 ## The case for showing prices
 
@@ -3184,7 +3184,7 @@ That's why venue pages are the best-kept secret in wedding SEO.
 ## Why they work
 
 - **High intent.** These couples are booking vendors now.
-- **Low competition.** Hundreds of photographers fight for "Chicago wedding photographer". A handful compete for each venue.
+- **Low competition.** Hundreds of photographers (/industries/photographers/) fight for "Chicago wedding photographer". A handful compete for each venue.
 - **Relevance.** Seeing their actual venue through your lens is the most persuasive portfolio possible.
 - **Relationships.** Venues love and share good content about themselves.
 
@@ -3224,7 +3224,7 @@ Aim for 600 to 1,200 words of genuinely useful advice. This is what separates a 
 - Venue name and town in the first paragraph
 - Descriptive image file names and alt text (image SEO guide (/blog/image-seo/))
 - A link to the venue's own website
-- Internal links to and from related posts
+- Internal links (/blog/internal-linking-guide/) to and from related posts
 - Fast loading despite many images (photography website speed (/blog/photography-website-speed/))
 
 ## Getting links and referrals from the page
@@ -3284,7 +3284,7 @@ Key takeaways:
 - Planning advice builds trust months before a couple enquires
 - One strong post a month is enough if every post has a job
 
-Most photographers' blogs go quiet after three posts because "blogging" feels like a chore with no clear payoff. The fix is to treat every post as a small landing page aimed at a specific search or a specific doubt in a couple's mind.
+Most photographers (/industries/photographers/)' blogs go quiet after three posts because "blogging" feels like a chore with no clear payoff. The fix is to treat every post as a small landing page (/blog/landing-page-vs-website/) aimed at a specific search or a specific doubt in a couple's mind.
 
 Here are forty ideas, grouped by what they do for you.
 
@@ -3404,7 +3404,7 @@ Key takeaways:
 - Lazy-load everything below the first screen
 - Load video players only when someone clicks play
 
-Photographers face a real tension: the work has to look incredible, and incredible images are heavy. A slow site loses couples before they've seen a single frame, and Google ranks slow pages lower. The good news is that you can have both speed and quality. It comes down to how images are prepared and delivered.
+Photographers (/industries/photographers/) face a real tension: the work has to look incredible, and incredible images are heavy. A slow site loses couples before they've seen a single frame, and Google ranks slow pages lower. The good news is that you can have both speed and quality. It comes down to how images are prepared and delivered.
 
 ## Why speed matters more for photographers
 
@@ -3466,7 +3466,7 @@ More in wedding videographer websites (/blog/wedding-videographer-website/).
 
 ## How to test
 
-1. Open PageSpeed Insights (https://pagespeed.web.dev/) and test your homepage and a gallery page on mobile.
+1. Open PageSpeed Insights (https://pagespeed.web.dev/) and test your homepage (/blog/homepage-design-best-practices/) and a gallery page on mobile.
 2. Look at **Largest Contentful Paint**; aim for under 2.5 seconds.
 3. Check the "properly size images" and "next-gen formats" suggestions.
 4. Test on a real phone on mobile data, not only on office Wi-Fi.
@@ -3568,7 +3568,7 @@ A personal reply. Mention something specific they wrote. Confirm availability. S
 
 ### If they go quiet
 
-Follow up after three days and again after a week. Most photographers never follow up at all; those who do book more weddings.
+Follow up after three days and again after a week. Most photographers (/industries/photographers/) never follow up at all; those who do book more weddings.
 
 ## Tools
 
@@ -3603,13 +3603,13 @@ Key takeaways:
 - All make it effortless to enquire from any page
 - Fast loading is designed in, not bolted on
 
-Templates have made wedding photography sites look increasingly alike. These six, all built by Code Bunny, show how much room there is to be distinctive while staying fast and easy to book.
+Templates (/templates/) have made wedding photography sites look increasingly alike. These six, all built by Code Bunny, show how much room there is to be distinctive while staying fast and easy to book.
 
 ## 1. Dan Reynolds Photography — Chicago & Peoria, Illinois
 
-A husband-and-wife photo and film team ranked among the top photographers in Illinois. The homepage opens with a golden-hour frame and the line "Moments you'll see again", then moves through portfolio, films and investment.
+A husband-and-wife photo and film team ranked among the top photographers (/industries/photographers/) in Illinois. The homepage opens with a golden-hour frame and the line "Moments you'll see again", then moves through portfolio, films and investment.
 
-**What works:** photo and film presented as one experience; a built-in editor and blog so the team can publish their own stories; location in the first line for local SEO.
+**What works:** photo and film presented as one experience; a built-in editor and blog so the team can publish their own stories; location in the first line for local SEO (/blog/local-seo-guide/).
 
 After launch, Dan told us: "I think the site looks great. I got a lot of compliments on it."
 
@@ -3664,7 +3664,7 @@ For the principles behind them, read how to build a wedding photographer website
 No, they're custom-coded, which is why they look distinct and load quickly.
 
 ### Can you build something like this for me?
-Yes. Tell us which you like and we'll design a free preview (/free-website-preview/) of your homepage.
+Yes. Tell us which you like and we'll design a free preview (/free-website-preview/) of your homepage (/blog/homepage-design-best-practices/).
 
 ### How long does a photography site take to build?
 Usually one to three weeks once we have your images and copy.
@@ -3844,7 +3844,7 @@ Your profile and website reinforce each other. Make sure your site:
 
 - States your location in the title and headline
 - Has matching contact details in the footer
-- Includes local business schema (schema guide (/blog/schema-markup-guide/))
+- Includes local business (/industries/local-business/) schema (schema guide (/blog/schema-markup-guide/))
 - Has pages for the areas you serve
 
 ## What moves you up the map
@@ -3874,7 +3874,7 @@ No. Service-area businesses are fully supported. Hide your address and list wher
 More than your nearest competitors, with a steady flow of new ones. Recency matters as much as total count.
 
 ### Can I have profiles in several cities?
-Only where you have a genuine, staffed location. Use service areas and location pages on your site for the rest.
+Only where you have a genuine, staffed location. Use service areas and location pages (/blog/local-landing-pages/) on your site for the rest.
 
 ---
 
@@ -3890,7 +3890,7 @@ Key takeaways:
 - Use real photos of you, ideally at work
 - End with an invitation to get in touch
 
-A couple can find a hundred photographers whose work they like. They book the one they'd be happy to have beside them for twelve hours on the most emotional day of their lives. Your about page is where that choice gets made.
+A couple can find a hundred photographers (/industries/photographers/) whose work they like. They book the one they'd be happy to have beside them for twelve hours on the most emotional day of their lives. Your about page is where that choice gets made.
 
 ## What couples want to know
 
@@ -3959,7 +3959,7 @@ Three steps from enquiry to gallery remove uncertainty:
 - A life story in chronological order
 - Gear lists
 - Third-person bios for a one-person business
-- No call to action
+- No call to action (/blog/call-to-action-examples/)
 
 ## Frequently asked questions
 
@@ -3986,7 +3986,7 @@ Key takeaways:
 - The biggest cost of a template is looking like everyone else
 - Switching platforms is safe if redirects are handled properly
 
-Most wedding photographers start on Squarespace, Showit, Pixieset or a similar builder, and for good reason: they're affordable, attractive and quick to set up. The question isn't whether they're good. It's whether they're still the right tool once your business depends on standing out.
+Most wedding photographers (/industries/photographers/) start on Squarespace (/blog/custom-website-vs-wix-squarespace/), Showit, Pixieset or a similar builder, and for good reason: they're affordable, attractive and quick to set up. The question isn't whether they're good. It's whether they're still the right tool once your business depends on standing out.
 
 ## The quick comparison
 
@@ -4013,7 +4013,7 @@ If you're in your first couple of seasons, use a template and spend your money o
 
 ### Sameness
 
-Popular photography templates are used by thousands of studios. When a couple has five tabs open and three share a layout, your work has to do all the differentiating.
+Popular photography templates (/templates/) are used by thousands of studios. When a couple has five tabs open and three share a layout, your work has to do all the differentiating.
 
 ### Speed
 
@@ -4057,7 +4057,7 @@ Moving platforms is safe when done properly:
 1. List every existing URL
 2. Redirect each to its new equivalent
 3. Keep page titles and content that already rank
-4. Resubmit your sitemap in Search Console
+4. Resubmit your sitemap in Search Console (/blog/google-search-console-guide/)
 
 Full process in how to redesign without losing SEO (/blog/seo-migration-redesign/).
 
@@ -4074,7 +4074,7 @@ Showit offers more design freedom; Squarespace is simpler. Both are solid templa
 A site that's faster, more distinctive and better optimised usually converts more visitors. The work still has to be good.
 
 ### Can I see what custom would look like before deciding?
-Yes. We'll design a free preview (/free-website-preview/) of your homepage to compare with your current site.
+Yes. We'll design a free preview (/free-website-preview/) of your homepage (/blog/homepage-design-best-practices/) to compare with your current site.
 
 ---
 
@@ -4123,7 +4123,7 @@ Not six months later when the glow has faded.
 
 ### 1. Get your direct link
 
-In your Google Business Profile, choose "Ask for reviews" and copy the short link. It opens the review box directly.
+In your Google Business Profile (/blog/google-business-profile-optimization/), choose "Ask for reviews" and copy the short link. It opens the review box directly.
 
 ### 2. Send a personal message
 
@@ -4167,7 +4167,7 @@ A calm reply to a critical review often builds more trust than a perfect record.
 - Screenshot heartfelt messages (with permission)
 - Share on Instagram stories
 
-Sometimes the most convincing review is a casual one. After we launched Dan Reynolds Photography's site, his WhatsApp said simply: "I got a lot of compliments on it." We put it on our homepage.
+Sometimes the most convincing review is a casual one. After we launched Dan Reynolds Photography's site, his WhatsApp (/blog/whatsapp-for-business-website/) said simply: "I got a lot of compliments on it." We put it on our homepage.
 
 ## What not to do
 
@@ -4185,7 +4185,7 @@ More than the competitors who appear next to you in the map results, with new on
 Yes. A friendly anniversary message is a natural moment to ask.
 
 ### Should reviews go on my website?
-Definitely. Embed or quote them near your calls to action, and consider review schema so search engines understand them.
+Definitely. Embed or quote them near your calls to action (/blog/call-to-action-examples/), and consider review schema so search engines understand them.
 
 ---
 
@@ -4281,12 +4281,12 @@ Full list in trust signals every solar website needs (/blog/solar-website-trust-
 
 ## Get found locally
 
-Solar is a local business. People search "solar installers [town]" and "solar panels [county]". You need:
+Solar is a local business (/industries/local-business/). People search "solar installers (/industries/solar/) [town]" and "solar panels [county]". You need:
 
 - Location in titles and headings
-- Genuine service area pages
-- A complete Google Business Profile with reviews
-- Local schema markup
+- Genuine service area pages (/blog/local-landing-pages/)
+- A complete Google Business Profile (/blog/google-business-profile-optimization/) with reviews
+- Local schema markup (/blog/schema-markup-guide/)
 
 Our guide to SEO for solar companies (/blog/solar-seo/) covers this in depth.
 
@@ -4349,7 +4349,7 @@ Ask every customer on commissioning day. A steady flow of recent reviews lifts r
 
 ### 6. Local SEO
 
-Service area pages, local keywords and schema markup. SEO for solar companies (/blog/solar-seo/) explains the plan.
+Service area pages (/blog/local-landing-pages/), local keywords and schema markup (/blog/schema-markup-guide/). SEO for solar companies (/blog/solar-seo/) explains the plan.
 
 ### 7. Incentive and grant content
 
@@ -4361,7 +4361,7 @@ Answer the questions homeowners type into Google. 25 to start with (/blog/solar-
 
 ### 9. Google Ads on high-intent keywords
 
-"Solar installers near me" and "solar panel quote [town]" are expensive but valuable. Send clicks to a focused landing page, not your homepage. Compare the trade-offs in SEO vs Google Ads (/blog/seo-vs-google-ads/).
+"Solar installers (/industries/solar/) near me" and "solar panel quote [town]" are expensive but valuable. Send clicks to a focused landing page (/blog/landing-page-vs-website/), not your homepage. Compare the trade-offs in SEO vs Google Ads (/blog/seo-vs-google-ads/).
 
 ## Proof and referrals
 
@@ -4438,7 +4438,7 @@ Key takeaways:
 - Incentive guides and FAQs capture homeowners early in their research
 - Reviews and a complete Google Business Profile drive map visibility
 
-When a homeowner searches "solar installers near me", three companies appear in the map and a handful below it. Those spots generate a steady stream of exclusive, high-intent leads for free. Getting there is a matter of doing a few things consistently.
+When a homeowner searches "solar installers (/industries/solar/) near me", three companies appear in the map and a handful below it. Those spots generate a steady stream of exclusive, high-intent leads for free. Getting there is a matter of doing a few things consistently.
 
 ## What solar customers search
 
@@ -4463,7 +4463,7 @@ Build a dedicated page for each service:
 - EV charger installation
 - Maintenance and repairs
 
-Each should cover who it's for, how it works, typical costs and savings, incentives, FAQs and a quote form.
+Each should cover who it's for, how it works, typical costs and savings, incentives, FAQs and a quote form (/blog/solar-quote-form/).
 
 ## 2. Service area pages
 
@@ -4759,7 +4759,7 @@ Offer a way to book a call slot directly on the thank-you page; it saves phone t
 Not everyone likes forms. Next to it, offer:
 
 - Click-to-call
-- WhatsApp or SMS
+- WhatsApp (/blog/whatsapp-for-business-website/) or SMS
 - A callback request with a single phone field
 
 ## Test and improve
@@ -4799,7 +4799,7 @@ If you install solar across twenty towns but your website only mentions your hea
 
 ## Why they work
 
-Google tries to show local results for searches like "solar installers Galway". A page that's clearly about solar in Galway, with evidence you actually work there, is a strong match.
+Google tries to show local results for searches like "solar installers (/industries/solar/) Galway". A page that's clearly about solar in Galway, with evidence you actually work there, is a strong match.
 
 ## What makes a page "thin"
 
@@ -4843,7 +4843,7 @@ Three or four questions specific to the area.
 
 ### 7. Call to action
 
-A quote form with the town pre-filled.
+A quote form (/blog/solar-quote-form/) with the town pre-filled.
 
 Aim for 500 to 900 words that couldn't be pasted onto another town's page.
 
@@ -4949,7 +4949,7 @@ System size, cost, annual savings, payback, and a quote from the customer. Inclu
 
 ## 8. A visible, local presence
 
-Full address, local phone number, service area map, company registration number. A site with only a contact form looks like a lead broker.
+Full address, local phone number, service area map, company registration number. A site with only a contact form (/blog/contact-form-best-practices/) looks like a lead broker.
 
 ## 9. A clear process
 
@@ -5219,7 +5219,7 @@ Your existing solar customers already trust you. Email them when:
 - You start installing a new battery brand
 - They've had their system long enough to see how much they export
 
-A dedicated landing page for "add a battery to your existing solar" gives those emails somewhere to send people.
+A dedicated landing page (/blog/landing-page-vs-website/) for "add a battery to your existing solar" gives those emails somewhere to send people.
 
 ## SEO essentials
 
@@ -5282,7 +5282,7 @@ Total kW or MW installed, number of commercial clients, sectors served, accredit
 
 ### Who it's for
 
-Manufacturing, warehousing, retail, hospitality, offices, schools. Short sections or tabs for each, with relevant examples.
+Manufacturing, warehousing, retail, hospitality, offices, schools (/industries/education/). Short sections or tabs for each, with relevant examples.
 
 ### The financial case
 
@@ -5359,7 +5359,7 @@ If you develop solar farms or work with landowners, that's a third audience with
 
 ## SEO for commercial solar
 
-Target "commercial solar installers [region]", "solar for farms [country]" and sector terms like "solar for warehouses". Volume is lower than residential, but each lead is worth far more. See SEO for solar companies (/blog/solar-seo/).
+Target "commercial solar installers (/industries/solar/) [region]", "solar for farms [country]" and sector terms like "solar for warehouses". Volume is lower than residential, but each lead is worth far more. See SEO for solar companies (/blog/solar-seo/).
 
 ## Frequently asked questions
 
@@ -5410,7 +5410,7 @@ Solar, battery backup, panel upgrades and EV charging from a Yucaipa team with 1
 
 Bridging real estate and renewable energy: rooftop solar for homes and land-to-construction for utility-scale farms. Two audiences, each given its own clear path.
 
-**Borrow this:** split your homepage by audience when you serve very different buyers.
+**Borrow this:** split your homepage (/blog/homepage-design-best-practices/) by audience when you serve very different buyers.
 
 ## 5. Heliora — a ready-made solar template
 
@@ -5447,7 +5447,7 @@ Yes. Each ready-made site sells to one buyer only. See the templates page (/temp
 Yes. Start with a free preview (/free-website-preview/) of your homepage.
 
 ### What makes a solar site convert?
-A clear benefit, strong proof, a personal savings estimate and a short quote form, followed by a fast response.
+A clear benefit, strong proof, a personal savings estimate and a short quote form (/blog/solar-quote-form/), followed by a fast response.
 
 ---
 
@@ -5576,7 +5576,7 @@ Most established installers belong in the third row. You get a site built for ho
 
 ## What actually drives the cost
 
-**1. The quote journey.** A plain contact form is cheap. A two-step quote form that asks for postcode, monthly bill, roof type and timeline, then routes the lead to your CRM, takes more work and wins more quotes. See designing a solar quote form that converts (/blog/solar-quote-form/).
+**1. The quote journey.** A plain contact form (/blog/contact-form-best-practices/) is cheap. A two-step quote form that asks for postcode, monthly bill, roof type and timeline, then routes the lead to your CRM, takes more work and wins more quotes. See designing a solar quote form that converts (/blog/solar-quote-form/).
 
 **2. A savings calculator.** A simple estimator that turns a ZIP code and a bill into system size and payback is one of the most useful features on a solar site. It adds to the build but pays for itself fast. More in should your solar website have a savings calculator? (/blog/solar-savings-calculator/)
 
@@ -5615,7 +5615,7 @@ For most installers, a site that brings in a handful of exclusive quote requests
 
 Not always. A cheap site that has a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks.
 
-Cheap goes wrong when it means a template built for restaurants, no local SEO, no calculator, and a form that emails a shared inbox nobody checks. Ask any builder these five questions:
+Cheap goes wrong when it means a template built for restaurants, no local SEO (/blog/local-seo-guide/), no calculator, and a form that emails a shared inbox nobody checks. Ask any builder these five questions:
 
 - Will I own the domain, the code and the content?
 - Is the quote form connected to my CRM or phone?
@@ -5633,9 +5633,9 @@ Our solar websites start from **$699**, with a fixed written quote before any wo
 - On-page SEO for your services and the towns you cover
 - A design customised to your brand, not a stock template
 - A site editor, so you can change text and photos yourself
-- A free homepage preview on a live link before you pay anything
+- A free homepage preview (/free-website-preview/) on a live link before you pay anything
 
-Calculators, grant journeys and large sets of service area pages are quoted on top when you need them, and you'll see the price before you agree to anything.
+Calculators, grant journeys and large sets of service area pages (/blog/local-landing-pages/) are quoted on top when you need them, and you'll see the price before you agree to anything.
 
 We've built live solar sites for installers in Ireland, Southern California, Ontario and New Zealand:
 
@@ -5696,7 +5696,7 @@ Prices vary by state or region, how fresh the lead is, and how much the seller h
 
 Your website has an upfront cost and a small running cost, then every quote request it brings in is yours alone. The person has read your pages, seen your installs and chosen to contact you, so they usually arrive warmer than a bought lead.
 
-The catch is time. A new site takes a few months to rank for local searches like "solar installers [your town]", and it needs the right pages to do it: a page per service area, real reviews, a complete Google Business Profile and a quote form that's easy to finish. See solar lead generation: 15 ways to get more quote requests (/blog/solar-lead-generation/).
+The catch is time. A new site takes a few months to rank for local searches like "solar installers [your town]", and it needs the right pages to do it: a page per service area, real reviews, a complete Google Business Profile (/blog/google-business-profile-optimization/) and a quote form (/blog/solar-quote-form/) that's easy to finish. See solar lead generation: 15 ways to get more quote requests (/blog/solar-lead-generation/).
 
 ## A worked example
 
@@ -5756,7 +5756,7 @@ We build websites for solar companies (/industries/solar/) and have moved instal
 2. **A savings calculator** or estimator
 3. **Service area pages** for every town you cover, each with its own content
 4. **Speed on a phone**, because many visitors arrive from social ads on mobile
-5. **Local SEO controls:** titles, schema markup and clean addresses
+5. **Local SEO controls:** titles, schema markup (/blog/schema-markup-guide/) and clean addresses
 6. **Easy updates** when grants, rebates or prices change
 7. **Ownership,** so you can move the site later
 
@@ -5776,7 +5776,7 @@ We build websites for solar companies (/industries/solar/) and have moved instal
 
 Good for an installer in their first year who needs a credible site this week. Both look polished out of the box and you can edit them yourself.
 
-The limits show once you're serious about leads. Multi-step quote forms and calculators need third-party embeds that slow the page and break the design. Building 20 service area pages is tedious. And because you rent the platform, you can't take the site with you. More in custom website vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
+The limits show once you're serious about leads. Multi-step quote forms and calculators need third-party embeds that slow the page and break the design. Building 20 service area pages (/blog/local-landing-pages/) is tedious. And because you rent the platform, you can't take the site with you. More in custom website vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
 
 ## WordPress
 
@@ -6057,7 +6057,7 @@ Your Google Business Profile is often the first thing a customer sees: before yo
 - [ ] **Secondary categories:** up to nine, only if they truly apply
 - [ ] **Address or service area:** hide your address if customers don't visit
 - [ ] **Phone number:** a local number that's answered
-- [ ] **Website:** your homepage, or the most relevant page for that location
+- [ ] **Website:** your homepage (/blog/homepage-design-best-practices/), or the most relevant page for that location
 - [ ] **Hours:** including holidays and special hours
 - [ ] **Appointment or booking link**
 
@@ -6077,7 +6077,7 @@ Your Google Business Profile is often the first thing a customer sees: before yo
 
 ## Attributes
 
-- [ ] Accessibility, payment options, ownership attributes, amenities
+- [ ] Accessibility (/blog/website-accessibility-basics/), payment options, ownership attributes, amenities
 - [ ] Anything customers filter by: "wheelchair accessible", "online appointments"
 
 ## Photos and video
@@ -6118,7 +6118,7 @@ Businesses with plenty of recent, real photos get more clicks, calls and directi
 ## Connect it to your website
 
 - [ ] Name, address and phone on your site match the profile exactly
-- [ ] Local business schema on your site (how (/blog/schema-markup-guide/))
+- [ ] Local business (/industries/local-business/) schema on your site (how (/blog/schema-markup-guide/))
 - [ ] Embed the Google map on your contact page
 - [ ] Link to your profile from your site and ask for reviews there
 
@@ -6166,7 +6166,7 @@ Key takeaways:
 - Local proof, such as projects, reviews and photos, is what separates ranking pages from doorway pages
 - Start small with your most valuable areas
 
-If you serve more than one town, a single homepage can't rank everywhere. Local landing pages give each area its own page to match searches like "roof repair Peoria" or "life coach Vancouver". The catch: Google has seen millions of lazy versions and filters them out. Yours need to be genuinely useful.
+If you serve more than one town, a single homepage can't rank everywhere. Local landing pages (/blog/landing-page-vs-website/) give each area its own page to match searches like "roof repair Peoria" or "life coach Vancouver". The catch: Google has seen millions of lazy versions and filters them out. Yours need to be genuinely useful.
 
 ## When you need them
 
@@ -6256,7 +6256,7 @@ Larger businesses sometimes build pages for every service in every location. Tha
 If you have several physical branches, each needs:
 
 - Its own page with unique content, team and photos
-- Its own Google Business Profile linking to that page
+- Its own Google Business Profile (/blog/google-business-profile-optimization/) linking to that page
 - Its own reviews
 
 ## Measure
@@ -6408,7 +6408,7 @@ Choosing a dentist is personal, and for many people a bit daunting. A new patien
 ## Make booking easy
 
 - A "Book appointment" button in the header and repeated down the page
-- Online booking if your practice system supports it; otherwise a short request form
+- Online booking (/blog/online-booking-for-small-business/) if your practice system supports it; otherwise a short request form
 - A tappable phone number
 - Emergency appointment information clearly visible
 - Opening hours, including evenings and weekends
@@ -6589,7 +6589,7 @@ Articles and FAQs help patients and bring search traffic. Because health is a "y
 
 ## Local SEO
 
-- Google Business Profile with categories, services and booking link
+- Google Business Profile (/blog/google-business-profile-optimization/) with categories, services and booking link
 - Reviews, within the bounds of your regulator's rules
 - Location in titles
 - MedicalClinic and Physician schema
@@ -6677,7 +6677,7 @@ Three or four steps from first chat to keys in hand. Reassure visitors that the 
 - Request a callback
 - WhatsApp
 - Phone
-- A short enquiry form
+- A short enquiry form (/blog/contact-form-best-practices/)
 
 Different people prefer different routes. Offer several. See adding WhatsApp to your website (/blog/whatsapp-for-business-website/).
 
@@ -6709,12 +6709,12 @@ Financial promotions are regulated.
 
 - "Mortgage broker [town]" in titles and headings
 - Google Business Profile with reviews (checklist (/blog/google-business-profile-optimization/))
-- Local landing pages for nearby towns (how (/blog/local-landing-pages/))
+- Local landing pages (/blog/landing-page-vs-website/) for nearby towns (how (/blog/local-landing-pages/))
 - FinancialService schema
 
 ## Design
 
-Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic templates and signals competence.
+Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic templates (/templates/) and signals competence.
 
 ## Frequently asked questions
 
@@ -6755,7 +6755,7 @@ Put these on the homepage and in the header or footer of every page.
 
 ## The menu
 
-- **Use real text,** not just a PDF or image. Text loads fast, is readable on phones, works with screen readers and can be indexed by Google.
+- **Use real text,** not just a PDF or image. Text loads fast (/blog/core-web-vitals-explained/), is readable on phones, works with screen readers and can be indexed by Google.
 - **Keep prices current.**
 - **Mark dietary options:** vegetarian, vegan, gluten-free, allergens.
 - **Organise clearly** by course or category.
@@ -6763,7 +6763,7 @@ Put these on the homepage and in the header or footer of every page.
 
 ## Reservations
 
-- Embed your booking system (OpenTable, Resy, SevenRooms, ResDiary or a simple form)
+- Embed your booking system (/blog/online-booking-for-small-business/) (OpenTable, Resy, SevenRooms, ResDiary or a simple form)
 - Show a "Book a table" button everywhere
 - Allow notes for allergies and occasions
 - Send confirmation and reminder messages
@@ -6878,7 +6878,7 @@ Design every page around those four questions.
 
 One page per main service, because customers search specifically: "boiler repair", "consumer unit replacement", "flat roof repair", "kitchen fitter".
 
-Each page: what's included, typical problems you solve, rough pricing or how you quote, photos, FAQs, and a call to action.
+Each page: what's included, typical problems you solve, rough pricing or how you quote, photos, FAQs, and a call to action (/blog/call-to-action-examples/).
 
 ## Area pages
 
@@ -6964,9 +6964,9 @@ A large share of appointments are booked outside working hours, when nobody's an
 
 - Salons, barbers and spas
 - Clinics, dentists and therapists
-- Coaches and consultants
+- Coaches (/industries/coaches/) and consultants
 - Fitness studios and personal trainers
-- Photographers
+- Photographers (/industries/photographers/)
 - Trades offering fixed-price services or assessments
 - Restaurants and venues
 
@@ -7131,7 +7131,7 @@ Keep the button visible without covering content or other buttons on mobile.
 
 ## When to upgrade
 
-The free app suits most small businesses. If several staff need to answer from one number, or you want automation and CRM integration, look at the WhatsApp Business Platform through an approved provider.
+The free app suits most small businesses. If several staff need to answer from one number, or you want automation (/services/software-development/) and CRM integration, look at the WhatsApp Business Platform through an approved provider.
 
 ## Combine with other channels
 
@@ -7201,7 +7201,7 @@ Real cuts from your chairs. Fresh fades, beard work, the shop itself. Update it 
 
 ## Give it attitude
 
-Barbershops have some of the best branding of any local business. Use it.
+Barbershops have some of the best branding of any local business (/industries/local-business/). Use it.
 
 - **Typography:** bold serifs, vintage scripts or sharp modern sans
 - **Colour:** dark and moody, classic red-white-blue or clean monochrome
@@ -7240,7 +7240,7 @@ Instagram shows the work. The website turns interest into bookings and shows up 
 
 A DIY builder costs little upfront but takes your evenings, and most templates look the same as the shop down the road. A small studio will usually charge from a few hundred to a couple of thousand dollars for a custom site with booking connected.
 
-Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
+Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast (/blog/core-web-vitals-explained/) on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
 
 ## Frequently asked questions
 
@@ -7342,7 +7342,7 @@ Publications, awards and features, shown as logos.
 
 - "Interior designer [city]" in titles and headings
 - Project pages naming the neighbourhood and property type
-- A Google Business Profile with project photos
+- A Google Business Profile (/blog/google-business-profile-optimization/) with project photos
 - Articles answering client questions: "how much does an interior designer cost?", "how long does a renovation take?"
 - Pinterest, which drives significant traffic in this field
 
@@ -7436,7 +7436,7 @@ Use clear top-level navigation such as:
 - For students
 - For undergraduates / professionals
 
-Each leads to relevant programmes and a tailored enquiry form. STEAM-IE and VINC both organise content this way.
+Each leads to relevant programmes and a tailored enquiry form (/blog/contact-form-best-practices/). STEAM-IE and VINC both organise content this way.
 
 ## Practical information
 
@@ -7457,7 +7457,7 @@ These bring search traffic and give parents confidence. See how to write a blog 
 ## Local SEO
 
 - "Robotics classes [city]", "tutoring [suburb]" in titles
-- Google Business Profile with photos and reviews
+- Google Business Profile (/blog/google-business-profile-optimization/) with photos and reviews
 - EducationalOrganization and Course schema (guide (/blog/schema-markup-guide/))
 
 ## Design
@@ -7574,7 +7574,7 @@ B2B searches are specific and valuable: "5-axis CNC machining titanium", "commer
 
 - A page per capability and product category
 - Specifications in text, not only in PDFs
-- Location pages if you serve regional markets
+- Location pages (/blog/local-landing-pages/) if you serve regional markets
 - Product schema for catalog items (guide (/blog/schema-markup-guide/))
 
 ## Design
@@ -7583,7 +7583,7 @@ Industrial doesn't have to mean dated. A precise, modern design signals a precis
 
 ## Useful features
 
-- Live chat or WhatsApp for quick questions
+- Live chat or WhatsApp (/blog/whatsapp-for-business-website/) for quick questions
 - Order or production status tracking for customers
 - Distributor or dealer locator
 - Multilingual content for export markets
@@ -7721,7 +7721,7 @@ You don't need everything on day one. A good order is:
 
 1. **Week 1:** homepage, one page per offer, an about page and a booking link
 2. **Week 2:** transformations with client permission, reviews, and your Google Business Profile linked
-3. **Month 2:** a lead magnet such as a free starter plan, and a short email sequence
+3. **Month 2:** a lead magnet (/blog/lead-magnets-for-coaches/) such as a free starter plan, and a short email sequence
 4. **Month 3 onwards:** one helpful article or video a month answering what clients ask you in the gym
 
 Each step makes the next one work better. A site with clear offers and a booking button will out-earn a beautiful site with neither. If you also sell programmes online, see custom software and apps (/services/software-development/) for member areas and payments.
@@ -7770,15 +7770,15 @@ AI tools look for explicit statements. Don't make them infer.
 
 Weak: "We craft digital experiences that inspire."
 
-Strong: "Code Bunny is a web design and development studio that builds websites for coaches, wedding photographers, solar companies and local businesses in the US, Canada, the UK, Ireland, Australia, New Zealand and India."
+Strong: "Code Bunny is a web design and development studio that builds websites for coaches (/industries/coaches/), wedding photographers (/industries/photographers/), solar companies and local businesses in the US, Canada, the UK, Ireland, Australia, New Zealand and India."
 
-Put a sentence like that on your homepage and about page. Include your location, services, audience and what makes you different.
+Put a sentence like that on your homepage (/blog/homepage-design-best-practices/) and about page. Include your location, services, audience and what makes you different.
 
 ## 2. Answer questions directly
 
 Structure content the way people ask:
 
-- Use question headings: "How much does a website cost?"
+- Use question headings: "How much does a website cost (/blog/how-much-does-a-website-cost-small-business/)?"
 - Put the direct answer in the first one or two sentences
 - Follow with detail
 
@@ -7806,7 +7806,7 @@ Vague superlatives ("leading", "best-in-class") give them nothing to quote.
 
 ## 6. Keep your details consistent everywhere
 
-AI tools cross-check. Your name, address, phone, services and description should match across your website, Google Business Profile, Bing Places, Apple Business Connect, LinkedIn, directories and review sites. Bing matters more than you'd expect because several assistants rely on it.
+AI tools cross-check. Your name, address, phone, services and description should match across your website, Google Business Profile (/blog/google-business-profile-optimization/), Bing Places, Apple Business Connect, LinkedIn, directories and review sites. Bing matters more than you'd expect because several assistants rely on it.
 
 ## 7. Earn mentions on other sites
 
@@ -8014,7 +8014,7 @@ Search engines are good at reading text, but they still have to guess what it me
 
 ## What it looks like
 
-Schema is usually added as a block of JSON-LD code in your page's HTML. Visitors never see it. A simple example for a local business:
+Schema is usually added as a block of JSON-LD code in your page's HTML. Visitors never see it. A simple example for a local business (/industries/local-business/):
 
 `{"@type": "LocalBusiness", "name": "Harbour Dental", "telephone": "+44 1904 000000", "address": {...}, "openingHours": "Mo-Fr 09:00-17:30"}`
 
@@ -8041,7 +8041,7 @@ Describes each service you offer, who provides it and where.
 
 ### Product and Offer
 
-For anything with a price: products, packages, templates. Enables price and availability in results.
+For anything with a price: products, packages, templates (/templates/). Enables price and availability in results.
 
 ### FAQPage
 
@@ -8071,7 +8071,7 @@ Use when relevant; each can unlock its own rich result.
 
 1. **If you have a developer or a custom site:** have JSON-LD added to each page template. It should be generated from your real content so it never goes out of date.
 2. **On WordPress:** plugins like Rank Math or Yoast add basic schema; check the output.
-3. **On builders:** Wix and Squarespace add some automatically; extra types can often be added through a code block.
+3. **On builders:** Wix and Squarespace (/blog/custom-website-vs-wix-squarespace/) add some automatically; extra types can often be added through a code block.
 4. **By hand:** use Google's Structured Data Markup Helper or a generator, then paste the code into the page head.
 
 ## Test it
@@ -8269,13 +8269,13 @@ It's one of the clearest signals to Google about what a page is about, and it's 
 
 - "Wedding Photographer in Chicago & Peoria | Dan Reynolds Photography"
 - "Emergency Plumber in Leeds, 24/7 Callouts | Harbour Plumbing"
-- "Website Design for Coaches | Code Bunny"
+- "Website Design for Coaches (/industries/coaches/) | Code Bunny"
 
 **Rules:**
 
 - **Under about 60 characters,** so it doesn't get cut off
 - **Main keyword near the start**
-- **Location** for local businesses
+- **Location** for local businesses (/industries/local-business/)
 - **Unique** for every page
 - **Readable.** Write for people, not a list of keywords.
 - **Brand at the end,** except on the homepage where it can lead
@@ -8299,7 +8299,7 @@ They don't influence rankings directly. They influence clicks, and more clicks m
 
 ### How to write them
 
-**Formula:** What the page offers + a reason to choose you + a call to action
+**Formula:** What the page offers + a reason to choose you + a call to action (/blog/call-to-action-examples/)
 
 - "Award-winning mortgage advice in Basingstoke for first-time buyers, remortgages and the self-employed. Free first consultation. 5.0 on Google from 186 reviews."
 - "Custom-designed, hand-coded websites that load fast and rank on Google. Get a free homepage preview from Code Bunny."
@@ -8328,7 +8328,7 @@ Google sometimes rewrites descriptions to match the search. A well-written one i
 ## How to check your current tags
 
 - Search `site:yourdomain.com` and scan the results
-- In Search Console, review pages with high impressions and low click-through rate; their titles and descriptions need work
+- In Search Console (/blog/google-search-console-guide/), review pages with high impressions and low click-through rate; their titles and descriptions need work
 - Use a crawler like Screaming Frog to list every title and description and spot duplicates or missing ones
 
 ## Improve click-through rate
@@ -8341,7 +8341,7 @@ Your on-page H1 should be closely related to the title tag but doesn't need to b
 
 ## Don't forget social sharing
 
-Open Graph tags control how your page looks when shared on Facebook, LinkedIn, WhatsApp and elsewhere: title, description and image. Set them alongside your SEO tags.
+Open Graph tags control how your page looks when shared on Facebook, LinkedIn, WhatsApp (/blog/whatsapp-for-business-website/) and elsewhere: title, description and image. Set them alongside your SEO tags.
 
 ## Frequently asked questions
 
@@ -8378,7 +8378,7 @@ Here's a realistic plan.
 - **Set up Bing Webmaster Tools** (it also feeds several AI assistants)
 - **Install analytics** (GA4 or a privacy-friendly alternative)
 - **Submit your XML sitemap** in both
-- **Check indexing:** use URL Inspection on your homepage and request indexing
+- **Check indexing:** use URL Inspection on your homepage (/blog/homepage-design-best-practices/) and request indexing
 - **Confirm HTTPS** and that all versions of your domain redirect to one
 - **Run PageSpeed Insights** and fix anything in the red
 
@@ -8547,7 +8547,7 @@ Buying-intent keywords bring customers. Informational ones build awareness and t
 
 Search each important keyword and look at page one.
 
-- Are the results big national brands or local businesses like you?
+- Are the results big national brands or local businesses (/industries/local-business/) like you?
 - Are the pages specifically about that topic or only loosely related?
 - Could you create something clearly more useful?
 
@@ -8601,7 +8601,7 @@ See our local SEO guide (/blog/local-seo-guide/).
 
 ## Revisit every six months
 
-Search behaviour shifts. Check Search Console for new queries, and add pages for topics you're starting to appear for.
+Search behaviour shifts. Check Search Console (/blog/google-search-console-guide/) for new queries, and add pages for topics you're starting to appear for.
 
 ## Frequently asked questions
 
@@ -8638,7 +8638,7 @@ Pick one question or problem.
 
 - Ask your sales team or check your inbox: what do customers ask?
 - Use Google autocomplete and "People also ask"
-- Check Search Console for queries you almost rank for
+- Check Search Console (/blog/google-search-console-guide/) for queries you almost rank for
 
 See keyword research for small businesses (/blog/keyword-research-small-business/).
 
@@ -8660,8 +8660,8 @@ If the top results are step-by-step guides, write a guide. If they're lists of e
 
 Include the phrase people search, near the front. Make a promise.
 
-- "How Much Does a Website Cost for a Small Business in 2026?"
-- "15 Must-Haves for a Coaching Website"
+- "How Much Does a Website Cost (/blog/how-much-does-a-website-cost-small-business/) for a Small Business in 2026?"
+- "15 Must-Haves for a Coaching Website (/industries/coaches/)"
 
 Under 60 characters where possible. See title tags and meta descriptions (/blog/title-tags-meta-descriptions/).
 
@@ -8738,7 +8738,7 @@ AI is useful for outlines and first drafts. Published as-is, it tends to be gene
 4. Direct answer
 5. Detailed sections with H2s
 6. Examples
-7. Call to action
+7. Call to action (/blog/call-to-action-examples/)
 8. FAQs
 
 ## Frequently asked questions
@@ -8780,7 +8780,7 @@ The words you link with (anchor text) tell Google what the destination page is a
 
 ### Authority
 
-Links pass value. Your homepage usually has the most authority; linking from it to key pages shares that strength.
+Links pass value. Your homepage (/blog/homepage-design-best-practices/) usually has the most authority; linking from it to key pages shares that strength.
 
 ### Visitors
 
@@ -8812,11 +8812,11 @@ Decide which pages matter most (usually service pages and your contact or bookin
 
 ### 3. Link from strong pages
 
-In Search Console or analytics, find your most visited pages. Add links from them to pages you want to boost.
+In Search Console (/blog/google-search-console-guide/) or analytics, find your most visited pages. Add links from them to pages you want to boost.
 
 ### 4. Connect related content
 
-Group pages into topics. A solar installer might have a main "solar panels" page linked to and from pages on batteries, grants, costs and FAQs. This "hub and spoke" structure shows depth on a topic.
+Group pages into topics. A solar installer (/industries/solar/) might have a main "solar panels" page linked to and from pages on batteries, grants, costs and FAQs. This "hub and spoke" structure shows depth on a topic.
 
 ### 5. Add links when you publish
 
@@ -8953,7 +8953,7 @@ Real photos of your work, team and premises outperform stock images for trust, a
 
 ## 11. Consider image search
 
-For visual businesses (photographers, designers, salons, restaurants, manufacturers) Google Images and Google Lens can send real traffic. Descriptive names, alt text and surrounding content all help.
+For visual businesses (photographers (/industries/photographers/), designers, salons (/industries/salons-spas/), restaurants, manufacturers) Google Images and Google Lens can send real traffic. Descriptive names, alt text and surrounding content all help.
 
 ## 12. Add structured data
 
@@ -8961,7 +8961,7 @@ Product, Recipe and Article schema can include images, making them eligible for 
 
 ## 13. Social sharing images
 
-Set an Open Graph image (1200 × 630 px) for each key page so links look good when shared on Facebook, LinkedIn and WhatsApp.
+Set an Open Graph image (1200 × 630 px) for each key page so links look good when shared on Facebook, LinkedIn and WhatsApp (/blog/whatsapp-for-business-website/).
 
 ## How to audit your images
 
@@ -8986,7 +8986,7 @@ Portfolios and galleries need extra care. We cover the specifics in how to make 
 ## Frequently asked questions
 
 ### Does alt text help rankings?
-It helps search engines understand images and can improve image search visibility. Its main purpose is accessibility.
+It helps search engines understand images and can improve image search visibility. Its main purpose is accessibility (/blog/website-accessibility-basics/).
 
 ### Is WebP supported everywhere?
 Yes, by all modern browsers.
@@ -9064,8 +9064,8 @@ For pages that rank:
 
 ### 8. Carry over technical elements
 
-- Title tags and meta descriptions
-- Schema markup
+- Title tags (/blog/title-tags-meta-descriptions/) and meta descriptions
+- Schema markup (/blog/schema-markup-guide/)
 - Canonical tags
 - Image alt text
 - Analytics and tag manager code
@@ -9108,7 +9108,7 @@ Fix 404s by adding missing redirects.
 
 ### 16. Update external links you control
 
-Google Business Profile, social profiles, directory listings, email signatures.
+Google Business Profile (/blog/google-business-profile-optimization/), social profiles, directory listings, email signatures.
 
 ### 17. Compare with benchmarks
 
@@ -9472,7 +9472,7 @@ They reinforce each other.
 
 ## Don't forget Local Services Ads and Maps
 
-For local businesses, Google's map results and Local Services Ads (where available) often sit above everything. A strong Google Business Profile (/blog/google-business-profile-optimization/) is essential either way.
+For local businesses (/industries/local-business/), Google's map results and Local Services Ads (where available) often sit above everything. A strong Google Business Profile (/blog/google-business-profile-optimization/) is essential either way.
 
 ## The thing both depend on
 
@@ -9480,7 +9480,7 @@ A click is only worth something if the page converts. Sending expensive traffic 
 
 Before spending more on traffic, make sure your site:
 
-- Loads fast on mobile
+- Loads fast (/blog/core-web-vitals-explained/) on mobile
 - Says clearly what you do and where
 - Shows proof
 - Has an obvious next step
@@ -9489,7 +9489,7 @@ See how to get more leads from your website (/blog/website-conversion-rate-optim
 
 ## Landing pages for ads
 
-Send ad clicks to a focused page that matches the ad, not your homepage. See landing page vs website (/blog/landing-page-vs-website/).
+Send ad clicks to a focused page that matches the ad, not your homepage (/blog/homepage-design-best-practices/). See landing page vs website (/blog/landing-page-vs-website/).
 
 ## Frequently asked questions
 
@@ -9563,7 +9563,7 @@ Some people call. Some prefer a form. Many would rather message. Offer phone, fo
 
 ## 6. Speed up
 
-Each extra second of load time loses visitors, especially on mobile. Compress images, remove unneeded scripts and test on a real phone. See Core Web Vitals explained (/blog/core-web-vitals-explained/).
+Each extra second of load time loses visitors, especially on mobile. Compress images (/blog/image-seo/), remove unneeded scripts and test on a real phone. See Core Web Vitals explained (/blog/core-web-vitals-explained/).
 
 ## 7. Design for thumbs
 
@@ -9806,7 +9806,7 @@ A call to action is the moment your website asks for something. Get it wrong and
 
 ### Add reassurance
 
-- Get a free website preview (no card required)
+- Get a free website preview (/free-website-preview/) (no card required)
 - Book a call (30 minutes, no pressure)
 - Request a quote (reply within 24 hours)
 
@@ -9890,7 +9890,7 @@ Change one element at a time (wording, colour, position) and compare enquiries o
 
 - **Forms** are CTAs: label them with what the visitor gets
 - **Phone numbers:** "Call us now on..." with tap-to-call
-- **WhatsApp:** "Message us on WhatsApp"
+- **WhatsApp:** "Message us on WhatsApp (/blog/whatsapp-for-business-website/)"
 - **Exit offers:** a gentle prompt for a guide before someone leaves
 
 For the bigger picture, see how to get more leads from your website (/blog/website-conversion-rate-optimization/).
@@ -9934,7 +9934,7 @@ Mobile-first flips that: design for the phone, then expand for larger screens.
 ## Layout
 
 - **Single column.** Stack content vertically.
-- **Most important things first:** headline, key benefit, call to action.
+- **Most important things first:** headline, key benefit, call to action (/blog/call-to-action-examples/).
 - **Generous spacing** between tappable elements.
 - **No horizontal scrolling.**
 - **Readable type:** body text around 16 to 18 pixels.
@@ -10342,11 +10342,11 @@ For nearly every established business, a website is the foundation.
 
 - You're running Google, Facebook or Instagram ads
 - You're launching a product, event or promotion
-- You're promoting a lead magnet or webinar
+- You're promoting a lead magnet (/blog/lead-magnets-for-coaches/) or webinar
 - You want to test an offer quickly
 - You're a new business validating an idea
 
-Sending ad traffic to your homepage wastes money. A homepage offers ten paths; a landing page offers one.
+Sending ad traffic to your homepage (/blog/homepage-design-best-practices/) wastes money. A homepage offers ten paths; a landing page offers one.
 
 ## Anatomy of a high-converting landing page
 
@@ -10448,7 +10448,7 @@ Recognisable names lend credibility. Get permission.
 
 ### 5. Real messages
 
-Screenshots of genuine feedback, shared with consent, feel authentic because nobody wrote them for marketing. Our homepage features a WhatsApp from a client that says "I got a lot of compliments on it."
+Screenshots of genuine feedback, shared with consent, feel authentic because nobody wrote them for marketing. Our homepage features a WhatsApp (/blog/whatsapp-for-business-website/) from a client that says "I got a lot of compliments on it."
 
 ### 6. Numbers
 
@@ -10462,7 +10462,7 @@ Years in business, customers served, projects completed. Be accurate.
 
 ### 8. Full contact details
 
-Address, phone number, email. A contact form alone raises suspicion.
+Address, phone number, email. A contact form (/blog/contact-form-best-practices/) alone raises suspicion.
 
 ### 9. Real photos
 
@@ -10647,7 +10647,7 @@ Submit your own form monthly. Check the email arrives, and not in spam. A broken
 - A dedicated contact page
 - At the end of service pages
 - In the footer or a final section on the homepage
-- On landing pages, above the fold
+- On landing pages (/blog/landing-page-vs-website/), above the fold
 
 Don't make interested visitors hunt for it.
 
@@ -10885,7 +10885,7 @@ Order status, how-to help, returns.
 
 ### Working across channels
 
-The same assistant on your website, WhatsApp, Instagram and Messenger.
+The same assistant on your website, WhatsApp (/blog/whatsapp-for-business-website/), Instagram and Messenger.
 
 ## What they're not good at
 
@@ -11160,7 +11160,7 @@ Ask: will customers open this **at least weekly**?
 
 Strong cases:
 
-- **Loyalty and repeat ordering:** cafés, salons, gyms, retailers
+- **Loyalty and repeat ordering:** cafés, salons (/industries/salons-spas/), gyms, retailers
 - **Bookings with accounts:** classes, clinics, memberships
 - **On-demand services:** delivery, transport, field services
 - **Communities and learning:** courses, coaching programmes, social features
@@ -11192,7 +11192,7 @@ A progressive web app (PWA) is a website with app-like abilities:
 
 - Can be added to the home screen
 - Works offline or on poor connections
-- Loads fast
+- Loads fast (/blog/core-web-vitals-explained/)
 - Can send push notifications on supported devices
 - No app store required
 
@@ -11217,7 +11217,7 @@ Mostly yes: consider an app. Mostly no: invest in a better website.
 
 A common, sensible path:
 
-1. Build a strong, mobile-first website
+1. Build a strong, mobile-first (/blog/mobile-first-design/) website
 2. Add web-app features (accounts, booking, payments)
 3. Watch what customers use repeatedly
 4. Build a mobile app around proven behaviour
@@ -11253,7 +11253,7 @@ Key takeaways:
 - React Native lets one codebase serve iOS and Android
 - Plan for ongoing maintenance from day one; apps need regular updates
 
-App pricing is confusing because "an app" can mean a simple booking tool or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
+App pricing is confusing because "an app" can mean a simple booking tool (/blog/online-booking-for-small-business/) or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
 
 ## Typical ranges
 
@@ -11400,7 +11400,7 @@ Key takeaways:
 - A short, trustworthy checkout prevents abandoned carts
 - Plan for shipping, tax, returns and SEO before launch
 
-Selling online has never been more accessible, and the choices have never been more confusing. Shopify, WooCommerce, Squarespace, custom builds. The right answer depends on what you sell, how many products you have and how much control you need.
+Selling online has never been more accessible (/blog/website-accessibility-basics/), and the choices have never been more confusing. Shopify, WooCommerce, Squarespace (/blog/custom-website-vs-wix-squarespace/), custom builds. The right answer depends on what you sell, how many products you have and how much control you need.
 
 ## Step 1: choose a platform
 
@@ -11509,14 +11509,14 @@ A catalog-style storefront and a single-product checkout page take very differen
 
 ## After launch
 
-- Track conversion rate, average order value and abandonment
+- Track conversion rate (/blog/website-conversion-rate-optimization/), average order value and abandonment
 - Collect reviews with post-purchase emails
 - Build an email list from day one
 - Test product pages and checkout continuously
 
 ## Selling services or bookings
 
-Not all e-commerce is physical products. Courses, programmes, deposits and appointments can all be sold online with the right flow. See online booking for small businesses (/blog/online-booking-for-small-business/).
+Not all e-commerce (/services/ecommerce/) is physical products. Courses, programmes, deposits and appointments can all be sold online with the right flow. See online booking for small businesses (/blog/online-booking-for-small-business/).
 
 ## Frequently asked questions
 
@@ -11587,7 +11587,7 @@ Send an invoice with a "Pay now" button. Good for services.
 
 ### Through your platform
 
-Booking tools, course platforms and e-commerce systems integrate payments for you.
+Booking tools, course platforms and e-commerce (/services/ecommerce/) systems integrate payments for you.
 
 ## What you can sell
 
@@ -11675,7 +11675,7 @@ Key takeaways:
 - Custom builds fit unusual needs and give the strongest differentiation
 - A professionally designed pre-built site can be customised to feel entirely yours
 
-Not every business needs a website designed from a blank page. If your needs match a common pattern (a salon with booking, a clinic with services and appointments, a solar installer with a quote form) a ready-made site that's already designed and built can get you live in a fraction of the time.
+Not every business needs a website designed from a blank page. If your needs match a common pattern (a salon with booking, a clinic with services and appointments, a solar installer (/industries/solar/) with a quote form) a ready-made site that's already designed and built can get you live in a fraction of the time.
 
 Here's how to decide between buying and building.
 
@@ -11757,7 +11757,7 @@ Buy a strong pre-built site, then customise: your branding, copy, photos, plus a
 
 ## Our ready-made sites
 
-We currently offer designs for beauty, salons and barbers, clinics, dental practices, interior designers, furniture stores, wedding planners, solar installers and manufacturers. Each includes source code and design assets, and sells to one buyer only. See them on the templates page (/templates/).
+We currently offer designs for beauty, salons (/industries/salons-spas/) and barbers, clinics, dental practices, interior designers, furniture stores, wedding planners, solar installers and manufacturers. Each includes source code and design assets, and sells to one buyer only. See them on the templates page (/templates/).
 
 ## Buying an existing website business
 
@@ -11796,7 +11796,7 @@ Here's how to tell which you are.
 
 ### Bring search traffic
 
-Each article can rank for questions your customers ask. A solar installer's guide to local grants. A photographer's guide to a wedding venue. A coach's article on changing careers at 40. People find the article, then find you.
+Each article can rank for questions your customers ask. A solar installer (/industries/solar/)'s guide to local grants. A photographer's guide to a wedding venue. A coach's article on changing careers at 40. People find the article, then find you.
 
 ### Build trust before the sale
 
@@ -11812,7 +11812,7 @@ AI assistants draw on clear, authoritative content when answering questions. Use
 
 ### Strengthen your whole site
 
-More relevant pages, more internal links, more reasons for other sites to link to you.
+More relevant pages, more internal links (/blog/internal-linking-guide/), more reasons for other sites to link to you.
 
 ## When a blog is worth it
 
@@ -11876,12 +11876,12 @@ Full method in how to write a blog post that ranks (/blog/how-to-write-a-blog-po
 
 Traffic alone doesn't pay the bills.
 
-- A relevant call to action in every post
-- A lead magnet for readers who aren't ready
+- A relevant call to action (/blog/call-to-action-examples/) in every post
+- A lead magnet (/blog/lead-magnets-for-coaches/) for readers who aren't ready
 - Clear links to service pages
 - A simple form at the end
 
-Every article on this site ends with an invitation to get a free website preview, because that's the next logical step for our readers.
+Every article on this site ends with an invitation to get a free website preview (/free-website-preview/), because that's the next logical step for our readers.
 
 ## Who writes it?
 
@@ -11994,7 +11994,7 @@ Then name, email and an optional message. The enquiry arrives pre-qualified, and
 
 ## Local SEO still matters
 
-Plenty of production work is local: a business wants a crew that knows the area and can turn up next week. Make sure your site and Google Business Profile say clearly where you're based and which cities you cover, and give your main cities their own pages if you work across a region. See local SEO for small businesses (/blog/local-seo-guide/).
+Plenty of production work is local: a business wants a crew that knows the area and can turn up next week. Make sure your site and Google Business Profile (/blog/google-business-profile-optimization/) say clearly where you're based and which cities you cover, and give your main cities their own pages if you work across a region. See local SEO for small businesses (/blog/local-seo-guide/).
 
 ## Proof that wins commercial work
 
@@ -12040,7 +12040,7 @@ We build websites for consultants and advisory firms (/industries/consultants/),
 
 "Strategy, transformation and leadership" describes half the consultants on LinkedIn. Buyers can't tell you apart.
 
-A strong headline names the problem and the client: "I help mid-sized manufacturers cut lead times without new hires" or "Leadership programmes for engineering managers who've just been promoted." It feels narrower. It wins more work, because the right buyer recognises themselves immediately. Our guide to niche positioning (/blog/coaching-niche-positioning/) goes deeper.
+A strong headline names the problem and the client: "I help mid-sized manufacturers (/industries/manufacturing/) cut lead times without new hires" or "Leadership programmes for engineering managers who've just been promoted." It feels narrower. It wins more work, because the right buyer recognises themselves immediately. Our guide to niche positioning (/blog/coaching-niche-positioning/) goes deeper.
 
 ## Case studies do the selling
 
@@ -12117,7 +12117,7 @@ Key takeaways:
 - What matters is how many discovery calls the site books, not the number of pages
 - Code Bunny coaching websites start from $699, including a year of hosting and maintenance
 
-Every coach reaches the point where the free template isn't good enough any more. Then comes the question: how much should a proper coaching website cost?
+Every coach reaches the point where the free template isn't good enough any more. Then comes the question: how much should a proper coaching website cost (/blog/how-much-does-a-website-cost-small-business/)?
 
 We design websites for coaches (/industries/coaches/), and we've built eleven live coaching sites. Here's an honest breakdown of the options and what each one gets you.
 
@@ -12137,7 +12137,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 **Your positioning and copy.** The biggest difference between a site that books calls and one that doesn't is usually the words. If the builder helps shape your offer, signature method and page copy, it costs more and it's worth more. See how to write coaching website copy (/blog/coach-website-copywriting/).
 
-**Programme and package pages.** A page for each programme that explains who it's for, what happens and what it costs pre-sells the discovery call. See coaching packages pages (/blog/coaching-packages-page/).
+**Programme and package pages.** A page for each programme that explains who it's for, what happens and what it costs pre-sells the discovery call (/blog/discovery-call-booking-funnel/). See coaching packages pages (/blog/coaching-packages-page/).
 
 **Booking and payments.** Linking Calendly is quick. Paid sessions, deposits or a members' area take more work.
 
@@ -12149,7 +12149,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO.
 
-A custom site gives you a personal brand that feels like you, loads fast and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to Squarespace vs custom (/blog/custom-website-vs-wix-squarespace/) compares them in detail.
+A custom site gives you a personal brand that feels like you, loads fast (/blog/core-web-vitals-explained/) and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to Squarespace vs custom (/blog/custom-website-vs-wix-squarespace/) compares them in detail.
 
 ## Judge the price in discovery calls
 
@@ -12165,14 +12165,14 @@ Our coaching websites start from **$699**, with a fixed written quote. That incl
 - On-page SEO
 - A design customised to your brand and personality
 - A site editor, so you can update text and photos yourself
-- A free homepage preview on a live link before you pay anything
+- A free homepage preview (/free-website-preview/) on a live link before you pay anything
 
 Courses, memberships and paid booking flows are quoted on top when you need them.
 
 ## Frequently asked questions
 
 ### How much does a life coach website cost?
-From nothing for a DIY template to several thousand dollars for a custom design. Code Bunny coaching sites start from $699.
+From nothing for a DIY template to several thousand dollars for a custom design (/services/website-design/). Code Bunny coaching sites start from $699.
 
 ### Is Kajabi enough as a coaching website?
 It works well for selling courses. Many coaches use a custom site for their brand and booking, and Kajabi for the course itself.
@@ -12194,7 +12194,7 @@ Key takeaways:
 - Add up the hours a workaround costs before you decide what a build is worth
 - Own the code and the data, whoever builds it
 
-Small businesses run on subscriptions: a CRM, a booking tool, a spreadsheet, an email platform, an accounting app. Most of the time that's the right call. But at some point the gaps between those tools start costing real hours, and someone asks: should we just build our own?
+Small businesses run on subscriptions: a CRM, a booking tool (/blog/online-booking-for-small-business/), a spreadsheet, an email platform, an accounting app. Most of the time that's the right call. But at some point the gaps between those tools start costing real hours, and someone asks: should we just build our own?
 
 We build custom software and AI automation (/services/software-development/) for small businesses, and we run our own software products too. Here's how to decide.
 
@@ -12263,7 +12263,7 @@ We build automations, AI chatbots, dashboards, portals, web apps and mobile apps
 It depends on scope. A single automation or integration costs far less than a full platform. Start with the smallest build that removes a real workaround.
 
 ### Can you connect the tools we already use?
-Usually, yes: CRMs, Google Workspace, Stripe, Airtable, WhatsApp and most tools with an API.
+Usually, yes: CRMs, Google Workspace, Stripe (/blog/stripe-payments-website/), Airtable, WhatsApp (/blog/whatsapp-for-business-website/) and most tools with an API.
 
 ### Who owns the software you build?
 You do: full source code, accounts and data.

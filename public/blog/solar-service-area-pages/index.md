@@ -16,7 +16,7 @@ If you install solar across twenty towns but your website only mentions your hea
 
 ## Why they work
 
-Google tries to show local results for searches like "solar installers Galway". A page that's clearly about solar in Galway, with evidence you actually work there, is a strong match.
+Google tries to show local results for searches like "solar installers (/industries/solar/) Galway". A page that's clearly about solar in Galway, with evidence you actually work there, is a strong match.
 
 ## What makes a page "thin"
 
@@ -60,7 +60,7 @@ Three or four questions specific to the area.
 
 ### 7. Call to action
 
-A quote form with the town pre-filled.
+A quote form (/blog/solar-quote-form/) with the town pre-filled.
 
 Aim for 500 to 900 words that couldn't be pasted onto another town's page.
 

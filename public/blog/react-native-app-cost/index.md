@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 
 - React Native lets one codebase serve iOS and Android
 - Plan for ongoing maintenance from day one; apps need regular updates
 
-App pricing is confusing because "an app" can mean a simple booking tool or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
+App pricing is confusing because "an app" can mean a simple booking tool (/blog/online-booking-for-small-business/) or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
 
 ## Typical ranges
 

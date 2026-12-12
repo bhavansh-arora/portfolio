@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3
 - Helpful articles answering client questions bring steady traffic
 - Clear, well-structured pages also help you appear in ChatGPT and Google AI answers
 
-Most coaches rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
+Most coaches (/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
 You don't need to become an SEO expert. You need to do a handful of things well.
 
@@ -37,19 +37,19 @@ On each page include:
 - How it works
 - Testimonials specific to that service
 - FAQs
-- A booking call to action
+- A booking call to action (/blog/call-to-action-examples/)
 
 Read title tags and meta descriptions (/blog/title-tags-meta-descriptions/) to get the basics right.
 
 ## Step 2: claim your location
 
-Even if you work on Zoom, many clients prefer someone "local". Mention your city and region on your homepage, contact page and footer, and set up a Google Business Profile. You can hide your home address and list a service area. Our Google Business Profile checklist (/blog/google-business-profile-optimization/) walks through it.
+Even if you work on Zoom, many clients prefer someone "local". Mention your city and region on your homepage (/blog/homepage-design-best-practices/), contact page and footer, and set up a Google Business Profile. You can hide your home address and list a service area. Our Google Business Profile checklist (/blog/google-business-profile-optimization/) walks through it.
 
 Then ask happy clients for Google reviews. They influence both rankings and trust.
 
 ## Step 3: write what your clients are Googling
 
-List the ten questions you hear most on discovery calls. Each is an article:
+List the ten questions you hear most on discovery calls (/blog/discovery-call-booking-funnel/). Each is an article:
 
 - "How do I know if I need a career coach?"
 - "What happens in a life coaching session?"
@@ -76,7 +76,7 @@ Links from other sites tell Google you're trusted. Good sources for coaches:
 - Podcast guest appearances
 - Guest articles for industry publications
 - Local business associations
-- Collaborations with therapists, HR consultants and other coaches
+- Collaborations with therapists, HR consultants (/industries/consultants/) and other coaches
 
 ## Getting found in AI search
 

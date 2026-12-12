@@ -24,7 +24,7 @@ Most established installers belong in the third row. You get a site built for ho
 
 ## What actually drives the cost
 
-**1. The quote journey.** A plain contact form is cheap. A two-step quote form that asks for postcode, monthly bill, roof type and timeline, then routes the lead to your CRM, takes more work and wins more quotes. See [designing a solar quote form that converts](/blog/solar-quote-form/).
+**1. The quote journey.** A plain [contact form](/blog/contact-form-best-practices/) is cheap. A two-step quote form that asks for postcode, monthly bill, roof type and timeline, then routes the lead to your CRM, takes more work and wins more quotes. See [designing a solar quote form that converts](/blog/solar-quote-form/).
 
 **2. A savings calculator.** A simple estimator that turns a ZIP code and a bill into system size and payback is one of the most useful features on a solar site. It adds to the build but pays for itself fast. More in [should your solar website have a savings calculator?](/blog/solar-savings-calculator/)
 
@@ -65,7 +65,7 @@ For most installers, a site that brings in a handful of exclusive quote requests
 
 Not always. A cheap site that has a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks.
 
-Cheap goes wrong when it means a template built for restaurants, no local SEO, no calculator, and a form that emails a shared inbox nobody checks. Ask any builder these five questions:
+Cheap goes wrong when it means a template built for restaurants, no [local SEO](/blog/local-seo-guide/), no calculator, and a form that emails a shared inbox nobody checks. Ask any builder these five questions:
 
 - Will I own the domain, the code and the content?
 - Is the quote form connected to my CRM or phone?
@@ -83,9 +83,9 @@ Our solar websites start from **$699**, with a fixed written quote before any wo
 - On-page SEO for your services and the towns you cover
 - A design customised to your brand, not a stock template
 - A site editor, so you can change text and photos yourself
-- A free homepage preview on a live link before you pay anything
+- A [free homepage preview](/free-website-preview/) on a live link before you pay anything
 
-Calculators, grant journeys and large sets of service area pages are quoted on top when you need them, and you'll see the price before you agree to anything.
+Calculators, grant journeys and large sets of [service area pages](/blog/local-landing-pages/) are quoted on top when you need them, and you'll see the price before you agree to anything.
 
 We've built live solar sites for installers in Ireland, Southern California, Ontario and New Zealand:
 
@@ -143,7 +143,7 @@ Prices vary by state or region, how fresh the lead is, and how much the seller h
 
 Your website has an upfront cost and a small running cost, then every quote request it brings in is yours alone. The person has read your pages, seen your installs and chosen to contact you, so they usually arrive warmer than a bought lead.
 
-The catch is time. A new site takes a few months to rank for local searches like "solar installers [your town]", and it needs the right pages to do it: a page per service area, real reviews, a complete Google Business Profile and a quote form that's easy to finish. See [solar lead generation: 15 ways to get more quote requests](/blog/solar-lead-generation/).
+The catch is time. A new site takes a few months to rank for local searches like "solar installers [your town]", and it needs the right pages to do it: a page per service area, real reviews, a complete [Google Business Profile](/blog/google-business-profile-optimization/) and a [quote form](/blog/solar-quote-form/) that's easy to finish. See [solar lead generation: 15 ways to get more quote requests](/blog/solar-lead-generation/).
 
 [[cta]]
 
@@ -202,7 +202,7 @@ We [build websites for solar companies](/industries/solar/) and have moved insta
 2. **A savings calculator** or estimator
 3. **Service area pages** for every town you cover, each with its own content
 4. **Speed on a phone**, because many visitors arrive from social ads on mobile
-5. **Local SEO controls:** titles, schema markup and clean addresses
+5. **Local SEO controls:** titles, [schema markup](/blog/schema-markup-guide/) and clean addresses
 6. **Easy updates** when grants, rebates or prices change
 7. **Ownership,** so you can move the site later
 
@@ -222,7 +222,7 @@ We [build websites for solar companies](/industries/solar/) and have moved insta
 
 Good for an installer in their first year who needs a credible site this week. Both look polished out of the box and you can edit them yourself.
 
-The limits show once you're serious about leads. Multi-step quote forms and calculators need third-party embeds that slow the page and break the design. Building 20 service area pages is tedious. And because you rent the platform, you can't take the site with you. More in [custom website vs Wix vs Squarespace](/blog/custom-website-vs-wix-squarespace/).
+The limits show once you're serious about leads. Multi-step quote forms and calculators need third-party embeds that slow the page and break the design. Building 20 [service area pages](/blog/local-landing-pages/) is tedious. And because you rent the platform, you can't take the site with you. More in [custom website vs Wix vs Squarespace](/blog/custom-website-vs-wix-squarespace/).
 
 ## WordPress
 

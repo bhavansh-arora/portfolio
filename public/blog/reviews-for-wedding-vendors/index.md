@@ -45,7 +45,7 @@ Not six months later when the glow has faded.
 
 ### 1. Get your direct link
 
-In your Google Business Profile, choose "Ask for reviews" and copy the short link. It opens the review box directly.
+In your Google Business Profile (/blog/google-business-profile-optimization/), choose "Ask for reviews" and copy the short link. It opens the review box directly.
 
 ### 2. Send a personal message
 
@@ -89,7 +89,7 @@ A calm reply to a critical review often builds more trust than a perfect record.
 - Screenshot heartfelt messages (with permission)
 - Share on Instagram stories
 
-Sometimes the most convincing review is a casual one. After we launched Dan Reynolds Photography's site, his WhatsApp said simply: "I got a lot of compliments on it." We put it on our homepage.
+Sometimes the most convincing review is a casual one. After we launched Dan Reynolds Photography's site, his WhatsApp (/blog/whatsapp-for-business-website/) said simply: "I got a lot of compliments on it." We put it on our homepage.
 
 ## What not to do
 
@@ -107,7 +107,7 @@ More than the competitors who appear next to you in the map results, with new on
 Yes. A friendly anniversary message is a natural moment to ask.
 
 ### Should reviews go on my website?
-Definitely. Embed or quote them near your calls to action, and consider review schema so search engines understand them.
+Definitely. Embed or quote them near your calls to action (/blog/call-to-action-examples/), and consider review schema so search engines understand them.
 
 ---
 

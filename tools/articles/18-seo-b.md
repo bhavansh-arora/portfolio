@@ -15,7 +15,7 @@ Here's a realistic plan.
 - **Set up Bing Webmaster Tools** (it also feeds several AI assistants)
 - **Install analytics** (GA4 or a privacy-friendly alternative)
 - **Submit your XML sitemap** in both
-- **Check indexing:** use URL Inspection on your homepage and request indexing
+- **Check indexing:** use URL Inspection on [your homepage](/blog/homepage-design-best-practices/) and request indexing
 - **Confirm HTTPS** and that all versions of your domain redirect to one
 - **Run PageSpeed Insights** and fix anything in the red
 
@@ -179,7 +179,7 @@ Buying-intent keywords bring customers. Informational ones build awareness and t
 
 Search each important keyword and look at page one.
 
-- Are the results big national brands or local businesses like you?
+- Are the results big national brands or [local businesses](/industries/local-business/) like you?
 - Are the pages specifically about that topic or only loosely related?
 - Could you create something clearly more useful?
 
@@ -235,7 +235,7 @@ See our [local SEO guide](/blog/local-seo-guide/).
 
 ## Revisit every six months
 
-Search behaviour shifts. Check Search Console for new queries, and add pages for topics you're starting to appear for.
+Search behaviour shifts. Check [Search Console](/blog/google-search-console-guide/) for new queries, and add pages for topics you're starting to appear for.
 
 ## Frequently asked questions
 
@@ -265,7 +265,7 @@ Pick one question or problem.
 
 - Ask your sales team or check your inbox: what do customers ask?
 - Use Google autocomplete and "People also ask"
-- Check Search Console for queries you almost rank for
+- Check [Search Console](/blog/google-search-console-guide/) for queries you almost rank for
 
 See [keyword research for small businesses](/blog/keyword-research-small-business/).
 
@@ -287,8 +287,8 @@ If the top results are step-by-step guides, write a guide. If they're lists of e
 
 Include the phrase people search, near the front. Make a promise.
 
-- "How Much Does a Website Cost for a Small Business in 2026?"
-- "15 Must-Haves for a Coaching Website"
+- "How Much Does a [Website Cost](/blog/how-much-does-a-website-cost-small-business/) for a Small Business in 2026?"
+- "15 Must-Haves for a [Coaching Website](/industries/coaches/)"
 
 Under 60 characters where possible. See [title tags and meta descriptions](/blog/title-tags-meta-descriptions/).
 
@@ -367,7 +367,7 @@ AI is useful for outlines and first drafts. Published as-is, it tends to be gene
 4. Direct answer
 5. Detailed sections with H2s
 6. Examples
-7. Call to action
+7. [Call to action](/blog/call-to-action-examples/)
 8. FAQs
 
 ## Frequently asked questions
@@ -402,7 +402,7 @@ The words you link with (anchor text) tell Google what the destination page is a
 
 ### Authority
 
-Links pass value. Your homepage usually has the most authority; linking from it to key pages shares that strength.
+Links pass value. [Your homepage](/blog/homepage-design-best-practices/) usually has the most authority; linking from it to key pages shares that strength.
 
 ### Visitors
 
@@ -434,11 +434,11 @@ Decide which pages matter most (usually service pages and your contact or bookin
 
 ### 3. Link from strong pages
 
-In Search Console or analytics, find your most visited pages. Add links from them to pages you want to boost.
+In [Search Console](/blog/google-search-console-guide/) or analytics, find your most visited pages. Add links from them to pages you want to boost.
 
 ### 4. Connect related content
 
-Group pages into topics. A solar installer might have a main "solar panels" page linked to and from pages on batteries, grants, costs and FAQs. This "hub and spoke" structure shows depth on a topic.
+Group pages into topics. A [solar installer](/industries/solar/) might have a main "solar panels" page linked to and from pages on batteries, grants, costs and FAQs. This "hub and spoke" structure shows depth on a topic.
 
 ### 5. Add links when you publish
 

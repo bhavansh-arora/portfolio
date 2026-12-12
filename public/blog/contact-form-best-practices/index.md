@@ -83,7 +83,7 @@ Submit your own form monthly. Check the email arrives, and not in spam. A broken
 - A dedicated contact page
 - At the end of service pages
 - In the footer or a final section on the homepage
-- On landing pages, above the fold
+- On landing pages (/blog/landing-page-vs-website/), above the fold
 
 Don't make interested visitors hunt for it.
 

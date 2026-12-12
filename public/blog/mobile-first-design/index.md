@@ -26,7 +26,7 @@ Mobile-first flips that: design for the phone, then expand for larger screens.
 ## Layout
 
 - **Single column.** Stack content vertically.
-- **Most important things first:** headline, key benefit, call to action.
+- **Most important things first:** headline, key benefit, call to action (/blog/call-to-action-examples/).
 - **Generous spacing** between tappable elements.
 - **No horizontal scrolling.**
 - **Readable type:** body text around 16 to 18 pixels.

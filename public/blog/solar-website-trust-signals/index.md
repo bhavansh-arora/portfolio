@@ -51,7 +51,7 @@ System size, cost, annual savings, payback, and a quote from the customer. Inclu
 
 ## 8. A visible, local presence
 
-Full address, local phone number, service area map, company registration number. A site with only a contact form looks like a lead broker.
+Full address, local phone number, service area map, company registration number. A site with only a contact form (/blog/contact-form-best-practices/) looks like a lead broker.
 
 ## 9. A clear process
 

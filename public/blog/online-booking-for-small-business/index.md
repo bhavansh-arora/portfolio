@@ -18,9 +18,9 @@ A large share of appointments are booked outside working hours, when nobody's an
 
 - Salons, barbers and spas
 - Clinics, dentists and therapists
-- Coaches and consultants
+- Coaches (/industries/coaches/) and consultants
 - Fitness studios and personal trainers
-- Photographers
+- Photographers (/industries/photographers/)
 - Trades offering fixed-price services or assessments
 - Restaurants and venues
 

@@ -90,7 +90,7 @@ Offer a way to book a call slot directly on the thank-you page; it saves phone t
 Not everyone likes forms. Next to it, offer:
 
 - Click-to-call
-- WhatsApp or SMS
+- [WhatsApp](/blog/whatsapp-for-business-website/) or SMS
 - A callback request with a single phone field
 
 ## Test and improve
@@ -125,7 +125,7 @@ If you install solar across twenty towns but your website only mentions your hea
 
 ## Why they work
 
-Google tries to show local results for searches like "solar installers Galway". A page that's clearly about solar in Galway, with evidence you actually work there, is a strong match.
+Google tries to show local results for searches like "[solar installers](/industries/solar/) Galway". A page that's clearly about solar in Galway, with evidence you actually work there, is a strong match.
 
 ## What makes a page "thin"
 
@@ -169,7 +169,7 @@ Three or four questions specific to the area.
 
 ### 7. Call to action
 
-A quote form with the town pre-filled.
+A [quote form](/blog/solar-quote-form/) with the town pre-filled.
 
 Aim for 500 to 900 words that couldn't be pasted onto another town's page.
 
@@ -272,7 +272,7 @@ System size, cost, annual savings, payback, and a quote from the customer. Inclu
 
 ## 8. A visible, local presence
 
-Full address, local phone number, service area map, company registration number. A site with only a contact form looks like a lead broker.
+Full address, local phone number, service area map, company registration number. A site with only a [contact form](/blog/contact-form-best-practices/) looks like a lead broker.
 
 ## 9. A clear process
 

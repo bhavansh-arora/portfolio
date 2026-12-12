@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Solar & Energy · 3 min r
 - Incentive guides and FAQs capture homeowners early in their research
 - Reviews and a complete Google Business Profile drive map visibility
 
-When a homeowner searches "solar installers near me", three companies appear in the map and a handful below it. Those spots generate a steady stream of exclusive, high-intent leads for free. Getting there is a matter of doing a few things consistently.
+When a homeowner searches "solar installers (/industries/solar/) near me", three companies appear in the map and a handful below it. Those spots generate a steady stream of exclusive, high-intent leads for free. Getting there is a matter of doing a few things consistently.
 
 ## What solar customers search
 
@@ -37,7 +37,7 @@ Build a dedicated page for each service:
 - EV charger installation
 - Maintenance and repairs
 
-Each should cover who it's for, how it works, typical costs and savings, incentives, FAQs and a quote form.
+Each should cover who it's for, how it works, typical costs and savings, incentives, FAQs and a quote form (/blog/solar-quote-form/).
 
 ## 2. Service area pages
 

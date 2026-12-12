@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/signs-you-need-a-new-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Website Strategy & Costs · 4 min read
+Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Website Strategy & Costs · 5 min read
 
 > Twelve clear signs your website is costing you customers, from slow load times to falling enquiries, and what to do about each one.
 
@@ -54,7 +54,7 @@ A high bounce rate on your homepage usually means a mismatch: people expected on
 
 ## 10. It isn't secure
 
-No padlock in the address bar (HTTPS) means browsers show a "Not secure" warning. That alone will stop people filling in your contact form. Outdated plugins are a related risk: they're the most common way small business sites get hacked.
+No padlock in the address bar (HTTPS) means browsers show a "Not secure" warning. That alone will stop people filling in your contact form (/blog/contact-form-best-practices/). Outdated plugins are a related risk: they're the most common way small business sites get hacked.
 
 ## 11. Your competitors' sites are better
 
@@ -68,7 +68,7 @@ A discontinued builder, a theme that hasn't been updated since 2019, or code wri
 
 Not every problem needs a new website.
 
-**Repair** when the design is fine but specific things are broken: slow images, a missing call to action, outdated copy. These are often a few days' work.
+**Repair** when the design is fine but specific things are broken: slow images, a missing call to action (/blog/call-to-action-examples/), outdated copy. These are often a few days' work.
 
 **Redesign** when the structure and platform are sound but the look and messaging are tired.
 
@@ -82,7 +82,7 @@ A new site should never cost you the traffic you already have. Before anything i
 
 - Every old URL should redirect to its new equivalent
 - Page titles and content that rank well should be kept or improved
-- Analytics and Search Console should stay connected
+- Analytics and Search Console (/blog/google-search-console-guide/) should stay connected
 - The new site should be tested on real phones
 
 Our website redesign checklist (/blog/website-redesign-checklist/) walks through all 30 steps, and how to redesign without losing SEO (/blog/seo-migration-redesign/) covers the redirects in detail.

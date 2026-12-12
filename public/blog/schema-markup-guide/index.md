@@ -16,7 +16,7 @@ Search engines are good at reading text, but they still have to guess what it me
 
 ## What it looks like
 
-Schema is usually added as a block of JSON-LD code in your page's HTML. Visitors never see it. A simple example for a local business:
+Schema is usually added as a block of JSON-LD code in your page's HTML. Visitors never see it. A simple example for a local business (/industries/local-business/):
 
 `{"@type": "LocalBusiness", "name": "Harbour Dental", "telephone": "+44 1904 000000", "address": {...}, "openingHours": "Mo-Fr 09:00-17:30"}`
 
@@ -43,7 +43,7 @@ Describes each service you offer, who provides it and where.
 
 ### Product and Offer
 
-For anything with a price: products, packages, templates. Enables price and availability in results.
+For anything with a price: products, packages, templates (/templates/). Enables price and availability in results.
 
 ### FAQPage
 
@@ -73,7 +73,7 @@ Use when relevant; each can unlock its own rich result.
 
 1. **If you have a developer or a custom site:** have JSON-LD added to each page template. It should be generated from your real content so it never goes out of date.
 2. **On WordPress:** plugins like Rank Math or Yoast add basic schema; check the output.
-3. **On builders:** Wix and Squarespace add some automatically; extra types can often be added through a code block.
+3. **On builders:** Wix and Squarespace (/blog/custom-website-vs-wix-squarespace/) add some automatically; extra types can often be added through a code block.
 4. **By hand:** use Google's Structured Data Markup Helper or a generator, then paste the code into the page head.
 
 ## Test it

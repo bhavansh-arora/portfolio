@@ -41,7 +41,7 @@ Clients want to know there's a plan. Name your approach and show the steps. Last
 
 ## Pages to include
 
-- **Home:** who you help, the change you offer, proof and a call to action
+- **Home:** who you help, the change you offer, proof and a call to action (/blog/call-to-action-examples/)
 - **About:** your own wellness story and credentials
 - **Programmes:** clear options with what's included
 - **Success stories**
@@ -80,7 +80,7 @@ Offer a free introductory call with an embedded calendar. For wellness, a short 
 
 ## Selling programmes online
 
-If you sell a group programme or course, your site can take payment directly through Stripe or connect to a course platform. Make the path short: programme page, pay, welcome email with next steps.
+If you sell a group programme or course, your site can take payment directly through Stripe (/blog/stripe-payments-website/) or connect to a course platform. Make the path short: programme page, pay, welcome email with next steps.
 
 ## SEO for wellness coaches
 
@@ -89,7 +89,7 @@ People search for help with specific struggles: "burnout coach", "health coach f
 ## Frequently asked questions
 
 ### Should I show prices on a wellness coaching site?
-A starting price helps set expectations. Many wellness coaches share full pricing for programmes and discuss bespoke options on a call.
+A starting price helps set expectations. Many wellness coaches (/industries/coaches/) share full pricing for programmes and discuss bespoke options on a call.
 
 ### Can I sell supplements or products on my site?
 Yes, with an online shop, but be careful about claims and check local regulations.

@@ -80,7 +80,7 @@ A personal reply. Mention something specific they wrote. Confirm availability. S
 
 ### If they go quiet
 
-Follow up after three days and again after a week. Most photographers never follow up at all; those who do book more weddings.
+Follow up after three days and again after a week. Most photographers (/industries/photographers/) never follow up at all; those who do book more weddings.
 
 ## Tools
 

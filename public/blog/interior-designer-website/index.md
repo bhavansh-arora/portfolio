@@ -87,7 +87,7 @@ Publications, awards and features, shown as logos.
 
 - "Interior designer [city]" in titles and headings
 - Project pages naming the neighbourhood and property type
-- A Google Business Profile with project photos
+- A Google Business Profile (/blog/google-business-profile-optimization/) with project photos
 - Articles answering client questions: "how much does an interior designer cost?", "how long does a renovation take?"
 - Pinterest, which drives significant traffic in this field
 

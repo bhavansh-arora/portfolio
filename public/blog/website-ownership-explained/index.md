@@ -32,7 +32,7 @@ Hosting is the server where your website's files live. You don't need to own a s
 
 ### 3. The code and design
 
-When you pay for a custom website, your contract should say you own the finished work: the code, the design files and any custom graphics. Some agencies license it to you instead, meaning you can use it only while you keep paying them.
+When you pay for a custom website (/services/website-design/), your contract should say you own the finished work: the code, the design files and any custom graphics. Some agencies license it to you instead, meaning you can use it only while you keep paying them.
 
 ### 4. The content
 

@@ -95,7 +95,7 @@ Offer a way to book a call slot directly on the thank-you page; it saves phone t
 Not everyone likes forms. Next to it, offer:
 
 - Click-to-call
-- WhatsApp or SMS
+- WhatsApp (/blog/whatsapp-for-business-website/) or SMS
 - A callback request with a single phone field
 
 ## Test and improve

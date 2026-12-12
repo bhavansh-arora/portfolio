@@ -44,7 +44,7 @@ Order status, how-to help, returns.
 
 ### Working across channels
 
-The same assistant on your website, WhatsApp, Instagram and Messenger.
+The same assistant on your website, WhatsApp (/blog/whatsapp-for-business-website/), Instagram and Messenger.
 
 ## What they're not good at
 

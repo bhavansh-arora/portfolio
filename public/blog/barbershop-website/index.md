@@ -43,7 +43,7 @@ Real cuts from your chairs. Fresh fades, beard work, the shop itself. Update it 
 
 ## Give it attitude
 
-Barbershops have some of the best branding of any local business. Use it.
+Barbershops have some of the best branding of any local business (/industries/local-business/). Use it.
 
 - **Typography:** bold serifs, vintage scripts or sharp modern sans
 - **Colour:** dark and moody, classic red-white-blue or clean monochrome
@@ -82,7 +82,7 @@ Instagram shows the work. The website turns interest into bookings and shows up 
 
 A DIY builder costs little upfront but takes your evenings, and most templates look the same as the shop down the road. A small studio will usually charge from a few hundred to a couple of thousand dollars for a custom site with booking connected.
 
-Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
+Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast (/blog/core-web-vitals-explained/) on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
 
 ## Frequently asked questions
 

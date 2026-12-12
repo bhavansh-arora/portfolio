@@ -75,7 +75,7 @@ Use a mainstream registrar: Namecheap, Cloudflare, Porkbun, GoDaddy or Google Wo
 - Add a verb: `getharbour.com`, `visitharbour.com`, `hello` or `try`
 - Add what you do: `harbourdentalcare.com`
 - Use your country extension
-- Check if it's for sale, but be cautious: premium domains can cost thousands and rarely justify it for a local business
+- Check if it's for sale, but be cautious: premium domains can cost thousands and rarely justify it for a local business (/industries/local-business/)
 
 ## Domain and email
 

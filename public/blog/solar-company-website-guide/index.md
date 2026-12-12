@@ -92,12 +92,12 @@ Full list in trust signals every solar website needs (/blog/solar-website-trust-
 
 ## Get found locally
 
-Solar is a local business. People search "solar installers [town]" and "solar panels [county]". You need:
+Solar is a local business (/industries/local-business/). People search "solar installers (/industries/solar/) [town]" and "solar panels [county]". You need:
 
 - Location in titles and headings
-- Genuine service area pages
-- A complete Google Business Profile with reviews
-- Local schema markup
+- Genuine service area pages (/blog/local-landing-pages/)
+- A complete Google Business Profile (/blog/google-business-profile-optimization/) with reviews
+- Local schema markup (/blog/schema-markup-guide/)
 
 Our guide to SEO for solar companies (/blog/solar-seo/) covers this in depth.
 

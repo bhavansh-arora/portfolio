@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 
 - A short, trustworthy checkout prevents abandoned carts
 - Plan for shipping, tax, returns and SEO before launch
 
-Selling online has never been more accessible, and the choices have never been more confusing. Shopify, WooCommerce, Squarespace, custom builds. The right answer depends on what you sell, how many products you have and how much control you need.
+Selling online has never been more accessible (/blog/website-accessibility-basics/), and the choices have never been more confusing. Shopify, WooCommerce, Squarespace (/blog/custom-website-vs-wix-squarespace/), custom builds. The right answer depends on what you sell, how many products you have and how much control you need.
 
 ## Step 1: choose a platform
 
@@ -121,14 +121,14 @@ A catalog-style storefront and a single-product checkout page take very differen
 
 ## After launch
 
-- Track conversion rate, average order value and abandonment
+- Track conversion rate (/blog/website-conversion-rate-optimization/), average order value and abandonment
 - Collect reviews with post-purchase emails
 - Build an email list from day one
 - Test product pages and checkout continuously
 
 ## Selling services or bookings
 
-Not all e-commerce is physical products. Courses, programmes, deposits and appointments can all be sold online with the right flow. See online booking for small businesses (/blog/online-booking-for-small-business/).
+Not all e-commerce (/services/ecommerce/) is physical products. Courses, programmes, deposits and appointments can all be sold online with the right flow. See online booking for small businesses (/blog/online-booking-for-small-business/).
 
 ## Frequently asked questions
 

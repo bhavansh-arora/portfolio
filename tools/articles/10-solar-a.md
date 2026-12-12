@@ -89,12 +89,12 @@ Full list in [trust signals every solar website needs](/blog/solar-website-trust
 
 ## Get found locally
 
-Solar is a local business. People search "solar installers [town]" and "solar panels [county]". You need:
+Solar is a [local business](/industries/local-business/). People search "[solar installers](/industries/solar/) [town]" and "solar panels [county]". You need:
 
 - Location in titles and headings
-- Genuine service area pages
-- A complete Google Business Profile with reviews
-- Local schema markup
+- Genuine [service area pages](/blog/local-landing-pages/)
+- A complete [Google Business Profile](/blog/google-business-profile-optimization/) with reviews
+- Local [schema markup](/blog/schema-markup-guide/)
 
 Our guide to [SEO for solar companies](/blog/solar-seo/) covers this in depth.
 
@@ -150,7 +150,7 @@ Ask every customer on commissioning day. A steady flow of recent reviews lifts r
 
 ### 6. Local SEO
 
-Service area pages, local keywords and schema markup. [SEO for solar companies](/blog/solar-seo/) explains the plan.
+[Service area pages](/blog/local-landing-pages/), local keywords and [schema markup](/blog/schema-markup-guide/). [SEO for solar companies](/blog/solar-seo/) explains the plan.
 
 ### 7. Incentive and grant content
 
@@ -162,7 +162,7 @@ Answer the questions homeowners type into Google. [25 to start with](/blog/solar
 
 ### 9. Google Ads on high-intent keywords
 
-"Solar installers near me" and "solar panel quote [town]" are expensive but valuable. Send clicks to a focused landing page, not your homepage. Compare the trade-offs in [SEO vs Google Ads](/blog/seo-vs-google-ads/).
+"[Solar installers](/industries/solar/) near me" and "solar panel quote [town]" are expensive but valuable. Send clicks to a focused [landing page](/blog/landing-page-vs-website/), not your homepage. Compare the trade-offs in [SEO vs Google Ads](/blog/seo-vs-google-ads/).
 
 ## Proof and referrals
 
@@ -236,7 +236,7 @@ cat: solar
 kw: solar seo, seo for solar companies, solar installer seo, solar local seo
 takeaways: Solar searches are local, so build a strong page for each area you serve | Service pages for residential, commercial, battery and EV each target different searches | Incentive guides and FAQs capture homeowners early in their research | Reviews and a complete Google Business Profile drive map visibility
 ---
-When a homeowner searches "solar installers near me", three companies appear in the map and a handful below it. Those spots generate a steady stream of exclusive, high-intent leads for free. Getting there is a matter of doing a few things consistently.
+When a homeowner searches "[solar installers](/industries/solar/) near me", three companies appear in the map and a handful below it. Those spots generate a steady stream of exclusive, high-intent leads for free. Getting there is a matter of doing a few things consistently.
 
 ## What solar customers search
 
@@ -261,7 +261,7 @@ Build a dedicated page for each service:
 - EV charger installation
 - Maintenance and repairs
 
-Each should cover who it's for, how it works, typical costs and savings, incentives, FAQs and a quote form.
+Each should cover who it's for, how it works, typical costs and savings, incentives, FAQs and a [quote form](/blog/solar-quote-form/).
 
 ## 2. Service area pages
 

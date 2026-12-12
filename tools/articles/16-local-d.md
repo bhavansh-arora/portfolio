@@ -84,7 +84,7 @@ Publications, awards and features, shown as logos.
 
 - "Interior designer [city]" in titles and headings
 - Project pages naming the neighbourhood and property type
-- A Google Business Profile with project photos
+- A [Google Business Profile](/blog/google-business-profile-optimization/) with project photos
 - Articles answering client questions: "how much does an interior designer cost?", "how long does a renovation take?"
 - Pinterest, which drives significant traffic in this field
 
@@ -174,7 +174,7 @@ Use clear top-level navigation such as:
 - For students
 - For undergraduates / professionals
 
-Each leads to relevant programmes and a tailored enquiry form. STEAM-IE and VINC both organise content this way.
+Each leads to relevant programmes and a tailored [enquiry form](/blog/contact-form-best-practices/). STEAM-IE and VINC both organise content this way.
 
 ## Practical information
 
@@ -197,7 +197,7 @@ These bring search traffic and give parents confidence. See [how to write a blog
 ## Local SEO
 
 - "Robotics classes [city]", "tutoring [suburb]" in titles
-- Google Business Profile with photos and reviews
+- [Google Business Profile](/blog/google-business-profile-optimization/) with photos and reviews
 - EducationalOrganization and Course schema ([guide](/blog/schema-markup-guide/))
 
 ## Design
@@ -315,7 +315,7 @@ B2B searches are specific and valuable: "5-axis CNC machining titanium", "commer
 
 - A page per capability and product category
 - Specifications in text, not only in PDFs
-- Location pages if you serve regional markets
+- [Location pages](/blog/local-landing-pages/) if you serve regional markets
 - Product schema for catalog items ([guide](/blog/schema-markup-guide/))
 
 ## Design
@@ -324,7 +324,7 @@ Industrial doesn't have to mean dated. A precise, modern design signals a precis
 
 ## Useful features
 
-- Live chat or WhatsApp for quick questions
+- Live chat or [WhatsApp](/blog/whatsapp-for-business-website/) for quick questions
 - Order or production status tracking for customers
 - Distributor or dealer locator
 - Multilingual content for export markets
@@ -460,7 +460,7 @@ You don't need everything on day one. A good order is:
 
 1. **Week 1:** homepage, one page per offer, an about page and a booking link
 2. **Week 2:** transformations with client permission, reviews, and your Google Business Profile linked
-3. **Month 2:** a lead magnet such as a free starter plan, and a short email sequence
+3. **Month 2:** a [lead magnet](/blog/lead-magnets-for-coaches/) such as a free starter plan, and a short email sequence
 4. **Month 3 onwards:** one helpful article or video a month answering what clients ask you in the gym
 
 Each step makes the next one work better. A site with clear offers and a booking button will out-earn a beautiful site with neither. If you also sell programmes online, see [custom software and apps](/services/software-development/) for member areas and payments.

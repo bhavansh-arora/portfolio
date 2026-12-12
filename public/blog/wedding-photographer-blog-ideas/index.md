@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 - Planning advice builds trust months before a couple enquires
 - One strong post a month is enough if every post has a job
 
-Most photographers' blogs go quiet after three posts because "blogging" feels like a chore with no clear payoff. The fix is to treat every post as a small landing page aimed at a specific search or a specific doubt in a couple's mind.
+Most photographers (/industries/photographers/)' blogs go quiet after three posts because "blogging" feels like a chore with no clear payoff. The fix is to treat every post as a small landing page (/blog/landing-page-vs-website/) aimed at a specific search or a specific doubt in a couple's mind.
 
 Here are forty ideas, grouped by what they do for you.
 

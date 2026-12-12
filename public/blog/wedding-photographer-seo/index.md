@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 - Image file names, alt text and compression all matter
 - A complete Google Business Profile with reviews puts you in the map results
 
-Instagram shows your work to people who already follow you. Google shows it to couples who are actively looking to book. For many wedding photographers, search is the single biggest source of enquiries, and it's work that keeps paying for years.
+Instagram shows your work to people who already follow you. Google shows it to couples who are actively looking to book. For many wedding photographers (/industries/photographers/), search is the single biggest source of enquiries, and it's work that keeps paying for years.
 
 ## How couples search
 
@@ -46,7 +46,7 @@ For each wedding you blog:
 - 300+ words telling the story of the day and mentioning the venue, town and vendors
 - 30 to 60 well-optimised images
 - Links to the venue and other vendors
-- A call to action for couples marrying there
+- A call to action (/blog/call-to-action-examples/) for couples marrying there
 
 We go deeper in venue pages for wedding photographers (/blog/venue-pages-for-photographers/).
 
@@ -85,7 +85,7 @@ A beautiful site that's slow or broken on mobile won't rank. Check:
 - Mobile PageSpeed score
 - HTTPS
 - One H1 per page
-- An XML sitemap submitted in Search Console
+- An XML sitemap submitted in Search Console (/blog/google-search-console-guide/)
 - No broken links
 
 Our technical SEO checklist (/blog/technical-seo-checklist/) lists everything.

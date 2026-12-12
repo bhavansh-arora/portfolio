@@ -36,7 +36,7 @@ Clients want to know there's a plan. Name your approach and show the steps. Last
 
 ## Pages to include
 
-- **Home:** who you help, the change you offer, proof and a call to action
+- **Home:** who you help, the change you offer, proof and a [call to action](/blog/call-to-action-examples/)
 - **About:** your own wellness story and credentials
 - **Programmes:** clear options with what's included
 - **Success stories**
@@ -77,7 +77,7 @@ Offer a free introductory call with an embedded calendar. For wellness, a short 
 
 ## Selling programmes online
 
-If you sell a group programme or course, your site can take payment directly through Stripe or connect to a course platform. Make the path short: programme page, pay, welcome email with next steps.
+If you sell a group programme or course, your site can take payment directly through [Stripe](/blog/stripe-payments-website/) or connect to a course platform. Make the path short: programme page, pay, welcome email with next steps.
 
 ## SEO for wellness coaches
 
@@ -86,7 +86,7 @@ People search for help with specific struggles: "burnout coach", "health coach f
 ## Frequently asked questions
 
 ### Should I show prices on a wellness coaching site?
-A starting price helps set expectations. Many wellness coaches share full pricing for programmes and discuss bespoke options on a call.
+A starting price helps set expectations. Many wellness [coaches](/industries/coaches/) share full pricing for programmes and discuss bespoke options on a call.
 
 ### Can I sell supplements or products on my site?
 Yes, with an online shop, but be careful about claims and check local regulations.
@@ -169,7 +169,7 @@ Each ranks on Google, shares well on LinkedIn and ends with an invitation to boo
 
 ## Lead magnets that work
 
-- CV or LinkedIn headline templates
+- CV or LinkedIn headline [templates](/templates/)
 - A "stay or go" decision worksheet
 - Interview question bank
 - Salary negotiation scripts
@@ -181,7 +181,7 @@ Embed a calendar, ask two questions (current role and what they want to change),
 
 ## B2B: outplacement and corporate programmes
 
-If you work with employers, add a separate page for organisations with case studies, the outcomes you measure and an enquiry form for HR. Corporate buyers need different proof from individual clients.
+If you work with employers, add a separate page for organisations with case studies, the outcomes you measure and an [enquiry form](/blog/contact-form-best-practices/) for HR. Corporate buyers need different proof from individual clients.
 
 ## What a career coaching website costs
 
@@ -258,7 +258,7 @@ Choose stories from clients who fit the niche. People look for someone like them
 
 ### Your content
 
-Articles, lead magnets and social posts all speak to the same person.
+Articles, [lead magnets](/blog/lead-magnets-for-coaches/) and social posts all speak to the same person.
 
 ## Examples of clear positioning
 
@@ -277,13 +277,13 @@ You won't. Niching is about marketing focus, not a rule about who you can work w
 ## How to find your niche
 
 1. **Look at your best clients.** Who did you love working with and get great results for? What did they have in common?
-2. **Look at your own story.** Many coaches serve a past version of themselves.
+2. **Look at your own story.** Many [coaches](/industries/coaches/) serve a past version of themselves.
 3. **Check demand.** Are people searching for it and paying for it?
 4. **Test.** Change your headline and LinkedIn bio for 90 days and see who shows up.
 
 ## Signs your positioning is working
 
-- Discovery calls start with "I read your site and it felt like you were describing me"
+- [Discovery calls](/blog/discovery-call-booking-funnel/) start with "I read your site and it felt like you were describing me"
 - Referrals arrive pre-sold
 - You stop competing on price
 - Writing content gets easier
@@ -316,7 +316,7 @@ Picture a real client, ideally your favourite one. Write as if you're sending th
 
 ## Rule two: use their words
 
-Go through discovery call notes, emails and testimonials. Collect the exact phrases clients use: "I feel like I'm treading water", "I know I'm capable of more". Those phrases are your copy. They'll outperform anything you invent.
+Go through [discovery call](/blog/discovery-call-booking-funnel/) notes, emails and testimonials. Collect the exact phrases clients use: "I feel like I'm treading water", "I know I'm capable of more". Those phrases are your copy. They'll outperform anything you invent.
 
 ## Headline formulas that work
 

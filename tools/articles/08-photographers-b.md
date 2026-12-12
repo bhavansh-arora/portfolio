@@ -6,7 +6,7 @@ cat: photographers
 kw: wedding photographer blog ideas, photography blog post ideas, what to blog about photographer, wedding blog topics
 takeaways: Blog for couples, not for other photographers | Real weddings and venue guides bring in the most ready-to-book traffic | Planning advice builds trust months before a couple enquires | One strong post a month is enough if every post has a job
 ---
-Most photographers' blogs go quiet after three posts because "blogging" feels like a chore with no clear payoff. The fix is to treat every post as a small landing page aimed at a specific search or a specific doubt in a couple's mind.
+Most [photographers](/industries/photographers/)' blogs go quiet after three posts because "blogging" feels like a chore with no clear payoff. The fix is to treat every post as a small [landing page](/blog/landing-page-vs-website/) aimed at a specific search or a specific doubt in a couple's mind.
 
 Here are forty ideas, grouped by what they do for you.
 
@@ -122,7 +122,7 @@ cat: photographers
 kw: photography website speed, optimize images for web photographers, fast photography website, image compression photographers
 takeaways: Export at the size the image is displayed, not full resolution | WebP or AVIF cut file sizes dramatically with no visible difference | Lazy-load everything below the first screen | Load video players only when someone clicks play
 ---
-Photographers face a real tension: the work has to look incredible, and incredible images are heavy. A slow site loses couples before they've seen a single frame, and Google ranks slow pages lower. The good news is that you can have both speed and quality. It comes down to how images are prepared and delivered.
+[Photographers](/industries/photographers/) face a real tension: the work has to look incredible, and incredible images are heavy. A slow site loses couples before they've seen a single frame, and Google ranks slow pages lower. The good news is that you can have both speed and quality. It comes down to how images are prepared and delivered.
 
 ## Why speed matters more for photographers
 
@@ -186,7 +186,7 @@ More in [wedding videographer websites](/blog/wedding-videographer-website/).
 
 ## How to test
 
-1. Open [PageSpeed Insights](https://pagespeed.web.dev/) and test your homepage and a gallery page on mobile.
+1. Open [PageSpeed Insights](https://pagespeed.web.dev/) and test [your homepage](/blog/homepage-design-best-practices/) and a gallery page on mobile.
 2. Look at **Largest Contentful Paint**; aim for under 2.5 seconds.
 3. Check the "properly size images" and "next-gen formats" suggestions.
 4. Test on a real phone on mobile data, not only on office Wi-Fi.
@@ -287,7 +287,7 @@ A personal reply. Mention something specific they wrote. Confirm availability. S
 
 ### If they go quiet
 
-Follow up after three days and again after a week. Most photographers never follow up at all; those who do book more weddings.
+Follow up after three days and again after a week. Most [photographers](/industries/photographers/) never follow up at all; those who do book more weddings.
 
 ## Tools
 
@@ -315,13 +315,13 @@ cat: photographers
 kw: wedding photographer website examples, best wedding photography websites, wedding videographer website examples, photography website inspiration
 takeaways: The best photography sites open with one unforgettable image and a clear location | Each has its own visual identity that matches the photographer's style | All make it effortless to enquire from any page | Fast loading is designed in, not bolted on
 ---
-Templates have made wedding photography sites look increasingly alike. These six, all built by Code Bunny, show how much room there is to be distinctive while staying fast and easy to book.
+[Templates](/templates/) have made wedding photography sites look increasingly alike. These six, all built by Code Bunny, show how much room there is to be distinctive while staying fast and easy to book.
 
 ## 1. Dan Reynolds Photography — Chicago & Peoria, Illinois
 
-A husband-and-wife photo and film team ranked among the top photographers in Illinois. The homepage opens with a golden-hour frame and the line "Moments you'll see again", then moves through portfolio, films and investment.
+A husband-and-wife photo and film team ranked among the top [photographers](/industries/photographers/) in Illinois. The homepage opens with a golden-hour frame and the line "Moments you'll see again", then moves through portfolio, films and investment.
 
-**What works:** photo and film presented as one experience; a built-in editor and blog so the team can publish their own stories; location in the first line for local SEO.
+**What works:** photo and film presented as one experience; a built-in editor and blog so the team can publish their own stories; location in the first line for [local SEO](/blog/local-seo-guide/).
 
 After launch, Dan told us: "I think the site looks great. I got a lot of compliments on it."
 
@@ -384,7 +384,7 @@ For the principles behind them, read [how to build a wedding photographer websit
 No, they're custom-coded, which is why they look distinct and load quickly.
 
 ### Can you build something like this for me?
-Yes. Tell us which you like and we'll design a [free preview](/free-website-preview/) of your homepage.
+Yes. Tell us which you like and we'll design a [free preview](/free-website-preview/) of [your homepage](/blog/homepage-design-best-practices/).
 
 ### How long does a photography site take to build?
 Usually one to three weeks once we have your images and copy.

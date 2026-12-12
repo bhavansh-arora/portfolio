@@ -52,7 +52,7 @@ Some people call. Some prefer a form. Many would rather message. Offer phone, fo
 
 ## 6. Speed up
 
-Each extra second of load time loses visitors, especially on mobile. Compress images, remove unneeded scripts and test on a real phone. See [Core Web Vitals explained](/blog/core-web-vitals-explained/).
+Each extra second of load time loses visitors, especially on mobile. [Compress images](/blog/image-seo/), remove unneeded scripts and test on a real phone. See [Core Web Vitals explained](/blog/core-web-vitals-explained/).
 
 ## 7. Design for thumbs
 
@@ -287,7 +287,7 @@ A call to action is the moment your website asks for something. Get it wrong and
 
 ### Add reassurance
 
-- Get a free website preview (no card required)
+- Get a [free website preview](/free-website-preview/) (no card required)
 - Book a call (30 minutes, no pressure)
 - Request a quote (reply within 24 hours)
 
@@ -373,7 +373,7 @@ Change one element at a time (wording, colour, position) and compare enquiries o
 
 - **Forms** are CTAs: label them with what the visitor gets
 - **Phone numbers:** "Call us now on..." with tap-to-call
-- **WhatsApp:** "Message us on WhatsApp"
+- **WhatsApp:** "Message us on [WhatsApp](/blog/whatsapp-for-business-website/)"
 - **Exit offers:** a gentle prompt for a guide before someone leaves
 
 For the bigger picture, see [how to get more leads from your website](/blog/website-conversion-rate-optimization/).
@@ -410,7 +410,7 @@ Mobile-first flips that: design for the phone, then expand for larger screens.
 ## Layout
 
 - **Single column.** Stack content vertically.
-- **Most important things first:** headline, key benefit, call to action.
+- **Most important things first:** headline, key benefit, [call to action](/blog/call-to-action-examples/).
 - **Generous spacing** between tappable elements.
 - **No horizontal scrolling.**
 - **Readable type:** body text around 16 to 18 pixels.

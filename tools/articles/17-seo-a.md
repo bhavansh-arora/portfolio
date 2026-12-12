@@ -25,15 +25,15 @@ AI tools look for explicit statements. Don't make them infer.
 
 Weak: "We craft digital experiences that inspire."
 
-Strong: "Code Bunny is a web design and development studio that builds websites for coaches, wedding photographers, solar companies and local businesses in the US, Canada, the UK, Ireland, Australia, New Zealand and India."
+Strong: "Code Bunny is a web design and development studio that builds [websites for coaches](/industries/coaches/), [wedding photographers](/industries/photographers/), solar companies and local businesses in the US, Canada, the UK, Ireland, Australia, New Zealand and India."
 
-Put a sentence like that on your homepage and about page. Include your location, services, audience and what makes you different.
+Put a sentence like that on [your homepage](/blog/homepage-design-best-practices/) and about page. Include your location, services, audience and what makes you different.
 
 ## 2. Answer questions directly
 
 Structure content the way people ask:
 
-- Use question headings: "How much does a website cost?"
+- Use question headings: "How much does a [website cost](/blog/how-much-does-a-website-cost-small-business/)?"
 - Put the direct answer in the first one or two sentences
 - Follow with detail
 
@@ -61,7 +61,7 @@ Vague superlatives ("leading", "best-in-class") give them nothing to quote.
 
 ## 6. Keep your details consistent everywhere
 
-AI tools cross-check. Your name, address, phone, services and description should match across your website, Google Business Profile, Bing Places, Apple Business Connect, LinkedIn, directories and review sites. Bing matters more than you'd expect because several assistants rely on it.
+AI tools cross-check. Your name, address, phone, services and description should match across your website, [Google Business Profile](/blog/google-business-profile-optimization/), Bing Places, Apple Business Connect, LinkedIn, directories and review sites. Bing matters more than you'd expect because several assistants rely on it.
 
 ## 7. Earn mentions on other sites
 
@@ -259,7 +259,7 @@ Search engines are good at reading text, but they still have to guess what it me
 
 ## What it looks like
 
-Schema is usually added as a block of JSON-LD code in your page's HTML. Visitors never see it. A simple example for a local business:
+Schema is usually added as a block of JSON-LD code in your page's HTML. Visitors never see it. A simple example for a [local business](/industries/local-business/):
 
 `{"@type": "LocalBusiness", "name": "Harbour Dental", "telephone": "+44 1904 000000", "address": {...}, "openingHours": "Mo-Fr 09:00-17:30"}`
 
@@ -286,7 +286,7 @@ Describes each service you offer, who provides it and where.
 
 ### Product and Offer
 
-For anything with a price: products, packages, templates. Enables price and availability in results.
+For anything with a price: products, packages, [templates](/templates/). Enables price and availability in results.
 
 ### FAQPage
 
@@ -316,7 +316,7 @@ Use when relevant; each can unlock its own rich result.
 
 1. **If you have a developer or a custom site:** have JSON-LD added to each page template. It should be generated from your real content so it never goes out of date.
 2. **On WordPress:** plugins like Rank Math or Yoast add basic schema; check the output.
-3. **On builders:** Wix and Squarespace add some automatically; extra types can often be added through a code block.
+3. **On builders:** [Wix and Squarespace](/blog/custom-website-vs-wix-squarespace/) add some automatically; extra types can often be added through a code block.
 4. **By hand:** use Google's Structured Data Markup Helper or a generator, then paste the code into the page head.
 
 ## Test it
@@ -505,13 +505,13 @@ It's one of the clearest signals to Google about what a page is about, and it's 
 
 - "Wedding Photographer in Chicago & Peoria | Dan Reynolds Photography"
 - "Emergency Plumber in Leeds, 24/7 Callouts | Harbour Plumbing"
-- "Website Design for Coaches | Code Bunny"
+- "Website Design for [Coaches](/industries/coaches/) | Code Bunny"
 
 **Rules:**
 
 - **Under about 60 characters,** so it doesn't get cut off
 - **Main keyword near the start**
-- **Location** for local businesses
+- **Location** for [local businesses](/industries/local-business/)
 - **Unique** for every page
 - **Readable.** Write for people, not a list of keywords.
 - **Brand at the end,** except on the homepage where it can lead
@@ -535,7 +535,7 @@ They don't influence rankings directly. They influence clicks, and more clicks m
 
 ### How to write them
 
-**Formula:** What the page offers + a reason to choose you + a call to action
+**Formula:** What the page offers + a reason to choose you + a [call to action](/blog/call-to-action-examples/)
 
 - "Award-winning mortgage advice in Basingstoke for first-time buyers, remortgages and the self-employed. Free first consultation. 5.0 on Google from 186 reviews."
 - "Custom-designed, hand-coded websites that load fast and rank on Google. Get a free homepage preview from Code Bunny."
@@ -564,7 +564,7 @@ Google sometimes rewrites descriptions to match the search. A well-written one i
 ## How to check your current tags
 
 - Search `site:yourdomain.com` and scan the results
-- In Search Console, review pages with high impressions and low click-through rate; their titles and descriptions need work
+- In [Search Console](/blog/google-search-console-guide/), review pages with high impressions and low click-through rate; their titles and descriptions need work
 - Use a crawler like Screaming Frog to list every title and description and spot duplicates or missing ones
 
 [[audit]]
@@ -579,7 +579,7 @@ Your on-page H1 should be closely related to the title tag but doesn't need to b
 
 ## Don't forget social sharing
 
-Open Graph tags control how your page looks when shared on Facebook, LinkedIn, WhatsApp and elsewhere: title, description and image. Set them alongside your SEO tags.
+Open Graph tags control how your page looks when shared on Facebook, LinkedIn, [WhatsApp](/blog/whatsapp-for-business-website/) and elsewhere: title, description and image. Set them alongside your SEO tags.
 
 ## Frequently asked questions
 

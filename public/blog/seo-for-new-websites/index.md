@@ -22,7 +22,7 @@ Here's a realistic plan.
 - **Set up Bing Webmaster Tools** (it also feeds several AI assistants)
 - **Install analytics** (GA4 or a privacy-friendly alternative)
 - **Submit your XML sitemap** in both
-- **Check indexing:** use URL Inspection on your homepage and request indexing
+- **Check indexing:** use URL Inspection on your homepage (/blog/homepage-design-best-practices/) and request indexing
 - **Confirm HTTPS** and that all versions of your domain redirect to one
 - **Run PageSpeed Insights** and fix anything in the red
 

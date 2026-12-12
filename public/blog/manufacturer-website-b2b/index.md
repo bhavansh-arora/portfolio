@@ -87,7 +87,7 @@ B2B searches are specific and valuable: "5-axis CNC machining titanium", "commer
 
 - A page per capability and product category
 - Specifications in text, not only in PDFs
-- Location pages if you serve regional markets
+- Location pages (/blog/local-landing-pages/) if you serve regional markets
 - Product schema for catalog items (guide (/blog/schema-markup-guide/))
 
 ## Design
@@ -96,7 +96,7 @@ Industrial doesn't have to mean dated. A precise, modern design signals a precis
 
 ## Useful features
 
-- Live chat or WhatsApp for quick questions
+- Live chat or WhatsApp (/blog/whatsapp-for-business-website/) for quick questions
 - Order or production status tracking for customers
 - Distributor or dealer locator
 - Multilingual content for export markets

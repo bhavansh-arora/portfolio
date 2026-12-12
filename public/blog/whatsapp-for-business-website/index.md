@@ -71,7 +71,7 @@ Keep the button visible without covering content or other buttons on mobile.
 
 ## When to upgrade
 
-The free app suits most small businesses. If several staff need to answer from one number, or you want automation and CRM integration, look at the WhatsApp Business Platform through an approved provider.
+The free app suits most small businesses. If several staff need to answer from one number, or you want automation (/services/software-development/) and CRM integration, look at the WhatsApp Business Platform through an approved provider.
 
 ## Combine with other channels
 

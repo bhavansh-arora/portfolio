@@ -68,7 +68,7 @@ A slow site loses people before they've read your headline. Aim for under two se
 
 ## 14. SEO foundations
 
-A page per service, your location if you coach locally, proper title tags and a few genuinely helpful articles. Start with SEO for coaches (/blog/seo-for-coaches/).
+A page per service, your location if you coach locally, proper title tags (/blog/title-tags-meta-descriptions/) and a few genuinely helpful articles. Start with SEO for coaches (/blog/seo-for-coaches/).
 
 ## 15. A privacy policy and clear contact details
 
@@ -95,7 +95,7 @@ The homepage, because it decides whether anyone sees the rest. After that, your 
 Not on day one. It becomes valuable when you want steady traffic from Google and something to share on social.
 
 ### Can I build a coaching website myself?
-Yes, with a builder like Squarespace. The trade-off is time and a template look. If you'd like to compare, we'll design a free preview (/free-website-preview/) of a custom homepage for you.
+Yes, with a builder like Squarespace (/blog/custom-website-vs-wix-squarespace/). The trade-off is time and a template look. If you'd like to compare, we'll design a free preview (/free-website-preview/) of a custom homepage for you.
 
 ---
 

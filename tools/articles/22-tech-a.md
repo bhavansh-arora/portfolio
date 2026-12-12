@@ -37,7 +37,7 @@ Order status, how-to help, returns.
 
 ### Working across channels
 
-The same assistant on your website, WhatsApp, Instagram and Messenger.
+The same assistant on your website, [WhatsApp](/blog/whatsapp-for-business-website/), Instagram and Messenger.
 
 ## What they're not good at
 
@@ -306,7 +306,7 @@ Ask: will customers open this **at least weekly**?
 
 Strong cases:
 
-- **Loyalty and repeat ordering:** cafés, salons, gyms, retailers
+- **Loyalty and repeat ordering:** cafés, [salons](/industries/salons-spas/), gyms, retailers
 - **Bookings with accounts:** classes, clinics, memberships
 - **On-demand services:** delivery, transport, field services
 - **Communities and learning:** courses, coaching programmes, social features
@@ -338,7 +338,7 @@ A progressive web app (PWA) is a website with app-like abilities:
 
 - Can be added to the home screen
 - Works offline or on poor connections
-- Loads fast
+- [Loads fast](/blog/core-web-vitals-explained/)
 - Can send push notifications on supported devices
 - No app store required
 
@@ -363,7 +363,7 @@ Mostly yes: consider an app. Mostly no: invest in a better website.
 
 A common, sensible path:
 
-1. Build a strong, mobile-first website
+1. Build a strong, [mobile-first](/blog/mobile-first-design/) website
 2. Add web-app features (accounts, booking, payments)
 3. Watch what customers use repeatedly
 4. Build a mobile app around proven behaviour
@@ -396,7 +396,7 @@ cat: tech
 kw: mobile app cost, how much does an app cost, react native app cost, app development pricing
 takeaways: Start with a focused MVP and grow it with real user feedback | Features, design, backend and integrations drive cost more than screen count | React Native lets one codebase serve iOS and Android | Plan for ongoing maintenance from day one; apps need regular updates
 ---
-App pricing is confusing because "an app" can mean a simple booking tool or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
+App pricing is confusing because "an app" can mean a simple [booking tool](/blog/online-booking-for-small-business/) or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
 
 ## Typical ranges
 

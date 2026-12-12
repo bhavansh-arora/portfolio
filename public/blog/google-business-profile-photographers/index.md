@@ -78,7 +78,7 @@ Your profile and website reinforce each other. Make sure your site:
 
 - States your location in the title and headline
 - Has matching contact details in the footer
-- Includes local business schema (schema guide (/blog/schema-markup-guide/))
+- Includes local business (/industries/local-business/) schema (schema guide (/blog/schema-markup-guide/))
 - Has pages for the areas you serve
 
 ## What moves you up the map
@@ -108,7 +108,7 @@ No. Service-area businesses are fully supported. Hide your address and list wher
 More than your nearest competitors, with a steady flow of new ones. Recency matters as much as total count.
 
 ### Can I have profiles in several cities?
-Only where you have a genuine, staffed location. Use service areas and location pages on your site for the rest.
+Only where you have a genuine, staffed location. Use service areas and location pages (/blog/local-landing-pages/) on your site for the rest.
 
 ---
 

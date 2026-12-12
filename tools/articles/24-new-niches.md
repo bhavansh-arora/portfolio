@@ -68,7 +68,7 @@ Then name, email and an optional message. The enquiry arrives pre-qualified, and
 
 ## Local SEO still matters
 
-Plenty of production work is local: a business wants a crew that knows the area and can turn up next week. Make sure your site and Google Business Profile say clearly where you're based and which cities you cover, and give your main cities their own pages if you work across a region. See [local SEO for small businesses](/blog/local-seo-guide/).
+Plenty of production work is local: a business wants a crew that knows the area and can turn up next week. Make sure your site and [Google Business Profile](/blog/google-business-profile-optimization/) say clearly where you're based and which cities you cover, and give your main cities their own pages if you work across a region. See [local SEO for small businesses](/blog/local-seo-guide/).
 
 ## Proof that wins commercial work
 
@@ -111,7 +111,7 @@ We [build websites for consultants and advisory firms](/industries/consultants/)
 
 "Strategy, transformation and leadership" describes half the consultants on LinkedIn. Buyers can't tell you apart.
 
-A strong headline names the problem and the client: "I help mid-sized manufacturers cut lead times without new hires" or "Leadership programmes for engineering managers who've just been promoted." It feels narrower. It wins more work, because the right buyer recognises themselves immediately. Our guide to [niche positioning](/blog/coaching-niche-positioning/) goes deeper.
+A strong headline names the problem and the client: "I help mid-sized [manufacturers](/industries/manufacturing/) cut lead times without new hires" or "Leadership programmes for engineering managers who've just been promoted." It feels narrower. It wins more work, because the right buyer recognises themselves immediately. Our guide to [niche positioning](/blog/coaching-niche-positioning/) goes deeper.
 
 ## Case studies do the selling
 
@@ -187,7 +187,7 @@ kw: coaching website cost, life coach website cost, how much does a coaching web
 takeaways: A coaching website can cost nothing but your time or several thousand dollars, depending on who builds it | Kajabi and similar platforms bundle courses and email, but you pay every month and the site can feel templated | What matters is how many discovery calls the site books, not the number of pages | Code Bunny coaching websites start from $699, including a year of hosting and maintenance
 date: 2026-12-12
 ---
-Every coach reaches the point where the free template isn't good enough any more. Then comes the question: how much should a proper coaching website cost?
+Every coach reaches the point where the free template isn't good enough any more. Then comes the question: how much should a proper coaching [website cost](/blog/how-much-does-a-website-cost-small-business/)?
 
 We [design websites for coaches](/industries/coaches/), and we've built eleven live coaching sites. Here's an honest breakdown of the options and what each one gets you.
 
@@ -207,7 +207,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 **Your positioning and copy.** The biggest difference between a site that books calls and one that doesn't is usually the words. If the builder helps shape your offer, signature method and page copy, it costs more and it's worth more. See [how to write coaching website copy](/blog/coach-website-copywriting/).
 
-**Programme and package pages.** A page for each programme that explains who it's for, what happens and what it costs pre-sells the discovery call. See [coaching packages pages](/blog/coaching-packages-page/).
+**Programme and package pages.** A page for each programme that explains who it's for, what happens and what it costs pre-sells the [discovery call](/blog/discovery-call-booking-funnel/). See [coaching packages pages](/blog/coaching-packages-page/).
 
 **Booking and payments.** Linking Calendly is quick. Paid sessions, deposits or a members' area take more work.
 
@@ -221,7 +221,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO.
 
-A custom site gives you a personal brand that feels like you, loads fast and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to [Squarespace vs custom](/blog/custom-website-vs-wix-squarespace/) compares them in detail.
+A custom site gives you a personal brand that feels like you, [loads fast](/blog/core-web-vitals-explained/) and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to [Squarespace vs custom](/blog/custom-website-vs-wix-squarespace/) compares them in detail.
 
 ## Judge the price in discovery calls
 
@@ -237,7 +237,7 @@ Our coaching websites start from **$699**, with a fixed written quote. That incl
 - On-page SEO
 - A design customised to your brand and personality
 - A site editor, so you can update text and photos yourself
-- A free homepage preview on a live link before you pay anything
+- A [free homepage preview](/free-website-preview/) on a live link before you pay anything
 
 Courses, memberships and paid booking flows are quoted on top when you need them.
 
@@ -246,7 +246,7 @@ Courses, memberships and paid booking flows are quoted on top when you need them
 ## Frequently asked questions
 
 ### How much does a life coach website cost?
-From nothing for a DIY template to several thousand dollars for a custom design. Code Bunny coaching sites start from $699.
+From nothing for a DIY template to several thousand dollars for a [custom design](/services/website-design/). Code Bunny coaching sites start from $699.
 
 ### Is Kajabi enough as a coaching website?
 It works well for selling courses. Many coaches use a custom site for their brand and booking, and Kajabi for the course itself.
@@ -263,7 +263,7 @@ kw: custom software for small business, custom software vs off the shelf, busine
 takeaways: Start with off-the-shelf tools; build only where they force workarounds that cost hours every week | The best first build is usually a small automation or internal tool, not a whole platform | Add up the hours a workaround costs before you decide what a build is worth | Own the code and the data, whoever builds it
 date: 2026-12-12
 ---
-Small businesses run on subscriptions: a CRM, a booking tool, a spreadsheet, an email platform, an accounting app. Most of the time that's the right call. But at some point the gaps between those tools start costing real hours, and someone asks: should we just build our own?
+Small businesses run on subscriptions: a CRM, a [booking tool](/blog/online-booking-for-small-business/), a spreadsheet, an email platform, an accounting app. Most of the time that's the right call. But at some point the gaps between those tools start costing real hours, and someone asks: should we just build our own?
 
 We build [custom software and AI automation](/services/software-development/) for small businesses, and we run our own software products too. Here's how to decide.
 
@@ -336,7 +336,7 @@ We build automations, AI chatbots, dashboards, portals, web apps and mobile apps
 It depends on scope. A single automation or integration costs far less than a full platform. Start with the smallest build that removes a real workaround.
 
 ### Can you connect the tools we already use?
-Usually, yes: CRMs, Google Workspace, Stripe, Airtable, WhatsApp and most tools with an API.
+Usually, yes: CRMs, Google Workspace, [Stripe](/blog/stripe-payments-website/), Airtable, [WhatsApp](/blog/whatsapp-for-business-website/) and most tools with an API.
 
 ### Who owns the software you build?
 You do: full source code, accounts and data.

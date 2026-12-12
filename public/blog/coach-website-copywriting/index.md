@@ -22,7 +22,7 @@ Picture a real client, ideally your favourite one. Write as if you're sending th
 
 ## Rule two: use their words
 
-Go through discovery call notes, emails and testimonials. Collect the exact phrases clients use: "I feel like I'm treading water", "I know I'm capable of more". Those phrases are your copy. They'll outperform anything you invent.
+Go through discovery call (/blog/discovery-call-booking-funnel/) notes, emails and testimonials. Collect the exact phrases clients use: "I feel like I'm treading water", "I know I'm capable of more". Those phrases are your copy. They'll outperform anything you invent.
 
 ## Headline formulas that work
 

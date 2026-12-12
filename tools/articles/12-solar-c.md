@@ -97,7 +97,7 @@ Your existing solar customers already trust you. Email them when:
 - You start installing a new battery brand
 - They've had their system long enough to see how much they export
 
-A dedicated landing page for "add a battery to your existing solar" gives those emails somewhere to send people.
+A dedicated [landing page](/blog/landing-page-vs-website/) for "add a battery to your existing solar" gives those emails somewhere to send people.
 
 ## SEO essentials
 
@@ -156,7 +156,7 @@ Total kW or MW installed, number of commercial clients, sectors served, accredit
 
 ### Who it's for
 
-Manufacturing, warehousing, retail, hospitality, offices, schools. Short sections or tabs for each, with relevant examples.
+Manufacturing, warehousing, retail, hospitality, offices, [schools](/industries/education/). Short sections or tabs for each, with relevant examples.
 
 ### The financial case
 
@@ -237,7 +237,7 @@ If you develop solar farms or work with landowners, that's a third audience with
 
 ## SEO for commercial solar
 
-Target "commercial solar installers [region]", "solar for farms [country]" and sector terms like "solar for warehouses". Volume is lower than residential, but each lead is worth far more. See [SEO for solar companies](/blog/solar-seo/).
+Target "commercial [solar installers](/industries/solar/) [region]", "solar for farms [country]" and sector terms like "solar for warehouses". Volume is lower than residential, but each lead is worth far more. See [SEO for solar companies](/blog/solar-seo/).
 
 ## Frequently asked questions
 
@@ -285,7 +285,7 @@ Solar, battery backup, panel upgrades and EV charging from a Yucaipa team with 1
 
 Bridging real estate and renewable energy: rooftop solar for homes and land-to-construction for utility-scale farms. Two audiences, each given its own clear path.
 
-**Borrow this:** split your homepage by audience when you serve very different buyers.
+**Borrow this:** split [your homepage](/blog/homepage-design-best-practices/) by audience when you serve very different buyers.
 
 [[work:lisolarenergy,watthaus]]
 
@@ -328,7 +328,7 @@ Yes. Each ready-made site sells to one buyer only. See the [templates page](/tem
 Yes. Start with a [free preview](/free-website-preview/) of your homepage.
 
 ### What makes a solar site convert?
-A clear benefit, strong proof, a personal savings estimate and a short quote form, followed by a fast response.
+A clear benefit, strong proof, a personal savings estimate and a short [quote form](/blog/solar-quote-form/), followed by a fast response.
 
 === solar-faq-content
 title: 25 Solar FAQs Your Website Should Answer

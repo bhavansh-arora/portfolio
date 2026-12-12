@@ -182,11 +182,11 @@ For nearly every established business, a website is the foundation.
 
 - You're running Google, Facebook or Instagram ads
 - You're launching a product, event or promotion
-- You're promoting a lead magnet or webinar
+- You're promoting a [lead magnet](/blog/lead-magnets-for-coaches/) or webinar
 - You want to test an offer quickly
 - You're a new business validating an idea
 
-Sending ad traffic to your homepage wastes money. A homepage offers ten paths; a landing page offers one.
+Sending ad traffic to [your homepage](/blog/homepage-design-best-practices/) wastes money. A homepage offers ten paths; a landing page offers one.
 
 ## Anatomy of a high-converting landing page
 
@@ -285,7 +285,7 @@ Recognisable names lend credibility. Get permission.
 
 ### 5. Real messages
 
-Screenshots of genuine feedback, shared with consent, feel authentic because nobody wrote them for marketing. Our homepage features a WhatsApp from a client that says "I got a lot of compliments on it."
+Screenshots of genuine feedback, shared with consent, feel authentic because nobody wrote them for marketing. Our homepage features a [WhatsApp](/blog/whatsapp-for-business-website/) from a client that says "I got a lot of compliments on it."
 
 ### 6. Numbers
 
@@ -299,7 +299,7 @@ Years in business, customers served, projects completed. Be accurate.
 
 ### 8. Full contact details
 
-Address, phone number, email. A contact form alone raises suspicion.
+Address, phone number, email. A [contact form](/blog/contact-form-best-practices/) alone raises suspicion.
 
 ### 9. Real photos
 
@@ -479,7 +479,7 @@ Submit your own form monthly. Check the email arrives, and not in spam. A broken
 - A dedicated contact page
 - At the end of service pages
 - In the footer or a final section on the homepage
-- On landing pages, above the fold
+- On [landing pages](/blog/landing-page-vs-website/), above the fold
 
 Don't make interested visitors hunt for it.
 

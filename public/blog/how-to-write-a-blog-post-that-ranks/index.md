@@ -22,7 +22,7 @@ Pick one question or problem.
 
 - Ask your sales team or check your inbox: what do customers ask?
 - Use Google autocomplete and "People also ask"
-- Check Search Console for queries you almost rank for
+- Check Search Console (/blog/google-search-console-guide/) for queries you almost rank for
 
 See keyword research for small businesses (/blog/keyword-research-small-business/).
 
@@ -44,8 +44,8 @@ If the top results are step-by-step guides, write a guide. If they're lists of e
 
 Include the phrase people search, near the front. Make a promise.
 
-- "How Much Does a Website Cost for a Small Business in 2026?"
-- "15 Must-Haves for a Coaching Website"
+- "How Much Does a Website Cost (/blog/how-much-does-a-website-cost-small-business/) for a Small Business in 2026?"
+- "15 Must-Haves for a Coaching Website (/industries/coaches/)"
 
 Under 60 characters where possible. See title tags and meta descriptions (/blog/title-tags-meta-descriptions/).
 
@@ -122,7 +122,7 @@ AI is useful for outlines and first drafts. Published as-is, it tends to be gene
 4. Direct answer
 5. Detailed sections with H2s
 6. Examples
-7. Call to action
+7. Call to action (/blog/call-to-action-examples/)
 8. FAQs
 
 ## Frequently asked questions

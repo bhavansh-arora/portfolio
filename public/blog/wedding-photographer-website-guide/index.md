@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/wedding-photographer-website-guide/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmakers · 3 min read
+Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmakers · 4 min read
 
 > A complete guide to building a wedding photography website that shows your best work, loads fast, ranks locally and turns browsing couples into enquiries.
 
@@ -14,11 +14,11 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 
 A wedding photographer's website has one of the hardest jobs on the internet. It has to be beautiful enough to make a couple fall for your work, fast enough that they don't leave while it loads, and clear enough that they know how to hire you. Most manage one of the three.
 
-We've built sites for wedding photographers and filmmakers in Chicago, Hawaii, Brisbane, Denver, Ottawa and Christchurch. Here's what consistently works.
+We've built sites for wedding photographers (/industries/photographers/) and filmmakers in Chicago, Hawaii, Brisbane, Denver, Ottawa and Christchurch. Here's what consistently works.
 
 ## The first screen
 
-When a couple lands on your homepage, they should see, without scrolling:
+When a couple lands on your homepage (/blog/homepage-design-best-practices/), they should see, without scrolling:
 
 1. **One stunning image or short film clip.** Your single best frame, not a slideshow of twelve.
 2. **Who you are and where you work.** "Chicago & Peoria wedding photographer."
@@ -62,7 +62,7 @@ Couples search for "[city] wedding photographer" and "[venue name] wedding photo
 - Put your location in your homepage title and headline
 - Create a page for each area you serve
 - Blog real weddings with the venue name in the title
-- Set up and maintain a Google Business Profile
+- Set up and maintain a Google Business Profile (/blog/google-business-profile-optimization/)
 - Collect Google reviews
 
 Our full guide: SEO for wedding photographers (/blog/wedding-photographer-seo/).
@@ -88,7 +88,7 @@ Put an enquiry button in the header on every page. On mobile, make it sticky. An
 
 ## Template or custom?
 
-Squarespace, Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same templates, load faster, and rank better. We compare them in Squarespace vs custom websites for photographers (/blog/squarespace-vs-custom-for-photographers/).
+Squarespace (/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same templates (/templates/), load faster, and rank better. We compare them in Squarespace vs custom websites for photographers (/blog/squarespace-vs-custom-for-photographers/).
 
 ## Frequently asked questions
 

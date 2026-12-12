@@ -76,7 +76,7 @@ Real photos of your work, team and premises outperform stock images for trust, a
 
 ## 11. Consider image search
 
-For visual businesses (photographers, designers, salons, restaurants, manufacturers) Google Images and Google Lens can send real traffic. Descriptive names, alt text and surrounding content all help.
+For visual businesses ([photographers](/industries/photographers/), designers, [salons](/industries/salons-spas/), restaurants, manufacturers) Google Images and Google Lens can send real traffic. Descriptive names, alt text and surrounding content all help.
 
 ## 12. Add structured data
 
@@ -84,7 +84,7 @@ Product, Recipe and Article schema can include images, making them eligible for 
 
 ## 13. Social sharing images
 
-Set an Open Graph image (1200 × 630 px) for each key page so links look good when shared on Facebook, LinkedIn and WhatsApp.
+Set an Open Graph image (1200 × 630 px) for each key page so links look good when shared on Facebook, LinkedIn and [WhatsApp](/blog/whatsapp-for-business-website/).
 
 [[audit]]
 
@@ -111,7 +111,7 @@ Portfolios and galleries need extra care. We cover the specifics in [how to make
 ## Frequently asked questions
 
 ### Does alt text help rankings?
-It helps search engines understand images and can improve image search visibility. Its main purpose is accessibility.
+It helps search engines understand images and can improve image search visibility. Its main purpose is [accessibility](/blog/website-accessibility-basics/).
 
 ### Is WebP supported everywhere?
 Yes, by all modern browsers.
@@ -182,8 +182,8 @@ For pages that rank:
 
 ### 8. Carry over technical elements
 
-- Title tags and meta descriptions
-- Schema markup
+- [Title tags](/blog/title-tags-meta-descriptions/) and meta descriptions
+- [Schema markup](/blog/schema-markup-guide/)
 - Canonical tags
 - Image alt text
 - Analytics and tag manager code
@@ -226,7 +226,7 @@ Fix 404s by adding missing redirects.
 
 ### 16. Update external links you control
 
-Google Business Profile, social profiles, directory listings, email signatures.
+[Google Business Profile](/blog/google-business-profile-optimization/), social profiles, directory listings, email signatures.
 
 ### 17. Compare with benchmarks
 
@@ -575,7 +575,7 @@ They reinforce each other.
 
 ## Don't forget Local Services Ads and Maps
 
-For local businesses, Google's map results and Local Services Ads (where available) often sit above everything. A strong [Google Business Profile](/blog/google-business-profile-optimization/) is essential either way.
+For [local businesses](/industries/local-business/), Google's map results and Local Services Ads (where available) often sit above everything. A strong [Google Business Profile](/blog/google-business-profile-optimization/) is essential either way.
 
 ## The thing both depend on
 
@@ -583,7 +583,7 @@ A click is only worth something if the page converts. Sending expensive traffic 
 
 Before spending more on traffic, make sure your site:
 
-- Loads fast on mobile
+- [Loads fast](/blog/core-web-vitals-explained/) on mobile
 - Says clearly what you do and where
 - Shows proof
 - Has an obvious next step
@@ -594,7 +594,7 @@ See [how to get more leads from your website](/blog/website-conversion-rate-opti
 
 ## Landing pages for ads
 
-Send ad clicks to a focused page that matches the ad, not your homepage. See [landing page vs website](/blog/landing-page-vs-website/).
+Send ad clicks to a focused page that matches the ad, not [your homepage](/blog/homepage-design-best-practices/). See [landing page vs website](/blog/landing-page-vs-website/).
 
 ## Frequently asked questions
 

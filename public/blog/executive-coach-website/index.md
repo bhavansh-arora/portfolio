@@ -59,7 +59,7 @@ Articles, a TEDx talk, podcast appearances, a book. These show you have a point 
 - **Case studies**
 - **About** with career history
 - **Insights** (articles)
-- **Contact:** a short enquiry form and a calendar link
+- **Contact:** a short enquiry form (/blog/contact-form-best-practices/) and a calendar link
 
 ## Here are three in the wild
 
@@ -81,7 +81,7 @@ Mention confidentiality explicitly. It matters at this level.
 
 ## Should you show pricing?
 
-Most executive coaches don't publish exact fees, because engagements are scoped individually. A line such as "Engagements typically run six months and start from £X" still helps qualify enquiries. For structuring your offers, see how to write a coaching packages page (/blog/coaching-packages-page/).
+Most executive coaches (/industries/coaches/) don't publish exact fees, because engagements are scoped individually. A line such as "Engagements typically run six months and start from £X" still helps qualify enquiries. For structuring your offers, see how to write a coaching packages page (/blog/coaching-packages-page/).
 
 ## SEO for executive coaches
 

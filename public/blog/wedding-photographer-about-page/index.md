@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 - Use real photos of you, ideally at work
 - End with an invitation to get in touch
 
-A couple can find a hundred photographers whose work they like. They book the one they'd be happy to have beside them for twelve hours on the most emotional day of their lives. Your about page is where that choice gets made.
+A couple can find a hundred photographers (/industries/photographers/) whose work they like. They book the one they'd be happy to have beside them for twelve hours on the most emotional day of their lives. Your about page is where that choice gets made.
 
 ## What couples want to know
 
@@ -81,7 +81,7 @@ Three steps from enquiry to gallery remove uncertainty:
 - A life story in chronological order
 - Gear lists
 - Third-person bios for a one-person business
-- No call to action
+- No call to action (/blog/call-to-action-examples/)
 
 ## Frequently asked questions
 

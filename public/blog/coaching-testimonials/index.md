@@ -61,7 +61,7 @@ Named testimonials with photos are most powerful, but an honest anonymous one be
 - **Screenshots** of messages, with permission
 - **Google reviews** for extra credibility and SEO
 
-Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a WhatsApp from a client that simply says: "I got a lot of compliments on it."
+Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a WhatsApp (/blog/whatsapp-for-business-website/) from a client that simply says: "I got a lot of compliments on it."
 
 ## Where to put them
 

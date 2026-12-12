@@ -24,7 +24,7 @@ Choosing a dentist is personal, and for many people a bit daunting. A new patien
 ## Make booking easy
 
 - A "Book appointment" button in the header and repeated down the page
-- Online booking if your practice system supports it; otherwise a short request form
+- Online booking (/blog/online-booking-for-small-business/) if your practice system supports it; otherwise a short request form
 - A tappable phone number
 - Emergency appointment information clearly visible
 - Opening hours, including evenings and weekends

@@ -42,7 +42,7 @@ Ask every customer on commissioning day. A steady flow of recent reviews lifts r
 
 ### 6. Local SEO
 
-Service area pages, local keywords and schema markup. SEO for solar companies (/blog/solar-seo/) explains the plan.
+Service area pages (/blog/local-landing-pages/), local keywords and schema markup (/blog/schema-markup-guide/). SEO for solar companies (/blog/solar-seo/) explains the plan.
 
 ### 7. Incentive and grant content
 
@@ -54,7 +54,7 @@ Answer the questions homeowners type into Google. 25 to start with (/blog/solar-
 
 ### 9. Google Ads on high-intent keywords
 
-"Solar installers near me" and "solar panel quote [town]" are expensive but valuable. Send clicks to a focused landing page, not your homepage. Compare the trade-offs in SEO vs Google Ads (/blog/seo-vs-google-ads/).
+"Solar installers (/industries/solar/) near me" and "solar panel quote [town]" are expensive but valuable. Send clicks to a focused landing page (/blog/landing-page-vs-website/), not your homepage. Compare the trade-offs in SEO vs Google Ads (/blog/seo-vs-google-ads/).
 
 ## Proof and referrals
 

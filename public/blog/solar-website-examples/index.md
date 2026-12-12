@@ -36,7 +36,7 @@ Solar, battery backup, panel upgrades and EV charging from a Yucaipa team with 1
 
 Bridging real estate and renewable energy: rooftop solar for homes and land-to-construction for utility-scale farms. Two audiences, each given its own clear path.
 
-**Borrow this:** split your homepage by audience when you serve very different buyers.
+**Borrow this:** split your homepage (/blog/homepage-design-best-practices/) by audience when you serve very different buyers.
 
 ## 5. Heliora — a ready-made solar template
 
@@ -73,7 +73,7 @@ Yes. Each ready-made site sells to one buyer only. See the templates page (/temp
 Yes. Start with a free preview (/free-website-preview/) of your homepage.
 
 ### What makes a solar site convert?
-A clear benefit, strong proof, a personal savings estimate and a short quote form, followed by a fast response.
+A clear benefit, strong proof, a personal savings estimate and a short quote form (/blog/solar-quote-form/), followed by a fast response.
 
 ---
 

@@ -6,7 +6,7 @@ cat: tech
 kw: ecommerce website guide, shopify vs custom ecommerce, build online store, ecommerce for small business
 takeaways: Shopify is the quickest route for most small stores; custom suits unusual needs or tight brand control | Product pages do the selling, so invest in photos, descriptions and reviews | A short, trustworthy checkout prevents abandoned carts | Plan for shipping, tax, returns and SEO before launch
 ---
-Selling online has never been more accessible, and the choices have never been more confusing. Shopify, WooCommerce, Squarespace, custom builds. The right answer depends on what you sell, how many products you have and how much control you need.
+Selling online has never been more [accessible](/blog/website-accessibility-basics/), and the choices have never been more confusing. Shopify, WooCommerce, [Squarespace](/blog/custom-website-vs-wix-squarespace/), custom builds. The right answer depends on what you sell, how many products you have and how much control you need.
 
 ## Step 1: choose a platform
 
@@ -119,14 +119,14 @@ A catalog-style storefront and a single-product checkout page take very differen
 
 ## After launch
 
-- Track conversion rate, average order value and abandonment
+- Track [conversion rate](/blog/website-conversion-rate-optimization/), average order value and abandonment
 - Collect reviews with post-purchase emails
 - Build an email list from day one
 - Test product pages and checkout continuously
 
 ## Selling services or bookings
 
-Not all e-commerce is physical products. Courses, programmes, deposits and appointments can all be sold online with the right flow. See [online booking for small businesses](/blog/online-booking-for-small-business/).
+Not all [e-commerce](/services/ecommerce/) is physical products. Courses, programmes, deposits and appointments can all be sold online with the right flow. See [online booking for small businesses](/blog/online-booking-for-small-business/).
 
 ## Frequently asked questions
 
@@ -190,7 +190,7 @@ Send an invoice with a "Pay now" button. Good for services.
 
 ### Through your platform
 
-Booking tools, course platforms and e-commerce systems integrate payments for you.
+Booking tools, course platforms and [e-commerce](/services/ecommerce/) systems integrate payments for you.
 
 ## What you can sell
 
@@ -275,7 +275,7 @@ cat: tech
 kw: buy ready made website, pre-built website for sale, website templates vs custom, buy website for business
 takeaways: A ready-made site gets you online in days at a lower cost | Check design quality, code ownership, exclusivity and how easily it can be rebranded | Custom builds fit unusual needs and give the strongest differentiation | A professionally designed pre-built site can be customised to feel entirely yours
 ---
-Not every business needs a website designed from a blank page. If your needs match a common pattern (a salon with booking, a clinic with services and appointments, a solar installer with a quote form) a ready-made site that's already designed and built can get you live in a fraction of the time.
+Not every business needs a website designed from a blank page. If your needs match a common pattern (a salon with booking, a clinic with services and appointments, a [solar installer](/industries/solar/) with a quote form) a ready-made site that's already designed and built can get you live in a fraction of the time.
 
 Here's how to decide between buying and building.
 
@@ -359,7 +359,7 @@ Buy a strong pre-built site, then customise: your branding, copy, photos, plus a
 
 ## Our ready-made sites
 
-We currently offer designs for beauty, salons and barbers, clinics, dental practices, interior designers, furniture stores, wedding planners, solar installers and manufacturers. Each includes source code and design assets, and sells to one buyer only. See them on the [templates page](/templates/).
+We currently offer designs for beauty, [salons](/industries/salons-spas/) and barbers, clinics, dental practices, interior designers, furniture stores, wedding planners, solar installers and manufacturers. Each includes source code and design assets, and sells to one buyer only. See them on the [templates page](/templates/).
 
 [[cta]]
 
@@ -393,7 +393,7 @@ Here's how to tell which you are.
 
 ### Bring search traffic
 
-Each article can rank for questions your customers ask. A solar installer's guide to local grants. A photographer's guide to a wedding venue. A coach's article on changing careers at 40. People find the article, then find you.
+Each article can rank for questions your customers ask. A [solar installer](/industries/solar/)'s guide to local grants. A photographer's guide to a wedding venue. A coach's article on changing careers at 40. People find the article, then find you.
 
 ### Build trust before the sale
 
@@ -409,7 +409,7 @@ AI assistants draw on clear, authoritative content when answering questions. Use
 
 ### Strengthen your whole site
 
-More relevant pages, more internal links, more reasons for other sites to link to you.
+More relevant pages, more [internal links](/blog/internal-linking-guide/), more reasons for other sites to link to you.
 
 ## When a blog is worth it
 
@@ -473,12 +473,12 @@ Full method in [how to write a blog post that ranks](/blog/how-to-write-a-blog-p
 
 Traffic alone doesn't pay the bills.
 
-- A relevant call to action in every post
-- A lead magnet for readers who aren't ready
+- A relevant [call to action](/blog/call-to-action-examples/) in every post
+- A [lead magnet](/blog/lead-magnets-for-coaches/) for readers who aren't ready
 - Clear links to service pages
 - A simple form at the end
 
-Every article on this site ends with an invitation to get a free website preview, because that's the next logical step for our readers.
+Every article on this site ends with an invitation to get a [free website preview](/free-website-preview/), because that's the next logical step for our readers.
 
 [[cta]]
 

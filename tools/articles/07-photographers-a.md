@@ -7,11 +7,11 @@ takeaways: Couples decide in seconds, so your first screen must show your best i
 ---
 A wedding photographer's website has one of the hardest jobs on the internet. It has to be beautiful enough to make a couple fall for your work, fast enough that they don't leave while it loads, and clear enough that they know how to hire you. Most manage one of the three.
 
-We've built sites for wedding photographers and filmmakers in Chicago, Hawaii, Brisbane, Denver, Ottawa and Christchurch. Here's what consistently works.
+We've built sites for [wedding photographers](/industries/photographers/) and filmmakers in Chicago, Hawaii, Brisbane, Denver, Ottawa and Christchurch. Here's what consistently works.
 
 ## The first screen
 
-When a couple lands on your homepage, they should see, without scrolling:
+When a couple lands on [your homepage](/blog/homepage-design-best-practices/), they should see, without scrolling:
 
 1. **One stunning image or short film clip.** Your single best frame, not a slideshow of twelve.
 2. **Who you are and where you work.** "Chicago & Peoria wedding photographer."
@@ -57,7 +57,7 @@ Couples search for "[city] wedding photographer" and "[venue name] wedding photo
 - Put your location in your homepage title and headline
 - Create a page for each area you serve
 - Blog real weddings with the venue name in the title
-- Set up and maintain a Google Business Profile
+- Set up and maintain a [Google Business Profile](/blog/google-business-profile-optimization/)
 - Collect Google reviews
 
 Our full guide: [SEO for wedding photographers](/blog/wedding-photographer-seo/).
@@ -85,7 +85,7 @@ Put an enquiry button in the header on every page. On mobile, make it sticky. An
 
 ## Template or custom?
 
-Squarespace, Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same templates, load faster, and rank better. We compare them in [Squarespace vs custom websites for photographers](/blog/squarespace-vs-custom-for-photographers/).
+[Squarespace](/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same [templates](/templates/), load faster, and rank better. We compare them in [Squarespace vs custom websites for photographers](/blog/squarespace-vs-custom-for-photographers/).
 
 ## Frequently asked questions
 
@@ -105,7 +105,7 @@ cat: photographers
 kw: seo for wedding photographers, wedding photographer seo, photography seo, rank wedding photography website
 takeaways: Target "city + wedding photographer" on your homepage and venue names in blog posts | Each real-wedding post is a landing page for a venue search | Image file names, alt text and compression all matter | A complete Google Business Profile with reviews puts you in the map results
 ---
-Instagram shows your work to people who already follow you. Google shows it to couples who are actively looking to book. For many wedding photographers, search is the single biggest source of enquiries, and it's work that keeps paying for years.
+Instagram shows your work to people who already follow you. Google shows it to couples who are actively looking to book. For many [wedding photographers](/industries/photographers/), search is the single biggest source of enquiries, and it's work that keeps paying for years.
 
 ## How couples search
 
@@ -139,7 +139,7 @@ For each wedding you blog:
 - 300+ words telling the story of the day and mentioning the venue, town and vendors
 - 30 to 60 well-optimised images
 - Links to the venue and other vendors
-- A call to action for couples marrying there
+- A [call to action](/blog/call-to-action-examples/) for couples marrying there
 
 We go deeper in [venue pages for wedding photographers](/blog/venue-pages-for-photographers/).
 
@@ -180,7 +180,7 @@ A beautiful site that's slow or broken on mobile won't rank. Check:
 - Mobile PageSpeed score
 - HTTPS
 - One H1 per page
-- An XML sitemap submitted in Search Console
+- An XML sitemap submitted in [Search Console](/blog/google-search-console-guide/)
 - No broken links
 
 Our [technical SEO checklist](/blog/technical-seo-checklist/) lists everything.
@@ -217,7 +217,7 @@ cat: photographers
 kw: wedding videographer website, wedding film website, videography website design, wedding filmmaker website
 takeaways: Lead with a short, silent, looping clip and let couples choose to press play | Host films on Vimeo or YouTube and load players only when clicked | Each film deserves a page with the story, the venue and stills | Explain your packages and deliverables clearly because couples don't know film jargon
 ---
-Film is the most emotional medium a wedding vendor has, and the hardest to present online. Video files are heavy, autoplay is unreliable and a single badly embedded player can add seconds to your load time. Get it right, though, and nothing sells better.
+Film is the most emotional medium a wedding vendor has, and the hardest to present online. Video files are heavy, autoplay is unreliable and a single badly embedded player can add seconds to your [load time](/blog/core-web-vitals-explained/). Get it right, though, and nothing sells better.
 
 ## The hero: motion without the wait
 
@@ -255,7 +255,7 @@ Don't just list embeds on one page. Give your best films their own pages with:
 - A handful of stills (frame grabs work beautifully)
 - A call to action
 
-These pages rank for venue searches the same way photographers' blog posts do. See [venue pages](/blog/venue-pages-for-photographers/).
+These pages rank for venue searches the same way [photographers](/industries/photographers/)' blog posts do. See [venue pages](/blog/venue-pages-for-photographers/).
 
 ## Explain what couples are buying
 
@@ -289,8 +289,8 @@ Never autoplay audio. Let couples choose. On film pages, mention that the film i
 - Homepage targeting "[city] wedding videographer"
 - Film pages with venue names
 - Text on every page: Google can't watch your film
-- Video schema markup so films can appear in video results
-- A Google Business Profile with reviews
+- Video [schema markup](/blog/schema-markup-guide/) so films can appear in video results
+- A [Google Business Profile](/blog/google-business-profile-optimization/) with reviews
 
 The principles in [SEO for wedding photographers](/blog/wedding-photographer-seo/) apply almost exactly.
 
@@ -316,7 +316,7 @@ cat: photographers
 kw: wedding photography pricing page, show prices on photography website, wedding photographer investment page, photography pricing guide
 takeaways: Showing a starting price saves time for you and the couple | You don't have to publish full packages; "collections begin at" works well | Present price alongside what's included and why it's worth it | Follow pricing with proof and an easy way to enquire
 ---
-Few questions divide wedding photographers like this one. One camp says publishing prices scares couples away before they've fallen for your work. The other says hiding them wastes everyone's time. After building sites for photographers and filmmakers across six countries, here's where we land.
+Few questions divide [wedding photographers](/industries/photographers/) like this one. One camp says publishing prices scares couples away before they've fallen for your work. The other says hiding them wastes everyone's time. After building sites for photographers and filmmakers across six countries, here's where we land.
 
 ## The case for showing prices
 
@@ -409,7 +409,7 @@ That's why venue pages are the best-kept secret in wedding SEO.
 ## Why they work
 
 - **High intent.** These couples are booking vendors now.
-- **Low competition.** Hundreds of photographers fight for "Chicago wedding photographer". A handful compete for each venue.
+- **Low competition.** Hundreds of [photographers](/industries/photographers/) fight for "Chicago wedding photographer". A handful compete for each venue.
 - **Relevance.** Seeing their actual venue through your lens is the most persuasive portfolio possible.
 - **Relationships.** Venues love and share good content about themselves.
 
@@ -449,7 +449,7 @@ Aim for 600 to 1,200 words of genuinely useful advice. This is what separates a 
 - Venue name and town in the first paragraph
 - Descriptive image file names and alt text ([image SEO guide](/blog/image-seo/))
 - A link to the venue's own website
-- Internal links to and from related posts
+- [Internal links](/blog/internal-linking-guide/) to and from related posts
 - Fast loading despite many images ([photography website speed](/blog/photography-website-speed/))
 
 [[cta]]

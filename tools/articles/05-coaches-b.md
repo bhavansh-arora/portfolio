@@ -44,7 +44,7 @@ End with what to do now: "If this sounds familiar, let's talk. Book a free 30-mi
 
 ## Voice: write like you speak
 
-Write in first person, in the tone you'd use on a discovery call. Read it aloud. If you wouldn't say a sentence to a client's face, rewrite it.
+Write in first person, in the tone you'd use on a [discovery call](/blog/discovery-call-booking-funnel/). Read it aloud. If you wouldn't say a sentence to a client's face, rewrite it.
 
 Avoid:
 
@@ -78,7 +78,7 @@ These coaching sites handle the "about" story with warmth and purpose:
 - **The full CV.** Nobody needs your 2009 job title.
 - **No photo.**
 - **No call to action.** An about page with no next step is a dead end.
-- **Hiding it.** Link to it from your homepage and main menu.
+- **Hiding it.** Link to it from [your homepage](/blog/homepage-design-best-practices/) and main menu.
 
 ## A separate speaker bio
 
@@ -102,7 +102,7 @@ cat: coaches
 kw: discovery call funnel, coaching booking page, book a discovery call, coaching sales funnel
 takeaways: Reduce the path from interest to booked call to two clicks | Embed your calendar on the site instead of asking people to email you | Ask two or three qualifying questions, no more | Automated confirmations and reminders cut no-shows sharply
 ---
-Every coaching website is, underneath, a funnel with one output: a booked call with a good-fit prospect. Each unnecessary step between "this person gets me" and "I'm in your calendar" loses a share of people. Here's how to build the path so fewer drop out.
+Every [coaching website](/industries/coaches/) is, underneath, a funnel with one output: a booked call with a good-fit prospect. Each unnecessary step between "this person gets me" and "I'm in your calendar" loses a share of people. Here's how to build the path so fewer drop out.
 
 ## The five stages
 
@@ -116,7 +116,7 @@ Your website's job is to move people through each stage without friction.
 
 ## Stage 1 and 2: the first screen
 
-The top of your homepage needs a client-focused headline, one supporting sentence and a booking button. If visitors have to scroll to find out what you do, many won't. See [coaching website copywriting](/blog/coach-website-copywriting/).
+The top of [your homepage](/blog/homepage-design-best-practices/) needs a client-focused headline, one supporting sentence and a booking button. If visitors have to scroll to find out what you do, many won't. See [coaching website copywriting](/blog/coach-website-copywriting/).
 
 ## Stage 3: trust
 
@@ -182,7 +182,7 @@ Track three numbers each month:
 | Bookings ÷ booking page visitors | Is the booking page convincing? |
 | Clients ÷ calls held | Is the call converting? |
 
-If lots of people reach the booking page but few book, simplify the page. If few reach it, your homepage and calls to action need work.
+If lots of people reach the booking page but few book, simplify the page. If few reach it, your homepage and [calls to action](/blog/call-to-action-examples/) need work.
 
 ## See it in action
 
@@ -206,7 +206,7 @@ cat: coaches
 kw: lead magnets for coaches, coaching lead magnet ideas, coaching freebie, grow coaching email list
 takeaways: A lead magnet should solve one small, specific problem quickly | Quizzes and checklists usually outperform long ebooks | Promote it in your hero, mid-page and footer | Follow up with a short email series that leads to a discovery call
 ---
-Most people who visit your coaching website aren't ready to book a call today. A lead magnet gives them a useful first step and gives you permission to keep in touch until they are.
+Most people who visit your [coaching website](/industries/coaches/) aren't ready to book a call today. A lead magnet gives them a useful first step and gives you permission to keep in touch until they are.
 
 The best ones share three traits: they're specific, they're quick to consume, and they give a real result.
 
@@ -302,7 +302,7 @@ cat: coaches
 kw: seo for coaches, coaching seo, get coaching clients from google, life coach seo
 takeaways: Clients search by niche and location, like "career coach Toronto", so build a page for each service | A Google Business Profile helps even if you coach online | Helpful articles answering client questions bring steady traffic | Clear, well-structured pages also help you appear in ChatGPT and Google AI answers
 ---
-Most coaches rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
+Most [coaches](/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
 You don't need to become an SEO expert. You need to do a handful of things well.
 
@@ -327,19 +327,19 @@ On each page include:
 - How it works
 - Testimonials specific to that service
 - FAQs
-- A booking call to action
+- A booking [call to action](/blog/call-to-action-examples/)
 
 Read [title tags and meta descriptions](/blog/title-tags-meta-descriptions/) to get the basics right.
 
 ## Step 2: claim your location
 
-Even if you work on Zoom, many clients prefer someone "local". Mention your city and region on your homepage, contact page and footer, and set up a Google Business Profile. You can hide your home address and list a service area. Our [Google Business Profile checklist](/blog/google-business-profile-optimization/) walks through it.
+Even if you work on Zoom, many clients prefer someone "local". Mention your city and region on [your homepage](/blog/homepage-design-best-practices/), contact page and footer, and set up a Google Business Profile. You can hide your home address and list a service area. Our [Google Business Profile checklist](/blog/google-business-profile-optimization/) walks through it.
 
 Then ask happy clients for Google reviews. They influence both rankings and trust.
 
 ## Step 3: write what your clients are Googling
 
-List the ten questions you hear most on discovery calls. Each is an article:
+List the ten questions you hear most on [discovery calls](/blog/discovery-call-booking-funnel/). Each is an article:
 
 - "How do I know if I need a career coach?"
 - "What happens in a life coaching session?"
@@ -368,7 +368,7 @@ Links from other sites tell Google you're trusted. Good sources for coaches:
 - Podcast guest appearances
 - Guest articles for industry publications
 - Local business associations
-- Collaborations with therapists, HR consultants and other coaches
+- Collaborations with therapists, HR [consultants](/industries/consultants/) and other coaches
 
 ## Getting found in AI search
 
@@ -455,7 +455,7 @@ Named testimonials with photos are most powerful, but an honest anonymous one be
 - **Screenshots** of messages, with permission
 - **Google reviews** for extra credibility and SEO
 
-Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a WhatsApp from a client that simply says: "I got a lot of compliments on it."
+Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a [WhatsApp](/blog/whatsapp-for-business-website/) from a client that simply says: "I got a lot of compliments on it."
 
 ## Where to put them
 

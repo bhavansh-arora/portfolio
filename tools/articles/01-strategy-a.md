@@ -20,7 +20,7 @@ Here are the typical ranges we see across the market in 2026 for a small busines
 | Custom design by a small studio | $2,500 to $10,000 | Established businesses that need leads |
 | Agency build with strategy and content | $10,000 to $50,000+ | Larger companies with complex needs |
 
-Most established small businesses (a coaching practice, a salon, a solar installer, a wedding photographer) land in the third row. That's the range where you get custom design, proper SEO foundations and someone thinking about conversion, without paying for a room full of account managers.
+Most established small businesses (a coaching practice, a salon, a [solar installer](/industries/solar/), a wedding photographer) land in the third row. That's the range where you get custom design, proper SEO foundations and someone thinking about conversion, without paying for a room full of account managers.
 
 ## What actually drives the cost
 
@@ -35,7 +35,7 @@ A template gives you someone else's layout with your logo dropped in. Custom des
 A five-page site that only displays information is simple. The cost rises when the site has to *do* things:
 
 - Online booking or appointment requests
-- Payments, deposits or a full online store
+- Payments, deposits or a full [online store](/services/ecommerce/)
 - Calculators, quizzes or quote builders
 - Member areas, courses or client portals
 - Integrations with your CRM, calendar or email platform
@@ -48,7 +48,7 @@ Someone has to write the words and source the images. If you supply polished cop
 
 ### 4. SEO depth
 
-Every decent build should include the basics: fast pages, clean structure, title tags, a sitemap. Deeper work costs extra: keyword research, location pages, schema markup, and migrating an old site without losing rankings. If you rely on Google for leads, read our [technical SEO checklist](/blog/technical-seo-checklist/) before you sign anything.
+Every decent build should include the basics: fast pages, clean structure, [title tags](/blog/title-tags-meta-descriptions/), a sitemap. Deeper work costs extra: keyword research, location pages, [schema markup](/blog/schema-markup-guide/), and migrating an old site without losing rankings. If you rely on Google for leads, read our [technical SEO checklist](/blog/technical-seo-checklist/) before you sign anything.
 
 ### 5. Who you hire
 
@@ -88,7 +88,7 @@ If one new client is worth $2,000 to you, a site that converts even one extra vi
 Yes. Builders like Wix and Google Sites have free plans, but they show ads, use a subdomain and limit features. They're fine for testing an idea, not for a business that wants to look established.
 
 ### Why do quotes for the same website vary so much?
-Because the scope behind them differs. One quote may be a template with your logo; another includes strategy, copywriting, custom design and SEO. Ask each provider to list exactly what's included and compare like for like.
+Because the scope behind them differs. One quote may be a template with your logo; another includes strategy, [copywriting](/blog/website-copywriting-guide/), custom design and SEO. Ask each provider to list exactly what's included and compare like for like.
 
 ### Should I pay monthly or upfront?
 Upfront builds usually cost less over three years and leave you owning the site. "Website as a service" monthly plans lower the barrier but often mean you're renting, and lose the site if you stop paying. Check the contract.
@@ -152,7 +152,7 @@ On a builder, your site lives on their platform under their terms. If they raise
 
 ## The hidden cost of DIY: your time
 
-A builder's sticker price ignores the biggest cost. Business owners typically spend 30 to 60 hours building their own site, then more hours every month fiddling with it. If your time is worth $75 an hour, that "free" website cost $3,000 before you count the leads a generic site didn't convert.
+A builder's sticker price ignores the biggest cost. Business owners typically spend 30 to 60 hours building their own site, then more hours every month fiddling with it. If your time is worth $75 an hour, that "free" [website cost](/blog/how-much-does-a-website-cost-small-business/) $3,000 before you count the leads a generic site didn't convert.
 
 The question isn't whether you *can* build it yourself. It's whether that's the best use of your week.
 
@@ -188,12 +188,12 @@ Ask yourself three questions:
 2. **What's one new customer worth?** If the answer is more than a few hundred dollars, a better-converting site pays for itself quickly.
 3. **Do you want to spend your evenings on this?** Be honest.
 
-If you're on the fence, the lowest-risk way to decide is to see what custom would look like for your business. Our [free website preview](/free-website-preview/) exists for exactly this: we design your homepage on a live link, you compare it with what you have, and you decide with real evidence.
+If you're on the fence, the lowest-risk way to decide is to see what custom would look like for your business. Our [free website preview](/free-website-preview/) exists for exactly this: we design [your homepage](/blog/homepage-design-best-practices/) on a live link, you compare it with what you have, and you decide with real evidence.
 
 ## Frequently asked questions
 
 ### Is Wix or Squarespace bad for SEO?
-No. Both cover the fundamentals and plenty of builder sites rank well. They offer less control over speed and advanced technical SEO, which matters more in competitive markets.
+No. Both cover the fundamentals and plenty of builder sites rank well. They offer less control over speed and advanced [technical SEO](/blog/technical-seo-checklist/), which matters more in competitive markets.
 
 ### Can I move from Squarespace to a custom site later?
 Yes. Your content can be migrated and your URLs redirected so you keep your rankings. Read [how to redesign without losing SEO](/blog/seo-migration-redesign/) before you switch.
@@ -208,7 +208,7 @@ cat: strategy
 kw: how long does it take to build a website, website timeline, website project plan
 takeaways: A focused small business website takes 1 to 4 weeks with an experienced team | Content, not code, is the most common cause of delay | A clear brief and one decision-maker can halve the timeline | E-commerce and custom features add weeks, not days
 ---
-The honest answer: anywhere from a few days to a few months. A one-page site for a coach is a very different project from a 200-product online store. What matters more than the average is understanding which parts take time, and which of those you control.
+The honest answer: anywhere from a few days to a few months. A one-page site for a coach is a very different project from a 200-product [online store](/services/ecommerce/). What matters more than the average is understanding which parts take time, and which of those you control.
 
 ## Typical timelines by project type
 
@@ -231,7 +231,7 @@ A conversation about your business, customers, competitors and goals. The output
 
 ### 2. Design (3 to 7 days)
 
-The homepage usually comes first because it sets the visual language for everything else. Once that direction is approved, inner pages follow quickly. At Code Bunny this is where our [free website preview](/free-website-preview/) fits: we design your homepage on a live link before you've committed, so the riskiest decision is made early.
+The homepage usually comes first because it sets the visual language for everything else. Once that direction is approved, inner pages follow quickly. At Code Bunny this is where our [free website preview](/free-website-preview/) fits: we design [your homepage](/blog/homepage-design-best-practices/) on a live link before you've committed, so the riskiest decision is made early.
 
 ### 3. Build (1 to 3 weeks)
 
@@ -239,7 +239,7 @@ Design becomes working pages: responsive layouts, forms, animations, integration
 
 ### 4. Launch (2 to 4 days)
 
-Testing on real devices, connecting the domain, setting up analytics and Search Console, redirecting old URLs and submitting the sitemap. It's tempting to rush this. Don't: a broken form on launch day costs real enquiries.
+Testing on real devices, connecting the domain, setting up analytics and [Search Console](/blog/google-search-console-guide/), redirecting old URLs and submitting the sitemap. It's tempting to rush this. Don't: a broken form on launch day costs real enquiries.
 
 ## What actually causes delays
 
@@ -353,7 +353,7 @@ A high bounce rate on your homepage usually means a mismatch: people expected on
 
 ## 10. It isn't secure
 
-No padlock in the address bar (HTTPS) means browsers show a "Not secure" warning. That alone will stop people filling in your contact form. Outdated plugins are a related risk: they're the most common way small business sites get hacked.
+No padlock in the address bar (HTTPS) means browsers show a "Not secure" warning. That alone will stop people filling in your [contact form](/blog/contact-form-best-practices/). Outdated plugins are a related risk: they're the most common way small business sites get hacked.
 
 ## 11. Your competitors' sites are better
 
@@ -367,7 +367,7 @@ A discontinued builder, a theme that hasn't been updated since 2019, or code wri
 
 Not every problem needs a new website.
 
-**Repair** when the design is fine but specific things are broken: slow images, a missing call to action, outdated copy. These are often a few days' work.
+**Repair** when the design is fine but specific things are broken: slow images, a missing [call to action](/blog/call-to-action-examples/), outdated copy. These are often a few days' work.
 
 **Redesign** when the structure and platform are sound but the look and messaging are tired.
 
@@ -381,7 +381,7 @@ A new site should never cost you the traffic you already have. Before anything i
 
 - Every old URL should redirect to its new equivalent
 - Page titles and content that rank well should be kept or improved
-- Analytics and Search Console should stay connected
+- Analytics and [Search Console](/blog/google-search-console-guide/) should stay connected
 - The new site should be tested on real phones
 
 Our [website redesign checklist](/blog/website-redesign-checklist/) walks through all 30 steps, and [how to redesign without losing SEO](/blog/seo-migration-redesign/) covers the redirects in detail.

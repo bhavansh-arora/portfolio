@@ -74,7 +74,7 @@ Hosting, maintenance, licences. Ask for all recurring fees in writing and what h
 
 ### 13. How will the site be optimised for search?
 
-Listen for specifics: page speed, title tags, schema markup, redirects from your old site, Search Console setup. "We do SEO" isn't an answer. Use our technical SEO checklist (/blog/technical-seo-checklist/) to judge what you're told.
+Listen for specifics: page speed (/blog/core-web-vitals-explained/), title tags (/blog/title-tags-meta-descriptions/), schema markup (/blog/schema-markup-guide/), redirects from your old site, Search Console setup. "We do SEO" isn't an answer. Use our technical SEO checklist (/blog/technical-seo-checklist/) to judge what you're told.
 
 ### 14. Can I update the site myself?
 

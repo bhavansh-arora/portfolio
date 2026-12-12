@@ -44,7 +44,7 @@ Ask: will customers open this **at least weekly**?
 
 Strong cases:
 
-- **Loyalty and repeat ordering:** cafés, salons, gyms, retailers
+- **Loyalty and repeat ordering:** cafés, salons (/industries/salons-spas/), gyms, retailers
 - **Bookings with accounts:** classes, clinics, memberships
 - **On-demand services:** delivery, transport, field services
 - **Communities and learning:** courses, coaching programmes, social features
@@ -76,7 +76,7 @@ A progressive web app (PWA) is a website with app-like abilities:
 
 - Can be added to the home screen
 - Works offline or on poor connections
-- Loads fast
+- Loads fast (/blog/core-web-vitals-explained/)
 - Can send push notifications on supported devices
 - No app store required
 
@@ -101,7 +101,7 @@ Mostly yes: consider an app. Mostly no: invest in a better website.
 
 A common, sensible path:
 
-1. Build a strong, mobile-first website
+1. Build a strong, mobile-first (/blog/mobile-first-design/) website
 2. Add web-app features (accounts, booking, payments)
 3. Watch what customers use repeatedly
 4. Build a mobile app around proven behaviour

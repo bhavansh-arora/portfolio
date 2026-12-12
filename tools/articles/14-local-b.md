@@ -17,7 +17,7 @@ Choosing a dentist is personal, and for many people a bit daunting. A new patien
 ## Make booking easy
 
 - A "Book appointment" button in the header and repeated down the page
-- Online booking if your practice system supports it; otherwise a short request form
+- [Online booking](/blog/online-booking-for-small-business/) if your practice system supports it; otherwise a short request form
 - A tappable phone number
 - Emergency appointment information clearly visible
 - Opening hours, including evenings and weekends
@@ -199,7 +199,7 @@ Articles and FAQs help patients and bring search traffic. Because health is a "y
 
 ## Local SEO
 
-- Google Business Profile with categories, services and booking link
+- [Google Business Profile](/blog/google-business-profile-optimization/) with categories, services and booking link
 - Reviews, within the bounds of your regulator's rules
 - Location in titles
 - MedicalClinic and Physician schema
@@ -282,7 +282,7 @@ Three or four steps from first chat to keys in hand. Reassure visitors that the 
 - Request a callback
 - WhatsApp
 - Phone
-- A short enquiry form
+- A short [enquiry form](/blog/contact-form-best-practices/)
 
 Different people prefer different routes. Offer several. See [adding WhatsApp to your website](/blog/whatsapp-for-business-website/).
 
@@ -316,12 +316,12 @@ Financial promotions are regulated.
 
 - "Mortgage broker [town]" in titles and headings
 - Google Business Profile with reviews ([checklist](/blog/google-business-profile-optimization/))
-- Local landing pages for nearby towns ([how](/blog/local-landing-pages/))
+- Local [landing pages](/blog/landing-page-vs-website/) for nearby towns ([how](/blog/local-landing-pages/))
 - FinancialService schema
 
 ## Design
 
-Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic templates and signals competence.
+Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic [templates](/templates/) and signals competence.
 
 ## Frequently asked questions
 
@@ -355,7 +355,7 @@ Put these on the homepage and in the header or footer of every page.
 
 ## The menu
 
-- **Use real text,** not just a PDF or image. Text loads fast, is readable on phones, works with screen readers and can be indexed by Google.
+- **Use real text,** not just a PDF or image. Text [loads fast](/blog/core-web-vitals-explained/), is readable on phones, works with screen readers and can be indexed by Google.
 - **Keep prices current.**
 - **Mark dietary options:** vegetarian, vegan, gluten-free, allergens.
 - **Organise clearly** by course or category.
@@ -363,7 +363,7 @@ Put these on the homepage and in the header or footer of every page.
 
 ## Reservations
 
-- Embed your booking system (OpenTable, Resy, SevenRooms, ResDiary or a simple form)
+- Embed your [booking system](/blog/online-booking-for-small-business/) (OpenTable, Resy, SevenRooms, ResDiary or a simple form)
 - Show a "Book a table" button everywhere
 - Allow notes for allergies and occasions
 - Send confirmation and reminder messages

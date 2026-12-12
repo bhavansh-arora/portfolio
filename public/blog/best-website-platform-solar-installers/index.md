@@ -22,7 +22,7 @@ We build websites for solar companies (/industries/solar/) and have moved instal
 2. **A savings calculator** or estimator
 3. **Service area pages** for every town you cover, each with its own content
 4. **Speed on a phone**, because many visitors arrive from social ads on mobile
-5. **Local SEO controls:** titles, schema markup and clean addresses
+5. **Local SEO controls:** titles, schema markup (/blog/schema-markup-guide/) and clean addresses
 6. **Easy updates** when grants, rebates or prices change
 7. **Ownership,** so you can move the site later
 
@@ -42,7 +42,7 @@ We build websites for solar companies (/industries/solar/) and have moved instal
 
 Good for an installer in their first year who needs a credible site this week. Both look polished out of the box and you can edit them yourself.
 
-The limits show once you're serious about leads. Multi-step quote forms and calculators need third-party embeds that slow the page and break the design. Building 20 service area pages is tedious. And because you rent the platform, you can't take the site with you. More in custom website vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
+The limits show once you're serious about leads. Multi-step quote forms and calculators need third-party embeds that slow the page and break the design. Building 20 service area pages (/blog/local-landing-pages/) is tedious. And because you rent the platform, you can't take the site with you. More in custom website vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
 
 ## WordPress
 

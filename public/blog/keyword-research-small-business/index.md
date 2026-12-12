@@ -68,7 +68,7 @@ Buying-intent keywords bring customers. Informational ones build awareness and t
 
 Search each important keyword and look at page one.
 
-- Are the results big national brands or local businesses like you?
+- Are the results big national brands or local businesses (/industries/local-business/) like you?
 - Are the pages specifically about that topic or only loosely related?
 - Could you create something clearly more useful?
 
@@ -122,7 +122,7 @@ See our local SEO guide (/blog/local-seo-guide/).
 
 ## Revisit every six months
 
-Search behaviour shifts. Check Search Console for new queries, and add pages for topics you're starting to appear for.
+Search behaviour shifts. Check Search Console (/blog/google-search-console-guide/) for new queries, and add pages for topics you're starting to appear for.
 
 ## Frequently asked questions
 

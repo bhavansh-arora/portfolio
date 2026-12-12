@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 - Lazy-load everything below the first screen
 - Load video players only when someone clicks play
 
-Photographers face a real tension: the work has to look incredible, and incredible images are heavy. A slow site loses couples before they've seen a single frame, and Google ranks slow pages lower. The good news is that you can have both speed and quality. It comes down to how images are prepared and delivered.
+Photographers (/industries/photographers/) face a real tension: the work has to look incredible, and incredible images are heavy. A slow site loses couples before they've seen a single frame, and Google ranks slow pages lower. The good news is that you can have both speed and quality. It comes down to how images are prepared and delivered.
 
 ## Why speed matters more for photographers
 
@@ -74,7 +74,7 @@ More in wedding videographer websites (/blog/wedding-videographer-website/).
 
 ## How to test
 
-1. Open PageSpeed Insights (https://pagespeed.web.dev/) and test your homepage and a gallery page on mobile.
+1. Open PageSpeed Insights (https://pagespeed.web.dev/) and test your homepage (/blog/homepage-design-best-practices/) and a gallery page on mobile.
 2. Look at **Largest Contentful Paint**; aim for under 2.5 seconds.
 3. Check the "properly size images" and "next-gen formats" suggestions.
 4. Test on a real phone on mobile data, not only on office Wi-Fi.

@@ -56,7 +56,7 @@ Send an invoice with a "Pay now" button. Good for services.
 
 ### Through your platform
 
-Booking tools, course platforms and e-commerce systems integrate payments for you.
+Booking tools, course platforms and e-commerce (/services/ecommerce/) systems integrate payments for you.
 
 ## What you can sell
 

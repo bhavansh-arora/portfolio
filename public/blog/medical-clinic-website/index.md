@@ -95,7 +95,7 @@ Articles and FAQs help patients and bring search traffic. Because health is a "y
 
 ## Local SEO
 
-- Google Business Profile with categories, services and booking link
+- Google Business Profile (/blog/google-business-profile-optimization/) with categories, services and booking link
 - Reviews, within the bounds of your regulator's rules
 - Location in titles
 - MedicalClinic and Physician schema

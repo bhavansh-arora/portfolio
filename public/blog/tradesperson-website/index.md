@@ -39,7 +39,7 @@ Design every page around those four questions.
 
 One page per main service, because customers search specifically: "boiler repair", "consumer unit replacement", "flat roof repair", "kitchen fitter".
 
-Each page: what's included, typical problems you solve, rough pricing or how you quote, photos, FAQs, and a call to action.
+Each page: what's included, typical problems you solve, rough pricing or how you quote, photos, FAQs, and a call to action (/blog/call-to-action-examples/).
 
 ## Area pages
 

@@ -60,7 +60,7 @@ Three or four steps from first chat to keys in hand. Reassure visitors that the 
 - Request a callback
 - WhatsApp
 - Phone
-- A short enquiry form
+- A short enquiry form (/blog/contact-form-best-practices/)
 
 Different people prefer different routes. Offer several. See adding WhatsApp to your website (/blog/whatsapp-for-business-website/).
 
@@ -92,12 +92,12 @@ Financial promotions are regulated.
 
 - "Mortgage broker [town]" in titles and headings
 - Google Business Profile with reviews (checklist (/blog/google-business-profile-optimization/))
-- Local landing pages for nearby towns (how (/blog/local-landing-pages/))
+- Local landing pages (/blog/landing-page-vs-website/) for nearby towns (how (/blog/local-landing-pages/))
 - FinancialService schema
 
 ## Design
 
-Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic templates and signals competence.
+Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic templates (/templates/) and signals competence.
 
 ## Frequently asked questions
 

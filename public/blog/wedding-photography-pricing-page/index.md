@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 - Present price alongside what's included and why it's worth it
 - Follow pricing with proof and an easy way to enquire
 
-Few questions divide wedding photographers like this one. One camp says publishing prices scares couples away before they've fallen for your work. The other says hiding them wastes everyone's time. After building sites for photographers and filmmakers across six countries, here's where we land.
+Few questions divide wedding photographers (/industries/photographers/) like this one. One camp says publishing prices scares couples away before they've fallen for your work. The other says hiding them wastes everyone's time. After building sites for photographers and filmmakers across six countries, here's where we land.
 
 ## The case for showing prices
 

@@ -31,15 +31,15 @@ AI tools look for explicit statements. Don't make them infer.
 
 Weak: "We craft digital experiences that inspire."
 
-Strong: "Code Bunny is a web design and development studio that builds websites for coaches, wedding photographers, solar companies and local businesses in the US, Canada, the UK, Ireland, Australia, New Zealand and India."
+Strong: "Code Bunny is a web design and development studio that builds websites for coaches (/industries/coaches/), wedding photographers (/industries/photographers/), solar companies and local businesses in the US, Canada, the UK, Ireland, Australia, New Zealand and India."
 
-Put a sentence like that on your homepage and about page. Include your location, services, audience and what makes you different.
+Put a sentence like that on your homepage (/blog/homepage-design-best-practices/) and about page. Include your location, services, audience and what makes you different.
 
 ## 2. Answer questions directly
 
 Structure content the way people ask:
 
-- Use question headings: "How much does a website cost?"
+- Use question headings: "How much does a website cost (/blog/how-much-does-a-website-cost-small-business/)?"
 - Put the direct answer in the first one or two sentences
 - Follow with detail
 
@@ -67,7 +67,7 @@ Vague superlatives ("leading", "best-in-class") give them nothing to quote.
 
 ## 6. Keep your details consistent everywhere
 
-AI tools cross-check. Your name, address, phone, services and description should match across your website, Google Business Profile, Bing Places, Apple Business Connect, LinkedIn, directories and review sites. Bing matters more than you'd expect because several assistants rely on it.
+AI tools cross-check. Your name, address, phone, services and description should match across your website, Google Business Profile (/blog/google-business-profile-optimization/), Bing Places, Apple Business Connect, LinkedIn, directories and review sites. Bing matters more than you'd expect because several assistants rely on it.
 
 ## 7. Earn mentions on other sites
 

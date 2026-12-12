@@ -27,7 +27,7 @@ Here are the typical ranges we see across the market in 2026 for a small busines
 | Custom design by a small studio | $2,500 to $10,000 | Established businesses that need leads |
 | Agency build with strategy and content | $10,000 to $50,000+ | Larger companies with complex needs |
 
-Most established small businesses (a coaching practice, a salon, a solar installer, a wedding photographer) land in the third row. That's the range where you get custom design, proper SEO foundations and someone thinking about conversion, without paying for a room full of account managers.
+Most established small businesses (a coaching practice, a salon, a solar installer (/industries/solar/), a wedding photographer) land in the third row. That's the range where you get custom design, proper SEO foundations and someone thinking about conversion, without paying for a room full of account managers.
 
 ## What actually drives the cost
 
@@ -42,7 +42,7 @@ A template gives you someone else's layout with your logo dropped in. Custom des
 A five-page site that only displays information is simple. The cost rises when the site has to *do* things:
 
 - Online booking or appointment requests
-- Payments, deposits or a full online store
+- Payments, deposits or a full online store (/services/ecommerce/)
 - Calculators, quizzes or quote builders
 - Member areas, courses or client portals
 - Integrations with your CRM, calendar or email platform
@@ -55,7 +55,7 @@ Someone has to write the words and source the images. If you supply polished cop
 
 ### 4. SEO depth
 
-Every decent build should include the basics: fast pages, clean structure, title tags, a sitemap. Deeper work costs extra: keyword research, location pages, schema markup, and migrating an old site without losing rankings. If you rely on Google for leads, read our technical SEO checklist (/blog/technical-seo-checklist/) before you sign anything.
+Every decent build should include the basics: fast pages, clean structure, title tags (/blog/title-tags-meta-descriptions/), a sitemap. Deeper work costs extra: keyword research, location pages, schema markup (/blog/schema-markup-guide/), and migrating an old site without losing rankings. If you rely on Google for leads, read our technical SEO checklist (/blog/technical-seo-checklist/) before you sign anything.
 
 ### 5. Who you hire
 
@@ -93,7 +93,7 @@ If one new client is worth $2,000 to you, a site that converts even one extra vi
 Yes. Builders like Wix and Google Sites have free plans, but they show ads, use a subdomain and limit features. They're fine for testing an idea, not for a business that wants to look established.
 
 ### Why do quotes for the same website vary so much?
-Because the scope behind them differs. One quote may be a template with your logo; another includes strategy, copywriting, custom design and SEO. Ask each provider to list exactly what's included and compare like for like.
+Because the scope behind them differs. One quote may be a template with your logo; another includes strategy, copywriting (/blog/website-copywriting-guide/), custom design and SEO. Ask each provider to list exactly what's included and compare like for like.
 
 ### Should I pay monthly or upfront?
 Upfront builds usually cost less over three years and leave you owning the site. "Website as a service" monthly plans lower the barrier but often mean you're renting, and lose the site if you stop paying. Check the contract.

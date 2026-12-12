@@ -51,7 +51,7 @@ End with what to do now: "If this sounds familiar, let's talk. Book a free 30-mi
 
 ## Voice: write like you speak
 
-Write in first person, in the tone you'd use on a discovery call. Read it aloud. If you wouldn't say a sentence to a client's face, rewrite it.
+Write in first person, in the tone you'd use on a discovery call (/blog/discovery-call-booking-funnel/). Read it aloud. If you wouldn't say a sentence to a client's face, rewrite it.
 
 Avoid:
 
@@ -81,7 +81,7 @@ These coaching sites handle the "about" story with warmth and purpose:
 - **The full CV.** Nobody needs your 2009 job title.
 - **No photo.**
 - **No call to action.** An about page with no next step is a dead end.
-- **Hiding it.** Link to it from your homepage and main menu.
+- **Hiding it.** Link to it from your homepage (/blog/homepage-design-best-practices/) and main menu.
 
 ## A separate speaker bio
 

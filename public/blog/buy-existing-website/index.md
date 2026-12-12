@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 
 - Custom builds fit unusual needs and give the strongest differentiation
 - A professionally designed pre-built site can be customised to feel entirely yours
 
-Not every business needs a website designed from a blank page. If your needs match a common pattern (a salon with booking, a clinic with services and appointments, a solar installer with a quote form) a ready-made site that's already designed and built can get you live in a fraction of the time.
+Not every business needs a website designed from a blank page. If your needs match a common pattern (a salon with booking, a clinic with services and appointments, a solar installer (/industries/solar/) with a quote form) a ready-made site that's already designed and built can get you live in a fraction of the time.
 
 Here's how to decide between buying and building.
 
@@ -94,7 +94,7 @@ Buy a strong pre-built site, then customise: your branding, copy, photos, plus a
 
 ## Our ready-made sites
 
-We currently offer designs for beauty, salons and barbers, clinics, dental practices, interior designers, furniture stores, wedding planners, solar installers and manufacturers. Each includes source code and design assets, and sells to one buyer only. See them on the templates page (/templates/).
+We currently offer designs for beauty, salons (/industries/salons-spas/) and barbers, clinics, dental practices, interior designers, furniture stores, wedding planners, solar installers and manufacturers. Each includes source code and design assets, and sells to one buyer only. See them on the templates page (/templates/).
 
 ## Buying an existing website business
 

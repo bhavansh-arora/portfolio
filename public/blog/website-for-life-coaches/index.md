@@ -14,11 +14,11 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3
 
 People don't hire a life coach the way they buy a product. They hire someone they trust with the parts of their life that aren't working. Your website has to earn that trust quickly, then make the next step (a free call) feel safe and easy.
 
-We've built coaching sites for life, executive, wellness, career and relationship coaches in five countries. This is what the ones that book calls have in common.
+We've built coaching sites for life, executive, wellness, career and relationship coaches (/industries/coaches/) in five countries. This is what the ones that book calls have in common.
 
 ## Start with one goal
 
-Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action, repeated consistently.
+Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action (/blog/call-to-action-examples/), repeated consistently.
 
 Before you design anything, decide what that call is named (First Step call, clarity call, chemistry session), how long it is, and how people book it.
 

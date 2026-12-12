@@ -24,7 +24,7 @@ High Fifteen helps senior leaders build inclusive, high-performing cultures. The
 
 Whole-person life coaching presented with natural imagery and a gentle palette. The "First Step call" is on every screen.
 
-**Borrow this:** give your discovery call a name that fits your brand.
+**Borrow this:** give your discovery call (/blog/discovery-call-booking-funnel/) a name that fits your brand.
 
 ## 3. Co-Allies: sensitive topics handled with care
 
@@ -98,7 +98,7 @@ Pick two or three you're drawn to and note *what* you like: the layout, the tone
 Yes. Tell us which you like and we'll design a free preview (/free-website-preview/) of your own homepage in a similar spirit.
 
 ### What platform are these built on?
-They're custom-coded, which is why they're fast and don't look like templates.
+They're custom-coded, which is why they're fast and don't look like templates (/templates/).
 
 ### How long did each take?
 Most went from first conversation to live in one to three weeks.

@@ -185,7 +185,7 @@ Use a mainstream registrar: Namecheap, Cloudflare, Porkbun, GoDaddy or Google Wo
 - Add a verb: `getharbour.com`, `visitharbour.com`, `hello` or `try`
 - Add what you do: `harbourdentalcare.com`
 - Use your country extension
-- Check if it's for sale, but be cautious: premium domains can cost thousands and rarely justify it for a local business
+- Check if it's for sale, but be cautious: premium domains can cost thousands and rarely justify it for a [local business](/industries/local-business/)
 
 ## Domain and email
 
@@ -216,7 +216,7 @@ A website isn't finished at launch. Like a shop, it needs someone to sweep the f
 
 ### Security and updates
 
-Any site built on software (WordPress, plugins, e-commerce platforms) needs regular updates to patch security holes. Out-of-date plugins are the most common way small business websites get hacked.
+Any site built on software (WordPress, plugins, [e-commerce](/services/ecommerce/) platforms) needs regular updates to patch security holes. Out-of-date plugins are the most common way small business websites get hacked.
 
 ### Backups
 
@@ -266,7 +266,7 @@ If your "maintenance" fee is really just hosting with a markup, ask for the list
 1. **Open the site on your phone.** Does everything look right?
 2. **Submit your own contact form.** Did the email arrive?
 3. **Check Search Console** for new errors. Our [Search Console guide](/blog/google-search-console-guide/) shows where to look.
-4. **Run PageSpeed Insights** on your homepage.
+4. **Run PageSpeed Insights** on [your homepage](/blog/homepage-design-best-practices/).
 5. **Read your homepage** as if you were a customer. Is anything out of date?
 6. **Confirm a recent backup exists.**
 7. **Check your domain's renewal date.**

@@ -102,7 +102,7 @@ Your existing solar customers already trust you. Email them when:
 - You start installing a new battery brand
 - They've had their system long enough to see how much they export
 
-A dedicated landing page for "add a battery to your existing solar" gives those emails somewhere to send people.
+A dedicated landing page (/blog/landing-page-vs-website/) for "add a battery to your existing solar" gives those emails somewhere to send people.
 
 ## SEO essentials
 

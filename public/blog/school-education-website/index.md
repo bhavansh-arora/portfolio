@@ -67,7 +67,7 @@ Use clear top-level navigation such as:
 - For students
 - For undergraduates / professionals
 
-Each leads to relevant programmes and a tailored enquiry form. STEAM-IE and VINC both organise content this way.
+Each leads to relevant programmes and a tailored enquiry form (/blog/contact-form-best-practices/). STEAM-IE and VINC both organise content this way.
 
 ## Practical information
 
@@ -88,7 +88,7 @@ These bring search traffic and give parents confidence. See how to write a blog 
 ## Local SEO
 
 - "Robotics classes [city]", "tutoring [suburb]" in titles
-- Google Business Profile with photos and reviews
+- Google Business Profile (/blog/google-business-profile-optimization/) with photos and reviews
 - EducationalOrganization and Course schema (guide (/blog/schema-markup-guide/))
 
 ## Design

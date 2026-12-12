@@ -26,7 +26,7 @@ Put these on the homepage and in the header or footer of every page.
 
 ## The menu
 
-- **Use real text,** not just a PDF or image. Text loads fast, is readable on phones, works with screen readers and can be indexed by Google.
+- **Use real text,** not just a PDF or image. Text loads fast (/blog/core-web-vitals-explained/), is readable on phones, works with screen readers and can be indexed by Google.
 - **Keep prices current.**
 - **Mark dietary options:** vegetarian, vegan, gluten-free, allergens.
 - **Organise clearly** by course or category.
@@ -34,7 +34,7 @@ Put these on the homepage and in the header or footer of every page.
 
 ## Reservations
 
-- Embed your booking system (OpenTable, Resy, SevenRooms, ResDiary or a simple form)
+- Embed your booking system (/blog/online-booking-for-small-business/) (OpenTable, Resy, SevenRooms, ResDiary or a simple form)
 - Show a "Book a table" button everywhere
 - Allow notes for allergies and occasions
 - Send confirmation and reminder messages

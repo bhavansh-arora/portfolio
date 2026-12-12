@@ -29,7 +29,7 @@ Most established installers belong in the third row. You get a site built for ho
 
 ## What actually drives the cost
 
-**1. The quote journey.** A plain contact form is cheap. A two-step quote form that asks for postcode, monthly bill, roof type and timeline, then routes the lead to your CRM, takes more work and wins more quotes. See designing a solar quote form that converts (/blog/solar-quote-form/).
+**1. The quote journey.** A plain contact form (/blog/contact-form-best-practices/) is cheap. A two-step quote form that asks for postcode, monthly bill, roof type and timeline, then routes the lead to your CRM, takes more work and wins more quotes. See designing a solar quote form that converts (/blog/solar-quote-form/).
 
 **2. A savings calculator.** A simple estimator that turns a ZIP code and a bill into system size and payback is one of the most useful features on a solar site. It adds to the build but pays for itself fast. More in should your solar website have a savings calculator? (/blog/solar-savings-calculator/)
 
@@ -68,7 +68,7 @@ For most installers, a site that brings in a handful of exclusive quote requests
 
 Not always. A cheap site that has a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks.
 
-Cheap goes wrong when it means a template built for restaurants, no local SEO, no calculator, and a form that emails a shared inbox nobody checks. Ask any builder these five questions:
+Cheap goes wrong when it means a template built for restaurants, no local SEO (/blog/local-seo-guide/), no calculator, and a form that emails a shared inbox nobody checks. Ask any builder these five questions:
 
 - Will I own the domain, the code and the content?
 - Is the quote form connected to my CRM or phone?
@@ -86,9 +86,9 @@ Our solar websites start from **$699**, with a fixed written quote before any wo
 - On-page SEO for your services and the towns you cover
 - A design customised to your brand, not a stock template
 - A site editor, so you can change text and photos yourself
-- A free homepage preview on a live link before you pay anything
+- A free homepage preview (/free-website-preview/) on a live link before you pay anything
 
-Calculators, grant journeys and large sets of service area pages are quoted on top when you need them, and you'll see the price before you agree to anything.
+Calculators, grant journeys and large sets of service area pages (/blog/local-landing-pages/) are quoted on top when you need them, and you'll see the price before you agree to anything.
 
 We've built live solar sites for installers in Ireland, Southern California, Ontario and New Zealand:
 

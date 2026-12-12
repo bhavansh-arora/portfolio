@@ -36,7 +36,7 @@ Recognisable names lend credibility. Get permission.
 
 ### 5. Real messages
 
-Screenshots of genuine feedback, shared with consent, feel authentic because nobody wrote them for marketing. Our homepage features a WhatsApp from a client that says "I got a lot of compliments on it."
+Screenshots of genuine feedback, shared with consent, feel authentic because nobody wrote them for marketing. Our homepage features a WhatsApp (/blog/whatsapp-for-business-website/) from a client that says "I got a lot of compliments on it."
 
 ### 6. Numbers
 
@@ -50,7 +50,7 @@ Years in business, customers served, projects completed. Be accurate.
 
 ### 8. Full contact details
 
-Address, phone number, email. A contact form alone raises suspicion.
+Address, phone number, email. A contact form (/blog/contact-form-best-practices/) alone raises suspicion.
 
 ### 9. Real photos
 

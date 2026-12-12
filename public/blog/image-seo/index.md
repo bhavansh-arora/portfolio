@@ -83,7 +83,7 @@ Real photos of your work, team and premises outperform stock images for trust, a
 
 ## 11. Consider image search
 
-For visual businesses (photographers, designers, salons, restaurants, manufacturers) Google Images and Google Lens can send real traffic. Descriptive names, alt text and surrounding content all help.
+For visual businesses (photographers (/industries/photographers/), designers, salons (/industries/salons-spas/), restaurants, manufacturers) Google Images and Google Lens can send real traffic. Descriptive names, alt text and surrounding content all help.
 
 ## 12. Add structured data
 
@@ -91,7 +91,7 @@ Product, Recipe and Article schema can include images, making them eligible for 
 
 ## 13. Social sharing images
 
-Set an Open Graph image (1200 × 630 px) for each key page so links look good when shared on Facebook, LinkedIn and WhatsApp.
+Set an Open Graph image (1200 × 630 px) for each key page so links look good when shared on Facebook, LinkedIn and WhatsApp (/blog/whatsapp-for-business-website/).
 
 ## How to audit your images
 
@@ -116,7 +116,7 @@ Portfolios and galleries need extra care. We cover the specifics in how to make 
 ## Frequently asked questions
 
 ### Does alt text help rankings?
-It helps search engines understand images and can improve image search visibility. Its main purpose is accessibility.
+It helps search engines understand images and can improve image search visibility. Its main purpose is accessibility (/blog/website-accessibility-basics/).
 
 ### Is WebP supported everywhere?
 Yes, by all modern browsers.

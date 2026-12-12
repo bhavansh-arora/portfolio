@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3
 - Ask two or three qualifying questions, no more
 - Automated confirmations and reminders cut no-shows sharply
 
-Every coaching website is, underneath, a funnel with one output: a booked call with a good-fit prospect. Each unnecessary step between "this person gets me" and "I'm in your calendar" loses a share of people. Here's how to build the path so fewer drop out.
+Every coaching website (/industries/coaches/) is, underneath, a funnel with one output: a booked call with a good-fit prospect. Each unnecessary step between "this person gets me" and "I'm in your calendar" loses a share of people. Here's how to build the path so fewer drop out.
 
 ## The five stages
 
@@ -26,7 +26,7 @@ Your website's job is to move people through each stage without friction.
 
 ## Stage 1 and 2: the first screen
 
-The top of your homepage needs a client-focused headline, one supporting sentence and a booking button. If visitors have to scroll to find out what you do, many won't. See coaching website copywriting (/blog/coach-website-copywriting/).
+The top of your homepage (/blog/homepage-design-best-practices/) needs a client-focused headline, one supporting sentence and a booking button. If visitors have to scroll to find out what you do, many won't. See coaching website copywriting (/blog/coach-website-copywriting/).
 
 ## Stage 3: trust
 
@@ -90,7 +90,7 @@ Track three numbers each month:
 | Bookings ÷ booking page visitors | Is the booking page convincing? |
 | Clients ÷ calls held | Is the call converting? |
 
-If lots of people reach the booking page but few book, simplify the page. If few reach it, your homepage and calls to action need work.
+If lots of people reach the booking page but few book, simplify the page. If few reach it, your homepage and calls to action (/blog/call-to-action-examples/) need work.
 
 ## See it in action
 

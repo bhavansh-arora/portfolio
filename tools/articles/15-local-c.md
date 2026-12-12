@@ -32,7 +32,7 @@ Design every page around those four questions.
 
 One page per main service, because customers search specifically: "boiler repair", "consumer unit replacement", "flat roof repair", "kitchen fitter".
 
-Each page: what's included, typical problems you solve, rough pricing or how you quote, photos, FAQs, and a call to action.
+Each page: what's included, typical problems you solve, rough pricing or how you quote, photos, FAQs, and a [call to action](/blog/call-to-action-examples/).
 
 ## Area pages
 
@@ -115,9 +115,9 @@ A large share of appointments are booked outside working hours, when nobody's an
 
 - Salons, barbers and spas
 - Clinics, dentists and therapists
-- Coaches and consultants
+- [Coaches](/industries/coaches/) and consultants
 - Fitness studios and personal trainers
-- Photographers
+- [Photographers](/industries/photographers/)
 - Trades offering fixed-price services or assessments
 - Restaurants and venues
 
@@ -282,7 +282,7 @@ Keep the button visible without covering content or other buttons on mobile.
 
 ## When to upgrade
 
-The free app suits most small businesses. If several staff need to answer from one number, or you want automation and CRM integration, look at the WhatsApp Business Platform through an approved provider.
+The free app suits most small businesses. If several staff need to answer from one number, or you want [automation](/services/software-development/) and CRM integration, look at the WhatsApp Business Platform through an approved provider.
 
 ## Combine with other channels
 
@@ -346,7 +346,7 @@ Real cuts from your chairs. Fresh fades, beard work, the shop itself. Update it 
 
 ## Give it attitude
 
-Barbershops have some of the best branding of any local business. Use it.
+Barbershops have some of the best branding of any [local business](/industries/local-business/). Use it.
 
 - **Typography:** bold serifs, vintage scripts or sharp modern sans
 - **Colour:** dark and moody, classic red-white-blue or clean monochrome
@@ -389,7 +389,7 @@ Instagram shows the work. The website turns interest into bookings and shows up 
 
 A DIY builder costs little upfront but takes your evenings, and most templates look the same as the shop down the road. A small studio will usually charge from a few hundred to a couple of thousand dollars for a custom site with booking connected.
 
-Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our [salon and barbershop websites](/industries/salons-spas/) for real and sample designs.
+Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site [loads fast](/blog/core-web-vitals-explained/) on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our [salon and barbershop websites](/industries/salons-spas/) for real and sample designs.
 
 ## Frequently asked questions
 

@@ -7,11 +7,11 @@ takeaways: Your website's one job is to get the right person onto a discovery ca
 ---
 People don't hire a life coach the way they buy a product. They hire someone they trust with the parts of their life that aren't working. Your website has to earn that trust quickly, then make the next step (a free call) feel safe and easy.
 
-We've built coaching sites for life, executive, wellness, career and relationship coaches in five countries. This is what the ones that book calls have in common.
+We've built coaching sites for life, executive, wellness, career and relationship [coaches](/industries/coaches/) in five countries. This is what the ones that book calls have in common.
 
 ## Start with one goal
 
-Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action, repeated consistently.
+Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One [call to action](/blog/call-to-action-examples/), repeated consistently.
 
 Before you design anything, decide what that call is named (First Step call, clarity call, chemistry session), how long it is, and how people book it.
 
@@ -159,7 +159,7 @@ A slow site loses people before they've read your headline. Aim for under two se
 
 ## 14. SEO foundations
 
-A page per service, your location if you coach locally, proper title tags and a few genuinely helpful articles. Start with [SEO for coaches](/blog/seo-for-coaches/).
+A page per service, your location if you coach locally, proper [title tags](/blog/title-tags-meta-descriptions/) and a few genuinely helpful articles. Start with [SEO for coaches](/blog/seo-for-coaches/).
 
 ## 15. A privacy policy and clear contact details
 
@@ -190,7 +190,7 @@ The homepage, because it decides whether anyone sees the rest. After that, your 
 Not on day one. It becomes valuable when you want steady traffic from Google and something to share on social.
 
 ### Can I build a coaching website myself?
-Yes, with a builder like Squarespace. The trade-off is time and a template look. If you'd like to compare, we'll design a [free preview](/free-website-preview/) of a custom homepage for you.
+Yes, with a builder like [Squarespace](/blog/custom-website-vs-wix-squarespace/). The trade-off is time and a template look. If you'd like to compare, we'll design a [free preview](/free-website-preview/) of a custom homepage for you.
 
 === coaching-website-examples
 title: 11 Coaching Website Examples (and What Makes Each One Work)
@@ -211,7 +211,7 @@ High Fifteen helps senior leaders build inclusive, high-performing cultures. The
 
 Whole-person life coaching presented with natural imagery and a gentle palette. The "First Step call" is on every screen.
 
-**Borrow this:** give your discovery call a name that fits your brand.
+**Borrow this:** give your [discovery call](/blog/discovery-call-booking-funnel/) a name that fits your brand.
 
 [[work:highfifteen,takerootlifecoaching]]
 
@@ -295,7 +295,7 @@ Pick two or three you're drawn to and note *what* you like: the layout, the tone
 Yes. Tell us which you like and we'll design a [free preview](/free-website-preview/) of your own homepage in a similar spirit.
 
 ### What platform are these built on?
-They're custom-coded, which is why they're fast and don't look like templates.
+They're custom-coded, which is why they're fast and don't look like [templates](/templates/).
 
 ### How long did each take?
 Most went from first conversation to live in one to three weeks.
@@ -354,7 +354,7 @@ Articles, a TEDx talk, podcast appearances, a book. These show you have a point 
 - **Case studies**
 - **About** with career history
 - **Insights** (articles)
-- **Contact:** a short enquiry form and a calendar link
+- **Contact:** a short [enquiry form](/blog/contact-form-best-practices/) and a calendar link
 
 ## Here are three in the wild
 
@@ -380,7 +380,7 @@ Mention confidentiality explicitly. It matters at this level.
 
 ## Should you show pricing?
 
-Most executive coaches don't publish exact fees, because engagements are scoped individually. A line such as "Engagements typically run six months and start from £X" still helps qualify enquiries. For structuring your offers, see [how to write a coaching packages page](/blog/coaching-packages-page/).
+Most executive [coaches](/industries/coaches/) don't publish exact fees, because engagements are scoped individually. A line such as "Engagements typically run six months and start from £X" still helps qualify enquiries. For structuring your offers, see [how to write a coaching packages page](/blog/coaching-packages-page/).
 
 ## SEO for executive coaches
 
@@ -404,7 +404,7 @@ cat: coaches
 kw: coaching packages page, coaching packages, how to price coaching, coaching services page
 takeaways: Offer two or three packages, not a menu of ten | Describe outcomes first and logistics second | Showing a price or starting price improves the quality of enquiries | Every package should end with the same call to action
 ---
-Your packages page (often called "Work with me") is where interest turns into intent. Done well, it means people arrive at the discovery call already knowing what they want. Done badly, it's a list of session counts that leaves them more confused than before.
+Your packages page (often called "Work with me") is where interest turns into intent. Done well, it means people arrive at the [discovery call](/blog/discovery-call-booking-funnel/) already knowing what they want. Done badly, it's a list of session counts that leaves them more confused than before.
 
 ## Sell the outcome, then the logistics
 
@@ -464,7 +464,7 @@ Whatever you choose, never make visitors feel foolish for asking. "Investment is
 3. A "how it works" strip: call, choose, start
 4. Testimonials
 5. FAQ
-6. Final call to action
+6. Final [call to action](/blog/call-to-action-examples/)
 
 You can see tiered offers presented clearly on sites like these:
 
@@ -484,7 +484,7 @@ You can see tiered offers presented clearly on sites like these:
 Usually not as your main offer. Transformation takes time, and single sessions attract people who aren't committed. A paid one-off "intensive" can work as an entry point.
 
 ### How do I price coaching packages?
-Start from the value of the outcome to your client and what comparable coaches in your niche charge, then test. Raising prices as demand grows is normal.
+Start from the value of the outcome to your client and what comparable [coaches](/industries/coaches/) in your niche charge, then test. Raising prices as demand grows is normal.
 
 ### Where should the packages page sit in my menu?
 In the main navigation, labelled plainly: "Work with me", "Coaching" or "Programmes".

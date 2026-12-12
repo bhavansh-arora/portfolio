@@ -71,7 +71,7 @@ Then name, email and an optional message. The enquiry arrives pre-qualified, and
 
 ## Local SEO still matters
 
-Plenty of production work is local: a business wants a crew that knows the area and can turn up next week. Make sure your site and Google Business Profile say clearly where you're based and which cities you cover, and give your main cities their own pages if you work across a region. See local SEO for small businesses (/blog/local-seo-guide/).
+Plenty of production work is local: a business wants a crew that knows the area and can turn up next week. Make sure your site and Google Business Profile (/blog/google-business-profile-optimization/) say clearly where you're based and which cities you cover, and give your main cities their own pages if you work across a region. See local SEO for small businesses (/blog/local-seo-guide/).
 
 ## Proof that wins commercial work
 
