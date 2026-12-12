@@ -1814,8 +1814,19 @@ html.ld .loader .ld-lock{animation:ldLockOut2 .85s cubic-bezier(.87,0,.13,1) 2.3
 .more-fields summary{cursor:pointer;font-size:.92rem;color:var(--text-dim)}
 .more-fields summary .opt{color:var(--text-faint)}
 .more-fields[open] summary{margin-bottom:16px}
-.inline-cta .ic-act{display:grid;gap:10px;justify-items:start}
-.inline-cta .ic-act small{font-size:.82rem;opacity:.8}
-.inline-cta .ic-act small a{text-decoration:underline}
+/* inline CTA card inside articles: the button always fits inside the card */
+.inline-cta{flex-wrap:wrap}
+.inline-cta>div:first-child{flex:1 1 300px;min-width:0}
+.inline-cta>.btn,.inline-cta .ic-act{flex:0 1 auto;min-width:0;max-width:100%}
+.inline-cta .ic-act{display:grid;gap:12px;justify-items:start}
+.prose-article .inline-cta .btn,.prose-article .inline-cta .btn:hover{text-decoration:none}
+.inline-cta .btn{max-width:100%;white-space:normal;text-align:center;line-height:1.25;padding-block:12px}
+.inline-cta .ic-act small{display:flex;flex-wrap:wrap;gap:4px 14px;font-size:.82rem;line-height:1.4;color:var(--text-dim)}
+.inline-cta .ic-act small>*{white-space:nowrap}
+.inline-cta .ic-act small>*+*::before{content:"";display:inline-block;width:4px;height:4px;border-radius:50%;background:currentColor;opacity:.5;margin-right:14px;vertical-align:middle;position:relative;top:-1px}
+.prose-article .inline-cta .ic-act small a{color:var(--brand);text-decoration:underline;text-decoration-color:rgba(var(--brand-rgb),.4);text-underline-offset:3px}
+.prose-article .inline-cta .ic-act small a:hover{text-decoration-color:var(--brand)}
+.inline-cta.alt .ic-act small{color:var(--text-ink-dim)}
+@media (max-width:640px){.inline-cta{padding:24px 20px}.inline-cta .ic-act,.inline-cta>.btn{width:100%}.inline-cta .ic-act .btn,.inline-cta>.btn{width:100%}}
 .ind-secs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 @media (max-width:900px){.ind-secs{grid-template-columns:1fr;gap:28px}}

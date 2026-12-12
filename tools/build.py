@@ -1059,7 +1059,7 @@ def shortcode_for(a):
         if code == "cta" and cat == "tech":
             return (f'<aside class="inline-cta tone-dark"><div><span class="eyebrow no-line">Custom software &amp; automation</span><p class="ic-t">Want this built for your business?</p>'
                     f'<p>Tell us what you\'d like to automate or build, from an AI chatbot to a custom dashboard, booking system or app, and we\'ll reply with a plan and a fixed, written quote.</p></div>'
-                    f'<div class="ic-act"><a class="btn" href="/contact/?interest=build&amp;ref={a["slug"]}">Talk about your project {ARROW}</a><small><a href="/services/software-development/">Custom software &amp; AI</a> · <a href="/services/mobile-app-development/">Mobile apps</a></small></div></aside>')
+                    f'<div class="ic-act"><a class="btn" href="/contact/?interest=build&amp;ref={a["slug"]}">Talk about your project {ARROW}</a><small><a href="/services/software-development/">Custom software &amp; AI</a><a href="/services/mobile-app-development/">Mobile apps</a></small></div></aside>')
         if code == "cta":
             lines = {
                 "coaches": ("Want a coaching site that books calls?", "We'll design your new homepage, with your offer, your story and a booking button that works, free, before you pay anything."),
@@ -1068,7 +1068,7 @@ def shortcode_for(a):
                 "local": ("Want more calls and bookings from Google?", "We'll design a new homepage for your business on a live link, free. If you love it, we build the rest."),
             }.get(cat, ("See your new website before you pay", "Tell us about your business and we'll design a custom homepage on a live link, free. No card, no contract."))
             return (f'<aside class="inline-cta tone-dark"><div><span class="eyebrow no-line">Free website preview</span><p class="ic-t">{lines[0]}</p><p>{lines[1]}</p></div>'
-                    f'<div class="ic-act"><a class="btn" href="/free-website-preview/?ref={a["slug"]}">Get my free preview {ARROW}</a><small>Websites from {SITE["price_from"]} · <a href="{BCATS[cat]["link"][0]}">{esc(BCATS[cat]["link"][1])}</a></small></div></aside>')
+                    f'<div class="ic-act"><a class="btn" href="/free-website-preview/?ref={a["slug"]}">Get my free preview {ARROW}</a><small><span>Websites from {SITE["price_from"]}</span><a href="{BCATS[cat]["link"][0]}">{esc(BCATS[cat]["link"][1])}</a></small></div></aside>')
         if code == "audit":
             return (f'<aside class="inline-cta alt"><div><span class="eyebrow no-line">Free SEO check</span><p class="ic-t">Not sure what\'s holding your site back?</p><p>Send us your URL and we\'ll reply with the top fixes for speed, SEO and conversions. Free, written by a human.</p></div>'
                     f'<a class="btn" href="/contact/?interest=audit">Get my free audit {ARROW}</a></aside>')
