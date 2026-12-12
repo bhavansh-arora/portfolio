@@ -6,9 +6,10 @@
 var q=new URLSearchParams(location.hash.slice(1));
 var t=q.get("t")||"light"; try{localStorage.setItem("cb-theme",t);sessionStorage.setItem("cbv","1")}catch(e){}
 var W=+(q.get("w")||1440),H=+(q.get("h")||1800),S=+(q.get("s")||0.5),P=q.get("p")||"index.html";
-(q.get("o")||"0").split(",").forEach(function(o){
-  var c=document.createElement("div");c.className="c";c.style.width=W*S+"px";c.style.height=H*S+"px";
-  var f=document.createElement("iframe");f.width=W;f.height=H;f.style.transform="scale("+S+")";f.src=P;
+var F=q.get("f")?q.get("f").split(";"):(q.get("o")||"0").split(",").map(function(o){return P+"@"+o});
+F.forEach(function(it){var o=it.split("@")[1]||0,P=it.split("@")[0],W2=+(it.split("@")[2]||W);
+  var c=document.createElement("div");c.className="c";c.style.width=W2*S+"px";c.style.height=H*S+"px";
+  var f=document.createElement("iframe");f.width=W2;f.height=H;f.style.transform="scale("+S+")";f.src=P;
   f.onload=function(){setTimeout(function(){try{var d=f.contentDocument;d.documentElement.style.scrollBehavior="auto";f.contentWindow.scrollTo(0,+o);d.documentElement.classList.remove("is-loading","ld")}catch(e){}},2500)};
   var b=document.createElement("b");b.textContent=P+" @"+o;c.appendChild(b);c.appendChild(f);document.getElementById("g").appendChild(c);
 });
