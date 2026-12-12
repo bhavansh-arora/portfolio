@@ -457,13 +457,20 @@ def url_demo():
 
 
 # --------------------------------------------------------------------------- pages
+def ind_projects(ind):
+    """Real client sites for an industry, and ready-made sample designs shown separately (never as clients)."""
+    rel = [P[s] for s in ind["work"]] if "work" in ind else [p for p in PROJECTS if p["cat"] in ind["cats"]]
+    return rel, [P[s] for s in ind.get("samples", [])]
+
+
 def ind_card(ind, i=0):
-    n = sum(1 for p in PROJECTS if p["cat"] in ind["cats"])
+    rel, samples = ind_projects(ind)
+    n = len(rel)
     shot = P[ind["img"]]
     return (f'<a class="ind rv rv-d{i % 4}" href="/industries/{ind["slug"]}/">'
             f'<span class="ind-shot"><span class="chrome"><i></i><i></i><i></i><em>{esc(shot["domain"])}</em></span>'
             f'<img src="/assets/img/work/{ind["img"]}-640.webp" width="640" height="400" alt="{esc(shot["name"])} website by Code Bunny" loading="lazy"></span>'
-            f'<span class="ind-body"><span class="count">{n} live sites</span><h3>{ind["name"]}</h3><p>{ind["card"]}</p>'
+            f'<span class="ind-body"><span class="count">{f"{n} live site{'s' if n != 1 else ''}" if n else f"{len(samples)} sample designs"}</span><h3>{ind["name"]}</h3><p>{ind["card"]}</p>'
             f'<span class="link-arrow">Explore {icon("arrow")}</span></span></a>')
 
 
@@ -611,7 +618,7 @@ def build_home():
 
     svc_img = {"website-design": "dan-reynolds-photography", "seo": "ecohorizon", "website-redesign": "co-allies", "ecommerce": "tpl-furniture", "mobile-app-development": "dancecart", "software-development": "custombotify"}
     svcs = "".join(f'<a class="svc rv" href="/services/{s["slug"]}/" data-img="/assets/img/work/{svc_img[s["slug"]]}-640.webp"><span class="num">0{i+1}</span><h3>{s["name"]}</h3><p>{s["card"]}</p><span class="go">{icon("arrow")}</span></a>' for i, s in enumerate(SERVICES))
-    inds = "".join(ind_card(ind, i) for i, ind in enumerate(INDUSTRIES))
+    inds = "".join(ind_card(ind, i) for i, ind in enumerate(INDUSTRIES[:4]))
     latest = blog_teasers(3) if ARTICLES else ""
 
     body = f"""
@@ -806,23 +813,40 @@ def build_industries():
     for ind in INDUSTRIES:
         path = f"/industries/{ind['slug']}/"
         trail = [("Home", "/"), ("Industries", "/industries/"), (ind["name"], path)]
-        rel = [p for p in PROJECTS if p["cat"] in ind["cats"]]
-        feat = "".join(wcard(p, sizes="(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw") for p in rel)
-        deck = sorted(rel, key=lambda p: not p["featured"])[:3]
-        body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {len(rel)} examples</a>',
-                     art=deck_work(deck, [("check", f"{len(rel)} live sites", "in your industry"), ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
+        rel, samples = ind_projects(ind)
+        sz = "(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
+        feat = "".join(wcard(p, sizes=sz) for p in rel)
+        samp = "".join(wcard(dict(p, location="Sample design, not a client site"), sizes=sz) for p in samples)
+        deck = (sorted(rel, key=lambda p: not p["featured"]) + samples)[:3]
+        n_ex = len(rel) + len(samples)
+        chip1 = ("check", f"{len(rel)} live site{'s' if len(rel) != 1 else ''}", "in your industry") if rel else ("check", f"{len(samples)} sample designs", "for your industry")
+        across = f"our {len(rel)} live projects in your space" if len(rel) >= 3 else f"the {len(CLIENT_SITES)} live sites we've built"
+        secs = "".join(f'<div class="rv rv-d{k}"><h3 class="h3">{esc(h)}</h3><p style="margin-top:12px">{inline_md(t)}</p></div>' for k, (h, t) in enumerate(ind.get("sections", [])))
+        secs_block = f"""<section class="section"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">How we'd build yours</span><h2 class="h2">What a {esc(ind['one'])} website <em>needs to do.</em></h2></div></div>
+  <div class="ind-secs">{secs}</div>
+</div></section>""" if secs else ""
+        work_block = f"""<section class="section" id="work"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Portfolio</span><h2 class="h2">{len(rel)} {esc(ind['name'].lower())} site{'s' if len(rel) != 1 else ''}, <em>live now.</em></h2></div><p class="lead rv rv-d1">Real client sites. Click through and explore any of them.</p></div>
+  <div class="grid-work">{feat}</div>
+</div></section>""" if rel else ""
+        samp_block = f"""<section class="section"{'' if rel else ' id="work"'}><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Sample designs</span><h2 class="h2">Ready-made designs for <em>{esc(ind['name'].lower())}.</em></h2></div><p class="lead rv rv-d1">These are sample designs we built to show what's possible, not client sites. Yours is designed around your own business, team and photos.</p></div>
+  <div class="grid-work">{samp}</div>
+</div></section>""" if samples else ""
+        body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
+                     art=deck_work(deck, [chip1, ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What your site needs</span><h2 class="h2" style="margin-top:22px">Built around how <em>your customers</em> decide.</h2>
-  <p class="lead" style="margin-top:22px">Every {ind['one']} site we build starts from what's worked across our {len(rel)} live projects in your space.</p></div>
+  <p class="lead" style="margin-top:22px">Every {ind['one']} site we build starts from what's worked across {across}.</p></div>
   <div class="rv rv-d1">{checklist(ind['needs'])}</div>
 </div></section>
 {chat_block() if ind['slug'] == 'photographers' else ''}
-<section class="section" id="work"><div class="wrap">
-  <div class="sec-head"><div class="rv"><span class="eyebrow">Portfolio</span><h2 class="h2">{len(rel)} {ind['name'].lower()} sites, <em>live now.</em></h2></div><p class="lead rv rv-d1">Click through and explore any of them. Then imagine yours.</p></div>
-  <div class="grid-work">{feat}</div>
-</div></section>
+{secs_block}
+{work_block}
+{samp_block}
 {process_block(light=True)}
-{related_guides([IND_BLOG[ind['slug']]], "Free guides for <em>" + esc(ind['name'].lower()) + ".</em>")}
+{related_guides([ind.get('blog') or IND_BLOG[ind['slug']]], "Free guides for <em>" + esc(ind['name'].lower()) + ".</em>")}
 {faq_block(ind['faq'])}
 {cta_block()}"""
         svc_schema = {"@type": "Service", "name": ind["title"], "serviceType": "Website design", "description": ind["desc"], "provider": {"@id": ORG_ID}, "audience": {"@type": "BusinessAudience", "name": ind["name"]}, "url": BASE + path}

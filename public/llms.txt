@@ -34,6 +34,13 @@
 - [Websites for Wedding Photographers & Videographers](https://web.codebunny.net/industries/photographers/): Wedding photographers and filmmakers who want more enquiries.
 - [Website Design for Solar Companies & Installers](https://web.codebunny.net/industries/solar/): Solar, battery and EV-charging installers who need qualified leads.
 - [Website Design for Local & Small Businesses](https://web.codebunny.net/industries/local-business/): Salons, clinics, brokers, schools and trades that run on local search.
+- [Website Design for Consultants & Advisory Firms](https://web.codebunny.net/industries/consultants/): Independent consultants and small firms selling to businesses.
+- [Website Design for Video Production & Media Companies](https://web.codebunny.net/industries/video-production/): Production companies, media groups and filmmakers who need better enquiries.
+- [Website Design for Salons, Spas & Beauty Businesses](https://web.codebunny.net/industries/salons-spas/): Hair salons, barbers, spas and beauty studios that run on bookings.
+- [Website Design for Dentists & Medical Clinics](https://web.codebunny.net/industries/dentists-clinics/): Dental practices, GPs, physios and specialist clinics.
+- [Website Design for Schools, Training Providers & EdTech](https://web.codebunny.net/industries/education/): Learning centres, school programmes, course providers and EdTech.
+- [Website Design for Manufacturers & B2B Suppliers](https://web.codebunny.net/industries/manufacturing/): Fabricators, equipment makers and industrial suppliers.
+- [Website, App & Software Development for Startups and SaaS](https://web.codebunny.net/industries/startups-saas/): Founders who need a product site, an MVP, or automation built.
 
 ## Selected live work
 - [Dan Reynolds Photography](https://www.danreynoldsphotography.com/) (Chicago & Peoria, Illinois, USA): A cinematic, editorial site for a top-10 Illinois wedding photography and film duo, built to turn browsing couples into booked dates.

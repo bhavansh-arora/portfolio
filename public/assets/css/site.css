@@ -1817,3 +1817,5 @@ html.ld .loader .ld-lock{animation:ldLockOut2 .85s cubic-bezier(.87,0,.13,1) 2.3
 .inline-cta .ic-act{display:grid;gap:10px;justify-items:start}
 .inline-cta .ic-act small{font-size:.82rem;opacity:.8}
 .inline-cta .ic-act small a{text-decoration:underline}
+.ind-secs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
+@media (max-width:900px){.ind-secs{grid-template-columns:1fr;gap:28px}}
