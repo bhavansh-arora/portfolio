@@ -21,7 +21,7 @@ tools/og.js        ← renders the social-share images (site + one per article)
 deploy/            ← Caddyfile + rsync deploy script for the VPS
 ```
 
-Pages: Home, Work (filterable portfolio, 39 projects), Services + 6 service pages, Industries + 4 industry pages, Templates (sites for sale), Free website preview, Blog (100 guides in 8 categories), About, Contact, Privacy, 404. 128 indexable pages in total.
+Pages: Home, Work (filterable portfolio, 39 projects), Services + 6 service pages, Industries + 11 industry pages, Templates (sites for sale), Free website preview, Blog (108 guides in 8 categories), About, Contact, Privacy, 404. 143 indexable pages in total.
 
 ## The experience layer
 
