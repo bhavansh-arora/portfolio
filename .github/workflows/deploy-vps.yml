@@ -1,0 +1,64 @@
+name: Deploy to the VPS
+
+# Publishes main on the live server (45.195.129.15) by running deploy/server-deploy.sh there,
+# the same thing `./deploy/deploy.sh` does from a laptop.
+#
+# One-time setup (done by the site owner, the key never leaves their hands):
+#   1. Make a deploy-only key:   ssh-keygen -t ed25519 -f codebunny-deploy -N "" -C codebunny-deploy
+#   2. On the server, add the PUBLIC key (codebunny-deploy.pub) to /root/.ssh/authorized_keys,
+#      locked so it can only run the deploy script:
+#      command="bash /opt/portfolio/deploy/server-deploy.sh",no-port-forwarding,no-X11-forwarding,no-agent-forwarding,no-pty ssh-ed25519 AAAA... codebunny-deploy
+#   3. In GitHub: repo Settings > Secrets and variables > Actions > New repository secret,
+#      name DEPLOY_SSH_KEY, value = the whole PRIVATE key file (codebunny-deploy).
+# Until that secret exists, this workflow skips itself and nothing changes.
+
+on:
+  push:
+    branches: ["main"]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: "vps-deploy"
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    env:
+      DEPLOY_HOST: ${{ vars.DEPLOY_HOST || 'root@45.195.129.15' }}
+      HAS_KEY: ${{ secrets.DEPLOY_SSH_KEY != '' }}
+    steps:
+      - name: Skip when the deploy key isn't set up yet
+        if: env.HAS_KEY != 'true'
+        run: echo "DEPLOY_SSH_KEY is not set, so nothing was deployed. See the setup notes at the top of this file."
+
+      - name: Load the deploy key
+        if: env.HAS_KEY == 'true'
+        env:
+          DEPLOY_SSH_KEY: ${{ secrets.DEPLOY_SSH_KEY }}
+          DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
+        run: |
+          install -d -m 700 ~/.ssh
+          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          chmod 600 ~/.ssh/deploy_key
+          host="${DEPLOY_HOST#*@}"
+          if [ -n "$DEPLOY_KNOWN_HOSTS" ]; then
+            printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
+          else
+            ssh-keyscan -T 15 -t ed25519,ecdsa,rsa "$host" > ~/.ssh/known_hosts 2>/dev/null
+          fi
+          chmod 600 ~/.ssh/known_hosts
+
+      - name: Publish main on the server
+        if: env.HAS_KEY == 'true'
+        run: |
+          ssh -i ~/.ssh/deploy_key -o IdentitiesOnly=yes -o StrictHostKeyChecking=yes -o ConnectTimeout=20 \
+            "$DEPLOY_HOST" 'bash /opt/portfolio/deploy/server-deploy.sh'
+
+      - name: Remove the key from the runner
+        if: always()
+        run: rm -f ~/.ssh/deploy_key

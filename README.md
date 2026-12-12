@@ -5,6 +5,7 @@ The Code Bunny studio website: a fast, static, SEO-first site with no framework 
 - **Live site:** https://web.codebunny.net, served from the VPS (45.195.129.15). This repo is cloned at `/opt/portfolio` on the server; the shared Caddy container `crm-caddy-1` serves `/opt/portfolio/public`.
 - **Web root:** `public/` is the complete built website
 - **Previous site:** preserved on the `old-site-2026-10` branch
+- **VPS auto-deploy:** `.github/workflows/deploy-vps.yml` runs `deploy/server-deploy.sh` on the server after every push to `main`, once the `DEPLOY_SSH_KEY` secret is set (setup steps are at the top of that file). Without the secret it skips itself.
 - **GitHub Pages:** `.github/workflows/deploy.yml` also publishes `public/` to Pages on every push to `main`, as a backup copy
 
 ## What's in here
