@@ -2,6 +2,8 @@
 <html lang="en" class="no-js" data-theme="dark" style="background:#0b0a09">
 <head>
 <meta charset="utf-8">
+<meta name="theme-color" content="#14100d">
+<script>(function(h){try{var t=localStorage.getItem("cb-theme");if(t!=="light"&&t!=="dark")t=matchMedia("(prefers-color-scheme: light)").matches?"light":"dark";var L=t==="light";h.setAttribute("data-theme",L?"brand":"dark");h.style.background=L?"#ffffff":"#0b0a09";h.style.colorScheme=L?"light":"dark";var m=document.querySelector('meta[name="theme-color"]');if(m)m.content=L?"#ffffff":"#14100d"}catch(e){}})(document.documentElement)</script>
 <script>(function(h){h.className=h.className.replace("no-js","js");try{var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,ss=sessionStorage,pt=ss.getItem("cbpt");if(pt!==null){ss.removeItem("cbpt");if(!rm){h.classList.add("pt-in");h.setAttribute("data-pt",pt);h.style.setProperty("--ptl",'"'+pt.replace(/["\\]/g,"")+'"')}}else{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(!rm&&!(n&&n.type==="back_forward")&&(false||!ss.getItem("cbv")))h.classList.add("is-loading","ld")}}catch(e){}})(document.documentElement)</script>
 <!-- Google tag (gtag.js) -->
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-JE8DCV54HL"></script>
@@ -19,8 +21,7 @@
 <link rel="alternate" hreflang="x-default" href="https://web.codebunny.net/blog/battery-ev-charger-pages/">
 <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">
 <meta name="author" content="Bhavansh Arora">
-<meta name="theme-color" content="#14100d">
-<meta name="color-scheme" content="dark">
+<meta name="color-scheme" content="dark light">
 <meta property="og:type" content="article">
 <meta property="og:site_name" content="Code Bunny">
 <meta property="og:locale" content="en_US">
@@ -48,7 +49,7 @@
 <link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 
 <link rel="preload" href="/assets/js/vendor/gsap.min.js" as="script">
-<link rel="stylesheet" href="/assets/css/site.css?v=202612120830">
+<link rel="stylesheet" href="/assets/css/site.css?v=202612120842">
 <link rel="alternate" type="application/rss+xml" title="Code Bunny Blog" href="https://web.codebunny.net/blog/feed.xml">
 <meta property="article:published_time" content="2026-11-16T09:00:00+00:00">
 <meta property="article:modified_time" content="2026-11-16T09:00:00+00:00">
@@ -85,6 +86,7 @@
     <nav class="nav-links" aria-label="Main"><a href="/work/">Work</a><a href="/services/">Services</a><a href="/industries/">Industries</a><a href="/templates/">Templates</a><a href="/blog/" aria-current="page">Blog</a><a href="/about/">About</a><a href="/contact/">Contact</a></nav>
     <div class="nav-cta">
       <a class="nav-wa" href="https://wa.me/917017905835?text=Hi%20Bhavansh%2C%20I%20found%20Code%20Bunny%20online%20and%20wanted%20to%20chat." target="_blank" rel="noopener" aria-label="Chat on WhatsApp"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.2-.4.7-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.8 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.6.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2l-.4-.2Z"/></svg></a>
+      <button class="nav-theme" type="button" aria-label="Switch to light mode" title="Switch to light mode"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2" fill="none" stroke="currentColor" stroke-width="1.7"/><path d="M12 2.5v2.2M12 19.3v2.2M2.5 12h2.2M19.3 12h2.2M5.3 5.3l1.6 1.6M17.1 17.1l1.6 1.6M5.3 18.7l1.6-1.6M17.1 6.9l1.6-1.6" stroke="currentColor" stroke-width="1.7" stroke-linecap="round"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.3 8.3 0 0 1 9.4 4a8.3 8.3 0 1 0 10.6 10.6Z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></button>
       <a class="nav-go" href="/free-website-preview/"><span>Free preview</span><i aria-hidden="true"><svg class="" width="1em" height="1em" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></i></a>
       <button class="burger" aria-label="Open menu" aria-expanded="false" aria-controls="drawer"><span></span><span></span></button>
     </div>
@@ -254,6 +256,6 @@
 <script src="/assets/js/vendor/SplitText.min.js" defer></script>
 <script src="/assets/js/vendor/Flip.min.js" defer></script>
 <script src="/assets/js/vendor/lenis.min.js" defer></script>
-<script src="/assets/js/site.js?v=202612120830" defer></script>
+<script src="/assets/js/site.js?v=202612120842" defer></script>
 </body>
 </html>

@@ -1830,3 +1830,79 @@ html.ld .loader .ld-lock{animation:ldLockOut2 .85s cubic-bezier(.87,0,.13,1) 2.3
 @media (max-width:640px){.inline-cta{padding:24px 20px}.inline-cta .ic-act,.inline-cta>.btn{width:100%}.inline-cta .ic-act .btn,.inline-cta>.btn{width:100%}}
 .ind-secs{display:grid;grid-template-columns:repeat(3,1fr);gap:40px}
 @media (max-width:900px){.ind-secs{grid-template-columns:1fr;gap:28px}}
+
+/* ==========================================================================
+   LIGHT MODE: the "brand" palette (white + cream + CodeBunny orange), switched on at
+   runtime by the visitor's device setting or the sun/moon button in the nav.
+   This layer adapts the parts written for the dark site. Floating chips, browser
+   frames, the globe and the loaders stay dark on purpose: they read as objects
+   sitting on the page, like the charcoal CTA and footer bands.
+   ========================================================================== */
+html[data-theme="brand"]{--ember:linear-gradient(120deg,#c4600e 0%,#e0741a 36%,#f29228 68%,#ff9d3a 100%)}
+html[data-theme="brand"] .tone-dark{--ember:linear-gradient(120deg,#ff6a1a 0%,#f29228 38%,#ffc27a 70%,#ffe6c7 100%)}
+html.theme-swap,html.theme-swap *{transition:background-color .35s,border-color .35s,color .35s!important}
+
+/* dark islands keep light text whatever the page around them */
+html[data-theme="brand"] :is(.hv-launch,.hv-seo,.ud-toast,.ph-chip,.ph-card,.ph-live,.ph-f,.bx-globe,.globe-wrap,.cover.art,.loader,.ribbons){
+  --ink-rgb:22,18,15; --ink:#16120f; --ink-2:#1d1814; --ink-3:#27211c; --ink-4:#322a24;
+  --text-rgb:247,242,235; --text:#f7f2eb; --text-dim:#bdb3a8; --text-faint:#8a7f74;
+  --line:rgba(247,242,235,.11); --line-2:rgba(247,242,235,.2);
+  --ember:linear-gradient(120deg,#ff6a1a 0%,#f29228 38%,#ffc27a 70%,#ffe6c7 100%)}
+html[data-theme="brand"] :is(.hv-launch,.hv-seo,.ud-toast,.ph-chip,.ph-card,.bx-globe){color:var(--text-dim)}
+html[data-theme="brand"] :is(.hv-launch,.hv-seo,.ud-toast,.ph-chip,.ph-card,.ph-f){box-shadow:0 24px 50px -24px rgba(40,26,14,.55)}
+
+/* nav capsule: light glass */
+html[data-theme="brand"] .nav-inner{background:linear-gradient(180deg,rgba(255,255,255,.82),rgba(255,251,246,.78));border-color:rgba(30,24,20,.08);box-shadow:inset 0 1px 0 rgba(255,255,255,.9),0 16px 36px -24px rgba(60,40,20,.35)}
+html[data-theme="brand"] .nav.is-scrolled .nav-inner{background:linear-gradient(180deg,rgba(255,255,255,.94),rgba(255,251,246,.92));border-color:rgba(30,24,20,.1)}
+html[data-theme="brand"] .nav-ind{background:rgba(30,24,20,.05);box-shadow:inset 0 0 0 1px rgba(30,24,20,.06)}
+html[data-theme="brand"] .nav-wa{border-color:rgba(30,24,20,.12)}
+html[data-theme="brand"] .burger span{background:var(--text)}
+
+/* the switch itself */
+.nav-theme{width:44px;height:44px;border-radius:50%;display:grid;place-items:center;flex:none;padding:0;cursor:pointer;background:none;color:var(--text-dim);border:1px solid rgba(255,236,214,.1);transition:color .25s,border-color .25s,background .25s}
+.nav-theme:hover{color:var(--brand);border-color:rgba(242,146,40,.45);background:rgba(242,146,40,.06)}
+.nav-theme svg{width:19px;height:19px;grid-area:1/1;transition:transform .5s var(--ease-out),opacity .3s}
+.nav-theme .i-moon{opacity:0;transform:rotate(-60deg) scale(.6)}
+html[data-theme="brand"] .nav-theme{border-color:rgba(30,24,20,.12)}
+html[data-theme="brand"] .nav-theme .i-sun{opacity:0;transform:rotate(60deg) scale(.6)}
+html[data-theme="brand"] .nav-theme .i-moon{opacity:1;transform:none}
+.nav-theme:focus-visible{outline:2px solid var(--brand);outline-offset:2px}
+@media (max-width:520px){.nav-theme{width:40px;height:40px}}
+
+/* hero and graphic lines */
+html[data-theme="brand"] .hero-grid{background-image:linear-gradient(rgba(30,24,20,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,24,20,.05) 1px,transparent 1px)}
+html[data-theme="brand"] :is(.hv-rings,.cta-orbit,.ph-rings) circle{stroke:rgba(var(--text-rgb),.09)}
+html[data-theme="brand"] .hv-rings circle.d{stroke:rgba(242,146,40,.45)}
+html[data-theme="brand"] .seal .seal-in{stroke:rgba(var(--text-rgb),.16)}
+html[data-theme="brand"] .seal text{fill:var(--text)}
+
+/* bento cards */
+html[data-theme="brand"] .bx{border-color:rgba(30,24,20,.08);background:radial-gradient(420px circle at var(--mx,-50%) var(--my,-50%),rgba(242,146,40,.10),transparent 45%),linear-gradient(165deg,#ffffff 0%,#fbf6ef 70%);box-shadow:var(--shadow-soft)}
+html[data-theme="brand"] .bx:hover{border-color:rgba(242,146,40,.4)}
+html[data-theme="brand"] .bx-globe{border-color:rgba(242,146,40,.2);background:radial-gradient(70% 60% at 50% 30%,rgba(242,146,40,.12),transparent 70%),linear-gradient(165deg,#1d1814 0%,#100e0d 70%);color:var(--text)}
+html[data-theme="brand"] .bx-num sup{-webkit-text-fill-color:#e0741a}
+html[data-theme="brand"] .tl li::before{background:var(--ink)}
+html[data-theme="brand"] .tl li:last-child::before{background:#f29228}
+html[data-theme="brand"] .mosaic img{border-color:rgba(30,24,20,.1)}
+html[data-theme="brand"] .serp{box-shadow:0 20px 40px -22px rgba(60,40,20,.4)}
+
+/* work grid frames */
+html[data-theme="brand"] .wb-media{background:linear-gradient(110deg,#f3eee8 30%,#faf6f1 50%,#f3eee8 70%);background-size:200% 100%;border-color:rgba(30,24,20,.1)}
+html[data-theme="brand"] .wb-media .chrome{background:#f6f1ea;border-bottom-color:rgba(30,24,20,.08)}
+html[data-theme="brand"] .wb-media .chrome em{background:rgba(30,24,20,.05)}
+html[data-theme="brand"] .wb:hover .wb-media{box-shadow:0 40px 70px -40px rgba(60,40,20,.45),0 0 0 1px rgba(242,146,40,.25)}
+html[data-theme="brand"] .wb-phone{box-shadow:0 24px 50px -18px rgba(60,40,20,.5)}
+html[data-theme="brand"] .wb-end{background:radial-gradient(80% 80% at 100% 0%,rgba(242,146,40,.18),transparent 60%),linear-gradient(160deg,#ffffff,#fbf4ea)}
+html[data-theme="brand"] .wb-end::before{background-image:linear-gradient(rgba(30,24,20,.05) 1px,transparent 1px),linear-gradient(90deg,rgba(30,24,20,.05) 1px,transparent 1px)}
+
+/* FAQ founder card, footer reveal */
+html[data-theme="brand"] .ask-card{background:linear-gradient(160deg,#ffffff,#fbf6ef);border-color:rgba(30,24,20,.08);box-shadow:var(--shadow-soft)}
+html[data-theme="brand"] .ask-top img{box-shadow:0 0 0 2px #fff,0 0 0 4px rgba(242,146,40,.7)}
+html[data-theme="brand"].foot-reveal main{background:var(--ink);box-shadow:0 50px 80px -30px rgba(60,40,20,.35)}
+
+/* inner-page hero compositions: lighter shadows around the dark frames */
+html[data-theme="brand"] .ph-f3{box-shadow:0 50px 90px -40px rgba(60,40,20,.5),0 0 0 1px rgba(242,146,40,.12)}
+html[data-theme="brand"] .seal .seal-bg{fill:rgba(var(--ink-rgb),.88);stroke:rgba(242,146,40,.45)}
+/* small phones: make room for the theme switch so the menu button never falls off the bar */
+@media (max-width:430px){.nav-inner{gap:8px;padding:0 6px 0 12px}.nav-cta{gap:6px}.brand img.wordmark{width:92px}.nav-theme{width:38px;height:38px}.nav-theme svg{width:17px;height:17px}.nav-go{padding:0 12px;height:38px;font-size:.78rem}.burger{width:38px;height:38px}.burger span{left:11px;right:11px}.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:22px}}
+@media (max-width:350px){.nav-go{padding:0 10px;font-size:.74rem}.brand img.wordmark{width:84px}}

@@ -12,6 +12,37 @@
   var $ = function (s, c) { return (c || d).querySelector(s); };
   var $$ = function (s, c) { return Array.prototype.slice.call((c || d).querySelectorAll(s)); };
 
+  /* ---------------------------------------------------------------- light / dark switch
+     The <head> picks the theme before paint (saved choice, else the device setting). This button
+     flips it and remembers the choice; with no saved choice the site keeps following the device. */
+  (function themeSwitch() {
+    var meta = $('meta[name="theme-color"]');
+    function isLight() { return html.getAttribute("data-theme") === "brand"; }
+    function label() {
+      var next = isLight() ? "dark" : "light";
+      $$(".nav-theme").forEach(function (b) { b.setAttribute("aria-label", "Switch to " + next + " mode"); b.title = "Switch to " + next + " mode"; });
+    }
+    function apply(light) {
+      html.setAttribute("data-theme", light ? "brand" : "dark");
+      html.style.background = light ? "#ffffff" : "#0b0a09";
+      html.style.colorScheme = light ? "light" : "dark";
+      if (meta) meta.content = light ? "#ffffff" : "#14100d";
+      label();
+      try { d.dispatchEvent(new CustomEvent("cb:theme", { detail: { light: light } })); } catch (e) {}
+    }
+    label();
+    d.addEventListener("click", function (e) {
+      var b = e.target.closest && e.target.closest(".nav-theme"); if (!b) return;
+      var light = !isLight();
+      html.classList.add("theme-swap"); setTimeout(function () { html.classList.remove("theme-swap"); }, 400);
+      apply(light);
+      try { localStorage.setItem("cb-theme", light ? "light" : "dark"); } catch (e2) {}
+    });
+    var mq = w.matchMedia && w.matchMedia("(prefers-color-scheme: light)");
+    function follow(e) { var saved = null; try { saved = localStorage.getItem("cb-theme"); } catch (x) {} if (!saved) apply(e.matches); }
+    if (mq) { if (mq.addEventListener) mq.addEventListener("change", follow); else if (mq.addListener) mq.addListener(follow); }
+  })();
+
   /* ---------------------------------------------------------------- smooth scroll */
   var lenis = null;
   if (fx && w.Lenis) {
@@ -146,11 +177,14 @@
     var loc = gl.getAttribLocation(pr, "p"); gl.enableVertexAttribArray(loc); gl.vertexAttribPointer(loc, 2, gl.FLOAT, false, 0, 0);
     var uR = gl.getUniformLocation(pr, "r"), uT = gl.getUniformLocation(pr, "t"), uM = gl.getUniformLocation(pr, "m");
     // palette comes from the CSS theme tokens (--gl-base / --gl-a / --gl-b)
-    var cs = getComputedStyle(html);
-    function v3(name, fb) { var a = (cs.getPropertyValue(name) || "").split(",").map(parseFloat); return a.length === 3 && !a.some(isNaN) ? a : fb; }
-    gl.uniform3fv(gl.getUniformLocation(pr, "cI"), v3("--gl-base", [0.043, 0.086, 0.157]));
-    gl.uniform3fv(gl.getUniformLocation(pr, "cO"), v3("--gl-a", [0.79, 0.62, 0.33]));
-    gl.uniform3fv(gl.getUniformLocation(pr, "cH"), v3("--gl-b", [0.95, 0.86, 0.64]));
+    function v3(cs, name, fb) { var a = (cs.getPropertyValue(name) || "").split(",").map(parseFloat); return a.length === 3 && !a.some(isNaN) ? a : fb; }
+    function palette() {
+      var cs = getComputedStyle(html);
+      gl.uniform3fv(gl.getUniformLocation(pr, "cI"), v3(cs, "--gl-base", [0.043, 0.086, 0.157]));
+      gl.uniform3fv(gl.getUniformLocation(pr, "cO"), v3(cs, "--gl-a", [0.79, 0.62, 0.33]));
+      gl.uniform3fv(gl.getUniformLocation(pr, "cH"), v3(cs, "--gl-b", [0.95, 0.86, 0.64]));
+    }
+    palette(); d.addEventListener("cb:theme", palette);
     var mx = 0.72, my = 0.62, tx = mx, ty = my, vis = true, t0 = performance.now();
     function size() { var s = 0.4; c.width = Math.max(1, Math.round(c.clientWidth * s)); c.height = Math.max(1, Math.round(c.clientHeight * s)); gl.viewport(0, 0, c.width, c.height); }
     size(); w.addEventListener("resize", size);
