@@ -1903,3 +1903,6 @@ html[data-theme="brand"].foot-reveal main{background:var(--ink);box-shadow:0 50p
 /* inner-page hero compositions: lighter shadows around the dark frames */
 html[data-theme="brand"] .ph-f3{box-shadow:0 50px 90px -40px rgba(60,40,20,.5),0 0 0 1px rgba(242,146,40,.12)}
 html[data-theme="brand"] .seal .seal-bg{fill:rgba(var(--ink-rgb),.88);stroke:rgba(242,146,40,.45)}
+/* small phones: make room for the theme switch so the menu button never falls off the bar */
+@media (max-width:430px){.nav-inner{gap:8px;padding:0 6px 0 12px}.nav-cta{gap:6px}.brand img.wordmark{width:92px}.nav-theme{width:38px;height:38px}.nav-theme svg{width:17px;height:17px}.nav-go{padding:0 12px;height:38px;font-size:.78rem}.burger{width:38px;height:38px}.burger span:nth-child(1){top:14px}.burger span:nth-child(2){top:22px}}
+@media (max-width:350px){.nav-go{padding:0 10px;font-size:.74rem}.brand img.wordmark{width:84px}}
