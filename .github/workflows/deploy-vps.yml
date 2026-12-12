@@ -50,6 +50,13 @@ jobs:
             if grep -q '^ssh-' ~/.ssh/deploy_key; then
               echo "::error::DEPLOY_SSH_KEY holds a PUBLIC key (.pub). Paste the PRIVATE key file instead, from -----BEGIN to -----END."
             else
+              # Only facts about the key's shape are printed, never its contents.
+              k=~/.ssh/deploy_key
+              echo "Lines in the saved key: $(grep -c '' "$k")"
+              echo "First line is a BEGIN line: $(head -n1 "$k" | grep -q '^-----BEGIN .*PRIVATE KEY-----$' && echo yes || echo no)"
+              echo "Last line is an END line: $(grep -v '^[[:space:]]*$' "$k" | tail -n1 | grep -q '^-----END .*PRIVATE KEY-----$' && echo yes || echo no)"
+              echo "Key type line: $(grep -o '^-----BEGIN [A-Z ]*-----' "$k" | head -n1)"
+              echo "ssh-keygen says: $(ssh-keygen -y -P '' -f "$k" 2>&1 >/dev/null | head -n1)"
               echo "::error::DEPLOY_SSH_KEY is not a valid private key. Paste the whole private key file, including the -----BEGIN and -----END lines."
             fi
             exit 1
