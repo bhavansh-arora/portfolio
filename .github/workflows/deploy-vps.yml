@@ -45,6 +45,13 @@ jobs:
           install -d -m 700 ~/.ssh
           printf '%s\n' "$DEPLOY_SSH_KEY" | tr -d '\r' > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
+          # If only the middle of an OpenSSH key was pasted, put its BEGIN and END lines back.
+          if ! grep -q '^-----BEGIN ' ~/.ssh/deploy_key && ! grep -q '^ssh-' ~/.ssh/deploy_key; then
+            { echo '-----BEGIN OPENSSH PRIVATE KEY-----'; grep -v '^[[:space:]]*$' ~/.ssh/deploy_key | tr -d ' \t'; echo '-----END OPENSSH PRIVATE KEY-----'; } > ~/.ssh/deploy_key.full
+            mv ~/.ssh/deploy_key.full ~/.ssh/deploy_key
+            chmod 600 ~/.ssh/deploy_key
+            echo "The saved key had no BEGIN and END lines, so they were added back."
+          fi
           # Check the secret is a usable private key, without printing any of it.
           if ! ssh-keygen -y -f ~/.ssh/deploy_key > /dev/null 2>&1; then
             if grep -q '^ssh-' ~/.ssh/deploy_key; then
