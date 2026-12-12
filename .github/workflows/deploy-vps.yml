@@ -43,8 +43,17 @@ jobs:
           DEPLOY_KNOWN_HOSTS: ${{ secrets.DEPLOY_KNOWN_HOSTS }}
         run: |
           install -d -m 700 ~/.ssh
-          printf '%s\n' "$DEPLOY_SSH_KEY" > ~/.ssh/deploy_key
+          printf '%s\n' "$DEPLOY_SSH_KEY" | tr -d '\r' > ~/.ssh/deploy_key
           chmod 600 ~/.ssh/deploy_key
+          # Check the secret is a usable private key, without printing any of it.
+          if ! ssh-keygen -y -f ~/.ssh/deploy_key > /dev/null 2>&1; then
+            if grep -q '^ssh-' ~/.ssh/deploy_key; then
+              echo "::error::DEPLOY_SSH_KEY holds a PUBLIC key (.pub). Paste the PRIVATE key file instead, from -----BEGIN to -----END."
+            else
+              echo "::error::DEPLOY_SSH_KEY is not a valid private key. Paste the whole private key file, including the -----BEGIN and -----END lines."
+            fi
+            exit 1
+          fi
           host="${DEPLOY_HOST#*@}"
           if [ -n "$DEPLOY_KNOWN_HOSTS" ]; then
             printf '%s\n' "$DEPLOY_KNOWN_HOSTS" > ~/.ssh/known_hosts
