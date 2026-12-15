@@ -107,10 +107,10 @@ def one_line(s, n=200):
 def build_email(lead, cfg):
     f = lead["fields"]
     req = f.get("request", "").lower()
-    kind = "Newsletter sign-up" if "newsletter" in req else "Free preview request" if "preview" in req else "New project enquiry"
+    kind = "New newsletter entry" if "newsletter" in req else "Free preview request" if "preview" in req else "New project enquiry"
     who = one_line(f.get("business") or f.get("name") or f.get("email") or "website visitor", 80)
     msg = EmailMessage()
-    msg["Subject"] = f"{'📬' if kind == 'Newsletter sign-up' else '🐇'} {kind} — {who}"
+    msg["Subject"] = f"{'📬' if kind == 'New newsletter entry' else '🐇'} {kind} — {who}"
     msg["From"] = formataddr(("Code Bunny website", cfg["SMTP_USER"]))
     msg["To"] = cfg["MAIL_TO"]
     email = one_line(f.get("email", ""), 120)
