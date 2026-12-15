@@ -171,9 +171,9 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <meta name="twitter:title" content="{esc(og_title or full_title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{BASE}/assets/img/og/{og_image}">
-<link rel="icon" href="/favicon.ico" sizes="48x48">
-<link rel="icon" href="/favicon-96.png" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/img/brand/bunny.webp" as="image">
 <link rel="preload" href="/assets/img/brand/wordmark.webp" as="image">
