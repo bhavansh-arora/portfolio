@@ -106,6 +106,7 @@
 - [Coaching Website Copywriting: Headlines and Words That Convert](https://web.codebunny.net/blog/coach-website-copywriting/): How to write coaching website copy that connects: headline formulas, section-by-section guidance, words to avoid and examples from real coaching sites.
 - [Consultant Website: What to Include to Win More Clients](https://web.codebunny.net/blog/consultant-website/): What an independent consultant or small advisory firm's website needs to win the first meeting: positioning, case studies, engagement options and an easy booking step.
 - [How Much Does a Coaching Website Cost in 2026?](https://web.codebunny.net/blog/coaching-website-cost/): What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked discovery calls.
+- [Coaching Website Design: Layouts, Templates and Examples That Book Calls](https://web.codebunny.net/blog/coaching-website-design/): How to design a coaching website that books discovery calls: the page layout, colours and fonts, photos, booking flow, and when a template is enough versus a custom design.
 
 ## Guides: Photographers & Filmmakers
 - [How to Build a Wedding Photographer Website That Books Couples](https://web.codebunny.net/blog/wedding-photographer-website-guide/): A complete guide to building a wedding photography website that shows your best work, loads fast, ranks locally and turns browsing couples into enquiries.
@@ -123,6 +124,7 @@
 - [Squarespace vs Custom Websites for Photographers](https://web.codebunny.net/blog/squarespace-vs-custom-for-photographers/): An honest comparison of Squarespace, Showit, Pixieset and custom-built websites for wedding photographers: cost, speed, SEO, design freedom and when to switch.
 - [How Wedding Vendors Can Get More Reviews (Without Feeling Awkward)](https://web.codebunny.net/blog/reviews-for-wedding-vendors/): A simple system for wedding photographers, videographers and vendors to collect more Google and platform reviews, with timing tips and message templates.
 - [Video Production Company Website: How to Turn Your Reel into Enquiries](https://web.codebunny.net/blog/video-production-company-website/): How to build a video production or media company website that loads fast, shows the right films to the right buyers and brings in enquiries you can quote.
+- [How to Make a Photography Website That Books Clients (Step by Step)](https://web.codebunny.net/blog/how-to-make-a-photography-website/): A step-by-step guide to making a photography website that books clients: choosing a platform, curating your portfolio, the pages you need, pricing, speed and SEO.
 
 ## Guides: Solar & Energy
 - [How to Build a Solar Company Website That Generates Leads](https://web.codebunny.net/blog/solar-company-website-guide/): A complete guide to solar company website design: the pages, calculators, trust signals and quote forms that turn researching homeowners into consultations.
@@ -147,6 +149,7 @@
 - [How to Get Solar Leads Online Without Door Knocking](https://web.codebunny.net/blog/how-to-get-solar-leads-online/): Ways for solar installers to get leads online instead of door knocking: your website, Google Business Profile, reviews, content, ads, referrals and partnerships, and what each one needs.
 - [Solar CRM Software: What Installers Actually Need (and When to Build Your Own)](https://web.codebunny.net/blog/solar-crm-software/): What a solar installer needs from a CRM: lead sources, follow-up, surveys, proposals, installs and aftercare. When an off-the-shelf solar CRM fits and when a custom one pays off.
 - [Solar Referral Programs: How to Turn Happy Customers Into Your Best Lead Source](https://web.codebunny.net/blog/solar-referral-program/): How to run a solar referral program: when to ask, what reward to offer, how to make sharing easy, and how to track referrals so past customers keep sending new ones.
+- [21 Solar Marketing Ideas That Bring In Quote Requests](https://web.codebunny.net/blog/solar-marketing-ideas/): Practical solar marketing ideas for installers: local SEO, reviews, ads, referrals, content, partnerships and follow-up, with a simple 90-day marketing plan to put them in order.
 
 ## Guides: Local Business
 - [Local SEO for Small Businesses: The Complete 2026 Guide](https://web.codebunny.net/blog/local-seo-guide/): A complete local SEO guide for small businesses: Google Business Profile, reviews, on-page signals, citations, local content and how to appear in map results.
