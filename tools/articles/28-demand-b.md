@@ -243,7 +243,7 @@ People hire an interior designer because they love their work and trust them wit
 - **Month 2:** complete your Google Business Profile, start posting on Instagram and Pinterest, and write two answer articles.
 - **Month 3:** contact five architects, builders or agents, ask past clients for reviews and pitch one project to the press.
 
-Track enquiries by source and which ones turn into projects. Do more of what brings in the clients you want.
+Track enquiries by source and which ones turn into projects. Do more of what brings in the clients you want. For your first clients and high-end projects, see [how to get interior design clients](/blog/how-to-get-interior-design-clients/).
 
 [[cta]]
 

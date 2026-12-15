@@ -71,7 +71,7 @@ Google skips pages it sees as thin or duplicated. A homepage that's one big imag
 
 ## Step 8: in Google, but not ranking
 
-If `site:` shows your pages, Google has your site. It just ranks other pages higher for the words you typed.
+If `site:` shows your pages, Google has your site. It just ranks other pages higher for the words you typed. If you're indexed but still get few visitors, see [why your website isn't getting traffic](/blog/why-is-my-website-not-getting-traffic/).
 
 - **Search your exact business name.** You should appear for that first. If not, make sure your name is in your page titles, your homepage heading and your Google Business Profile, written the same way everywhere.
 - **Searching for what you sell** ("wedding photographer Chicago", "solar installer near me") is harder. You need a page written for that search, with the service and place in its title and heading. See [title tags and meta descriptions](/blog/title-tags-meta-descriptions/) and [keyword research](/blog/keyword-research-small-business/).

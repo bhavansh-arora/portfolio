@@ -89,7 +89,7 @@ Full process in how to redesign without losing SEO (/blog/seo-migration-redesign
 
 ## A middle option
 
-A focused custom homepage and core pages, connected to your existing gallery delivery tool (Pixieset, Pic-Time) for client galleries. You get a distinctive front door without rebuilding everything.
+A focused custom homepage and core pages, connected to your existing gallery delivery tool (Pixieset, Pic-Time) for client galleries. You get a distinctive front door without rebuilding everything. For Showit, Wix and WordPress too, see the best website builder for photographers (/blog/best-website-builder-for-photographers/).
 
 ## Frequently asked questions
 

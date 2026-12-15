@@ -101,7 +101,7 @@ More in 40 blog post ideas for wedding photographers (/blog/wedding-photographer
 
 ## How long does it take?
 
-Venue posts can rank in weeks because competition is low. City-level terms usually take six to twelve months of consistent work. Start now; the photographers ranking today began years ago.
+Venue posts can rank in weeks because competition is low. City-level terms usually take six to twelve months of consistent work. Start now; the photographers ranking today began years ago. For the other ways couples find you, see how to get more wedding photography clients (/blog/how-to-get-wedding-photography-clients/).
 
 ## Frequently asked questions
 

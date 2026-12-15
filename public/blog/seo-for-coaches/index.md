@@ -92,6 +92,10 @@ To be included: state plainly who you help, where and how; use question-style he
 
 Yes, if you want clients who find you without a referral or a social post. Online coaches often assume search only matters for local businesses, but people search for coaching by problem and niche: "coach for new managers", "burnout coach for doctors", "career change coach". Ranking for a handful of those brings in people who already know what they need. The same applies to consultants. See consultant website design (/blog/consultant-website/).
 
+## SEO for life coaches: where to start
+
+Start with one page that says exactly who you help, in the words they'd search, such as "life coach for women in their 40s" or "confidence coach for new mums". Then add a page for each main problem you help with, and fill in your Google Business Profile if you also coach locally. For niche guides, see business coach websites (/blog/business-coach-website/) and health coach websites (/blog/health-coach-website/).
+
 ## Keyword ideas for coaches by niche
 
 Start with what your ideal client would type, then add a location or a qualifier:

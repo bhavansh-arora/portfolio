@@ -307,7 +307,7 @@ For the full design process, see our guide to [coaching website design](/blog/co
 
 ## Website builder or custom coaching website?
 
-Website builders and coaching platforms with built-in templates can get you online fast, and they suit a coach who's just starting. A custom coaching website makes sense when you want a distinct brand, several services or programmes, booking and payment in one place, and pages built to rank for your niche. Compare costs in [how much a coaching website costs](/blog/coaching-website-cost/).
+Website builders and coaching platforms with built-in templates can get you online fast, and they suit a coach who's just starting. A custom coaching website makes sense when you want a distinct brand, several services or programmes, booking and payment in one place, and pages built to rank for your niche. Compare costs in [how much a coaching website costs](/blog/coaching-website-cost/), and platforms in [the best website builder for coaches](/blog/best-website-builder-for-coaches/).
 
 ## How to use these examples
 

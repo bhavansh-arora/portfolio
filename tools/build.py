@@ -228,7 +228,7 @@ def nav(active):
 
 def footer():
     svc = "".join(f'<li><a href="/services/{s["slug"]}/">{s["name"]}</a></li>' for s in SERVICES)
-    ind = "".join(f'<li><a href="/industries/{i["slug"]}/">{i["name"]}</a></li>' for i in INDUSTRIES)
+    ind = "".join(f'<li><a href="/industries/{i["slug"]}/">{i["name"]}</a></li>' for i in INDUSTRIES if not i.get("more"))
     return f"""<footer class="footer tone-dark" role="contentinfo">
   <div class="wrap">
     <div class="foot-top">
@@ -815,12 +815,18 @@ def build_services():
 
 
 def build_industries():
-    cards = "".join(ind_card(ind, i) for i, ind in enumerate(INDUSTRIES))
+    cards = "".join(ind_card(ind, i) for i, ind in enumerate(i for i in INDUSTRIES if not i.get("more")))
+    more = "".join(f'<li><a href="/industries/{i["slug"]}/">{esc(i["name"])}</a></li>' for i in INDUSTRIES if i.get("more"))
+    more_block = f"""<section class="section-tight"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">More industries</span><h2 class="h2">We also design for <em>these businesses.</em></h2></div></div>
+  <ul class="guide-list rv">{more}</ul>
+</div></section>""" if more else ""
     body = phero([("Home", "/"), ("Industries", "/industries/")], "Industries", "Specialists, <em>not generalists.</em>",
                  "We've built dozens of sites in a few industries, so we already know what your customers need to see before they book.",
                  art=deck_work([P["ecohorizon"], P["aristafilms"], next(p for p in PROJECTS if p["cat"] == "coaching")],
                                [("chat", "Coaches", "consultants and experts"), ("spark", "Photographers", "and wedding filmmakers"), ("zap", "Solar & local", "service businesses")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap"><div class="ind-grid">{cards}</div></div></section>
+{more_block}
 {cta_block()}"""
     page("/industries/", body, title="Industries We Design Websites For", desc="Website design for coaches, wedding photographers and videographers, solar companies and local service businesses, by a studio that knows your customers.",
          schema=[crumbs_schema([("Home", "/"), ("Industries", "/industries/")])], active="/industries/")
@@ -832,9 +838,10 @@ def build_industries():
         sz = "(max-width: 640px) 100vw, (max-width: 1020px) 50vw, 33vw"
         feat = "".join(wcard(p, sizes=sz) for p in rel)
         samp = "".join(wcard(dict(p, location="Sample design, not a client site"), sizes=sz) for p in samples)
-        deck = (sorted(rel, key=lambda p: not p["featured"]) + samples)[:3]
-        n_ex = len(rel) + len(samples)
-        chip1 = ("check", f"{len(rel)} live site{'s' if len(rel) != 1 else ''}", "in your industry") if rel else ("check", f"{len(samples)} sample design{'s' if len(samples) != 1 else ''}", "for your industry")
+        near = [] if (rel or samples) else [P[s] for s in ind.get("nearby", [])]
+        deck = (sorted(rel, key=lambda p: not p["featured"]) + samples)[:3] or near[:3]
+        n_ex = len(rel) + len(samples) or len(near)
+        chip1 = ("check", f"{len(rel)} live site{'s' if len(rel) != 1 else ''}", "in your industry") if rel else ("check", f"{len(samples)} sample design{'s' if len(samples) != 1 else ''}", "for your industry") if samples else ("check", f"{len(CLIENT_SITES)} live sites", "across industries")
         across = f"our {len(rel)} live projects in your space" if len(rel) >= 3 else f"the {len(CLIENT_SITES)} live sites we've built"
         secs = "".join(f'<div class="rv rv-d{k}"><h3 class="h3">{esc(h)}</h3><p style="margin-top:12px">{inline_md(t)}</p></div>' for k, (h, t) in enumerate(ind.get("sections", [])))
         secs_block = f"""<section class="section"><div class="wrap">
@@ -849,6 +856,11 @@ def build_industries():
   <div class="sec-head"><div class="rv"><span class="eyebrow">Sample designs</span><h2 class="h2">Ready-made designs for <em>{esc(ind['name'].lower())}.</em></h2></div><p class="lead rv rv-d1">These are sample designs we built to show what's possible, not client sites. Yours is designed around your own business, team and photos.</p></div>
   <div class="grid-work">{samp}</div>
 </div></section>""" if samples else ""
+        near_cards = "".join(wcard(dict(p, location="Sample design, not a client site") if p["cat"] == "templates" else p, sizes=sz) for p in near)
+        near_block = f"""<section class="section" id="work"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Our work</span><h2 class="h2">Sites from <em>related industries.</em></h2></div><p class="lead rv rv-d1">We haven't published a {esc(ind['one'])} website here yet. These are real client sites and sample designs from related industries, so you can see the standard of work before your free preview.</p></div>
+  <div class="grid-work">{near_cards}</div>
+</div></section>""" if near else ""
         body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
                      art=deck_work(deck, [chip1, ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
 <section class="section light"><div class="wrap split">
@@ -860,6 +872,7 @@ def build_industries():
 {secs_block}
 {work_block}
 {samp_block}
+{near_block}
 {process_block(light=True)}
 {related_guides([ind.get('blog') or IND_BLOG[ind['slug']]], "Free guides for <em>" + esc(ind['name'].lower()) + ".</em>")}
 {guide_list([ind.get('blog') or IND_BLOG[ind['slug']]], "All our guides for <em>" + esc(ind['name'].lower()) + ".</em>", first=IND_FIRST.get(ind['slug'], ()))}
@@ -1234,7 +1247,17 @@ def related_guides(cats, title):
 
 # Industry-specific guides that sit in a broader blog category, listed first on that industry's page.
 IND_FIRST = {
-    "interior-design": ["interior-designer-website", "interior-design-marketing"],
+    "interior-design": ["interior-designer-website", "interior-design-marketing", "how-to-get-interior-design-clients", "best-website-builder-for-interior-designers"],
+    "law-firms": ["local-seo-guide", "google-business-profile-optimization"],
+    "therapists": ["local-seo-guide", "online-booking-for-small-business"],
+    "chiropractors": ["medical-clinic-website", "local-seo-guide"],
+    "med-spas": ["salon-website-guide", "online-booking-for-small-business"],
+    "roofing": ["tradesperson-website", "local-seo-guide"],
+    "hvac": ["tradesperson-website", "local-seo-guide"],
+    "landscaping": ["tradesperson-website", "local-seo-guide"],
+    "cleaning": ["tradesperson-website", "online-booking-for-small-business"],
+    "event-planners": ["seo-for-wedding-venues", "local-seo-guide"],
+    "wedding-venues": ["seo-for-wedding-venues", "local-seo-guide"],
     "consultants": ["consultant-website", "executive-coach-website", "coaching-website-cost"],
     "video-production": ["video-production-company-website", "wedding-videographer-website"],
     "salons-spas": ["salon-website-guide", "barbershop-website", "online-booking-for-small-business"],

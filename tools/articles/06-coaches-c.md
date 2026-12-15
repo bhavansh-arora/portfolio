@@ -81,7 +81,7 @@ If you sell a group programme or course, your site can take payment directly thr
 
 ## SEO for wellness coaches
 
-People search for help with specific struggles: "burnout coach", "health coach for PCOS", "stress management coaching". Build a page for each area you specialise in and write articles answering the questions clients ask. See [SEO for coaches](/blog/seo-for-coaches/).
+People search for help with specific struggles: "burnout coach", "health coach for PCOS", "stress management coaching". Build a page for each area you specialise in and write articles answering the questions clients ask. See [SEO for coaches](/blog/seo-for-coaches/). If you coach health or nutrition specifically, see our [health coach website guide](/blog/health-coach-website/).
 
 ## Frequently asked questions
 

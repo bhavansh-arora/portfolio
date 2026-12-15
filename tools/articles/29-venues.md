@@ -32,7 +32,7 @@ Write down the searches that truly describe you. Those become the pages and head
 - **FAQs:** curfew, music, corkage, parking, accessibility, wet-weather plans.
 - **Contact and viewings:** an enquiry form, a phone number and directions.
 
-Use the searches from above in your page titles and headings, for example "Barn Wedding Venue in [County]" rather than "Welcome".
+Use the searches from above in your page titles and headings, for example "Barn Wedding Venue in [County]" rather than "Welcome". See how we approach [wedding venue website design](/industries/wedding-venues/).
 
 [[cta]]
 

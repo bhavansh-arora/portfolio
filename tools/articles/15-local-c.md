@@ -39,6 +39,8 @@ Each page: what's included, typical problems you solve, rough pricing or how you
 
 A page for each key town or district you cover, with local jobs and reviews. See [how to create local landing pages](/blog/local-landing-pages/).
 
+We also have trade-specific pages for [roofing](/industries/roofing/), [HVAC](/industries/hvac/), [landscaping](/industries/landscaping/) and [cleaning](/industries/cleaning/) websites.
+
 ## Proof
 
 - **Before-and-after photos** of real jobs

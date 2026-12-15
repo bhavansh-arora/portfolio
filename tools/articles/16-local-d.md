@@ -117,7 +117,7 @@ When you look at interior design websites you admire, you'll notice the same pat
 
 ## Template or custom?
 
-A template can be a good start if you're new and need a portfolio online quickly. Choose one with large images, clean type and room for project stories. As your studio grows, a custom site lets you shape the experience around your style, add features like room-by-room filtering, and build SEO pages for the areas you serve. See [Squarespace vs custom websites](/blog/squarespace-vs-custom-for-photographers/) for the same trade-off from a photographer's point of view.
+A template can be a good start if you're new and need a portfolio online quickly. Choose one with large images, clean type and room for project stories. As your studio grows, a custom site lets you shape the experience around your style, add features like room-by-room filtering, and build SEO pages for the areas you serve. See [Squarespace vs custom websites](/blog/squarespace-vs-custom-for-photographers/) for the same trade-off from a photographer's point of view, or compare platforms in [the best website builder for interior designers](/blog/best-website-builder-for-interior-designers/).
 
 ## Keep the portfolio fresh
 

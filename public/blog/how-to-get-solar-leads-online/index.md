@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/how-to-get-solar-leads-online/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Solar & Energy · 3 min read
+Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Solar & Energy · 4 min read
 
 > Ways for solar installers to get leads online instead of door knocking: your website, Google Business Profile, reviews, content, ads, referrals and partnerships, and what each one needs.
 
@@ -41,6 +41,16 @@ Start with a fully filled-in Google Business Profile, reviews from every custome
 **8. Facebook and Instagram ads.** Reach homeowners before they search. They need fast follow-up. See Facebook ads for solar companies (/blog/facebook-ads-for-solar-companies/).
 
 **9. Bought leads.** Quick, but often shared with other installers. Use them for gaps, and track cost per signed job. See buying leads vs building your own (/blog/solar-leads-vs-own-website/).
+
+## How do I get commercial solar leads?
+
+Commercial buyers are business owners, facility managers and finance teams, so they decide differently from homeowners. They search for things like "commercial solar installer [region]" and "solar for warehouses", compare payback and want proof from similar buildings. The free methods above still apply, with three changes:
+
+- **Give commercial its own pages.** A page for each building type you serve, such as warehouses, farms, offices or schools, ranks for those searches and speaks to that buyer. See commercial solar websites (/blog/commercial-solar-website/).
+- **Show commercial case studies.** System size, building type and what the project involved matter more to a business than a homeowner's review.
+- **Build B2B referral partners.** Electrical contractors, energy consultants, accountants and commercial property managers meet these buyers first.
+
+LinkedIn and industry events help too, because the person who decides is often easier to reach there than through a search ad.
 
 ## Which to start with
 
