@@ -3880,7 +3880,7 @@ Only where you have a genuine, staffed location. Use service areas and location 
 
 # Writing a Wedding Photographer About Page Couples Connect With
 URL: https://web.codebunny.net/blog/wedding-photographer-about-page/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 How to write an about page for a wedding photography or videography business that shows your personality, builds trust and leads couples to enquire.
 
@@ -3961,6 +3961,32 @@ Three steps from enquiry to gallery remove uncertainty:
 - Third-person bios for a one-person business
 - No call to action (/blog/call-to-action-examples/)
 
+## Where your about page appears
+
+Couples rarely land on your about page first. They usually arrive from a gallery, a blog post or Instagram, then click "About" to decide whether they like you. So make sure it's easy to reach:
+
+- Link to it from the main menu with a clear label, such as "About" or "Meet [your name]".
+- Add a short version of it, with a photo and two or three lines, on your homepage.
+- Link to it from the end of your blog posts and galleries.
+- Use the same friendly photo on your Google Business Profile and social accounts, so couples recognise you.
+
+## Update it as you grow
+
+An about page written in your first year often undersells you three years later. Review it every season:
+
+- Add new features, awards or press mentions.
+- Swap in recent photos of you working.
+- Update the number of weddings or years in business.
+- Replace older couple quotes with newer ones that describe what you're like on the day.
+
+## Tie it to your enquiry form
+
+The end of your about page is where many couples decide to get in touch. Link straight to your enquiry form (/blog/wedding-inquiry-form/) and keep that form short and friendly. If you offer packages, link to your pricing page (/blog/wedding-photography-pricing-page/) too, so couples can check you're within budget before they write.
+
+## Test it with a real couple
+
+Ask a recently married couple to read your about page and tell you, in one sentence, what you're like. If their answer matches how you want to be seen, the page is working. If not, rewrite the parts that gave the wrong impression.
+
 ## Frequently asked questions
 
 ### How long should a photographer's about page be?
@@ -3971,6 +3997,9 @@ If it's part of how you connect with your ideal couples, yes. Share what feels n
 
 ### Should I include a video?
 A 60-second hello filmed in good light can be more persuasive than any amount of text.
+
+### Should my about page mention prices?
+Keep prices on your pricing or packages page, and link to it from the end of your about page. Couples who like you will want to check you're within budget next.
 
 ---
 
@@ -4866,7 +4895,7 @@ Usually three short steps: the property, what they want and their contact detail
 
 # Service Area Pages for Solar Installers (Without Thin Content)
 URL: https://web.codebunny.net/blog/solar-service-area-pages/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 How solar companies can build location pages that rank in every town they serve, with a content template that avoids duplicate, thin pages.
 
@@ -4966,6 +4995,35 @@ These solar sites make their service region unmistakable:
 
 For the broader approach, see how to create local landing pages that rank (/blog/local-landing-pages/).
 
+## Gather local content as you work
+
+The hardest part of good area pages is having something real to say. Build a habit that collects it as you go:
+
+- Take photos at every install, including the roof before and after, the inverter and the finished system.
+- Note the system size and the town.
+- Ask each customer for a review that mentions their town.
+- Record common roof types, planning questions and network approval issues by area.
+
+After a few months you'll have enough to write pages that no competitor can copy.
+
+## Measure each area page
+
+Check how each page performs so you know where to put effort:
+
+- In Google Search Console, filter Performance by page to see impressions, clicks and the searches that bring visitors.
+- Track quote requests from each area page, for example with a hidden field that records the page the form was sent from.
+- Compare enquiries by area with where you actually want work.
+
+Improve pages that get impressions but few clicks by rewriting titles and descriptions. Expand pages that get clicks but few quotes with more local proof and a clearer call to action.
+
+## Common mistakes
+
+- Creating dozens of pages at once with the same text.
+- Using stock photos of houses that look nothing like the area.
+- Listing towns in the footer instead of building useful pages.
+- Forgetting to link area pages from service pages and case studies.
+- Leaving pages untouched for years.
+
 ## Frequently asked questions
 
 ### Can I create pages for towns where I haven't installed yet?
@@ -4976,6 +5034,9 @@ Near-duplicates can. Unique, useful pages won't.
 
 ### Do I need a physical office in each area?
 No. Service area pages are designed for businesses that travel to customers.
+
+### How long should a solar service area page be?
+Long enough to be genuinely useful for that area, often 500 to 900 words. Local projects, reviews and conditions matter more than word count.
 
 ---
 
@@ -6444,7 +6505,7 @@ Only if calls are genuinely answered locally. Otherwise use your main number con
 
 # Salon & Spa Website Guide: Booking, Pricing and Local SEO
 URL: https://web.codebunny.net/blog/salon-website-guide/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 How to build a salon or spa website that fills your appointment book: online booking, service menus, galleries, team pages and local search visibility.
 
@@ -6535,6 +6596,41 @@ If you serve more than one language community, offer both. If you have several b
 
 If you'd like to launch quickly, a professionally designed site you can rebrand is an option. We sell a small number, including salon, barbershop and beauty designs, on our templates page (/templates/).
 
+## Turn first visits into regulars
+
+Most salon revenue comes from returning clients, and your website can help bring them back:
+
+- **Rebooking reminders:** link your booking system's reminders to the right service, such as a colour refresh every few weeks.
+- **A simple loyalty or referral offer,** explained on its own page.
+- **Aftercare pages** for colour, lashes, nails and treatments, which clients can find again at home and which often rank in search.
+- **Gift cards** that are easy to buy online, especially before holidays.
+
+## Write treatment pages people search for
+
+Clients search by treatment and place, such as "balayage near me" or "gel nails [town]". A short page for each popular treatment gives Google something specific to show:
+
+1. What the treatment is and who it suits.
+2. How long it takes and how long it lasts.
+3. The price or "from" price.
+4. Photos of your own results.
+5. Aftercare tips.
+6. A booking button for that exact service.
+
+Keep each page useful on its own, and avoid copying the same text across treatments.
+
+## Reduce no-shows through the website
+
+No-shows cost salons real money. Your site can set expectations before the booking:
+
+- Show your cancellation and deposit policy in plain words near the booking button.
+- Send automatic reminders from your booking system.
+- Explain patch test requirements clearly so appointments aren't wasted.
+- Make it easy to reschedule online instead of simply not turning up.
+
+## Check what's working
+
+Look at your booking system's reports to see which services are booked online, and at Google Search Console to see which searches bring visitors. Put more effort into the treatments that people search for and book.
+
 ## Frequently asked questions
 
 ### Which booking system should I use?
@@ -6546,11 +6642,14 @@ Yes. "From" prices are fine where services vary.
 ### Do I need a website if I have Instagram and a booking app?
 A website gives you a home that you control, ranks on Google, and brings everything (services, team, booking, reviews) together.
 
+### How can a salon website reduce no-shows?
+Show your cancellation and deposit policy near the booking button, take a deposit or card details where your booking system allows it, and send automatic reminders. Online rescheduling helps clients move a slot instead of missing it.
+
 ---
 
 # Dental Practice Website Design: What New Patients Look For
 URL: https://web.codebunny.net/blog/dental-website-guide/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 What makes a dental website win new patients: reassuring design, clear treatments and fees, online booking, team profiles, reviews and local SEO.
 
@@ -6645,6 +6744,40 @@ Many patients are older or have accessibility needs. Use readable text sizes, go
 
 Our Dentava dental design is a bright, reassuring practice site with a smile gallery and new-patient booking, available on the templates page (/templates/).
 
+## Pages that win specific treatments
+
+Some treatments are high value and heavily researched, so they deserve more than a paragraph. Give implants, aligners and cosmetic work their own detailed pages that answer what patients ask before they ever phone:
+
+- **Suitability:** who is and isn't a good candidate, and what the assessment involves.
+- **The journey:** consultation, planning, treatment visits and aftercare, with rough timings.
+- **Costs and finance:** a fee guide or "from" price, what's included and any payment plans you offer.
+- **Risks and aftercare,** written honestly and in line with your regulator's guidance.
+- **Real cases** with consent, showing the starting point and the result.
+
+A patient comparing practices for a large treatment will read every word. A thin page sends them to a competitor who explains it better.
+
+## Help nervous patients take the first step
+
+Dental anxiety is common, and many anxious patients put off booking for months. A dedicated page can tip the balance:
+
+- Explain the options you offer, such as longer appointments, breaks during treatment or sedation, if you provide them.
+- Show the people they'll meet, including reception staff.
+- Describe the first visit step by step, so nothing is a surprise.
+- Offer a low-pressure first step, such as a phone chat or a "meet the team" visit.
+
+Link to this page from your homepage and your booking form.
+
+## Measure what the website brings in
+
+Track bookings and enquiries by source so you know the site is working:
+
+- Count online bookings and form requests each month.
+- Track calls from the website with a separate number or call tracking.
+- Ask new patients how they found you, and note it in your practice system.
+- Check Google Search Console for which treatment searches bring visitors.
+
+When a treatment page brings in steady enquiries, improve it further. When it brings none, check what patients search for and rewrite it around those words.
+
 ## Frequently asked questions
 
 ### Should a dental website show prices?
@@ -6655,6 +6788,9 @@ It's increasingly expected. If your system doesn't support it, a simple appointm
 
 ### How do dental practices get more new patients online?
 A fast, reassuring website, strong treatment pages, an active Google Business Profile and a steady flow of reviews.
+
+### How many treatment pages should a dental website have?
+Start with one for each treatment you want more of, usually check-ups, hygiene, whitening, aligners, implants and emergency care. Add more as you have useful detail and real cases to show.
 
 ---
 
@@ -6783,7 +6919,7 @@ Whenever providers, hours, fees or services change, with a full review at least 
 
 # Mortgage Broker Website: Turning Rate Shoppers into Clients
 URL: https://web.codebunny.net/blog/mortgage-broker-website/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 What a mortgage broker website needs to generate enquiries: trust signals, calculators, service pages for each borrower type, reviews and compliant content.
 
@@ -6880,6 +7016,30 @@ Financial promotions are regulated.
 
 Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic templates (/templates/) and signals competence.
 
+## Mortgage broker website design: the homepage
+
+Borrowers compare several brokers in one sitting, so the homepage has to earn trust in seconds:
+
+1. **A headline in plain words** about who you help and where, such as first-time buyers and home movers in your town.
+2. **Your review rating** and a short client quote.
+3. **Two clear actions:** "Book a free call" and a calculator.
+4. **The borrower types you help,** each linking to its own page.
+5. **How it works** in three or four steps.
+6. **The advisers,** with photos and a line about each.
+7. **Your fee and regulatory details,** in line with your regulator's rules.
+
+## Template or custom design?
+
+Templates built for brokers can get you online quickly, but many brokers use the same few, and they can make you look like everyone else. A custom design lets you show the people behind the firm, build the calculators and borrower pages you need, and keep the site fast. Compare options in custom website vs Wix and Squarespace (/blog/custom-website-vs-wix-squarespace/).
+
+## Follow up fast
+
+Mortgage enquiries are time-sensitive, especially when someone has found a property. Send form enquiries and calculator leads to your phone straight away, reply the same day, and let people book a call slot themselves so they don't wait for a callback.
+
+## Measure what works
+
+Track enquiries by page, so you know which borrower pages and calculators bring clients. In Google Search Console, check which searches bring visitors, and write new guides around the questions borrowers ask most.
+
 ## Frequently asked questions
 
 ### Do calculators need to be exact?
@@ -6891,11 +7051,14 @@ Only if you can keep them current and compliant. Many prefer to explain that rat
 ### What converts best on a broker website?
 Strong reviews, a useful calculator and an easy way to book a free call.
 
+### What should a mortgage broker website include?
+Reviews and credentials near the top, calculators, a page for each borrower type, a clear explanation of fees and process, compliant risk warnings and several easy ways to get in touch.
+
 ---
 
 # Restaurant Website Must-Haves: Menus, Bookings and Local Search
 URL: https://web.codebunny.net/blog/restaurant-website-guide/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 What every restaurant website needs: a readable menu, online reservations and ordering, great photos, hours, location and the local SEO to be found.
 
@@ -6990,6 +7153,32 @@ Nearly all restaurant browsing is on phones. Design for a thumb, test on mobile 
 
 If you supply equipment or cater commercially, a catalog-style site works well. IB Refrigeration, for example, presents display counters, food carts and commercial kitchen equipment as a browsable product range.
 
+## Restaurant website design: layout that works
+
+Most diners make up their mind in a few seconds on a phone. A simple layout gets them to a booking or an order fastest:
+
+1. **A full-width photo** of your best dish or your dining room, with your name and one line about your food.
+2. **Two buttons right away:** "Book a table" and "Order online" or "View menu".
+3. **Today's hours and address,** with a tap-to-open map.
+4. **The menu,** or a short highlights section linking to it.
+5. **A few reviews** or press quotes.
+6. **Private dining, events and gift vouchers.**
+7. **A footer** repeating hours, address, phone and social links.
+
+Keep the design in line with the room. A fine-dining restaurant can use more white space and elegant type. A street-food spot can be bold and colourful. Either way, the buttons and the menu should never be hard to find.
+
+## Template or custom design?
+
+Website builders and restaurant platforms offer templates that can get you online quickly, and many include menus and booking widgets. They suit a single site that needs the basics. A custom design makes sense when you have several locations, your own ordering system, events and private dining to sell, or a brand you want to stand out from the restaurant down the road. Compare the trade-offs in custom website vs Wix and Squarespace (/blog/custom-website-vs-wix-squarespace/).
+
+## Several locations
+
+If you have more than one site, give each its own page with its own menu (if it differs), hours, address, phone, booking link and photos. Link each page to its own Google Business Profile. That's how each location shows up for "restaurants near me" in its own area.
+
+## Measure what the site brings in
+
+Check monthly how many bookings and direct orders come from your website, and which searches bring visitors in Google Search Console. If people search for dishes or occasions you're known for, such as "brunch [area]" or "birthday dinner [area]", add a page or section for them.
+
 ## Frequently asked questions
 
 ### Do restaurants still need a website with Instagram and delivery apps?
@@ -7001,11 +7190,14 @@ Whenever dishes or prices change. An out-of-date menu causes disappointment and 
 ### Can I take orders without paying commission?
 Yes, with a direct ordering system on your own site, paying only payment processing fees.
 
+### What makes a good restaurant website design?
+A big, appetising photo, the menu as real text, hours and location at a glance, and clear buttons to book or order, all working smoothly on a phone.
+
 ---
 
 # Websites for Trades and Home Services: Get More Calls and Quotes
 URL: https://web.codebunny.net/blog/tradesperson-website/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 What plumbers, electricians, roofers, builders and other trades need from a website to win more local jobs: trust, proof, service pages and easy contact.
 
@@ -7066,7 +7258,7 @@ A page for each key town or district you cover, with local jobs and reviews. See
 
 ## Pricing
 
-You don't need a full price list. Even a guide ("boiler service from £80", "callout fee £60") builds trust and filters time-wasters.
+You don't need a full price list. Even a guide, such as a starting price for your most common jobs, builds trust and filters time-wasters.
 
 ## Local SEO
 
@@ -7097,16 +7289,48 @@ Full plan in our local SEO guide (/blog/local-seo-guide/).
 
 If you also do commercial contracts, add a separate page with relevant accreditations, insurance levels and case studies. Business buyers look for different proof.
 
+## Answer the questions customers ask before they call
+
+Most trade enquiries come with the same questions. Answer them on your service pages and you'll get better calls:
+
+- Do you charge a callout fee, and is it taken off the job?
+- How soon can you come out?
+- Do you give fixed quotes or charge by the hour?
+- Are you insured, and do you guarantee your work?
+- Do you clean up afterwards?
+
+A short FAQ on each service page also gives Google more to match against people's searches.
+
+## Show the job, not just the result
+
+Customers want to see how you work as well as the finished job. A few photos from each stage, such as the problem, the work in progress and the tidy result, show care and skill. Add one line on what you did and where. Over time this builds a portfolio that convinces new customers in your area.
+
+## Follow up every enquiry quickly
+
+Many people contact two or three trades at once and go with whoever replies first. Set up the website so you can respond fast:
+
+- Send form enquiries to your phone straight away.
+- Use an auto-reply that says when you'll call back.
+- Let customers upload photos of the problem, so you can quote or plan before you visit.
+- Keep a simple list of every enquiry and whether it became a job.
+
+## Track where your work comes from
+
+Ask every new customer how they found you, and note it. Compare website calls and forms with work from directories and referrals. If the website brings in good jobs, give it more attention, such as new service pages or more area pages. If it doesn't, check what people search for in Google Search Console and improve the pages that should be ranking.
+
 ## Frequently asked questions
 
 ### Do I need a website if I get work from Facebook and word of mouth?
 A website makes you findable on Google, gives new customers confidence and works when referrals slow down.
 
 ### How much should a trades website cost?
-A solid lead-generating site typically costs $1,500 to $5,000. See how much a website costs (/blog/how-much-does-a-website-cost-small-business/).
+Costs vary a lot with the number of pages and features. See how much a website costs (/blog/how-much-does-a-website-cost-small-business/) for a full breakdown.
 
 ### What's the most important feature?
 A phone number people can tap, followed closely by reviews.
+
+### Should a trades website show prices?
+A guide helps, such as a callout fee or "from" prices for common jobs, as long as you explain what changes the final price. It filters out poor-fit enquiries and builds trust.
 
 ---
 
@@ -7421,7 +7645,7 @@ Yes. Our Crown & Blade design is available on the templates page (/templates/) a
 
 # Interior Designer Website Guide: Portfolio, Process and Enquiries
 URL: https://web.codebunny.net/blog/interior-designer-website/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 How to build an interior design website that attracts the right clients: curated project pages, a clear process, pricing signals and a qualifying enquiry form.
 
@@ -7520,6 +7744,29 @@ If you sell furniture or homewares, a catalog with filters and checkout can sit 
 
 Atelier Interiors, our portfolio-first interior design site with a lead-qualifying enquiry form, is available on the templates page (/templates/).
 
+## Interior design website ideas that win enquiries
+
+Beyond the portfolio, a few ideas help an interior design website stand out and bring in the right clients:
+
+- **A style quiz or "find your style" page** that ends with a consultation offer.
+- **Room-by-room pages,** such as kitchens, living rooms or primary suites, each showing relevant projects.
+- **Before-and-after sliders** on project pages.
+- **A "what it costs to work with us" page** that explains fee structures without needing exact prices.
+- **Neighbourhood pages** for areas where you've completed several projects.
+- **A journal** answering questions clients ask, such as how long a renovation takes or how to choose a sofa fabric.
+
+## Examples of what strong sites do
+
+When you look at interior design websites you admire, you'll notice the same patterns: one hero image rather than a busy slider, project pages with a short story and many photos, a clear services page, and an enquiry form that asks about budget and timeline. Use those patterns, but make the words and the look your own. Clients hire you for your taste, so a site that looks like everyone else's works against you.
+
+## Template or custom?
+
+A template can be a good start if you're new and need a portfolio online quickly. Choose one with large images, clean type and room for project stories. As your studio grows, a custom site lets you shape the experience around your style, add features like room-by-room filtering, and build SEO pages for the areas you serve. See Squarespace vs custom websites (/blog/squarespace-vs-custom-for-photographers/) for the same trade-off from a photographer's point of view.
+
+## Keep the portfolio fresh
+
+Add each new project as soon as it's photographed, and retire older work that no longer shows your current style. Fresh projects give Google new pages to index and give returning visitors something new to see.
+
 ## Frequently asked questions
 
 ### How many projects should I show?
@@ -7530,6 +7777,9 @@ A starting point or typical range helps attract clients with realistic budgets.
 
 ### Do I need professional photography?
 Yes. Interior photography is a specialism, and it's the single best investment for your portfolio.
+
+### What should an interior design website include?
+A strong hero image, five to ten project pages with stories, a clear services and process page, pricing signals, an about page with your photo, and a qualifying enquiry form.
 
 ---
 

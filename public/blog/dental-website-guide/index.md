@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/dental-website-guide/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
 
 > What makes a dental website win new patients: reassuring design, clear treatments and fees, online booking, team profiles, reviews and local SEO.
 
@@ -97,6 +97,40 @@ Many patients are older or have accessibility needs. Use readable text sizes, go
 
 Our Dentava dental design is a bright, reassuring practice site with a smile gallery and new-patient booking, available on the templates page (/templates/).
 
+## Pages that win specific treatments
+
+Some treatments are high value and heavily researched, so they deserve more than a paragraph. Give implants, aligners and cosmetic work their own detailed pages that answer what patients ask before they ever phone:
+
+- **Suitability:** who is and isn't a good candidate, and what the assessment involves.
+- **The journey:** consultation, planning, treatment visits and aftercare, with rough timings.
+- **Costs and finance:** a fee guide or "from" price, what's included and any payment plans you offer.
+- **Risks and aftercare,** written honestly and in line with your regulator's guidance.
+- **Real cases** with consent, showing the starting point and the result.
+
+A patient comparing practices for a large treatment will read every word. A thin page sends them to a competitor who explains it better.
+
+## Help nervous patients take the first step
+
+Dental anxiety is common, and many anxious patients put off booking for months. A dedicated page can tip the balance:
+
+- Explain the options you offer, such as longer appointments, breaks during treatment or sedation, if you provide them.
+- Show the people they'll meet, including reception staff.
+- Describe the first visit step by step, so nothing is a surprise.
+- Offer a low-pressure first step, such as a phone chat or a "meet the team" visit.
+
+Link to this page from your homepage and your booking form.
+
+## Measure what the website brings in
+
+Track bookings and enquiries by source so you know the site is working:
+
+- Count online bookings and form requests each month.
+- Track calls from the website with a separate number or call tracking.
+- Ask new patients how they found you, and note it in your practice system.
+- Check Google Search Console for which treatment searches bring visitors.
+
+When a treatment page brings in steady enquiries, improve it further. When it brings none, check what patients search for and rewrite it around those words.
+
 ## Frequently asked questions
 
 ### Should a dental website show prices?
@@ -107,6 +141,9 @@ It's increasingly expected. If your system doesn't support it, a simple appointm
 
 ### How do dental practices get more new patients online?
 A fast, reassuring website, strong treatment pages, an active Google Business Profile and a steady flow of reviews.
+
+### How many treatment pages should a dental website have?
+Start with one for each treatment you want more of, usually check-ups, hygiene, whitening, aligners, implants and emergency care. Add more as you have useful detail and real cases to show.
 
 ---
 

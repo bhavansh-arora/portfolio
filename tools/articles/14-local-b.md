@@ -4,6 +4,7 @@ desc: What makes a dental website win new patients: reassuring design, clear tre
 cat: local
 kw: dental website design, dentist website, dental practice website, dental marketing website
 takeaways: Many patients are nervous, so the site should feel calm, friendly and human | Make booking or requesting an appointment possible from every page | Treatment pages with clear explanations and fees rank well and build trust | Real team photos and patient reviews matter more than stock smiles
+updated: 2026-12-15
 ---
 Choosing a dentist is personal, and for many people a bit daunting. A new patient visiting your website is asking: will I be looked after, can I afford it, and how do I book? Answer those three questions clearly and you'll convert far more visitors than a site full of clinical jargon.
 
@@ -94,6 +95,40 @@ Many patients are older or have accessibility needs. Use readable text sizes, go
 
 Our Dentava dental design is a bright, reassuring practice site with a smile gallery and new-patient booking, available on the [templates page](/templates/).
 
+## Pages that win specific treatments
+
+Some treatments are high value and heavily researched, so they deserve more than a paragraph. Give implants, aligners and cosmetic work their own detailed pages that answer what patients ask before they ever phone:
+
+- **Suitability:** who is and isn't a good candidate, and what the assessment involves.
+- **The journey:** consultation, planning, treatment visits and aftercare, with rough timings.
+- **Costs and finance:** a fee guide or "from" price, what's included and any payment plans you offer.
+- **Risks and aftercare,** written honestly and in line with your regulator's guidance.
+- **Real cases** with consent, showing the starting point and the result.
+
+A patient comparing practices for a large treatment will read every word. A thin page sends them to a competitor who explains it better.
+
+## Help nervous patients take the first step
+
+Dental anxiety is common, and many anxious patients put off booking for months. A dedicated page can tip the balance:
+
+- Explain the options you offer, such as longer appointments, breaks during treatment or sedation, if you provide them.
+- Show the people they'll meet, including reception staff.
+- Describe the first visit step by step, so nothing is a surprise.
+- Offer a low-pressure first step, such as a phone chat or a "meet the team" visit.
+
+Link to this page from your homepage and your booking form.
+
+## Measure what the website brings in
+
+Track bookings and enquiries by source so you know the site is working:
+
+- Count online bookings and form requests each month.
+- Track calls from the website with a separate number or call tracking.
+- Ask new patients how they found you, and note it in your practice system.
+- Check Google Search Console for which treatment searches bring visitors.
+
+When a treatment page brings in steady enquiries, improve it further. When it brings none, check what patients search for and rewrite it around those words.
+
 ## Frequently asked questions
 
 ### Should a dental website show prices?
@@ -104,6 +139,9 @@ It's increasingly expected. If your system doesn't support it, a simple appointm
 
 ### How do dental practices get more new patients online?
 A fast, reassuring website, strong treatment pages, an active Google Business Profile and a steady flow of reviews.
+
+### How many treatment pages should a dental website have?
+Start with one for each treatment you want more of, usually check-ups, hygiene, whitening, aligners, implants and emergency care. Add more as you have useful detail and real cases to show.
 
 === medical-clinic-website
 title: Medical Clinic Website Guide: Trust, Access and Appointments
@@ -227,10 +265,12 @@ Whenever providers, hours, fees or services change, with a full review at least 
 
 === mortgage-broker-website
 title: Mortgage Broker Website: Turning Rate Shoppers into Clients
+seo: Mortgage Broker Website Design: What Turns Visitors Into Clients
 desc: What a mortgage broker website needs to generate enquiries: trust signals, calculators, service pages for each borrower type, reviews and compliant content.
 cat: local
-kw: mortgage broker website, mortgage adviser website design, mortgage broker lead generation, financial adviser website
+kw: mortgage broker website design, mortgage broker website, mortgage broker website template, mortgage adviser website design, mortgage broker lead generation
 takeaways: Trust is everything in financial services, so lead with reviews, credentials and real people | Calculators draw visitors in and start the conversation | Create a page for each borrower type: first-time buyers, remortgage, self-employed and more | Offer a free initial consultation with multiple ways to get in touch
+updated: 2026-12-15
 ---
 People looking for a mortgage are anxious about the biggest financial commitment of their lives. They compare several brokers and choose the one who seems most trustworthy and easiest to deal with. Your website's job is to be that broker before they've spoken to you.
 
@@ -323,6 +363,30 @@ Financial promotions are regulated.
 
 Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic [templates](/templates/) and signals competence.
 
+## Mortgage broker website design: the homepage
+
+Borrowers compare several brokers in one sitting, so the homepage has to earn trust in seconds:
+
+1. **A headline in plain words** about who you help and where, such as first-time buyers and home movers in your town.
+2. **Your review rating** and a short client quote.
+3. **Two clear actions:** "Book a free call" and a calculator.
+4. **The borrower types you help,** each linking to its own page.
+5. **How it works** in three or four steps.
+6. **The advisers,** with photos and a line about each.
+7. **Your fee and regulatory details,** in line with your regulator's rules.
+
+## Template or custom design?
+
+Templates built for brokers can get you online quickly, but many brokers use the same few, and they can make you look like everyone else. A custom design lets you show the people behind the firm, build the calculators and borrower pages you need, and keep the site fast. Compare options in [custom website vs Wix and Squarespace](/blog/custom-website-vs-wix-squarespace/).
+
+## Follow up fast
+
+Mortgage enquiries are time-sensitive, especially when someone has found a property. Send form enquiries and calculator leads to your phone straight away, reply the same day, and let people book a call slot themselves so they don't wait for a callback.
+
+## Measure what works
+
+Track enquiries by page, so you know which borrower pages and calculators bring clients. In Google Search Console, check which searches bring visitors, and write new guides around the questions borrowers ask most.
+
 ## Frequently asked questions
 
 ### Do calculators need to be exact?
@@ -334,12 +398,17 @@ Only if you can keep them current and compliant. Many prefer to explain that rat
 ### What converts best on a broker website?
 Strong reviews, a useful calculator and an easy way to book a free call.
 
+### What should a mortgage broker website include?
+Reviews and credentials near the top, calculators, a page for each borrower type, a clear explanation of fees and process, compliant risk warnings and several easy ways to get in touch.
+
 === restaurant-website-guide
 title: Restaurant Website Must-Haves: Menus, Bookings and Local Search
+seo: Restaurant Website Design: Must-Haves for Menus, Bookings and Orders
 desc: What every restaurant website needs: a readable menu, online reservations and ordering, great photos, hours, location and the local SEO to be found.
 cat: local
-kw: restaurant website, restaurant website design, restaurant menu online, cafe website
+kw: restaurant website design, restaurant website, restaurant website examples, restaurant website template, restaurant menu online, cafe website
 takeaways: Diners want four things fast: menu, hours, location and a way to book or order | Publish the menu as text, not only a PDF | Take direct bookings and orders to avoid high platform commissions | Keep your Google Business Profile and hours accurate at all times
+updated: 2026-12-15
 ---
 Someone's hungry. They open your website on their phone. They want to know what you serve, whether you're open, where you are and how to book. If they can't find all four within seconds, they'll pick another restaurant.
 
@@ -430,6 +499,32 @@ If you supply equipment or cater commercially, a catalog-style site works well. 
 
 [[work:ibrefrigeration,tpl-event]]
 
+## Restaurant website design: layout that works
+
+Most diners make up their mind in a few seconds on a phone. A simple layout gets them to a booking or an order fastest:
+
+1. **A full-width photo** of your best dish or your dining room, with your name and one line about your food.
+2. **Two buttons right away:** "Book a table" and "Order online" or "View menu".
+3. **Today's hours and address,** with a tap-to-open map.
+4. **The menu,** or a short highlights section linking to it.
+5. **A few reviews** or press quotes.
+6. **Private dining, events and gift vouchers.**
+7. **A footer** repeating hours, address, phone and social links.
+
+Keep the design in line with the room. A fine-dining restaurant can use more white space and elegant type. A street-food spot can be bold and colourful. Either way, the buttons and the menu should never be hard to find.
+
+## Template or custom design?
+
+Website builders and restaurant platforms offer templates that can get you online quickly, and many include menus and booking widgets. They suit a single site that needs the basics. A custom design makes sense when you have several locations, your own ordering system, events and private dining to sell, or a brand you want to stand out from the restaurant down the road. Compare the trade-offs in [custom website vs Wix and Squarespace](/blog/custom-website-vs-wix-squarespace/).
+
+## Several locations
+
+If you have more than one site, give each its own page with its own menu (if it differs), hours, address, phone, booking link and photos. Link each page to its own Google Business Profile. That's how each location shows up for "restaurants near me" in its own area.
+
+## Measure what the site brings in
+
+Check monthly how many bookings and direct orders come from your website, and which searches bring visitors in Google Search Console. If people search for dishes or occasions you're known for, such as "brunch [area]" or "birthday dinner [area]", add a page or section for them.
+
 ## Frequently asked questions
 
 ### Do restaurants still need a website with Instagram and delivery apps?
@@ -440,3 +535,7 @@ Whenever dishes or prices change. An out-of-date menu causes disappointment and 
 
 ### Can I take orders without paying commission?
 Yes, with a direct ordering system on your own site, paying only payment processing fees.
+
+### What makes a good restaurant website design?
+A big, appetising photo, the menu as real text, hours and location at a glance, and clear buttons to book or order, all working smoothly on a phone.
+

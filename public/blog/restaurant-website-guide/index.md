@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/restaurant-website-guide/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
 
 > What every restaurant website needs: a readable menu, online reservations and ordering, great photos, hours, location and the local SEO to be found.
 
@@ -97,6 +97,32 @@ Nearly all restaurant browsing is on phones. Design for a thumb, test on mobile 
 
 If you supply equipment or cater commercially, a catalog-style site works well. IB Refrigeration, for example, presents display counters, food carts and commercial kitchen equipment as a browsable product range.
 
+## Restaurant website design: layout that works
+
+Most diners make up their mind in a few seconds on a phone. A simple layout gets them to a booking or an order fastest:
+
+1. **A full-width photo** of your best dish or your dining room, with your name and one line about your food.
+2. **Two buttons right away:** "Book a table" and "Order online" or "View menu".
+3. **Today's hours and address,** with a tap-to-open map.
+4. **The menu,** or a short highlights section linking to it.
+5. **A few reviews** or press quotes.
+6. **Private dining, events and gift vouchers.**
+7. **A footer** repeating hours, address, phone and social links.
+
+Keep the design in line with the room. A fine-dining restaurant can use more white space and elegant type. A street-food spot can be bold and colourful. Either way, the buttons and the menu should never be hard to find.
+
+## Template or custom design?
+
+Website builders and restaurant platforms offer templates that can get you online quickly, and many include menus and booking widgets. They suit a single site that needs the basics. A custom design makes sense when you have several locations, your own ordering system, events and private dining to sell, or a brand you want to stand out from the restaurant down the road. Compare the trade-offs in custom website vs Wix and Squarespace (/blog/custom-website-vs-wix-squarespace/).
+
+## Several locations
+
+If you have more than one site, give each its own page with its own menu (if it differs), hours, address, phone, booking link and photos. Link each page to its own Google Business Profile. That's how each location shows up for "restaurants near me" in its own area.
+
+## Measure what the site brings in
+
+Check monthly how many bookings and direct orders come from your website, and which searches bring visitors in Google Search Console. If people search for dishes or occasions you're known for, such as "brunch [area]" or "birthday dinner [area]", add a page or section for them.
+
 ## Frequently asked questions
 
 ### Do restaurants still need a website with Instagram and delivery apps?
@@ -107,6 +133,9 @@ Whenever dishes or prices change. An out-of-date menu causes disappointment and 
 
 ### Can I take orders without paying commission?
 Yes, with a direct ordering system on your own site, paying only payment processing fees.
+
+### What makes a good restaurant website design?
+A big, appetising photo, the menu as real text, hours and location at a glance, and clear buttons to book or order, all working smoothly on a phone.
 
 ---
 

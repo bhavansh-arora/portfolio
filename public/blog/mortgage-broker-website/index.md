@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/mortgage-broker-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
 
 > What a mortgage broker website needs to generate enquiries: trust signals, calculators, service pages for each borrower type, reviews and compliant content.
 
@@ -99,6 +99,30 @@ Financial promotions are regulated.
 
 Financial sites don't need to be dull. A warm, premium design with clear typography stands out against competitors' generic templates (/templates/) and signals competence.
 
+## Mortgage broker website design: the homepage
+
+Borrowers compare several brokers in one sitting, so the homepage has to earn trust in seconds:
+
+1. **A headline in plain words** about who you help and where, such as first-time buyers and home movers in your town.
+2. **Your review rating** and a short client quote.
+3. **Two clear actions:** "Book a free call" and a calculator.
+4. **The borrower types you help,** each linking to its own page.
+5. **How it works** in three or four steps.
+6. **The advisers,** with photos and a line about each.
+7. **Your fee and regulatory details,** in line with your regulator's rules.
+
+## Template or custom design?
+
+Templates built for brokers can get you online quickly, but many brokers use the same few, and they can make you look like everyone else. A custom design lets you show the people behind the firm, build the calculators and borrower pages you need, and keep the site fast. Compare options in custom website vs Wix and Squarespace (/blog/custom-website-vs-wix-squarespace/).
+
+## Follow up fast
+
+Mortgage enquiries are time-sensitive, especially when someone has found a property. Send form enquiries and calculator leads to your phone straight away, reply the same day, and let people book a call slot themselves so they don't wait for a callback.
+
+## Measure what works
+
+Track enquiries by page, so you know which borrower pages and calculators bring clients. In Google Search Console, check which searches bring visitors, and write new guides around the questions borrowers ask most.
+
 ## Frequently asked questions
 
 ### Do calculators need to be exact?
@@ -109,6 +133,9 @@ Only if you can keep them current and compliant. Many prefer to explain that rat
 
 ### What converts best on a broker website?
 Strong reviews, a useful calculator and an easy way to book a free call.
+
+### What should a mortgage broker website include?
+Reviews and credentials near the top, calculators, a page for each borrower type, a clear explanation of fees and process, compliant risk warnings and several easy ways to get in touch.
 
 ---
 

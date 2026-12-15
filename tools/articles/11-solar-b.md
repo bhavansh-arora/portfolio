@@ -152,6 +152,7 @@ desc: How solar companies can build location pages that rank in every town they 
 cat: solar
 kw: solar service area pages, location pages solar, solar local landing pages, solar installer near me
 takeaways: One strong page per priority area beats dozens of near-duplicates | Each page needs genuinely local content: projects, reviews, conditions and incentives | Link area pages to service pages and case studies | Start with the five to ten areas that matter most
+updated: 2026-12-15
 ---
 If you install solar across twenty towns but your website only mentions your head office, you're competing for one town's searches. Service area pages fix that, when they're done properly. Done lazily (the same paragraph with the town name swapped) they can drag your whole site down.
 
@@ -247,6 +248,35 @@ These solar sites make their service region unmistakable:
 
 For the broader approach, see [how to create local landing pages that rank](/blog/local-landing-pages/).
 
+## Gather local content as you work
+
+The hardest part of good area pages is having something real to say. Build a habit that collects it as you go:
+
+- Take photos at every install, including the roof before and after, the inverter and the finished system.
+- Note the system size and the town.
+- Ask each customer for a review that mentions their town.
+- Record common roof types, planning questions and network approval issues by area.
+
+After a few months you'll have enough to write pages that no competitor can copy.
+
+## Measure each area page
+
+Check how each page performs so you know where to put effort:
+
+- In Google Search Console, filter Performance by page to see impressions, clicks and the searches that bring visitors.
+- Track quote requests from each area page, for example with a hidden field that records the page the form was sent from.
+- Compare enquiries by area with where you actually want work.
+
+Improve pages that get impressions but few clicks by rewriting titles and descriptions. Expand pages that get clicks but few quotes with more local proof and a clearer call to action.
+
+## Common mistakes
+
+- Creating dozens of pages at once with the same text.
+- Using stock photos of houses that look nothing like the area.
+- Listing towns in the footer instead of building useful pages.
+- Forgetting to link area pages from service pages and case studies.
+- Leaving pages untouched for years.
+
 ## Frequently asked questions
 
 ### Can I create pages for towns where I haven't installed yet?
@@ -257,6 +287,9 @@ Near-duplicates can. Unique, useful pages won't.
 
 ### Do I need a physical office in each area?
 No. Service area pages are designed for businesses that travel to customers.
+
+### How long should a solar service area page be?
+Long enough to be genuinely useful for that area, often 500 to 900 words. Local projects, reviews and conditions matter more than word count.
 
 === solar-website-trust-signals
 title: Trust Signals Every Solar Website Needs

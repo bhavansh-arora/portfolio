@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/tradesperson-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
 
 > What plumbers, electricians, roofers, builders and other trades need from a website to win more local jobs: trust, proof, service pages and easy contact.
 
@@ -63,7 +63,7 @@ A page for each key town or district you cover, with local jobs and reviews. See
 
 ## Pricing
 
-You don't need a full price list. Even a guide ("boiler service from £80", "callout fee £60") builds trust and filters time-wasters.
+You don't need a full price list. Even a guide, such as a starting price for your most common jobs, builds trust and filters time-wasters.
 
 ## Local SEO
 
@@ -94,16 +94,48 @@ Full plan in our local SEO guide (/blog/local-seo-guide/).
 
 If you also do commercial contracts, add a separate page with relevant accreditations, insurance levels and case studies. Business buyers look for different proof.
 
+## Answer the questions customers ask before they call
+
+Most trade enquiries come with the same questions. Answer them on your service pages and you'll get better calls:
+
+- Do you charge a callout fee, and is it taken off the job?
+- How soon can you come out?
+- Do you give fixed quotes or charge by the hour?
+- Are you insured, and do you guarantee your work?
+- Do you clean up afterwards?
+
+A short FAQ on each service page also gives Google more to match against people's searches.
+
+## Show the job, not just the result
+
+Customers want to see how you work as well as the finished job. A few photos from each stage, such as the problem, the work in progress and the tidy result, show care and skill. Add one line on what you did and where. Over time this builds a portfolio that convinces new customers in your area.
+
+## Follow up every enquiry quickly
+
+Many people contact two or three trades at once and go with whoever replies first. Set up the website so you can respond fast:
+
+- Send form enquiries to your phone straight away.
+- Use an auto-reply that says when you'll call back.
+- Let customers upload photos of the problem, so you can quote or plan before you visit.
+- Keep a simple list of every enquiry and whether it became a job.
+
+## Track where your work comes from
+
+Ask every new customer how they found you, and note it. Compare website calls and forms with work from directories and referrals. If the website brings in good jobs, give it more attention, such as new service pages or more area pages. If it doesn't, check what people search for in Google Search Console and improve the pages that should be ranking.
+
 ## Frequently asked questions
 
 ### Do I need a website if I get work from Facebook and word of mouth?
 A website makes you findable on Google, gives new customers confidence and works when referrals slow down.
 
 ### How much should a trades website cost?
-A solid lead-generating site typically costs $1,500 to $5,000. See how much a website costs (/blog/how-much-does-a-website-cost-small-business/).
+Costs vary a lot with the number of pages and features. See how much a website costs (/blog/how-much-does-a-website-cost-small-business/) for a full breakdown.
 
 ### What's the most important feature?
 A phone number people can tap, followed closely by reviews.
+
+### Should a trades website show prices?
+A guide helps, such as a callout fee or "from" prices for common jobs, as long as you explain what changes the final price. It filters out poor-fit enquiries and builds trust.
 
 ---
 

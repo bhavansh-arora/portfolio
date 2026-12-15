@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/interior-designer-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
 
 > How to build an interior design website that attracts the right clients: curated project pages, a clear process, pricing signals and a qualifying enquiry form.
 
@@ -101,6 +101,29 @@ If you sell furniture or homewares, a catalog with filters and checkout can sit 
 
 Atelier Interiors, our portfolio-first interior design site with a lead-qualifying enquiry form, is available on the templates page (/templates/).
 
+## Interior design website ideas that win enquiries
+
+Beyond the portfolio, a few ideas help an interior design website stand out and bring in the right clients:
+
+- **A style quiz or "find your style" page** that ends with a consultation offer.
+- **Room-by-room pages,** such as kitchens, living rooms or primary suites, each showing relevant projects.
+- **Before-and-after sliders** on project pages.
+- **A "what it costs to work with us" page** that explains fee structures without needing exact prices.
+- **Neighbourhood pages** for areas where you've completed several projects.
+- **A journal** answering questions clients ask, such as how long a renovation takes or how to choose a sofa fabric.
+
+## Examples of what strong sites do
+
+When you look at interior design websites you admire, you'll notice the same patterns: one hero image rather than a busy slider, project pages with a short story and many photos, a clear services page, and an enquiry form that asks about budget and timeline. Use those patterns, but make the words and the look your own. Clients hire you for your taste, so a site that looks like everyone else's works against you.
+
+## Template or custom?
+
+A template can be a good start if you're new and need a portfolio online quickly. Choose one with large images, clean type and room for project stories. As your studio grows, a custom site lets you shape the experience around your style, add features like room-by-room filtering, and build SEO pages for the areas you serve. See Squarespace vs custom websites (/blog/squarespace-vs-custom-for-photographers/) for the same trade-off from a photographer's point of view.
+
+## Keep the portfolio fresh
+
+Add each new project as soon as it's photographed, and retire older work that no longer shows your current style. Fresh projects give Google new pages to index and give returning visitors something new to see.
+
 ## Frequently asked questions
 
 ### How many projects should I show?
@@ -111,6 +134,9 @@ A starting point or typical range helps attract clients with realistic budgets.
 
 ### Do I need professional photography?
 Yes. Interior photography is a specialism, and it's the single best investment for your portfolio.
+
+### What should an interior design website include?
+A strong hero image, five to ten project pages with stories, a clear services and process page, pricing signals, an about page with your photo, and a qualifying enquiry form.
 
 ---
 

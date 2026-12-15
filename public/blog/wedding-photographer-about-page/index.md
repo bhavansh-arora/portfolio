@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/wedding-photographer-about-page/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmakers · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Photographers & Filmmakers · 4 min read
 
 > How to write an about page for a wedding photography or videography business that shows your personality, builds trust and leads couples to enquire.
 
@@ -83,6 +83,32 @@ Three steps from enquiry to gallery remove uncertainty:
 - Third-person bios for a one-person business
 - No call to action (/blog/call-to-action-examples/)
 
+## Where your about page appears
+
+Couples rarely land on your about page first. They usually arrive from a gallery, a blog post or Instagram, then click "About" to decide whether they like you. So make sure it's easy to reach:
+
+- Link to it from the main menu with a clear label, such as "About" or "Meet [your name]".
+- Add a short version of it, with a photo and two or three lines, on your homepage.
+- Link to it from the end of your blog posts and galleries.
+- Use the same friendly photo on your Google Business Profile and social accounts, so couples recognise you.
+
+## Update it as you grow
+
+An about page written in your first year often undersells you three years later. Review it every season:
+
+- Add new features, awards or press mentions.
+- Swap in recent photos of you working.
+- Update the number of weddings or years in business.
+- Replace older couple quotes with newer ones that describe what you're like on the day.
+
+## Tie it to your enquiry form
+
+The end of your about page is where many couples decide to get in touch. Link straight to your enquiry form (/blog/wedding-inquiry-form/) and keep that form short and friendly. If you offer packages, link to your pricing page (/blog/wedding-photography-pricing-page/) too, so couples can check you're within budget before they write.
+
+## Test it with a real couple
+
+Ask a recently married couple to read your about page and tell you, in one sentence, what you're like. If their answer matches how you want to be seen, the page is working. If not, rewrite the parts that gave the wrong impression.
+
 ## Frequently asked questions
 
 ### How long should a photographer's about page be?
@@ -93,6 +119,9 @@ If it's part of how you connect with your ideal couples, yes. Share what feels n
 
 ### Should I include a video?
 A 60-second hello filmed in good light can be more persuasive than any amount of text.
+
+### Should my about page mention prices?
+Keep prices on your pricing or packages page, and link to it from the end of your about page. Couples who like you will want to check you're within budget next.
 
 ---
 

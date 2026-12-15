@@ -372,6 +372,7 @@ desc: How to build a salon or spa website that fills your appointment book: onli
 cat: local
 kw: salon website, spa website design, hair salon website, beauty salon website guide
 takeaways: Online booking is the most important feature; put it one tap away | A clear service menu with prices reduces calls and no-shows | Photos of real work and your space sell better than stock images | A Google Business Profile with reviews brings in new local clients
+updated: 2026-12-15
 ---
 For a salon or spa, a website has a simple job: get people booked. Clients decide fast, usually on their phone, often late in the evening when you're closed. If booking takes more than a couple of taps, they'll book somewhere else.
 
@@ -458,6 +459,41 @@ If you serve more than one language community, offer both. If you have several b
 
 If you'd like to launch quickly, a professionally designed site you can rebrand is an option. We sell a small number, including salon, barbershop and beauty designs, on our [templates page](/templates/).
 
+## Turn first visits into regulars
+
+Most salon revenue comes from returning clients, and your website can help bring them back:
+
+- **Rebooking reminders:** link your booking system's reminders to the right service, such as a colour refresh every few weeks.
+- **A simple loyalty or referral offer,** explained on its own page.
+- **Aftercare pages** for colour, lashes, nails and treatments, which clients can find again at home and which often rank in search.
+- **Gift cards** that are easy to buy online, especially before holidays.
+
+## Write treatment pages people search for
+
+Clients search by treatment and place, such as "balayage near me" or "gel nails [town]". A short page for each popular treatment gives Google something specific to show:
+
+1. What the treatment is and who it suits.
+2. How long it takes and how long it lasts.
+3. The price or "from" price.
+4. Photos of your own results.
+5. Aftercare tips.
+6. A booking button for that exact service.
+
+Keep each page useful on its own, and avoid copying the same text across treatments.
+
+## Reduce no-shows through the website
+
+No-shows cost salons real money. Your site can set expectations before the booking:
+
+- Show your cancellation and deposit policy in plain words near the booking button.
+- Send automatic reminders from your booking system.
+- Explain patch test requirements clearly so appointments aren't wasted.
+- Make it easy to reschedule online instead of simply not turning up.
+
+## Check what's working
+
+Look at your booking system's reports to see which services are booked online, and at Google Search Console to see which searches bring visitors. Put more effort into the treatments that people search for and book.
+
 ## Frequently asked questions
 
 ### Which booking system should I use?
@@ -468,3 +504,7 @@ Yes. "From" prices are fine where services vary.
 
 ### Do I need a website if I have Instagram and a booking app?
 A website gives you a home that you control, ranks on Google, and brings everything (services, team, booking, reviews) together.
+
+### How can a salon website reduce no-shows?
+Show your cancellation and deposit policy near the booking button, take a deposit or card details where your booking system allows it, and send automatic reminders. Online rescheduling helps clients move a slot instead of missing it.
+
