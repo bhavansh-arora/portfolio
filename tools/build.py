@@ -1182,7 +1182,7 @@ def build_blog():
 <section class="section" style="padding-top:0"><div class="wrap">{cat_chips(key)}<div class="bgrid">{''.join(blog_card(a) for a in arts)}</div></div></section>
 {cta_block(proof=key in ('photographers', 'design', 'strategy', 'local', 'seo'))}"""
         items = [{"@type": "ListItem", "position": i + 1, "url": f"{BASE}/blog/{a['slug']}/", "name": a["title"]} for i, a in enumerate(arts)]
-        page(path, body, title=f"{c['name']}: Guides & Articles", desc=f"{c['desc']} {len(arts)} free, practical guides from Code Bunny."[:158], schema=[crumbs_schema(trail), {"@type": "CollectionPage", "name": c["name"], "mainEntity": {"@type": "ItemList", "itemListElement": items}}], active="/blog/")
+        page(path, body, title=f"{c['name']}: Guides & Articles", desc=f"{c['desc']} {len(arts)} free, practical guides from Code Bunny."[:158], schema=[crumbs_schema(trail), {"@type": "CollectionPage", "name": c["name"], "mainEntity": {"@type": "ItemList", "itemListElement": items}}], active="/blog/", noindex=True)  # thin topic lists: kept for visitors, left out of Google (Dec 15)
 
     # index
     feat = ARTICLES[0]
