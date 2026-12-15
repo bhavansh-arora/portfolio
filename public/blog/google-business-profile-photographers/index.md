@@ -16,6 +16,10 @@ Search "wedding photographer near me" and the first thing you see is a map with 
 
 It's free and takes about an hour to do properly.
 
+## How do I get my wedding photography business to show up on Google Maps?
+
+Google ranks local businesses on relevance, distance and prominence, so pick the right categories, list your services and set accurate service areas. Then keep adding photos, collect reviews from your couples, and link your profile to a strong website.
+
 ## Step 1: create or claim your profile
 
 Go to google.com/business (https://www.google.com/business/). Search for your business name first; a listing may already exist. Create or claim it, then verify (usually by video or postcard).

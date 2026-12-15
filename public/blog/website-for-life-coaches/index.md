@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/website-for-life-coaches/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3 min read
+Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 4 min read
 
 > A step-by-step guide to building a life coach website that builds trust, explains your offer clearly and turns visitors into booked discovery calls.
 
@@ -15,6 +15,10 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3
 People don't hire a life coach the way they buy a product. They hire someone they trust with the parts of their life that aren't working. Your website has to earn that trust quickly, then make the next step (a free call) feel safe and easy.
 
 We've built coaching sites for life, executive, wellness, career and relationship coaches (/industries/coaches/) in five countries. This is what the ones that book calls have in common.
+
+## What do the best life coach websites have in common?
+
+The best coaching websites are built around one action, booking a free discovery call, repeated across the whole site. Before you design anything else, decide what that call is called, how long it is and how people book it.
 
 ## Start with one goal
 

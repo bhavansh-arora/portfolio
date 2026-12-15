@@ -9,6 +9,10 @@ People don't hire a life coach the way they buy a product. They hire someone the
 
 We've built coaching sites for life, executive, wellness, career and relationship [coaches](/industries/coaches/) in five countries. This is what the ones that book calls have in common.
 
+## What do the best life coach websites have in common?
+
+The best coaching websites are built around one action, booking a free discovery call, repeated across the whole site. Before you design anything else, decide what that call is called, how long it is and how people book it.
+
 ## Start with one goal
 
 Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One [call to action](/blog/call-to-action-examples/), repeated consistently.

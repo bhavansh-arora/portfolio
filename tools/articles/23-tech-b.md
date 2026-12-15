@@ -8,6 +8,10 @@ takeaways: Shopify is the quickest route for most small stores; custom suits unu
 ---
 Selling online has never been more [accessible](/blog/website-accessibility-basics/), and the choices have never been more confusing. Shopify, WooCommerce, [Squarespace](/blog/custom-website-vs-wix-squarespace/), custom builds. The right answer depends on what you sell, how many products you have and how much control you need.
 
+## Should I use Shopify or get a custom e-commerce website built?
+
+For most small stores, Shopify is the quicker start: it costs $29 to $299+ a month plus apps, and hosting and maintenance are handled for you. A custom build takes longer to set up, but you get unlimited flexibility, pay only for hosting each month, and avoid Shopify's transaction fees.
+
 ## Step 1: choose a platform
 
 | | Shopify | WooCommerce | Custom build |

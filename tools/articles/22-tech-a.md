@@ -136,6 +136,10 @@ Every small business has tasks that are done the same way, over and over: copyin
 
 Automation hands those tasks to software. Here are fifteen that pay back quickly.
 
+## Which business tasks should I automate first?
+
+Start with lead response, like instant replies to new enquiries and alerts for new leads, because it usually has the biggest impact on revenue. Then automate booking reminders, invoices and payment reminders one task at a time, watching each one for a week before you move on.
+
 ## Leads and sales
 
 ### 1. Instant enquiry replies
@@ -278,6 +282,10 @@ takeaways: Almost every business needs a website first | Build an app when custo
 
 Here's how to decide.
 
+## Should I build an app or a website for my business?
+
+Start with a website: it's how new customers find you on Google, it needs no download, and it's where people go to check you're legitimate. An app only makes sense once customers will open it at least weekly, for things like repeat ordering, bookings with accounts or on-demand services.
+
 ## What each is best at
 
 | | Website | Mobile app |
@@ -397,6 +405,10 @@ kw: mobile app cost, how much does an app cost, react native app cost, app devel
 takeaways: Start with a focused MVP and grow it with real user feedback | Features, design, backend and integrations drive cost more than screen count | React Native lets one codebase serve iOS and Android | Plan for ongoing maintenance from day one; apps need regular updates
 ---
 App pricing is confusing because "an app" can mean a simple [booking tool](/blog/online-booking-for-small-business/) or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
+
+## How much does it cost to build a React Native app in 2026?
+
+A simple React Native app (an MVP with a few screens) typically costs $15,000 to $40,000 and takes 6 to 12 weeks, while an app with accounts, payments and an admin panel runs $40,000 to $100,000 over 3 to 6 months. Prices vary a lot by region: a senior studio in a lower-cost country can often build the same quality for less than a large agency in a major city.
 
 ## Typical ranges
 

@@ -265,6 +265,10 @@ A stranger lands on your website. They don't know you, can't see your premises a
 
 Trust signals are those reasons. Here are twenty, grouped by type.
 
+## Which trust signals matter most when you're shopping on an unfamiliar website?
+
+Real reviews with a star rating, a clear guarantee or returns promise, and a secure checkout matter most when someone doesn't know your business yet. Show your rating and top accreditation near the top of the page, put a testimonial and your guarantee beside every button, and place security badges at checkout.
+
 ## Proof from others
 
 ### 1. Reviews and ratings
@@ -411,6 +415,10 @@ takeaways: Every extra field reduces completions; ask only what you need | Label
 The contact form is where interest becomes a lead. It's also where a surprising number of websites lose people: too many fields, vague buttons, forms that don't work on phones, or submissions that vanish into a spam folder.
 
 These fifteen practices fix most of it.
+
+## What fields should my contact form have?
+
+Just three: name, email (or phone) and a message. Only add a field if you'll genuinely use the answer to reply better, and mark anything extra as optional.
 
 ## 1. Ask for less
 

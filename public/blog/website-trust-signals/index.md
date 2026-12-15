@@ -16,6 +16,10 @@ A stranger lands on your website. They don't know you, can't see your premises a
 
 Trust signals are those reasons. Here are twenty, grouped by type.
 
+## Which trust signals matter most when you're shopping on an unfamiliar website?
+
+Real reviews with a star rating, a clear guarantee or returns promise, and a secure checkout matter most when someone doesn't know your business yet. Show your rating and top accreditation near the top of the page, put a testimonial and your guarantee beside every button, and place security badges at checkout.
+
 ## Proof from others
 
 ### 1. Reviews and ratings

@@ -147,6 +147,10 @@ updated: 2026-12-12
 ---
 An education website serves several audiences at once: parents comparing options, students checking what they'll learn, schools or employers looking for a provider, and existing families looking for dates and forms. The best ones give each group a short, obvious path.
 
+## What should a school or academy website include?
+
+A school or academy website needs a clear promise at the top, a page for each programme, and a simple way to enrol and pay. It also needs trust signals like teacher qualifications, results and real class photos, separate paths for parents, students and schools, and practical details like term dates, timetables and location.
+
 ## Start with a clear promise
 
 Who do you teach and what do they gain?

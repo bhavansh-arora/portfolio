@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/react-native-app-cost/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 3 min read
+Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 4 min read
 
 > Realistic mobile app development costs in 2026, what drives the price, how React Native reduces it, ongoing costs and how to budget for an MVP.
 
@@ -13,6 +13,10 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 
 - Plan for ongoing maintenance from day one; apps need regular updates
 
 App pricing is confusing because "an app" can mean a simple booking tool (/blog/online-booking-for-small-business/) or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
+
+## How much does it cost to build a React Native app in 2026?
+
+A simple React Native app (an MVP with a few screens) typically costs $15,000 to $40,000 and takes 6 to 12 weeks, while an app with accounts, payments and an admin panel runs $40,000 to $100,000 over 3 to 6 months. Prices vary a lot by region: a senior studio in a lower-cost country can often build the same quality for less than a large agency in a major city.
 
 ## Typical ranges
 

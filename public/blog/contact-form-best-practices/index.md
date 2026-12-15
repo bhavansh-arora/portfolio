@@ -16,6 +16,10 @@ The contact form is where interest becomes a lead. It's also where a surprising 
 
 These fifteen practices fix most of it.
 
+## What fields should my contact form have?
+
+Just three: name, email (or phone) and a message. Only add a field if you'll genuinely use the answer to reply better, and mark anything extra as optional.
+
 ## 1. Ask for less
 
 Start with the minimum: name, email (or phone) and message. Add fields only if you'll genuinely use the answer to respond better.

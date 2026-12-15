@@ -16,6 +16,10 @@ A surprising number of businesses don't own their own website. They find out whe
 
 It's avoidable. Here's what "owning your website" really means and how to check where you stand.
 
+## Do I actually own my website?
+
+Only if the domain, hosting, code and design, and content are all in accounts you control, with your name or company as the registrant. If your web designer registered any of them in their own account, you're relying on their goodwill, so check where each one sits and move it into your name.
+
 ## The four things you need to own
 
 ### 1. The domain name

@@ -805,6 +805,10 @@ A surprising number of businesses don't own their own website. They find out whe
 
 It's avoidable. Here's what "owning your website" really means and how to check where you stand.
 
+## Do I actually own my website?
+
+Only if the domain, hosting, code and design, and content are all in accounts you control, with your name or company as the registrant. If your web designer registered any of them in their own account, you're relying on their goodwill, so check where each one sits and move it into your name.
+
 ## The four things you need to own
 
 ### 1. The domain name
@@ -1340,6 +1344,10 @@ Key takeaways:
 People don't hire a life coach the way they buy a product. They hire someone they trust with the parts of their life that aren't working. Your website has to earn that trust quickly, then make the next step (a free call) feel safe and easy.
 
 We've built coaching sites for life, executive, wellness, career and relationship coaches (/industries/coaches/) in five countries. This is what the ones that book calls have in common.
+
+## What do the best life coach websites have in common?
+
+The best coaching websites are built around one action, booking a free discovery call, repeated across the whole site. Before you design anything else, decide what that call is called, how long it is and how people book it.
 
 ## Start with one goal
 
@@ -3849,6 +3857,10 @@ Key takeaways:
 Search "wedding photographer near me" and the first thing you see is a map with three businesses. Those results come from Google Business Profiles, not websites. If you haven't set yours up, or set it up once and forgot it, you're invisible in the most valuable spot on the page.
 
 It's free and takes about an hour to do properly.
+
+## How do I get my wedding photography business to show up on Google Maps?
+
+Google ranks local businesses on relevance, distance and prominence, so pick the right categories, list your services and set accurate service areas. Then keep adding photos, collect reviews from your couples, and link your profile to a strong website.
 
 ## Step 1: create or claim your profile
 
@@ -7919,6 +7931,10 @@ Key takeaways:
 
 An education website serves several audiences at once: parents comparing options, students checking what they'll learn, schools or employers looking for a provider, and existing families looking for dates and forms. The best ones give each group a short, obvious path.
 
+## What should a school or academy website include?
+
+A school or academy website needs a clear promise at the top, a page for each programme, and a simple way to enrol and pay. It also needs trust signals like teacher qualifications, results and real class photos, separate paths for parents, students and schools, and practical details like term dates, timetables and location.
+
 ## Start with a clear promise
 
 Who do you teach and what do they gain?
@@ -10964,6 +10980,10 @@ A stranger lands on your website. They don't know you, can't see your premises a
 
 Trust signals are those reasons. Here are twenty, grouped by type.
 
+## Which trust signals matter most when you're shopping on an unfamiliar website?
+
+Real reviews with a star rating, a clear guarantee or returns promise, and a secure checkout matter most when someone doesn't know your business yet. Show your rating and top accreditation near the top of the page, put a testimonial and your guarantee beside every button, and place security badges at checkout.
+
 ## Proof from others
 
 ### 1. Reviews and ratings
@@ -11115,6 +11135,10 @@ Key takeaways:
 The contact form is where interest becomes a lead. It's also where a surprising number of websites lose people: too many fields, vague buttons, forms that don't work on phones, or submissions that vanish into a spam folder.
 
 These fifteen practices fix most of it.
+
+## What fields should my contact form have?
+
+Just three: name, email (or phone) and a message. Only add a field if you'll genuinely use the answer to reply better, and mark anything extra as optional.
 
 ## 1. Ask for less
 
@@ -11523,6 +11547,10 @@ Every small business has tasks that are done the same way, over and over: copyin
 
 Automation hands those tasks to software. Here are fifteen that pay back quickly.
 
+## Which business tasks should I automate first?
+
+Start with lead response, like instant replies to new enquiries and alerts for new leads, because it usually has the biggest impact on revenue. Then automate booking reminders, invoices and payment reminders one task at a time, watching each one for a week before you move on.
+
 ## Leads and sales
 
 ### 1. Instant enquiry replies
@@ -11668,6 +11696,10 @@ Key takeaways:
 
 Here's how to decide.
 
+## Should I build an app or a website for my business?
+
+Start with a website: it's how new customers find you on Google, it needs no download, and it's where people go to check you're legitimate. An app only makes sense once customers will open it at least weekly, for things like repeat ordering, bookings with accounts or on-demand services.
+
 ## What each is best at
 
 | | Website | Mobile app |
@@ -11790,6 +11822,10 @@ Key takeaways:
 - Plan for ongoing maintenance from day one; apps need regular updates
 
 App pricing is confusing because "an app" can mean a simple booking tool (/blog/online-booking-for-small-business/) or the next ride-sharing platform. The useful question isn't "how much does an app cost?" but "how much does *this* app cost, and what's the smallest version worth building first?"
+
+## How much does it cost to build a React Native app in 2026?
+
+A simple React Native app (an MVP with a few screens) typically costs $15,000 to $40,000 and takes 6 to 12 weeks, while an app with accounts, payments and an admin panel runs $40,000 to $100,000 over 3 to 6 months. Prices vary a lot by region: a senior studio in a lower-cost country can often build the same quality for less than a large agency in a major city.
 
 ## Typical ranges
 
@@ -11937,6 +11973,10 @@ Key takeaways:
 - Plan for shipping, tax, returns and SEO before launch
 
 Selling online has never been more accessible (/blog/website-accessibility-basics/), and the choices have never been more confusing. Shopify, WooCommerce, Squarespace (/blog/custom-website-vs-wix-squarespace/), custom builds. The right answer depends on what you sell, how many products you have and how much control you need.
+
+## Should I use Shopify or get a custom e-commerce website built?
+
+For most small stores, Shopify is the quicker start: it costs $29 to $299+ a month plus apps, and hosting and maintenance are handled for you. A custom build takes longer to set up, but you get unlimited flexibility, pay only for hosting each month, and avoid Shopify's transaction fees.
 
 ## Step 1: choose a platform
 
@@ -12679,7 +12719,9 @@ Every coach reaches the point where the free template isn't good enough any more
 
 We design websites for coaches (/industries/coaches/), and we've built eleven live coaching sites. Here's an honest breakdown of the options and what each one gets you.
 
-## The short answer
+## How much does a coaching website cost in 2026?
+
+Anywhere from $0 upfront on a DIY builder or Kajabi, where you pay a monthly plan instead, to about $500 to $2,500 with a freelancer and a template. A custom design from a small studio is roughly $700 to $8,000, and branding agencies start around $8,000.
 
 | Option | Typical upfront cost | Ongoing cost | Best for |
 |---|---|---|---|

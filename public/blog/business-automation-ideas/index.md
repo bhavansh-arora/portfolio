@@ -16,6 +16,10 @@ Every small business has tasks that are done the same way, over and over: copyin
 
 Automation hands those tasks to software. Here are fifteen that pay back quickly.
 
+## Which business tasks should I automate first?
+
+Start with lead response, like instant replies to new enquiries and alerts for new leads, because it usually has the biggest impact on revenue. Then automate booking reminders, invoices and payment reminders one task at a time, watching each one for a week before you move on.
+
 ## Leads and sales
 
 ### 1. Instant enquiry replies

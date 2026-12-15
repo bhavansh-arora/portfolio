@@ -16,6 +16,10 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 
 
 Here's how to decide.
 
+## Should I build an app or a website for my business?
+
+Start with a website: it's how new customers find you on Google, it needs no download, and it's where people go to check you're legitimate. An app only makes sense once customers will open it at least weekly, for things like repeat ordering, bookings with accounts or on-demand services.
+
 ## What each is best at
 
 | | Website | Mobile app |
