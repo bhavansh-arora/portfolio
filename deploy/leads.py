@@ -9,6 +9,8 @@ ever lost.
 Runs in its own small Docker container next to Caddy (see deploy/server-deploy.sh). Standard
 library only. Files, all in DATA (default /data, i.e. /opt/portfolio-leads on the server):
   leads.jsonl   every enquiry ever received, one JSON object per line (permanent record)
+  subscribers.csv  newsletter sign-ups from the website popup: email, signed up (UTC), page
+                (one row per address; open it in any spreadsheet app)
   outbox/       enquiries not yet emailed (deleted once delivered)
   smtp.env      mail settings, created by you on the server (never committed):
                   SMTP_HOST=smtp.gmail.com
@@ -78,16 +80,37 @@ def smtp_settings():
     return cfg
 
 
+def add_subscriber(lead):
+    """Newsletter sign-ups also go into subscribers.csv (once per address), for easy export later."""
+    f = lead["fields"]
+    email = one_line(f.get("email", ""), 200).lower()
+    if not re.fullmatch(r"[^@\s,\"]+@[^@\s,\"]+\.[^@\s,\"]+", email):
+        return
+    path = os.path.join(DATA, "subscribers.csv")
+    try:
+        known = {line.split(",", 1)[0] for line in open(path)}
+    except FileNotFoundError:
+        known = set()
+        with open(path, "w") as out:
+            out.write("email,signed_up_utc,page\n")
+    if email in known:
+        return
+    page = one_line(f.get("source", ""), 200).replace(",", " ").replace('"', "")
+    with open(path, "a") as out:
+        out.write(f"{email},{lead['received']},{page}\n")
+
+
 def one_line(s, n=200):
     return re.sub(r"[\r\n\t]+", " ", str(s)).strip()[:n]
 
 
 def build_email(lead, cfg):
     f = lead["fields"]
-    kind = "Free preview request" if "preview" in f.get("request", "").lower() else "New project enquiry"
-    who = one_line(f.get("business") or f.get("name") or "website visitor", 80)
+    req = f.get("request", "").lower()
+    kind = "Newsletter sign-up" if "newsletter" in req else "Free preview request" if "preview" in req else "New project enquiry"
+    who = one_line(f.get("business") or f.get("name") or f.get("email") or "website visitor", 80)
     msg = EmailMessage()
-    msg["Subject"] = f"🐇 {kind} — {who}"
+    msg["Subject"] = f"{'📬' if kind == 'Newsletter sign-up' else '🐇'} {kind} — {who}"
     msg["From"] = formataddr(("Code Bunny website", cfg["SMTP_USER"]))
     msg["To"] = cfg["MAIL_TO"]
     email = one_line(f.get("email", ""), 120)
@@ -214,6 +237,11 @@ class Handler(BaseHTTPRequestHandler):
             with open(tmp, "w") as f:
                 f.write(line); f.flush(); os.fsync(f.fileno())
             os.replace(tmp, os.path.join(OUTBOX, f"{lead['received'][:19].replace(':', '')}-{lead['id']}.json"))
+            if "newsletter" in fields.get("request", "").lower():
+                try:
+                    add_subscriber(lead)
+                except OSError as e:  # the sign-up is already safe in leads.jsonl
+                    log(f"could not add {lead['id']} to subscribers.csv ({e})")
         log(f"received lead {lead['id']} from {fields.get('email', '?')} ({fields.get('request', '')})")
         WAKE.set()
         self.reply(200, {"ok": True, "id": lead["id"]})

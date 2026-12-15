@@ -240,7 +240,7 @@ def footer():
       <div class="foot-col"><h3>Services</h3><ul>{svc}</ul></div>
       <div class="foot-col"><h3>Industries</h3><ul>{ind}<li><a href="/templates/">Ready-made sites</a></li></ul></div>
       <div class="foot-col"><h3>Studio</h3><ul>
-        <li><a href="/work/">Our work</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
+        <li><a href="/work/">Our work</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/blog/" data-nl-open>Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
         <li><a href="mailto:{SITE['email']}">{SITE['email']}</a></li>
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="{SITE['linkedin']}" target="_blank" rel="noopener me">LinkedIn</a></li>
@@ -256,6 +256,7 @@ def footer():
   </div>
 </footer>
 <a class="wa" href="{WA}" target="_blank" rel="noopener" aria-label="Chat with Code Bunny on WhatsApp">{WA_SVG}</a>
+{newsletter_dialog()}
 <script src="/assets/js/vendor/gsap.min.js" defer></script>
 <script src="/assets/js/vendor/ScrollTrigger.min.js" defer></script>
 <script src="/assets/js/vendor/SplitText.min.js" defer></script>
@@ -265,6 +266,31 @@ def footer():
 </body>
 </html>
 """
+
+
+def newsletter_dialog():
+    """Newsletter sign-up popup on every page. Hidden until site.js opens it (once per visit, after
+    real reading time, never on the enquiry pages). Sign-ups POST to /api/lead like the other forms;
+    deploy/leads.py saves them to subscribers.csv on the server and emails each one to the inbox."""
+    return f"""<div class="nl" id="newsletter" hidden>
+  <div class="nl-scrim" data-nl-close></div>
+  <div class="nl-card" role="dialog" aria-modal="true" aria-labelledby="nl-h" aria-describedby="nl-p">
+    <button class="nl-x" type="button" data-nl-close aria-label="Close">×</button>
+    <span class="eyebrow no-line">The Code Bunny newsletter</span>
+    <h2 class="nl-h" id="nl-h">Get more enquiries <em>from your website.</em></h2>
+    <p class="nl-p" id="nl-p">Short, practical guides for small business owners: what to fix, what to add and what it really costs. Free, straight to your inbox.</p>
+    <form class="nl-form" data-nl-form action="/api/lead" method="POST" novalidate>
+      <label class="sr-only" for="nl-email">Email address</label>
+      <input id="nl-email" name="email" type="email" autocomplete="email" inputmode="email" required placeholder="you@yourbusiness.com">
+      <input type="hidden" name="request" value="Newsletter sign-up">
+      <input type="hidden" name="source" value="">
+      <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+      <button class="btn" type="submit">Subscribe</button>
+    </form>
+    <p class="nl-small">We'll only use your email to send this newsletter. Unsubscribe anytime. <a href="/privacy/">Privacy</a></p>
+    <div class="nl-status" role="status" aria-live="polite"></div>
+  </div>
+</div>"""
 
 
 def page(path, body, **kw):
@@ -1310,8 +1336,8 @@ def home_guides():
 def build_privacy():
     body = phero([("Home", "/"), ("Privacy", "/privacy/")], "Legal", "Privacy <em>policy.</em>", f"Last updated {datetime.date.today().strftime('%B %Y')}. Short and in plain English.") + f"""
 <section class="section" style="padding-top:0"><div class="wrap wrap-narrow prose">
-  <h2>What we collect</h2><p>When you use our contact or free-preview form we collect what you type in: your name, email, business name and, optionally, your phone number, website and message. We don't use tracking cookies on this site.</p>
-  <h2>How we use it</h2><p>Only to reply to your enquiry, prepare your free preview or quote, and deliver work you've asked for. We never sell or rent your information.</p>
+  <h2>What we collect</h2><p>When you use our contact or free-preview form we collect what you type in: your name, email, business name and, optionally, your phone number, website and message. If you sign up for our newsletter, we collect your email address. We don't use tracking cookies on this site.</p>
+  <h2>How we use it</h2><p>Only to reply to your enquiry, prepare your free preview or quote, and deliver work you've asked for. Newsletter emails go only to people who signed up, and every one lets you unsubscribe. We never sell or rent your information.</p>
   <h2>Who processes it</h2><p>Form submissions are received and stored on our own server and emailed to our inbox. Our site is hosted on that same server. Links to WhatsApp open WhatsApp's own service, which has its own privacy policy.</p>
   <h2>Your rights</h2><p>You can ask us to see, correct or delete the information you've sent us at any time. Email <a href="mailto:{SITE['email']}">{SITE['email']}</a>.</p>
 </div></section>"""

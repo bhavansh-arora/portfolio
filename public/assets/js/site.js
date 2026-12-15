@@ -636,6 +636,96 @@
     });
   });
 
+  /* ---------------------------------------------------------------- newsletter popup
+     Opens at most once per visit, only after real reading (half the page scrolled, about to leave on
+     desktop, or 45s on the page), never on the enquiry pages. Closing it keeps it away for 14 days;
+     subscribing keeps it away for good. The footer "Newsletter" link opens it any time. */
+  (function newsletter() {
+    var box = $("#newsletter"); if (!box) return;
+    var card = $(".nl-card", box), form = $("[data-nl-form]", box), input = $("#nl-email", box), status = $(".nl-status", box);
+    var KEY = "cb-nl", last = null, isOpen = false;
+    function get(store, k) { try { return w[store].getItem(k); } catch (e) { return null; } }
+    function set(store, k, v) { try { w[store].setItem(k, v); } catch (e) {} }
+    function blocked() {
+      if (/^\/(free-website-preview|contact)\//.test(location.pathname) || d.title.indexOf("Page not found") === 0) return true;
+      var s = get("localStorage", KEY);
+      if (s === "subscribed") return true;
+      if (s && Date.now() - (+s || 0) < 14 * 864e5) return true;
+      return get("sessionStorage", KEY) === "shown";
+    }
+    function open(manual) {
+      if (isOpen || (!manual && blocked())) return;
+      isOpen = true; last = d.activeElement; set("sessionStorage", KEY, "shown");
+      var src = $('[name="source"]', form); if (src) src.value = location.pathname;
+      box.hidden = false; d.body.classList.add("nl-open");
+      if (lenis) lenis.stop();
+      requestAnimationFrame(function () { requestAnimationFrame(function () { box.classList.add("on"); }); });
+      setTimeout(function () { (form.hidden ? $(".nl-x", box) : input).focus({ preventScroll: true }); }, 60);
+    }
+    function close() {
+      if (!isOpen) return;
+      isOpen = false; box.classList.remove("on"); d.body.classList.remove("nl-open");
+      if (lenis) lenis.start();
+      if (get("localStorage", KEY) !== "subscribed") set("localStorage", KEY, String(Date.now()));
+      setTimeout(function () { if (!isOpen) box.hidden = true; }, reduce ? 0 : 320);
+      if (last && last.focus) last.focus({ preventScroll: true });
+    }
+    $$("[data-nl-close]", box).forEach(function (el) { el.addEventListener("click", close); });
+    $$("[data-nl-open]").forEach(function (el) { el.addEventListener("click", function (e) { e.preventDefault(); open(true); }); });
+    d.addEventListener("keydown", function (e) {
+      if (!isOpen) return;
+      if (e.key === "Escape") { e.preventDefault(); close(); return; }
+      if (e.key !== "Tab") return;
+      var f = $$("button, input:not([type=hidden]):not(.hp), a[href]", card).filter(function (el) { return el.offsetParent !== null; });
+      if (!f.length) return;
+      var first = f[0], lastEl = f[f.length - 1];
+      if (e.shiftKey && d.activeElement === first) { e.preventDefault(); lastEl.focus(); }
+      else if (!e.shiftKey && d.activeElement === lastEl) { e.preventDefault(); first.focus(); }
+    });
+
+    // automatic triggers, armed after 8s so nobody is interrupted the moment they arrive
+    if (!blocked()) {
+      var armed = false;
+      setTimeout(function () { armed = true; }, 8000);
+      setTimeout(function () { if (!d.hidden) open(false); }, 45000);
+      w.addEventListener("scroll", function () {
+        if (!armed || isOpen) return;
+        var max = d.documentElement.scrollHeight - innerHeight;
+        if (max > 600 && w.scrollY / max > 0.5) open(false);
+      }, { passive: true });
+      if (fine) d.addEventListener("mouseout", function (e) {
+        if (armed && !e.relatedTarget && e.clientY <= 0) open(false);
+      });
+    }
+
+    form.addEventListener("submit", function (e) {
+      e.preventDefault();
+      status.className = "nl-status"; status.textContent = "";
+      if (!input.value.trim() || !input.checkValidity()) { status.className = "nl-status err"; status.textContent = "Please enter a valid email address."; input.focus(); return; }
+      if ($('[name="_honey"]', form).value) return;
+      var data = Object.fromEntries(new FormData(form)), btn = $('button[type="submit"]', form), label = btn.innerHTML;
+      data.page = location.href;
+      btn.disabled = true; btn.innerHTML = "Subscribing…";
+      var ctl = w.AbortController ? new AbortController() : null, timer = setTimeout(function () { if (ctl) ctl.abort(); }, 20000);
+      fetch(form.getAttribute("action"), { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data), signal: ctl ? ctl.signal : undefined })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r); })
+        .then(function (j) { if (!j || !j.ok) throw new Error("not ok"); })
+        .then(function () {
+          set("localStorage", KEY, "subscribed");
+          form.hidden = true;
+          status.className = "nl-status ok";
+          status.textContent = "You're in. Thanks for subscribing! The next guide will land in your inbox.";
+          if (w.gtag) w.gtag("event", "sign_up", { method: "newsletter", page: location.pathname });
+          setTimeout(close, 4000);
+        })
+        .catch(function () {
+          status.className = "nl-status err";
+          status.textContent = "Sorry, that didn't go through. Please try again in a moment.";
+        })
+        .finally(function () { clearTimeout(timer); btn.disabled = false; btn.innerHTML = label; });
+    });
+  })();
+
   /* ---------------------------------------------------------------- article: TOC scroll-spy + sticky CTA */
   var toc = $$(".toc a");
   if (toc.length && "IntersectionObserver" in w) {
