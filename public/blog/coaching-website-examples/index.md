@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/coaching-website-examples/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Websites for Coaches · 4 min read
 
 > Eleven real coaching websites across life, executive, wellness and career coaching, with a breakdown of what each one does well and what you can borrow.
 
@@ -88,6 +88,24 @@ A ten-time bodybuilding champion, TV host and author. The site is loud, bold and
 4. **A distinct look.** None of them could be mistaken for a template.
 5. **Speed.** Hand-coded pages that load quickly on a phone.
 
+## What makes a good coaching website
+
+Across these examples, the best coaching websites share a short list of features:
+
+- **A headline about the client:** the problem you solve or the change you create, in their words.
+- **One main action:** usually "Book a free call", repeated at the top, middle and end of each page.
+- **Proof near the action:** testimonials with names, photos and results.
+- **A clear "who it's for":** so the right people stay and the wrong ones move on.
+- **Your face:** a real, recent photo builds trust faster than any graphic.
+- **Simple service pages:** what's included, how it works and what happens next.
+- **Speed on a phone:** many visitors arrive from social media on a mobile.
+
+For the full design process, see our guide to coaching website design (/blog/coaching-website-design/), and for the essentials, coaching website must-haves (/blog/coaching-website-must-haves/).
+
+## Website builder or custom coaching website?
+
+Website builders and coaching platforms with built-in templates can get you online fast, and they suit a coach who's just starting. A custom coaching website makes sense when you want a distinct brand, several services or programmes, booking and payment in one place, and pages built to rank for your niche. Compare costs in how much a coaching website costs (/blog/coaching-website-cost/).
+
 ## How to use these examples
 
 Pick two or three you're drawn to and note *what* you like: the layout, the tone, the way packages are shown. Include those notes in your website brief (/blog/website-brief-template/). It gives a designer a far clearer target than "something modern".
@@ -102,6 +120,9 @@ They're custom-coded, which is why they're fast and don't look like templates (/
 
 ### How long did each take?
 Most went from first conversation to live in one to three weeks.
+
+### What should a coaching website include?
+A clear headline about who you help, a "Book a free call" button, testimonials with results, an about page with your photo, a page for each service and contact details. Every example above has these.
 
 ---
 

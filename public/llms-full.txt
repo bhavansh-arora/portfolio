@@ -1097,7 +1097,7 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 
 # Website Maintenance: What It Is, What It Costs and What You Can Skip
 URL: https://web.codebunny.net/blog/website-maintenance-guide/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
 
@@ -1191,6 +1191,20 @@ Any of the last three needs attention today.
 
 If you're spending hundreds a month patching an old, slow site, compare that with the cost of a rebuild on a lower-maintenance platform. It often pays for itself within a year. See 12 signs you need a new website (/blog/signs-you-need-a-new-website/).
 
+## Website maintenance tips
+
+- **Put it in the calendar.** A fixed 30-minute slot each month beats good intentions.
+- **Test your forms after every change.** A broken contact form costs more than any other fault.
+- **Keep a list of logins and renewal dates** for your domain, hosting and tools, stored safely.
+- **Update one thing at a time** and check the site after each update, so you know what caused a problem.
+- **Remove what you don't use:** old plugins, test pages and outdated offers.
+- **Check your site on a phone** as a visitor would, not just on your computer.
+- **Watch Google Search Console** for errors and pages that drop out of Google. Our Search Console guide (/blog/google-search-console-guide/) shows where to look.
+
+## Hosting vs maintenance
+
+Hosting keeps your site online: the server, the domain connection and the security certificate. Maintenance keeps it healthy: updates, backups, fixes and content changes. Some providers bundle both; others sell hosting only. Before you sign up, ask which tasks are included and who you contact when something breaks.
+
 ## Frequently asked questions
 
 ### Do I need a maintenance plan for a simple site?
@@ -1201,6 +1215,9 @@ Sooner or later a known vulnerability gets exploited. Hacked sites can be flagge
 
 ### How often should I update my content?
 Whenever something changes, and review everything at least twice a year. Adding fresh work, reviews or articles regularly also helps SEO.
+
+### What is included in website maintenance?
+Security updates, backups, uptime and speed checks, fixing broken links and forms, and keeping content such as prices, hours and team details up to date.
 
 ---
 
@@ -1510,7 +1527,7 @@ Yes, with a builder like Squarespace (/blog/custom-website-vs-wix-squarespace/).
 
 # 11 Coaching Website Examples (and What Makes Each One Work)
 URL: https://web.codebunny.net/blog/coaching-website-examples/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 Eleven real coaching websites across life, executive, wellness and career coaching, with a breakdown of what each one does well and what you can borrow.
 
@@ -1596,6 +1613,24 @@ A ten-time bodybuilding champion, TV host and author. The site is loud, bold and
 4. **A distinct look.** None of them could be mistaken for a template.
 5. **Speed.** Hand-coded pages that load quickly on a phone.
 
+## What makes a good coaching website
+
+Across these examples, the best coaching websites share a short list of features:
+
+- **A headline about the client:** the problem you solve or the change you create, in their words.
+- **One main action:** usually "Book a free call", repeated at the top, middle and end of each page.
+- **Proof near the action:** testimonials with names, photos and results.
+- **A clear "who it's for":** so the right people stay and the wrong ones move on.
+- **Your face:** a real, recent photo builds trust faster than any graphic.
+- **Simple service pages:** what's included, how it works and what happens next.
+- **Speed on a phone:** many visitors arrive from social media on a mobile.
+
+For the full design process, see our guide to coaching website design (/blog/coaching-website-design/), and for the essentials, coaching website must-haves (/blog/coaching-website-must-haves/).
+
+## Website builder or custom coaching website?
+
+Website builders and coaching platforms with built-in templates can get you online fast, and they suit a coach who's just starting. A custom coaching website makes sense when you want a distinct brand, several services or programmes, booking and payment in one place, and pages built to rank for your niche. Compare costs in how much a coaching website costs (/blog/coaching-website-cost/).
+
 ## How to use these examples
 
 Pick two or three you're drawn to and note *what* you like: the layout, the tone, the way packages are shown. Include those notes in your website brief (/blog/website-brief-template/). It gives a designer a far clearer target than "something modern".
@@ -1610,6 +1645,9 @@ They're custom-coded, which is why they're fast and don't look like templates (/
 
 ### How long did each take?
 Most went from first conversation to live in one to three weeks.
+
+### What should a coaching website include?
+A clear headline about who you help, a "Book a free call" button, testimonials with results, an about page with your photo, a page for each service and contact details. Every example above has these.
 
 ---
 
@@ -2118,7 +2156,7 @@ Start with one strong one. Add more later for different audiences or blog topics
 
 # SEO for Coaches: How to Get Coaching Clients from Google
 URL: https://web.codebunny.net/blog/seo-for-coaches/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
 
@@ -2200,6 +2238,33 @@ People now ask ChatGPT, Perplexity and Google's AI Overviews for recommendations
 
 To be included: state plainly who you help, where and how; use question-style headings with direct answers; keep your details consistent across your site, LinkedIn and directories. We cover this in depth in how to get mentioned in AI search (/blog/ai-search-optimization/).
 
+## Do online coaches and consultants need SEO?
+
+Yes, if you want clients who find you without a referral or a social post. Online coaches often assume search only matters for local businesses, but people search for coaching by problem and niche: "coach for new managers", "burnout coach for doctors", "career change coach". Ranking for a handful of those brings in people who already know what they need. The same applies to consultants. See consultant website design (/blog/consultant-website/).
+
+## Keyword ideas for coaches by niche
+
+Start with what your ideal client would type, then add a location or a qualifier:
+
+- **Life coaching:** "life coach for women in their 40s", "life coach [city]", "how to find a life coach"
+- **Career coaching:** "career change coach", "interview coaching", "career coach for engineers"
+- **Executive coaching:** "executive coach for new CEOs", "leadership coaching for managers"
+- **Wellness and health coaching:** "health coach for menopause", "online wellness coach"
+- **Business coaching:** "business coach for service businesses", "sales coach for founders"
+
+Check which of these have real searches with a free keyword tool, and give each strong one a page or an article. Keyword research for small businesses (/blog/keyword-research-small-business/) explains the process.
+
+## SEO checklist for coaches
+
+- One page per coaching service, each aimed at one main search
+- Page titles that say who you help and how, not just your name
+- A Google Business Profile, even if you coach online
+- An about page that shows your story, credentials and photo
+- Testimonials with names and results on your service pages
+- Two articles a month answering questions your clients ask
+- A fast, mobile-friendly site with a clear "Book a call" button
+- Links from podcasts, guest articles and professional directories
+
 ## How long will it take?
 
 Expect brand searches (your name) to work within weeks, niche and local terms within three to six months, and competitive terms longer. SEO compounds: the work you do this quarter keeps paying next year. More in how long does SEO take? (/blog/how-long-does-seo-take/)
@@ -2222,6 +2287,9 @@ If one new client is worth $1,500 or more, even one extra enquiry a month from G
 
 ### Do I need to blog every week?
 No. One genuinely helpful article a month beats four thin ones.
+
+### What is SEO for coaches?
+It's making your coaching website easy for Google to understand and worth showing: pages for each service and niche, articles that answer client questions, a Google Business Profile, testimonials and links from podcasts and directories.
 
 ---
 
@@ -4481,7 +4549,7 @@ Enough recent ones that a homeowner can see you're installing this year, not jus
 
 # SEO for Solar Companies: Rank in Every Town You Serve
 URL: https://web.codebunny.net/blog/solar-seo/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 A practical SEO guide for solar installers: local keywords, service area pages, Google Business Profile, content, schema and links that bring in quote requests.
 
@@ -4592,6 +4660,40 @@ Homeowners now ask ChatGPT and Google's AI Overviews "who are the best solar ins
 | 7 to 10 | Incentive guide, cost guide, FAQ page, schema |
 | 11 to 13 | Case studies, review drive, link outreach |
 
+## Local SEO for solar companies: a checklist
+
+If you only have time for the essentials, work through this list in order:
+
+- Google Business Profile complete: categories, service areas, hours, photos and weekly posts
+- Name, address and phone the same on your website, profile and directories
+- A page for each service: residential, commercial, batteries, EV chargers
+- A useful page for each main town or county you serve, with local installs
+- Page titles that include the service and the place, such as "Solar Panel Installers in [Town]"
+- A steady flow of new reviews, each with a reply
+- LocalBusiness schema on your site
+- Listings in accreditation directories and manufacturer installer finders
+- A fast site that works well on a phone
+- Quote requests tracked by source, so you know what SEO brings in
+
+## SEO for solar panel installers vs national solar brands
+
+Small and mid-sized installers can't outrank national brands for broad searches like "solar panels". You don't need to. Your customers search locally and specifically: "solar installers [town]", "solar battery installation near me", "commercial solar [county]". Those searches have less competition and far more intent. Put your effort into the towns and services you actually cover.
+
+## Doing it yourself vs hiring a solar SEO company
+
+Plenty of installers handle the basics themselves: the Google Business Profile, reviews and a page per service. Where it gets harder is building quality area pages at scale, technical fixes and earning links. If you hire help, look for a company that:
+
+- Shows results for local service businesses, ideally in solar or home improvement
+- Reports on calls and quote requests, not only rankings
+- Writes real local content rather than copying the same page for every town
+- Leaves you owning your website, content and accounts
+
+Be wary of guaranteed rankings, very cheap link packages and long contracts with no reporting.
+
+## What affects the cost of solar SEO
+
+Costs depend on how many areas you cover, how many pages need writing, the state of your current website and how competitive your region is. A company covering one county needs far less work than one covering a whole state. Whatever you spend, judge it on signed jobs from organic search over six to twelve months. For the website side, see solar company website cost (/blog/solar-company-website-cost/).
+
 ## Frequently asked questions
 
 ### How long until SEO brings leads?
@@ -4602,6 +4704,9 @@ No. Local terms convert better and are far easier to win.
 
 ### Do I need a blog?
 You need useful content. Guides, FAQs and case studies matter more than a traditional blog.
+
+### What is local SEO for solar companies?
+It's the work that helps you appear when people nearby search for solar installers: a complete Google Business Profile, reviews, a page for each service and area you cover, consistent business details and local links.
 
 ---
 
@@ -6796,7 +6901,7 @@ Start with one for each treatment you want more of, usually check-ups, hygiene, 
 
 # Medical Clinic Website Guide: Trust, Access and Appointments
 URL: https://web.codebunny.net/blog/medical-clinic-website/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 How to build a medical clinic website patients trust: clear services, provider profiles, appointment booking, accessibility and privacy considerations.
 
@@ -6900,6 +7005,20 @@ See our local SEO guide (/blog/local-seo-guide/).
 
 Calm colours, plenty of white space, genuine photography. Avoid clutter and pop-ups. Speed matters: many patients are on phones.
 
+## Examples of what good clinic websites do
+
+The strongest medical clinic websites share a few habits:
+
+- **They put booking first.** "Book an appointment" sits in the header on every page, with the phone number next to it.
+- **They organise services by patient need,** such as "children's health" or "women's health", not by internal department names.
+- **They show the team.** A photo, qualifications and special interests for each clinician.
+- **They answer the practical questions:** parking, accessibility, what to bring and how to request a prescription.
+- **They keep it calm.** Plenty of white space, simple navigation and readable text.
+
+## Template or custom?
+
+Healthcare website templates can work for a single small practice with simple needs. A custom site suits clinics with several locations, many services or clinicians, integrations with booking or patient systems, or a brand they want to stand out locally. Whatever you choose, make sure it meets accessibility standards and the privacy rules that apply to you.
+
 ## A ready-made option
 
 Our Meridian Care Clinic design is a trust-building practice site with provider bios, services and appointment requests, available on the templates page (/templates/).
@@ -6914,6 +7033,9 @@ Unverified health claims, patient information without consent, or forms that col
 
 ### How often should the site be updated?
 Whenever providers, hours, fees or services change, with a full review at least twice a year.
+
+### What makes a good medical clinic website?
+Clear services, clinician profiles, easy appointment booking, practical information like parking and access, strong accessibility and a calm, trustworthy design.
 
 ---
 
@@ -14025,3 +14147,112 @@ Yes, if you have good project photos. People use Pinterest to plan their homes, 
 
 ### Should I put prices on my interior design website?
 You don't need exact prices, but explaining how you charge and the typical size of your projects helps the right clients get in touch and saves time on calls that won't go ahead.
+
+---
+
+# SEO for Wedding Venues: How to Get Found by Couples on Google
+URL: https://web.codebunny.net/blog/seo-for-wedding-venues/
+Author: Bhavansh Arora · Updated 2026-12-15
+
+A practical SEO guide for wedding venues: the searches couples make, the pages your venue website needs, Google Business Profile, reviews, real weddings, supplier links and a 90-day plan.
+
+Key takeaways:
+- Couples search by area, style and size, such as "barn wedding venue [county]", so build pages around those searches
+- Your Google Business Profile and reviews decide whether you appear in the map
+- Real-wedding posts and supplier links are the content and links most venues already have
+- A clear pricing guide and an easy enquiry form turn visits into viewings
+
+Couples often find their venue on Google long before they visit a wedding fair or open a directory. They search by area, by style and by size, then shortlist the venues whose websites answer their questions. SEO for wedding venues is about showing up for those searches and making the shortlist. Here's how to do it.
+
+## What couples search for
+
+Couples rarely search for your venue's name until they've heard of it. Before that, they search for what they want:
+
+- **By area:** "wedding venues in [county]", "wedding venues near [town]"
+- **By style:** "barn wedding venue", "country house wedding venue", "outdoor wedding venue", "beach wedding venue"
+- **By size:** "small wedding venues", "intimate wedding venue for 30 guests", "large wedding venues"
+- **By feature:** "exclusive use wedding venue", "wedding venue with accommodation", "dog friendly wedding venue"
+- **By budget:** "affordable wedding venues", "wedding venue packages"
+
+Write down the searches that truly describe you. Those become the pages and headings on your website. Keyword research for small businesses (/blog/keyword-research-small-business/) shows how to check which ones have real demand.
+
+## The pages your venue website needs
+
+- **Homepage:** your best photo, one line on what makes you different, your location and a clear "Book a viewing" button.
+- **Weddings page:** capacity, ceremony and reception spaces, exclusive use, what's included.
+- **Spaces:** a section or page for each room and outdoor area, with capacities and photos.
+- **Packages and pricing guide:** even a "from" price or a downloadable brochure. Couples filter out venues that hide all costs.
+- **Accommodation, catering and suppliers:** what you provide and who you recommend.
+- **Real weddings:** stories and photos from weddings held with you.
+- **FAQs:** curfew, music, corkage, parking, accessibility, wet-weather plans.
+- **Contact and viewings:** an enquiry form, a phone number and directions.
+
+Use the searches from above in your page titles and headings, for example "Barn Wedding Venue in [County]" rather than "Welcome".
+
+## Google Business Profile for wedding venues
+
+For many local searches, the map results appear above everything else. A complete Google Business Profile is how you get into them:
+
+- Choose "Wedding venue" as your main category and add any others that apply.
+- Add your address, website, phone, hours for viewings and a booking link.
+- Upload plenty of photos: ceremony set-ups, receptions, the grounds in every season and your rooms.
+- Post updates for open days, new packages and real weddings.
+- Answer common questions in the Q&A section yourself.
+
+Our Google Business Profile guide (/blog/google-business-profile-optimization/) goes through every setting.
+
+## Reviews
+
+Reviews influence both your map ranking and the couple's decision. Ask every couple for a review a week or two after the wedding, when the memories are fresh. Reply to each one personally. A steady flow of recent reviews matters more than a big batch from years ago.
+
+## Real-wedding posts
+
+Every wedding you host is a piece of content. A real-wedding post with the photographer's images (with their permission and credit), the couple's theme, the suppliers involved and a few words from the couple:
+
+- Shows couples what a day at your venue looks like
+- Gives Google fresh, relevant pages to index
+- Gives the photographer and other suppliers a reason to link to you
+
+Photographers often write venue pages too. Our guide on venue pages for photographers (/blog/venue-pages-for-photographers/) explains their side, which makes it easy to work together.
+
+## Links from suppliers and directories
+
+Links from trusted sites tell Google your venue is real and relevant. The easiest sources for a venue are:
+
+- **Recommended suppliers:** photographers, florists, caterers and planners who list you on their sites
+- **Wedding directories and blogs** in your region
+- **Local tourism and business listings**
+- **Features in wedding magazines and blogs,** often from styled shoots at your venue
+
+## Technical basics
+
+- Make sure the site loads fast on a phone, even with lots of photos. Compress images and give each one a description. See image SEO (/blog/image-seo/).
+- Add LocalBusiness or EventVenue schema with your address and capacity. Our schema markup guide (/blog/schema-markup-guide/) explains how.
+- Use the same name, address and phone number everywhere.
+- Check Google Search Console for errors and the searches that bring couples in.
+
+## Turn visits into viewings
+
+Rankings only matter if couples get in touch. Keep the enquiry form short: names, date or season, guest numbers and a message. Show your "Book a viewing" button on every page. Reply quickly, ideally the same day, because couples contact several venues at once. Contact form best practices (/blog/contact-form-best-practices/) has more ideas.
+
+## A simple 90-day plan
+
+- **Month 1:** complete your Google Business Profile, fix page titles and headings, add a pricing guide and an FAQ page.
+- **Month 2:** publish three real-wedding posts, ask recent couples for reviews and contact your recommended suppliers about linking to you.
+- **Month 3:** build pages for your strongest styles or features, such as "small weddings" or "exclusive use", and submit your venue to regional directories.
+
+Track enquiries and viewings by source each month, so you know what's working.
+
+## Frequently asked questions
+
+### How do wedding venues get more enquiries from Google?
+Build pages around what couples search for (area, style, size and features), complete your Google Business Profile, collect reviews, publish real-wedding posts and earn links from suppliers. Then make the enquiry form short and easy to find.
+
+### Should a wedding venue show prices on its website?
+Showing a "from" price or a pricing guide helps couples decide whether to enquire and saves time on enquiries that won't go ahead. You don't need a full price list.
+
+### Do wedding directories help with SEO?
+Good regional directories can send couples to you and give you a useful link. They work best alongside your own website and Google Business Profile, not instead of them.
+
+### How long does SEO take for a wedding venue?
+Changes to your Google Business Profile and reviews can help within weeks. New pages and links usually take a few months to build up. See how long SEO takes (/blog/how-long-does-seo-take/).

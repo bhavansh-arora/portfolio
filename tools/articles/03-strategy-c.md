@@ -204,11 +204,12 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 
 === website-maintenance-guide
 title: Website Maintenance: What It Is, What It Costs and What You Can Skip
-seo: Website Maintenance: What You Need and What to Skip
+seo: Website Maintenance: Checklist, Tips and Costs for Small Businesses
 desc: What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
 cat: strategy
-kw: website maintenance, website maintenance cost, website care plan, website upkeep
+kw: website maintenance, website maintenance tips, website maintenance checklist, website maintenance cost, website upkeep, hosting and website maintenance, website care plan
 takeaways: Maintenance covers security, backups, updates, performance and content | Static sites need very little upkeep; complex CMS and e-commerce sites need regular care | WordPress needs the most upkeep because of plugins | A 30-minute monthly check catches most problems early
+updated: 2026-12-15
 ---
 A website isn't finished at launch. Like a shop, it needs someone to sweep the floor, change the window display and make sure the lock works. The good news: for most small business sites, that's not much work, and you shouldn't be paying a fortune for it.
 
@@ -296,6 +297,20 @@ Any of the last three needs attention today.
 
 If you're spending hundreds a month patching an old, slow site, compare that with the cost of a rebuild on a lower-maintenance platform. It often pays for itself within a year. See [12 signs you need a new website](/blog/signs-you-need-a-new-website/).
 
+## Website maintenance tips
+
+- **Put it in the calendar.** A fixed 30-minute slot each month beats good intentions.
+- **Test your forms after every change.** A broken contact form costs more than any other fault.
+- **Keep a list of logins and renewal dates** for your domain, hosting and tools, stored safely.
+- **Update one thing at a time** and check the site after each update, so you know what caused a problem.
+- **Remove what you don't use:** old plugins, test pages and outdated offers.
+- **Check your site on a phone** as a visitor would, not just on your computer.
+- **Watch Google Search Console** for errors and pages that drop out of Google. Our [Search Console guide](/blog/google-search-console-guide/) shows where to look.
+
+## Hosting vs maintenance
+
+Hosting keeps your site online: the server, the domain connection and the security certificate. Maintenance keeps it healthy: updates, backups, fixes and content changes. Some providers bundle both; others sell hosting only. Before you sign up, ask which tasks are included and who you contact when something breaks.
+
 ## Frequently asked questions
 
 ### Do I need a maintenance plan for a simple site?
@@ -306,6 +321,9 @@ Sooner or later a known vulnerability gets exploited. Hacked sites can be flagge
 
 ### How often should I update my content?
 Whenever something changes, and review everything at least twice a year. Adding fresh work, reviews or articles regularly also helps SEO.
+
+### What is included in website maintenance?
+Security updates, backups, uptime and speed checks, fixing broken links and forms, and keeping content such as prices, hours and team details up to date.
 
 === free-website-mockup-before-paying
 title: Why You Should See a Website Preview Before You Pay

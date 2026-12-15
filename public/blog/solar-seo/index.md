@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/solar-seo/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Solar & Energy · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Solar & Energy · 5 min read
 
 > A practical SEO guide for solar installers: local keywords, service area pages, Google Business Profile, content, schema and links that bring in quote requests.
 
@@ -113,6 +113,40 @@ Homeowners now ask ChatGPT and Google's AI Overviews "who are the best solar ins
 | 7 to 10 | Incentive guide, cost guide, FAQ page, schema |
 | 11 to 13 | Case studies, review drive, link outreach |
 
+## Local SEO for solar companies: a checklist
+
+If you only have time for the essentials, work through this list in order:
+
+- Google Business Profile complete: categories, service areas, hours, photos and weekly posts
+- Name, address and phone the same on your website, profile and directories
+- A page for each service: residential, commercial, batteries, EV chargers
+- A useful page for each main town or county you serve, with local installs
+- Page titles that include the service and the place, such as "Solar Panel Installers in [Town]"
+- A steady flow of new reviews, each with a reply
+- LocalBusiness schema on your site
+- Listings in accreditation directories and manufacturer installer finders
+- A fast site that works well on a phone
+- Quote requests tracked by source, so you know what SEO brings in
+
+## SEO for solar panel installers vs national solar brands
+
+Small and mid-sized installers can't outrank national brands for broad searches like "solar panels". You don't need to. Your customers search locally and specifically: "solar installers [town]", "solar battery installation near me", "commercial solar [county]". Those searches have less competition and far more intent. Put your effort into the towns and services you actually cover.
+
+## Doing it yourself vs hiring a solar SEO company
+
+Plenty of installers handle the basics themselves: the Google Business Profile, reviews and a page per service. Where it gets harder is building quality area pages at scale, technical fixes and earning links. If you hire help, look for a company that:
+
+- Shows results for local service businesses, ideally in solar or home improvement
+- Reports on calls and quote requests, not only rankings
+- Writes real local content rather than copying the same page for every town
+- Leaves you owning your website, content and accounts
+
+Be wary of guaranteed rankings, very cheap link packages and long contracts with no reporting.
+
+## What affects the cost of solar SEO
+
+Costs depend on how many areas you cover, how many pages need writing, the state of your current website and how competitive your region is. A company covering one county needs far less work than one covering a whole state. Whatever you spend, judge it on signed jobs from organic search over six to twelve months. For the website side, see solar company website cost (/blog/solar-company-website-cost/).
+
 ## Frequently asked questions
 
 ### How long until SEO brings leads?
@@ -123,6 +157,9 @@ No. Local terms convert better and are far easier to win.
 
 ### Do I need a blog?
 You need useful content. Guides, FAQs and case studies matter more than a traditional blog.
+
+### What is local SEO for solar companies?
+It's the work that helps you appear when people nearby search for solar installers: a complete Google Business Profile, reviews, a page for each service and area you cover, consistent business details and local links.
 
 ---
 

@@ -297,10 +297,12 @@ Start with one strong one. Add more later for different audiences or blog topics
 
 === seo-for-coaches
 title: SEO for Coaches: How to Get Coaching Clients from Google
+seo: SEO for Coaches: A Step-by-Step Guide to Getting Clients from Google
 desc: A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
 cat: coaches
-kw: seo for coaches, coaching seo, get coaching clients from google, life coach seo
+kw: seo for coaches, coaching seo, seo coaches, coach seo, seo for coaching business, life coach seo, seo for online coaches, get coaching clients from google
 takeaways: Clients search by niche and location, like "career coach Toronto", so build a page for each service | A Google Business Profile helps even if you coach online | Helpful articles answering client questions bring steady traffic | Clear, well-structured pages also help you appear in ChatGPT and Google AI answers
+updated: 2026-12-15
 ---
 Most [coaches](/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
@@ -376,6 +378,33 @@ People now ask ChatGPT, Perplexity and Google's AI Overviews for recommendations
 
 To be included: state plainly who you help, where and how; use question-style headings with direct answers; keep your details consistent across your site, LinkedIn and directories. We cover this in depth in [how to get mentioned in AI search](/blog/ai-search-optimization/).
 
+## Do online coaches and consultants need SEO?
+
+Yes, if you want clients who find you without a referral or a social post. Online coaches often assume search only matters for local businesses, but people search for coaching by problem and niche: "coach for new managers", "burnout coach for doctors", "career change coach". Ranking for a handful of those brings in people who already know what they need. The same applies to consultants. See [consultant website design](/blog/consultant-website/).
+
+## Keyword ideas for coaches by niche
+
+Start with what your ideal client would type, then add a location or a qualifier:
+
+- **Life coaching:** "life coach for women in their 40s", "life coach [city]", "how to find a life coach"
+- **Career coaching:** "career change coach", "interview coaching", "career coach for engineers"
+- **Executive coaching:** "executive coach for new CEOs", "leadership coaching for managers"
+- **Wellness and health coaching:** "health coach for menopause", "online wellness coach"
+- **Business coaching:** "business coach for service businesses", "sales coach for founders"
+
+Check which of these have real searches with a free keyword tool, and give each strong one a page or an article. [Keyword research for small businesses](/blog/keyword-research-small-business/) explains the process.
+
+## SEO checklist for coaches
+
+- One page per coaching service, each aimed at one main search
+- Page titles that say who you help and how, not just your name
+- A Google Business Profile, even if you coach online
+- An about page that shows your story, credentials and photo
+- Testimonials with names and results on your service pages
+- Two articles a month answering questions your clients ask
+- A fast, mobile-friendly site with a clear "Book a call" button
+- Links from podcasts, guest articles and professional directories
+
 ## How long will it take?
 
 Expect brand searches (your name) to work within weeks, niche and local terms within three to six months, and competitive terms longer. SEO compounds: the work you do this quarter keeps paying next year. More in [how long does SEO take?](/blog/how-long-does-seo-take/)
@@ -398,6 +427,9 @@ If one new client is worth $1,500 or more, even one extra enquiry a month from G
 
 ### Do I need to blog every week?
 No. One genuinely helpful article a month beats four thin ones.
+
+### What is SEO for coaches?
+It's making your coaching website easy for Google to understand and worth showing: pages for each service and niche, articles that answer client questions, a Google Business Profile, testimonials and links from podcasts and directories.
 
 === coaching-testimonials
 title: How to Use Testimonials on a Coaching Website

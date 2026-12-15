@@ -172,6 +172,7 @@
 - [How to Make a Restaurant Website That Fills Tables](https://web.codebunny.net/blog/how-to-make-a-restaurant-website/): A step-by-step guide to making a restaurant website: what to plan, which pages to build, how to put your menu, bookings and orders online, and how to get found on Google.
 - [17 Mortgage Marketing Ideas That Bring In Borrowers](https://web.codebunny.net/blog/mortgage-marketing-ideas/): Practical mortgage marketing ideas for brokers and loan officers: your website, local SEO, reviews, referral partners, content, email and ads, with a simple plan to put them in order.
 - [Interior Design Marketing: 16 Ways to Win More Clients](https://web.codebunny.net/blog/interior-design-marketing/): Interior design marketing ideas that bring in the right clients: your portfolio website, local SEO, Instagram and Pinterest, referrals, partnerships, press and a simple plan to put them in order.
+- [SEO for Wedding Venues: How to Get Found by Couples on Google](https://web.codebunny.net/blog/seo-for-wedding-venues/): A practical SEO guide for wedding venues: the searches couples make, the pages your venue website needs, Google Business Profile, reviews, real weddings, supplier links and a 90-day plan.
 
 ## Guides: SEO & AI Search
 - [How to Get Your Business Mentioned in ChatGPT, Perplexity and Google AI Overviews](https://web.codebunny.net/blog/ai-search-optimization/): A practical guide to AI search optimisation (GEO) for small businesses: how AI assistants choose sources and what to change on your website to get cited.
