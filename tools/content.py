@@ -8,6 +8,9 @@ SITE = {
     "email": "bhavansh@codebunny.net",
     "whatsapp": "917017905835",
     "whatsapp_text": "Hi Bhavansh, I found Code Bunny online and wanted to chat.",
+    # Business social profiles (footer links + Organization sameAs). Never the founder's personal profiles.
+    "linkedin": "https://www.linkedin.com/company/codebunnyy/",
+    "instagram": "https://www.instagram.com/codebunny.studio/",
     "years": 5,
     "projects_delivered": 100,
     "countries": ["United States", "Canada", "United Kingdom", "Ireland", "Australia", "New Zealand", "India"],

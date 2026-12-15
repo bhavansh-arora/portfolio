@@ -87,6 +87,7 @@ def org_graph():
             "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png", "width": 512, "height": 512},
             "image": BASE + "/assets/img/og/og-default.jpg",
             "email": SITE["email"],
+            "sameAs": [SITE["linkedin"], SITE["instagram"]],
             "description": "Code Bunny is a web design and development studio building fast, SEO-ready websites, mobile apps and custom software for small businesses worldwide.",
             "slogan": "Websites that win you clients.",
             "founder": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Founder & Lead Developer"},
@@ -241,6 +242,8 @@ def footer():
         <li><a href="/work/">Our work</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
         <li><a href="mailto:{SITE['email']}">{SITE['email']}</a></li>
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
+        <li><a href="{SITE['linkedin']}" target="_blank" rel="noopener me">LinkedIn</a></li>
+        <li><a href="{SITE['instagram']}" target="_blank" rel="noopener me">Instagram</a></li>
       </ul></div>
     </div>
     <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join(f"<i>{c}</i>" for c in "CodeBunny")}</span></div>
