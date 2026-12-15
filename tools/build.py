@@ -913,7 +913,7 @@ def build_about():
               ("globe", "Any time zone", "Clients from Hawaii to New Zealand. We work around your day.")]
     vals = "".join(f'<div class="card rv rv-d{i%3}"><span class="ic">{icon(a)}</span><h3>{b}</h3><p>{c}</p></div>' for i, (a, b, c) in enumerate(values))
     stack = ["HTML / CSS / JavaScript", "React", "Next.js", "React Native", "Node.js", "Python", "Tailwind CSS", "OpenAI API", "Stripe", "PostgreSQL", "MongoDB", "Vercel", "Caddy / Nginx", "Google Search Console", "GA4", "Figma"]
-    body = phero([("Home", "/"), ("About", "/about/")], "About Code Bunny", "Code Bunny is a small studio with a <em>big-agency</em> standard.",
+    body = phero([("Home", "/"), ("About", "/about/")], "About Code Bunny", "A small studio with a <em>big-agency</em> standard.",
                  f"Code Bunny is a founder-led web design and development studio. For {SITE['years']} years we've designed, built and shipped websites, apps and software for founders and small businesses around the world.",
                  art=deck_work([P["launchmint"], P["thrill-lands"], P["custombotify"]], [("zap", f"{SITE['years']} years", "designing and shipping"), ("check", f"{SITE['projects_delivered']}+ projects", "delivered"), ("globe", f"{len(SITE['countries'])} countries", "and every time zone")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap founder">
