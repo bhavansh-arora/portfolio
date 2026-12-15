@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/best-website-platform-solar-installers/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Solar & Energy · 3 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Solar & Energy · 3 min read
 
 > Which platform should a solar installer build on? We compare WordPress, Wix, Squarespace and custom code on quote forms, calculators, local SEO, speed and cost.
 
@@ -16,15 +16,9 @@ Every solar installer who's outgrown a one-page site asks the same thing: what s
 
 We build websites for solar companies (/industries/solar/) and have moved installers off all three big builders. Here's what actually differs, judged on the things that win quotes.
 
-## What a solar website needs from its platform
+## What to judge a platform on
 
-1. **A multi-step quote form** that captures postcode, monthly bill, roof and timeline, and sends the lead to your phone or CRM
-2. **A savings calculator** or estimator
-3. **Service area pages** for every town you cover, each with its own content
-4. **Speed on a phone**, because many visitors arrive from social ads on mobile
-5. **Local SEO controls:** titles, schema markup (/blog/schema-markup-guide/) and clean addresses
-6. **Easy updates** when grants, rebates or prices change
-7. **Ownership,** so you can move the site later
+A solar site has to handle a multi-step quote form, a savings calculator, a page for every town you cover, fast loading on a phone, local SEO controls, easy grant updates and ownership you can take with you. Why each one matters is in how to build a solar company website (/blog/solar-company-website-guide/). Here we only ask which platform handles them without a fight.
 
 ## The four options compared
 
@@ -66,7 +60,7 @@ The other old drawback was editing. A custom site can now come with a simple sit
 
 ## What we build on
 
-Code Bunny builds solar websites in hand-written code, with quote forms, calculators and service area pages designed for your business. They start from $699 with a fixed quote, including a year of hosting and maintenance, on-page SEO and a site editor, and you own everything. These are live now:
+Code Bunny builds solar websites in hand-written code, with a site editor so you can make changes yourself, and you own everything. Prices are in how much a solar company website costs (/blog/solar-company-website-cost/). These are live now:
 
 ## Frequently asked questions
 

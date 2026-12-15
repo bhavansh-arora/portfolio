@@ -3677,7 +3677,7 @@ Offer both. Forms capture structured information; some couples simply prefer to 
 
 # Wedding Photographer Website Examples (and What Makes Them Work)
 URL: https://web.codebunny.net/blog/wedding-photographer-website-examples/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 Six wedding photography and videography websites we built, from Chicago to Christchurch, with a breakdown of what each one does well.
 
@@ -3729,18 +3729,11 @@ Candid, cinematic wedding films shot in 4K with real Super 8mm available. Pricin
 
 ## What they have in common
 
-1. **One hero image or clip.** No twelve-slide carousels.
-2. **Location in the first line.**
-3. **A personality.** Colour, type and voice match the work.
-4. **An enquiry button on every screen.**
-5. **Speed.** Hand-coded, optimised images, lazy loading.
-6. **Text for Google.** Beautiful galleries supported by real copy.
+Each opens with one hero image or clip, puts its location in the first line and keeps an enquiry button in view. The reasons behind those choices, and the pages every site needs, are in how to build a wedding photographer website that books couples (/blog/wedding-photographer-website-guide/). This page sticks to the examples.
 
 ## How to use these as inspiration
 
 Note what draws you to each: the mood, the layout, how pricing is handled, the enquiry flow. Share those notes with your designer. Borrow structure and ideas; keep the style your own.
-
-For the principles behind them, read how to build a wedding photographer website that books couples (/blog/wedding-photographer-website-guide/).
 
 ## Frequently asked questions
 
@@ -3749,9 +3742,6 @@ No, they're custom-coded, which is why they look distinct and load quickly.
 
 ### Can you build something like this for me?
 Yes. Tell us which you like and we'll design a free preview (/free-website-preview/) of your homepage (/blog/homepage-design-best-practices/).
-
-### How long does a photography site take to build?
-Usually one to three weeks once we have your images and copy.
 
 ---
 
@@ -5585,7 +5575,7 @@ Real numbers are far more persuasive. If a client prefers privacy, use ranges an
 
 # Solar Website Examples from Four Countries (and What They Do Well)
 URL: https://web.codebunny.net/blog/solar-website-examples/
-Author: Bhavansh Arora · Updated 2026-12-12
+Author: Bhavansh Arora · Updated 2026-12-15
 
 Five solar company websites from Ireland, Canada, the USA and New Zealand, with a breakdown of the design and lead-generation ideas worth borrowing.
 
@@ -5629,23 +5619,11 @@ A premium lead-generation design with a ZIP-code savings and emissions calculato
 
 ## What they share
 
-1. **A benefit-led headline** in a handful of words
-2. **A quote button** visible at all times
-3. **Proof up top:** years, reviews, accreditations
-4. **Incentives explained**
-5. **Separate paths** for homes, businesses and farms
-6. **Real photography** and local identity
-7. **Fast mobile performance**
+All five lead with a short, benefit-led headline, keep a quote button in view, put proof near the top and use real local photos. The full checklist of what a solar site needs is in how to build a solar company website (/blog/solar-company-website-guide/), so this page sticks to the examples.
 
 ## How to use these examples
 
-Decide which approach fits your market. Is your edge local roots, grant expertise, premium products or breadth of services? Lead with that. Then make sure the essentials from how to build a solar company website (/blog/solar-company-website-guide/) are covered.
-
-## What these sites cost
-
-Sites like these come from a small studio, not a big agency. A custom solar site usually costs $700 to $10,000 depending on calculators, grant journeys and how many towns need their own page. Code Bunny solar sites start from $699, including a year of hosting and maintenance, on-page SEO and a site editor. The full breakdown is in how much does a solar company website cost? (/blog/solar-company-website-cost/)
-
-If your current site gets visitors but few quotes, run it against the 12 signs your solar website is losing quotes (/blog/solar-website-losing-quotes/) before you decide whether to fix it or rebuild it.
+Decide which approach fits your market. Is your edge local roots, grant expertise, premium products or breadth of services? Lead with that, and borrow the one idea from each example that matches it. For prices, see how much does a solar company website cost? (/blog/solar-company-website-cost/)
 
 ## Frequently asked questions
 
@@ -5654,9 +5632,6 @@ Yes. Each ready-made site sells to one buyer only. See the templates page (/temp
 
 ### Can you build a custom solar site for my company?
 Yes. Start with a free preview (/free-website-preview/) of your homepage.
-
-### What makes a solar site convert?
-A clear benefit, strong proof, a personal savings estimate and a short quote form (/blog/solar-quote-form/), followed by a fast response.
 
 ---
 
@@ -5764,7 +5739,7 @@ What a solar installer website costs in 2026, from templates to agencies, what d
 
 Key takeaways:
 - A solar website costs anywhere from a few hundred dollars to $50,000+, depending on who builds it and what it has to do
-- The features that win quotes (a savings calculator, a short quote form, grant pages, service area pages) matter more than page count
+- The quote journey, a calculator, grant pages and service area pages move the price more than page count
 - Judge the price against your cost per lead, not against a Wix subscription
 - At Code Bunny, solar websites start from $699 with a fixed written quote and a free homepage preview before you pay
 
@@ -5785,17 +5760,16 @@ Most established installers belong in the third row. You get a site built for ho
 
 ## What actually drives the cost
 
-**1. The quote journey.** A plain contact form (/blog/contact-form-best-practices/) is cheap. A two-step quote form that asks for postcode, monthly bill, roof type and timeline, then routes the lead to your CRM, takes more work and wins more quotes. See designing a solar quote form that converts (/blog/solar-quote-form/).
+Page count matters less than what the site has to do. These are the things that move the price:
 
-**2. A savings calculator.** A simple estimator that turns a ZIP code and a bill into system size and payback is one of the most useful features on a solar site. It adds to the build but pays for itself fast. More in should your solar website have a savings calculator? (/blog/solar-savings-calculator/)
+- **The quote journey.** A plain contact form is cheap. A two-step quote form (/blog/solar-quote-form/) that routes leads to your CRM takes more work.
+- **A savings calculator.** A simple estimator adds to the build, and a custom one with your tariffs adds more.
+- **Grants and incentives.** Clear, current grant pages take careful writing and updates when the rules change.
+- **Service area pages.** Pages for 15 towns that each rank on their own are writing, not design, and that's where cheap builds cut corners.
+- **Residential, commercial and farm audiences.** Each one needs its own page and its own proof.
+- **Content and photos.** If you supply real install photos and copy, the price drops.
 
-**3. Grants and incentives.** SEAI grants in Ireland, state and utility rebates in the US, STCs in Australia: explaining them clearly takes careful writing and updates when the rules change. See how to explain solar incentives (/blog/solar-incentives-content/).
-
-**4. Service area pages.** If you cover 15 towns, you need pages that rank in each without being copy-paste. That's writing, not design, and it's where cheap builds cut corners. See solar service area pages (/blog/solar-service-area-pages/).
-
-**5. Residential, commercial and farm audiences.** Each needs its own page and its own proof. One generic services page won't rank or convert for all three. See commercial and agricultural solar websites (/blog/commercial-solar-website/).
-
-**6. Content and photos.** Real install photos and written copy cost time. If you supply them, the price drops.
+What each of these should look like is covered in how to build a solar company website (/blog/solar-company-website-guide/). This guide sticks to what they cost.
 
 ## The running costs people forget
 
@@ -5822,17 +5796,7 @@ For most installers, a site that brings in a handful of exclusive quote requests
 
 ## Is a cheap solar website a false economy?
 
-Not always. A cheap site that has a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks.
-
-Cheap goes wrong when it means a template built for restaurants, no local SEO (/blog/local-seo-guide/), no calculator, and a form that emails a shared inbox nobody checks. Ask any builder these five questions:
-
-- Will I own the domain, the code and the content?
-- Is the quote form connected to my CRM or phone?
-- Will each town I serve get its own page?
-- Is the price fixed and written down?
-- Can I see a design before I pay?
-
-The 12 signs your solar website is losing quotes (/blog/solar-website-losing-quotes/) is a good test to run on any quote you're given.
+Not always. A cheap site with a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks. Cheap goes wrong when it means a template built for restaurants, no local SEO and a form that emails a shared inbox nobody checks. The questions below sort one from the other.
 
 ## What a solar website from Code Bunny costs
 
@@ -5877,9 +5841,6 @@ Between a few hundred dollars for a do-it-yourself template and $50,000+ for an 
 
 ### How long does a solar website take to build?
 About two weeks from the first call to launch for a standard site, longer with a calculator or many service area pages.
-
-### Do I need a savings calculator?
-Not on day one, but it's the feature most likely to turn a researching homeowner into a quote request.
 
 ### Will I own my website?
 With Code Bunny, yes: the domain, the code and the content are yours.
@@ -6033,7 +5994,7 @@ It depends on your average job value and margin, so work it out backwards. Decid
 
 # Best Website Platform for Solar Installers: WordPress, Wix, Squarespace or Custom?
 URL: https://web.codebunny.net/blog/best-website-platform-solar-installers/
-Author: Bhavansh Arora · Updated 2026-12-12
+Author: Bhavansh Arora · Updated 2026-12-15
 
 Which platform should a solar installer build on? We compare WordPress, Wix, Squarespace and custom code on quote forms, calculators, local SEO, speed and cost.
 
@@ -6047,15 +6008,9 @@ Every solar installer who's outgrown a one-page site asks the same thing: what s
 
 We build websites for solar companies (/industries/solar/) and have moved installers off all three big builders. Here's what actually differs, judged on the things that win quotes.
 
-## What a solar website needs from its platform
+## What to judge a platform on
 
-1. **A multi-step quote form** that captures postcode, monthly bill, roof and timeline, and sends the lead to your phone or CRM
-2. **A savings calculator** or estimator
-3. **Service area pages** for every town you cover, each with its own content
-4. **Speed on a phone**, because many visitors arrive from social ads on mobile
-5. **Local SEO controls:** titles, schema markup (/blog/schema-markup-guide/) and clean addresses
-6. **Easy updates** when grants, rebates or prices change
-7. **Ownership,** so you can move the site later
+A solar site has to handle a multi-step quote form, a savings calculator, a page for every town you cover, fast loading on a phone, local SEO controls, easy grant updates and ownership you can take with you. Why each one matters is in how to build a solar company website (/blog/solar-company-website-guide/). Here we only ask which platform handles them without a fight.
 
 ## The four options compared
 
@@ -6097,7 +6052,7 @@ The other old drawback was editing. A custom site can now come with a simple sit
 
 ## What we build on
 
-Code Bunny builds solar websites in hand-written code, with quote forms, calculators and service area pages designed for your business. They start from $699 with a fixed quote, including a year of hosting and maintenance, on-page SEO and a site editor, and you own everything. These are live now:
+Code Bunny builds solar websites in hand-written code, with a site editor so you can make changes yourself, and you own everything. Prices are in how much a solar company website costs (/blog/solar-company-website-cost/). These are live now:
 
 ## Frequently asked questions
 
@@ -13438,98 +13393,96 @@ Give each customer a personal link that fills in a "referred by" field on your q
 
 ---
 
-# 21 Solar Marketing Ideas That Bring In Quote Requests
+# 21 Solar Marketing Ideas Beyond Ads and SEO
 URL: https://web.codebunny.net/blog/solar-marketing-ideas/
 Author: Bhavansh Arora · Updated 2026-12-15
 
-Practical solar marketing ideas for installers: local SEO, reviews, ads, referrals, content, partnerships and follow-up, with a simple 90-day marketing plan to put them in order.
+Solar marketing ideas that build your name: branding, referrals, partnerships, community and offline marketing, and staying in touch, with a simple 90-day plan.
 
 Key takeaways:
-- The best solar marketing starts close to home: your Google Business Profile, reviews and service area pages
-- Paid ads bring leads in weeks, while SEO, referrals and content keep working after you stop paying
-- Every idea depends on a website that turns visits into quote requests
-- Put the ideas in a 90-day plan and measure signed jobs per source, not clicks
+- Lead generation gets you quote requests; marketing makes homeowners already know your name when they ask
+- Referrals and trade partners are the cheapest new jobs most installers have
+- Every install is a chance to reach the neighbours, online and on the street
+- Put the ideas in a 90-day plan and measure signed jobs per source, not likes
 
-Most solar companies don't need more marketing ideas. They need the right ten, done properly and in the right order. This list covers 21 ideas that work for residential and small commercial installers, grouped by what they do, followed by a simple 90-day plan.
+Most solar companies don't need more marketing ideas. They need the right ones, done properly and in the right order. This list covers 21 ideas for residential and small commercial installers that build your name in your area: branding, referrals, partnerships, community and offline marketing, and staying in touch.
 
-## Get found locally
+Looking for ways to get quote requests from Google, ads and your website? Those live in solar lead generation: 15 ways to get more quote requests (/blog/solar-lead-generation/). This list is the other half: the marketing that makes homeowners already know and trust you when they're ready.
 
-**1. Complete your Google Business Profile.** For "solar installers near me", the map pack often sits above every other result. Fill in every field, choose the right categories, add your service areas, and post install photos every week. Our Google Business Profile guide (/blog/google-business-profile-optimization/) walks through it.
+## Make your brand easy to remember
 
-**2. Ask every customer for a review, twice.** Once after install day and once after their first lower bill. Reply to every review, good or bad.
+**1. Pick one clear promise.** "Local installer, own crews, ten-year workmanship guarantee" is easier to remember than "quality solar solutions". Use the same line on your site, vans, quotes and social profiles.
 
-**3. Build a page for each town you serve.** A useful page per area, with local installs and local details, helps you show up for "solar panels [town]". See service area pages without thin content (/blog/solar-service-area-pages/).
+**2. Make your vans and uniforms work.** A clean van with your name, what you install and your web address is seen by hundreds of homeowners every day in the streets you serve.
 
-**4. Fix your website's basics first.** A clear headline, a quote form on every page, local proof and fast loading on a phone. If you're unsure, read 12 signs your solar website is losing quotes (/blog/solar-website-losing-quotes/).
+**3. Show real installs with real details.** A photo of a local roof, the system size and a line from the owner beats any stock image, on your site, in print and on social.
 
-**5. Get listed where installers are compared.** Accreditation body directories, manufacturer installer finders and reputable local directories send traffic and links.
-
-## Turn interest into quote requests
-
-**6. Add a savings calculator.** Homeowners want a number before they talk to anyone. A simple solar savings calculator (/blog/solar-savings-calculator/) gives them one and gives you a lead.
-
-**7. Shorten your quote form.** Ask the easy questions first and contact details last. Our guide to solar quote forms (/blog/solar-quote-form/) shows which questions to keep.
-
-**8. Show real installs with real details.** A photo of a local roof, the system size and a line from the owner beats any stock image.
-
-**9. Answer the big worries on the page.** Roof damage, grants, what happens if you move, warranties. A short FAQ near the form removes reasons to wait. See solar FAQ content (/blog/solar-faq-content/).
-
-## Paid campaigns
-
-**10. Run Google Ads on buying searches.** Start with "solar installers near me" and "solar panel quote [town]" in your main area. Our Google Ads for solar companies (/blog/google-ads-for-solar-companies/) guide covers keywords and negatives.
-
-**11. Use Facebook and Instagram ads to start interest.** Show local installs and a clear offer, then call leads within minutes. See Facebook ads for solar companies (/blog/facebook-ads-for-solar-companies/).
-
-**12. Send ads to a page built for the ad.** Never the homepage. Read solar landing pages that convert ad traffic (/blog/solar-landing-page/).
-
-**13. Retarget visitors who didn't enquire.** A short reminder ad with a review or a savings example brings back people who were close.
+**4. Get listed where installers are compared.** Accreditation body directories and manufacturer installer finders tell homeowners you're the real thing.
 
 ## Referrals and partnerships
 
-**14. Run a referral program.** Reward customers when a friend's install goes ahead, and make sharing a one-tap job. See solar referral programs (/blog/solar-referral-program/).
+**5. Run a referral program.** Reward customers when a friend's install goes ahead, and make sharing a one-tap job. See solar referral programs (/blog/solar-referral-program/).
 
-**15. Partner with roofers and electricians.** They meet homeowners at the right moment and are glad to recommend a reliable installer.
+**6. Ask at the happiest moment.** Send a short note after the first lower bill, when customers are most pleased, with your referral offer.
 
-**16. Work with estate agents and builders.** New buyers and renovators often look at solar soon after moving or building.
+**7. Partner with roofers and electricians.** They meet homeowners at the right moment and are glad to recommend a reliable installer.
 
-**17. Offer battery and EV charger upgrades to past customers.** Your easiest new sale is often someone who already trusts you. See battery and EV charger pages (/blog/battery-ev-charger-pages/).
+**8. Work with estate agents and builders.** New buyers and renovators often look at solar soon after moving or building.
 
-## Content that keeps working
+**9. Offer battery and EV charger upgrades to past customers.** Your easiest new sale is often someone who already trusts you. See battery and EV charger pages (/blog/battery-ev-charger-pages/).
 
-**18. Answer the questions homeowners search.** "Do solar panels work in winter?", "How do solar grants work?", "How long do panels last?" Each good answer can bring visitors for years. Start with solar incentives content (/blog/solar-incentives-content/).
+## Community and offline marketing
 
-**19. Share install stories on social media.** A short video of install day, a customer showing their monitoring app or a before-and-after roof. Real beats polished.
+**10. Put up a yard sign at every install.** With the owner's permission, a sign for a few weeks tells the street who did the job.
 
-**20. Send a useful email every month or two.** Tips, local grant news and seasonal reminders keep past enquiries warm until they're ready.
+**11. Write to the neighbours.** A short letter to nearby homes after an install, with a QR code to a page about that area, reaches people with the same roofs and the same bills.
 
-## Follow-up
+**12. Host a solar evening.** A relaxed talk at a library or community hall about how solar, batteries and grants work builds trust with people still researching.
 
-**21. Call new leads within minutes.** The fastest installer to call often wins the survey. Use a CRM that alerts you the moment a form comes in. See solar CRM software (/blog/solar-crm-software/).
+**13. Take a stand at local events.** Home shows, county fairs and farmers' markets let homeowners ask questions face to face.
+
+**14. Sponsor something local.** A youth team, a school project or a charity run puts your name in front of families in a way they remember.
+
+**15. Run a neighbourhood group offer.** A limited-time price for several homes in the same area gives neighbours a reason to talk to each other about you.
+
+**16. Tell the local press.** A notable install, such as a school, a farm or a community building, is a story local news sites and papers often run.
+
+## Stay in touch
+
+**17. Share install stories on social media.** A short video of install day, a customer showing their monitoring app or a before-and-after roof. Real beats polished.
+
+**18. Film short customer stories.** Two minutes of a homeowner explaining why they chose you and what their bills look like now is your strongest piece of marketing.
+
+**19. Send a useful email every month or two.** Tips, local grant news and seasonal reminders keep past customers and old enquiries warm.
+
+**20. Plan seasonal campaigns.** Before winter, before a grant deadline or when energy prices rise, homeowners pay more attention. Have a message ready.
+
+**21. Keep in touch with past customers.** A yearly system check or cleaning reminder keeps you in mind when their friends ask who to use.
 
 ## A simple 90-day solar marketing plan
 
 | Weeks | Focus | Ideas |
 |---|---|---|
-| 1 to 2 | Foundations | 1, 2, 4, 7, 21 |
-| 3 to 6 | First leads | 10, 12, 6, 14 |
-| 7 to 10 | Local reach | 3, 5, 15, 19 |
-| 11 to 13 | Long-term growth | 18, 11, 13, 20 |
+| 1 to 2 | Foundations | 1, 2, 3, 4 |
+| 3 to 6 | Referrals | 5, 6, 7, 9 |
+| 7 to 10 | Your area | 10, 11, 13, 14 |
+| 11 to 13 | Long-term | 17, 18, 19, 20 |
 
-Track every lead's source and how many turn into signed jobs. After 90 days, put more into the two sources with the lowest cost per signed job and drop what isn't working.
+Track where every enquiry came from and how many turn into signed jobs. After 90 days, put more into the two sources with the lowest cost per signed job and drop what isn't working. For the website, Google and ads side of your plan, see solar lead generation (/blog/solar-lead-generation/).
 
 ## Frequently asked questions
 
 ### What is the best marketing for solar companies?
-For most installers: a strong Google Business Profile, steady reviews, a website that converts, and Google Ads on buying searches in your main area. Referrals and content then lower your cost over time.
+For most installers: a clear promise, a referral program, partnerships with local trades and real install stories, alongside a website and Google presence that turn that attention into quote requests. Solar lead generation (/blog/solar-lead-generation/) covers the second part.
 
 ### How do I write a solar marketing plan?
-List your service areas and target customers, pick three or four channels, set a monthly budget and a lead target for each, and review signed jobs per channel every month. The 90-day table above is a simple starting point.
+List your service areas and target customers, pick three or four channels, set a monthly budget and a target for each, and review signed jobs per channel every month. The 90-day table above is a simple starting point.
 
 ### How much should a solar company spend on marketing?
 It depends on your margins, area and how fast you want to grow. Start with a budget you can sustain for three months, track cost per signed job, and increase spend only on channels that pay back.
 
 ### Do solar companies need a marketing agency?
-Not always. Many installers handle reviews, their Business Profile and referrals in-house, and get outside help for the website, SEO and ads.
+Not always. Many installers handle referrals, partnerships and community marketing in-house, and get outside help for the website, SEO and ads.
 
 ---
 
@@ -13635,7 +13588,7 @@ Most start with five: home, about, work with me (packages), testimonials or resu
 URL: https://web.codebunny.net/blog/how-to-make-a-photography-website/
 Author: Bhavansh Arora · Updated 2026-12-15
 
-A step-by-step guide to making a photography website that books clients: choosing a platform, curating your portfolio, the pages you need, pricing, speed and SEO.
+How to make a photography website that books clients, for portrait, family, product and wedding photographers: platform, portfolio, pages, pricing, speed and SEO.
 
 Key takeaways:
 - Decide who you want to book before you design anything, because the portfolio follows from it
@@ -13643,11 +13596,19 @@ Key takeaways:
 - Every page needs a clear way to enquire, and an enquiry form that asks the right questions
 - Fast loading and basic SEO decide whether anyone finds your work at all
 
-A photography website has two jobs: show your best work and turn the right visitors into enquiries. Plenty of photographers nail the first and forget the second. This guide walks through making a photography website step by step, with booking clients as the goal.
+A photography website has two jobs: show your best work and turn the right visitors into enquiries. Plenty of photographers nail the first and forget the second. This guide walks through making a photography website step by step, whether you shoot portraits, families, products, events or weddings, with booking clients as the goal.
 
 ## Step 1: Decide who you want to book
 
-Before choosing a template, write one sentence about your ideal client: "Couples planning a relaxed wedding in the Cotswolds" or "Small brands that need product photos for their online shop". Everything else follows from it: which photos you show, what you write and which searches you try to rank for.
+Before choosing a template, write one sentence about your ideal client: "Families in Leeds who want relaxed outdoor sessions" or "Small brands that need product photos for their online shop". Everything else follows from it: which photos you show, what you write and which searches you try to rank for.
+
+| If you shoot | Your site should lead with |
+|---|---|
+| Portraits and headshots | Faces, your session style and how quickly clients get their photos |
+| Families and newborns | Warm, natural sessions, what to wear and how you put kids at ease |
+| Products and brands | Clean examples by product type, turnaround and usage rights |
+| Events | Range of events covered and how fast galleries are delivered |
+| Weddings | Full stories, your approach on the day and the places you work. See the wedding photographer website guide (/blog/wedding-photographer-website-guide/) |
 
 ## Step 2: Choose your platform
 
@@ -13661,14 +13622,14 @@ We compare them all in the best website builder for photographers (/blog/best-we
 
 ## Step 3: Curate your portfolio
 
-Less is more. Pick the 20 to 40 strongest images for each type of work you want to be hired for, and group them into clear galleries such as Weddings, Portraits or Commercial. Remove anything you wouldn't want to shoot again. Our portfolio curation guide (/blog/photographer-portfolio-curation/) explains how to choose.
+Less is more. Pick the 20 to 40 strongest images for each type of work you want to be hired for, and group them into clear galleries such as Portraits, Families, Products or Weddings. Remove anything you wouldn't want to shoot again. Our portfolio curation guide (/blog/photographer-portfolio-curation/) explains how to choose.
 
 ## Step 4: Plan the pages you need
 
 - **Home:** your best few images, one line about who you photograph and where, and an enquiry button.
 - **Portfolio or galleries:** grouped by type of work.
-- **About:** who you are, how you work and why clients enjoy it. See writing an about page (/blog/wedding-photographer-about-page/).
-- **Services and pricing:** what's included and starting prices if you're comfortable sharing them. See should you show prices (/blog/wedding-photography-pricing-page/).
+- **About:** who you are, how you work and why clients enjoy it.
+- **Services and pricing:** what's included and starting prices if you're comfortable sharing them.
 - **Testimonials or reviews:** short quotes with names and the type of shoot.
 - **Contact or enquiry:** a form that asks the right questions.
 - **Blog (optional but powerful):** recent shoots and helpful guides that bring in search traffic.
@@ -13679,7 +13640,7 @@ Photos get attention, words get enquiries. On each page, answer: who is this for
 
 ## Step 6: Build an enquiry form that qualifies
 
-Ask for the date, location, type of shoot and a rough budget or package, plus how they found you. This saves back-and-forth and shows you which marketing works. See our enquiry form guide (/blog/wedding-inquiry-form/).
+Ask for the type of shoot, the date or deadline, the location and a rough budget or package, plus how they found you. A product photographer might also ask how many items and where the photos will be used. This saves back-and-forth and shows you which marketing works.
 
 ## Step 7: Make it fast
 
@@ -13690,7 +13651,7 @@ Big images are the main reason photography sites load slowly, and slow sites los
 - Put your type of photography and location in page titles and headings.
 - Write descriptive file names and alt text for images.
 - Create a Google Business Profile. See Google Business Profile for photographers (/blog/google-business-profile-photographers/).
-- Blog about real shoots and the venues or places you work. See venue pages for photographers (/blog/venue-pages-for-photographers/).
+- Blog about real shoots and the places you work, using the words clients search, like "family photographer [town]" or "product photography for Etsy sellers".
 
 ## Step 9: Check it like a client
 
@@ -13698,7 +13659,7 @@ Before launch, open the site on your phone and ask a friend to find your prices 
 
 ## Get inspired
 
-Browse wedding photographer website examples (/blog/wedding-photographer-website-examples/) to see layouts that work, then make the site unmistakably yours.
+Look at five photographers in your own field whose work you admire. Note how their home page opens, how they show prices and how easy it is to enquire, then make the site unmistakably yours.
 
 ## Frequently asked questions
 
@@ -13712,7 +13673,7 @@ Usually 20 to 40 strong images per type of work, grouped into clear galleries. Q
 Showing starting prices or package ranges filters out poor-fit enquiries and builds trust. Many photographers show "packages from" prices and give full quotes after an enquiry.
 
 ### How do photography websites get clients from Google?
-Through clear page titles with your type of photography and location, a Google Business Profile, reviews and regular blog posts about real shoots and places you work.
+Through clear page titles with your type of photography and location, such as "newborn photographer Bristol", a Google Business Profile, reviews and regular blog posts about real shoots and places you work.
 
 ---
 

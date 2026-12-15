@@ -2,13 +2,13 @@
 
 Source: https://web.codebunny.net/blog/solar-company-website-cost/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Solar & Energy · 6 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Solar & Energy · 5 min read
 
 > What a solar installer website costs in 2026, from templates to agencies, what drives the price, and how to judge it against what you pay for leads.
 
 ## Key takeaways
 - A solar website costs anywhere from a few hundred dollars to $50,000+, depending on who builds it and what it has to do
-- The features that win quotes (a savings calculator, a short quote form, grant pages, service area pages) matter more than page count
+- The quote journey, a calculator, grant pages and service area pages move the price more than page count
 - Judge the price against your cost per lead, not against a Wix subscription
 - At Code Bunny, solar websites start from $699 with a fixed written quote and a free homepage preview before you pay
 
@@ -29,17 +29,16 @@ Most established installers belong in the third row. You get a site built for ho
 
 ## What actually drives the cost
 
-**1. The quote journey.** A plain contact form (/blog/contact-form-best-practices/) is cheap. A two-step quote form that asks for postcode, monthly bill, roof type and timeline, then routes the lead to your CRM, takes more work and wins more quotes. See designing a solar quote form that converts (/blog/solar-quote-form/).
+Page count matters less than what the site has to do. These are the things that move the price:
 
-**2. A savings calculator.** A simple estimator that turns a ZIP code and a bill into system size and payback is one of the most useful features on a solar site. It adds to the build but pays for itself fast. More in should your solar website have a savings calculator? (/blog/solar-savings-calculator/)
+- **The quote journey.** A plain contact form is cheap. A two-step quote form (/blog/solar-quote-form/) that routes leads to your CRM takes more work.
+- **A savings calculator.** A simple estimator adds to the build, and a custom one with your tariffs adds more.
+- **Grants and incentives.** Clear, current grant pages take careful writing and updates when the rules change.
+- **Service area pages.** Pages for 15 towns that each rank on their own are writing, not design, and that's where cheap builds cut corners.
+- **Residential, commercial and farm audiences.** Each one needs its own page and its own proof.
+- **Content and photos.** If you supply real install photos and copy, the price drops.
 
-**3. Grants and incentives.** SEAI grants in Ireland, state and utility rebates in the US, STCs in Australia: explaining them clearly takes careful writing and updates when the rules change. See how to explain solar incentives (/blog/solar-incentives-content/).
-
-**4. Service area pages.** If you cover 15 towns, you need pages that rank in each without being copy-paste. That's writing, not design, and it's where cheap builds cut corners. See solar service area pages (/blog/solar-service-area-pages/).
-
-**5. Residential, commercial and farm audiences.** Each needs its own page and its own proof. One generic services page won't rank or convert for all three. See commercial and agricultural solar websites (/blog/commercial-solar-website/).
-
-**6. Content and photos.** Real install photos and written copy cost time. If you supply them, the price drops.
+What each of these should look like is covered in how to build a solar company website (/blog/solar-company-website-guide/). This guide sticks to what they cost.
 
 ## The running costs people forget
 
@@ -66,17 +65,7 @@ For most installers, a site that brings in a handful of exclusive quote requests
 
 ## Is a cheap solar website a false economy?
 
-Not always. A cheap site that has a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks.
-
-Cheap goes wrong when it means a template built for restaurants, no local SEO (/blog/local-seo-guide/), no calculator, and a form that emails a shared inbox nobody checks. Ask any builder these five questions:
-
-- Will I own the domain, the code and the content?
-- Is the quote form connected to my CRM or phone?
-- Will each town I serve get its own page?
-- Is the price fixed and written down?
-- Can I see a design before I pay?
-
-The 12 signs your solar website is losing quotes (/blog/solar-website-losing-quotes/) is a good test to run on any quote you're given.
+Not always. A cheap site with a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks. Cheap goes wrong when it means a template built for restaurants, no local SEO and a form that emails a shared inbox nobody checks. The questions below sort one from the other.
 
 ## What a solar website from Code Bunny costs
 
@@ -121,9 +110,6 @@ Between a few hundred dollars for a do-it-yourself template and $50,000+ for an 
 
 ### How long does a solar website take to build?
 About two weeks from the first call to launch for a standard site, longer with a calculator or many service area pages.
-
-### Do I need a savings calculator?
-Not on day one, but it's the feature most likely to turn a researching homeowner into a quote request.
 
 ### Will I own my website?
 With Code Bunny, yes: the domain, the code and the content are yours.

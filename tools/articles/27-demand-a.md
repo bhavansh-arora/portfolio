@@ -1,94 +1,93 @@
 === solar-marketing-ideas
-title: 21 Solar Marketing Ideas That Bring In Quote Requests
+title: 21 Solar Marketing Ideas Beyond Ads and SEO
 seo: 21 Solar Marketing Ideas and Strategies for Installers (2026)
-desc: Practical solar marketing ideas for installers: local SEO, reviews, ads, referrals, content, partnerships and follow-up, with a simple 90-day marketing plan to put them in order.
+desc: Solar marketing ideas that build your name: branding, referrals, partnerships, community and offline marketing, and staying in touch, with a simple 90-day plan.
 cat: solar
-kw: solar marketing ideas, solar marketing, solar marketing strategies, solar marketing plan, solar marketing tips, solar marketing campaign
-takeaways: The best solar marketing starts close to home: your Google Business Profile, reviews and service area pages | Paid ads bring leads in weeks, while SEO, referrals and content keep working after you stop paying | Every idea depends on a website that turns visits into quote requests | Put the ideas in a 90-day plan and measure signed jobs per source, not clicks
+kw: solar marketing ideas, solar marketing, solar marketing strategies, solar marketing plan, solar marketing tips, solar marketing campaign, solar referral marketing, solar community marketing
+takeaways: Lead generation gets you quote requests; marketing makes homeowners already know your name when they ask | Referrals and trade partners are the cheapest new jobs most installers have | Every install is a chance to reach the neighbours, online and on the street | Put the ideas in a 90-day plan and measure signed jobs per source, not likes
 date: 2026-12-15
+updated: 2026-12-15
 ---
-Most solar companies don't need more marketing ideas. They need the right ten, done properly and in the right order. This list covers 21 ideas that work for residential and small commercial installers, grouped by what they do, followed by a simple 90-day plan.
+Most solar companies don't need more marketing ideas. They need the right ones, done properly and in the right order. This list covers 21 ideas for residential and small commercial installers that build your name in your area: branding, referrals, partnerships, community and offline marketing, and staying in touch.
 
-## Get found locally
+Looking for ways to get quote requests from Google, ads and your website? Those live in [solar lead generation: 15 ways to get more quote requests](/blog/solar-lead-generation/). This list is the other half: the marketing that makes homeowners already know and trust you when they're ready.
 
-**1. Complete your Google Business Profile.** For "solar installers near me", the map pack often sits above every other result. Fill in every field, choose the right categories, add your service areas, and post install photos every week. Our [Google Business Profile guide](/blog/google-business-profile-optimization/) walks through it.
+## Make your brand easy to remember
 
-**2. Ask every customer for a review, twice.** Once after install day and once after their first lower bill. Reply to every review, good or bad.
+**1. Pick one clear promise.** "Local installer, own crews, ten-year workmanship guarantee" is easier to remember than "quality solar solutions". Use the same line on your site, vans, quotes and social profiles.
 
-**3. Build a page for each town you serve.** A useful page per area, with local installs and local details, helps you show up for "solar panels [town]". See [service area pages without thin content](/blog/solar-service-area-pages/).
+**2. Make your vans and uniforms work.** A clean van with your name, what you install and your web address is seen by hundreds of homeowners every day in the streets you serve.
 
-**4. Fix your website's basics first.** A clear headline, a quote form on every page, local proof and fast loading on a phone. If you're unsure, read [12 signs your solar website is losing quotes](/blog/solar-website-losing-quotes/).
+**3. Show real installs with real details.** A photo of a local roof, the system size and a line from the owner beats any stock image, on your site, in print and on social.
 
-**5. Get listed where installers are compared.** Accreditation body directories, manufacturer installer finders and reputable local directories send traffic and links.
-
-## Turn interest into quote requests
-
-**6. Add a savings calculator.** Homeowners want a number before they talk to anyone. A simple [solar savings calculator](/blog/solar-savings-calculator/) gives them one and gives you a lead.
-
-**7. Shorten your quote form.** Ask the easy questions first and contact details last. Our guide to [solar quote forms](/blog/solar-quote-form/) shows which questions to keep.
-
-**8. Show real installs with real details.** A photo of a local roof, the system size and a line from the owner beats any stock image.
-
-**9. Answer the big worries on the page.** Roof damage, grants, what happens if you move, warranties. A short FAQ near the form removes reasons to wait. See [solar FAQ content](/blog/solar-faq-content/).
-
-## Paid campaigns
-
-**10. Run Google Ads on buying searches.** Start with "solar installers near me" and "solar panel quote [town]" in your main area. Our [Google Ads for solar companies](/blog/google-ads-for-solar-companies/) guide covers keywords and negatives.
-
-**11. Use Facebook and Instagram ads to start interest.** Show local installs and a clear offer, then call leads within minutes. See [Facebook ads for solar companies](/blog/facebook-ads-for-solar-companies/).
-
-**12. Send ads to a page built for the ad.** Never the homepage. Read [solar landing pages that convert ad traffic](/blog/solar-landing-page/).
-
-**13. Retarget visitors who didn't enquire.** A short reminder ad with a review or a savings example brings back people who were close.
+**4. Get listed where installers are compared.** Accreditation body directories and manufacturer installer finders tell homeowners you're the real thing.
 
 ## Referrals and partnerships
 
-**14. Run a referral program.** Reward customers when a friend's install goes ahead, and make sharing a one-tap job. See [solar referral programs](/blog/solar-referral-program/).
+**5. Run a referral program.** Reward customers when a friend's install goes ahead, and make sharing a one-tap job. See [solar referral programs](/blog/solar-referral-program/).
 
-**15. Partner with roofers and electricians.** They meet homeowners at the right moment and are glad to recommend a reliable installer.
+**6. Ask at the happiest moment.** Send a short note after the first lower bill, when customers are most pleased, with your referral offer.
 
-**16. Work with estate agents and builders.** New buyers and renovators often look at solar soon after moving or building.
+**7. Partner with roofers and electricians.** They meet homeowners at the right moment and are glad to recommend a reliable installer.
 
-**17. Offer battery and EV charger upgrades to past customers.** Your easiest new sale is often someone who already trusts you. See [battery and EV charger pages](/blog/battery-ev-charger-pages/).
+**8. Work with estate agents and builders.** New buyers and renovators often look at solar soon after moving or building.
 
-## Content that keeps working
+**9. Offer battery and EV charger upgrades to past customers.** Your easiest new sale is often someone who already trusts you. See [battery and EV charger pages](/blog/battery-ev-charger-pages/).
 
-**18. Answer the questions homeowners search.** "Do solar panels work in winter?", "How do solar grants work?", "How long do panels last?" Each good answer can bring visitors for years. Start with [solar incentives content](/blog/solar-incentives-content/).
+## Community and offline marketing
 
-**19. Share install stories on social media.** A short video of install day, a customer showing their monitoring app or a before-and-after roof. Real beats polished.
+**10. Put up a yard sign at every install.** With the owner's permission, a sign for a few weeks tells the street who did the job.
 
-**20. Send a useful email every month or two.** Tips, local grant news and seasonal reminders keep past enquiries warm until they're ready.
+**11. Write to the neighbours.** A short letter to nearby homes after an install, with a QR code to a page about that area, reaches people with the same roofs and the same bills.
 
-## Follow-up
+**12. Host a solar evening.** A relaxed talk at a library or community hall about how solar, batteries and grants work builds trust with people still researching.
 
-**21. Call new leads within minutes.** The fastest installer to call often wins the survey. Use a CRM that alerts you the moment a form comes in. See [solar CRM software](/blog/solar-crm-software/).
+**13. Take a stand at local events.** Home shows, county fairs and farmers' markets let homeowners ask questions face to face.
+
+**14. Sponsor something local.** A youth team, a school project or a charity run puts your name in front of families in a way they remember.
+
+**15. Run a neighbourhood group offer.** A limited-time price for several homes in the same area gives neighbours a reason to talk to each other about you.
+
+**16. Tell the local press.** A notable install, such as a school, a farm or a community building, is a story local news sites and papers often run.
+
+## Stay in touch
+
+**17. Share install stories on social media.** A short video of install day, a customer showing their monitoring app or a before-and-after roof. Real beats polished.
+
+**18. Film short customer stories.** Two minutes of a homeowner explaining why they chose you and what their bills look like now is your strongest piece of marketing.
+
+**19. Send a useful email every month or two.** Tips, local grant news and seasonal reminders keep past customers and old enquiries warm.
+
+**20. Plan seasonal campaigns.** Before winter, before a grant deadline or when energy prices rise, homeowners pay more attention. Have a message ready.
+
+**21. Keep in touch with past customers.** A yearly system check or cleaning reminder keeps you in mind when their friends ask who to use.
 
 ## A simple 90-day solar marketing plan
 
 | Weeks | Focus | Ideas |
 |---|---|---|
-| 1 to 2 | Foundations | 1, 2, 4, 7, 21 |
-| 3 to 6 | First leads | 10, 12, 6, 14 |
-| 7 to 10 | Local reach | 3, 5, 15, 19 |
-| 11 to 13 | Long-term growth | 18, 11, 13, 20 |
+| 1 to 2 | Foundations | 1, 2, 3, 4 |
+| 3 to 6 | Referrals | 5, 6, 7, 9 |
+| 7 to 10 | Your area | 10, 11, 13, 14 |
+| 11 to 13 | Long-term | 17, 18, 19, 20 |
 
-Track every lead's source and how many turn into signed jobs. After 90 days, put more into the two sources with the lowest cost per signed job and drop what isn't working.
+Track where every enquiry came from and how many turn into signed jobs. After 90 days, put more into the two sources with the lowest cost per signed job and drop what isn't working. For the website, Google and ads side of your plan, see [solar lead generation](/blog/solar-lead-generation/).
 
 [[cta]]
 
 ## Frequently asked questions
 
 ### What is the best marketing for solar companies?
-For most installers: a strong Google Business Profile, steady reviews, a website that converts, and Google Ads on buying searches in your main area. Referrals and content then lower your cost over time.
+For most installers: a clear promise, a referral program, partnerships with local trades and real install stories, alongside a website and Google presence that turn that attention into quote requests. [Solar lead generation](/blog/solar-lead-generation/) covers the second part.
 
 ### How do I write a solar marketing plan?
-List your service areas and target customers, pick three or four channels, set a monthly budget and a lead target for each, and review signed jobs per channel every month. The 90-day table above is a simple starting point.
+List your service areas and target customers, pick three or four channels, set a monthly budget and a target for each, and review signed jobs per channel every month. The 90-day table above is a simple starting point.
 
 ### How much should a solar company spend on marketing?
 It depends on your margins, area and how fast you want to grow. Start with a budget you can sustain for three months, track cost per signed job, and increase spend only on channels that pay back.
 
 ### Do solar companies need a marketing agency?
-Not always. Many installers handle reviews, their Business Profile and referrals in-house, and get outside help for the website, SEO and ads.
+Not always. Many installers handle referrals, partnerships and community marketing in-house, and get outside help for the website, SEO and ads.
 
 === coaching-website-design
 title: Coaching Website Design: Layouts, Templates and Examples That Book Calls
@@ -188,17 +187,26 @@ Most start with five: home, about, work with me (packages), testimonials or resu
 === how-to-make-a-photography-website
 title: How to Make a Photography Website That Books Clients (Step by Step)
 seo: How to Make a Photography Website: Step-by-Step Guide for Photographers
-desc: A step-by-step guide to making a photography website that books clients: choosing a platform, curating your portfolio, the pages you need, pricing, speed and SEO.
+desc: How to make a photography website that books clients, for portrait, family, product and wedding photographers: platform, portfolio, pages, pricing, speed and SEO.
 cat: photographers
-kw: how to make a photography website, how to create a photography website, make a photography website, photography website design, photography website examples
+kw: how to make a photography website, how to create a photography website, make a photography website, photography website design, portrait photography website, family photography website, product photography website
 takeaways: Decide who you want to book before you design anything, because the portfolio follows from it | Show fewer, stronger photos, grouped by the type of work clients hire you for | Every page needs a clear way to enquire, and an enquiry form that asks the right questions | Fast loading and basic SEO decide whether anyone finds your work at all
 date: 2026-12-15
+updated: 2026-12-15
 ---
-A photography website has two jobs: show your best work and turn the right visitors into enquiries. Plenty of photographers nail the first and forget the second. This guide walks through making a photography website step by step, with booking clients as the goal.
+A photography website has two jobs: show your best work and turn the right visitors into enquiries. Plenty of photographers nail the first and forget the second. This guide walks through making a photography website step by step, whether you shoot portraits, families, products, events or weddings, with booking clients as the goal.
 
 ## Step 1: Decide who you want to book
 
-Before choosing a template, write one sentence about your ideal client: "Couples planning a relaxed wedding in the Cotswolds" or "Small brands that need product photos for their online shop". Everything else follows from it: which photos you show, what you write and which searches you try to rank for.
+Before choosing a template, write one sentence about your ideal client: "Families in Leeds who want relaxed outdoor sessions" or "Small brands that need product photos for their online shop". Everything else follows from it: which photos you show, what you write and which searches you try to rank for.
+
+| If you shoot | Your site should lead with |
+|---|---|
+| Portraits and headshots | Faces, your session style and how quickly clients get their photos |
+| Families and newborns | Warm, natural sessions, what to wear and how you put kids at ease |
+| Products and brands | Clean examples by product type, turnaround and usage rights |
+| Events | Range of events covered and how fast galleries are delivered |
+| Weddings | Full stories, your approach on the day and the places you work. See the [wedding photographer website guide](/blog/wedding-photographer-website-guide/) |
 
 ## Step 2: Choose your platform
 
@@ -212,14 +220,14 @@ We compare them all in [the best website builder for photographers](/blog/best-w
 
 ## Step 3: Curate your portfolio
 
-Less is more. Pick the 20 to 40 strongest images for each type of work you want to be hired for, and group them into clear galleries such as Weddings, Portraits or Commercial. Remove anything you wouldn't want to shoot again. Our [portfolio curation guide](/blog/photographer-portfolio-curation/) explains how to choose.
+Less is more. Pick the 20 to 40 strongest images for each type of work you want to be hired for, and group them into clear galleries such as Portraits, Families, Products or Weddings. Remove anything you wouldn't want to shoot again. Our [portfolio curation guide](/blog/photographer-portfolio-curation/) explains how to choose.
 
 ## Step 4: Plan the pages you need
 
 - **Home:** your best few images, one line about who you photograph and where, and an enquiry button.
 - **Portfolio or galleries:** grouped by type of work.
-- **About:** who you are, how you work and why clients enjoy it. See [writing an about page](/blog/wedding-photographer-about-page/).
-- **Services and pricing:** what's included and starting prices if you're comfortable sharing them. See [should you show prices](/blog/wedding-photography-pricing-page/).
+- **About:** who you are, how you work and why clients enjoy it.
+- **Services and pricing:** what's included and starting prices if you're comfortable sharing them.
 - **Testimonials or reviews:** short quotes with names and the type of shoot.
 - **Contact or enquiry:** a form that asks the right questions.
 - **Blog (optional but powerful):** recent shoots and helpful guides that bring in search traffic.
@@ -230,7 +238,7 @@ Photos get attention, words get enquiries. On each page, answer: who is this for
 
 ## Step 6: Build an enquiry form that qualifies
 
-Ask for the date, location, type of shoot and a rough budget or package, plus how they found you. This saves back-and-forth and shows you which marketing works. See our [enquiry form guide](/blog/wedding-inquiry-form/).
+Ask for the type of shoot, the date or deadline, the location and a rough budget or package, plus how they found you. A product photographer might also ask how many items and where the photos will be used. This saves back-and-forth and shows you which marketing works.
 
 ## Step 7: Make it fast
 
@@ -241,7 +249,7 @@ Big images are the main reason photography sites load slowly, and slow sites los
 - Put your type of photography and location in page titles and headings.
 - Write descriptive file names and alt text for images.
 - Create a Google Business Profile. See [Google Business Profile for photographers](/blog/google-business-profile-photographers/).
-- Blog about real shoots and the venues or places you work. See [venue pages for photographers](/blog/venue-pages-for-photographers/).
+- Blog about real shoots and the places you work, using the words clients search, like "family photographer [town]" or "product photography for Etsy sellers".
 
 ## Step 9: Check it like a client
 
@@ -249,7 +257,7 @@ Before launch, open the site on your phone and ask a friend to find your prices 
 
 ## Get inspired
 
-Browse [wedding photographer website examples](/blog/wedding-photographer-website-examples/) to see layouts that work, then make the site unmistakably yours.
+Look at five photographers in your own field whose work you admire. Note how their home page opens, how they show prices and how easy it is to enquire, then make the site unmistakably yours.
 
 [[cta]]
 
@@ -265,5 +273,5 @@ Usually 20 to 40 strong images per type of work, grouped into clear galleries. Q
 Showing starting prices or package ranges filters out poor-fit enquiries and builds trust. Many photographers show "packages from" prices and give full quotes after an enquiry.
 
 ### How do photography websites get clients from Google?
-Through clear page titles with your type of photography and location, a Google Business Profile, reviews and regular blog posts about real shoots and places you work.
+Through clear page titles with your type of photography and location, such as "newborn photographer Bristol", a Google Business Profile, reviews and regular blog posts about real shoots and places you work.
 
