@@ -41,7 +41,7 @@ Choose Squarespace if you mainly coach one to one or in small groups and want a 
 
 ## What about WordPress and Wix?
 
-WordPress gives you full control and the best blogging tools, which helps with SEO. You also take on updates, plugins and security. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. See WordPress vs custom (/blog/wordpress-vs-custom-website/) and custom vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
+WordPress gives you full control and the best blogging tools, which helps with SEO. The catch is maintenance: updates and security checks are yours to handle. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. See WordPress vs custom (/blog/wordpress-vs-custom-website/) and custom vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
 
 ## When a custom coaching website is worth it
 

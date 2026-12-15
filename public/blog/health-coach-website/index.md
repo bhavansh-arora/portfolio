@@ -65,7 +65,7 @@ The structure is the same. The difference is in the wording: show your specific 
 You can. Many health coaches sell a starter programme online and keep longer coaching for after a call. Stripe or your course platform can handle payment.
 
 ### How much does a health coach website cost?
-See our guide to coaching website costs (/blog/coaching-website-cost/). Code Bunny coaching websites start from $699.
+See our guide to coaching website costs (/blog/coaching-website-cost/). With Code Bunny, a health coaching site starts at $699.
 
 ---
 

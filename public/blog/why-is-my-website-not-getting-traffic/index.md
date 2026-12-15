@@ -10,7 +10,7 @@ Published: 2026-12-15 · Updated: 2026-12-15 · Topic: SEO & AI Search · 3 min 
 - First check that Google has indexed your site, then check which searches you appear for in Search Console
 - Most small sites get no traffic because no page is written for what customers actually search
 - Slow pages, thin content and no links hold good pages back
-- Traffic without enquiries is a conversion problem, not a traffic problem
+- If visitors arrive but never enquire, fix the pages they land on before chasing more visitors
 
 You've launched the website and the analytics show almost nothing. It's frustrating, and it's common. Usually the cause is one of a handful of fixable problems.
 
@@ -40,7 +40,7 @@ Your page title is what people see in Google. If it says "Home" or only your bus
 
 ## 6. No other sites link to you
 
-Links from other websites tell Google your site is trusted. Directories, suppliers, partners, local press and associations are good places to start.
+When respected sites link to yours, Google takes it as a sign your site can be trusted. Directories, suppliers, partners, local press and associations are good places to start.
 
 ## 7. Your Google Business Profile is missing or empty
 

@@ -853,19 +853,19 @@ def build_industries():
   <div class="grid-work">{feat}</div>
 </div></section>""" if rel else ""
         samp_block = f"""<section class="section"{'' if rel else ' id="work"'}><div class="wrap">
-  <div class="sec-head"><div class="rv"><span class="eyebrow">Sample designs</span><h2 class="h2">Ready-made designs for <em>{esc(ind['name'].lower())}.</em></h2></div><p class="lead rv rv-d1">These are sample designs we built to show what's possible, not client sites. Yours is designed around your own business, team and photos.</p></div>
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Sample designs</span><h2 class="h2">Ready-made designs for <em>{esc(ind['name'].lower())}.</em></h2></div><p class="lead rv rv-d1">{esc(ind['samp_lead']) if ind.get('samp_lead') else "These are sample designs we built to show what's possible, not client sites. Yours is designed around your own business, team and photos."}</p></div>
   <div class="grid-work">{samp}</div>
 </div></section>""" if samples else ""
         near_cards = "".join(wcard(dict(p, location="Sample design, not a client site") if p["cat"] == "templates" else p, sizes=sz) for p in near)
         near_block = f"""<section class="section" id="work"><div class="wrap">
-  <div class="sec-head"><div class="rv"><span class="eyebrow">Our work</span><h2 class="h2">Sites from <em>related industries.</em></h2></div><p class="lead rv rv-d1">We haven't published a {esc(ind['one'])} website here yet. These are real client sites and sample designs from related industries, so you can see the standard of work before your free preview.</p></div>
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Our work</span><h2 class="h2">Sites from <em>related industries.</em></h2></div><p class="lead rv rv-d1">{esc(ind.get('near_lead') or '')}</p></div>
   <div class="grid-work">{near_cards}</div>
 </div></section>""" if near else ""
         body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
                      art=deck_work(deck, [chip1, ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What your site needs</span><h2 class="h2" style="margin-top:22px">Built around how <em>your customers</em> decide.</h2>
-  <p class="lead" style="margin-top:22px">Every {ind['one']} site we build starts from what's worked across {across}.</p></div>
+  <p class="lead" style="margin-top:22px">{esc(ind['needs_lead']) if ind.get('needs_lead') else f"Every {ind['one']} site we build starts from what's worked across {across}."}</p></div>
   <div class="rv rv-d1">{checklist(ind['needs'])}</div>
 </div></section>
 {chat_block() if ind['slug'] == 'photographers' else ''}

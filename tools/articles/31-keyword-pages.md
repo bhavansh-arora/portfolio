@@ -45,7 +45,7 @@ Wix has hundreds of templates and lets you move anything anywhere. That freedom 
 
 ## WordPress: for photographers who blog
 
-WordPress gives you full control and the best blogging tools, which matters if you write [real-wedding and venue posts](/blog/wedding-photographer-blog-ideas/). You also take on plugins, updates and security. See [WordPress vs custom](/blog/wordpress-vs-custom-website/) for the longer comparison.
+WordPress gives you full control and the best blogging tools, which matters if you write [real-wedding and venue posts](/blog/wedding-photographer-blog-ideas/). In return, keeping it updated and secure becomes your job. See [WordPress vs custom](/blog/wordpress-vs-custom-website/) for the longer comparison.
 
 [[cta]]
 
@@ -211,7 +211,7 @@ Choose Squarespace if you mainly coach one to one or in small groups and want a 
 
 ## What about WordPress and Wix?
 
-WordPress gives you full control and the best blogging tools, which helps with SEO. You also take on updates, plugins and security. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. See [WordPress vs custom](/blog/wordpress-vs-custom-website/) and [custom vs Wix vs Squarespace](/blog/custom-website-vs-wix-squarespace/).
+WordPress gives you full control and the best blogging tools, which helps with SEO. The catch is maintenance: updates and security checks are yours to handle. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. See [WordPress vs custom](/blog/wordpress-vs-custom-website/) and [custom vs Wix vs Squarespace](/blog/custom-website-vs-wix-squarespace/).
 
 [[cta]]
 
@@ -300,7 +300,7 @@ Owners search for things like "business coach for contractors" or "leadership co
 ## Frequently asked questions
 
 ### How much does a business coach website cost?
-It depends on the number of pages and features. Our guide to [coaching website costs](/blog/coaching-website-cost/) gives typical ranges, and Code Bunny coaching websites start from $699.
+It depends on the number of pages and features. Our guide to [coaching website costs](/blog/coaching-website-cost/) gives typical ranges, and our own prices start at $699 for a business coaching site.
 
 ### Should a business coach show prices on the website?
 Showing a starting price or programme length helps people decide whether to book a call. Many coaches show packages without exact prices and discuss the price on the call.
@@ -375,7 +375,7 @@ The structure is the same. The difference is in the wording: show your specific 
 You can. Many health coaches sell a starter programme online and keep longer coaching for after a call. Stripe or your course platform can handle payment.
 
 ### How much does a health coach website cost?
-See our guide to [coaching website costs](/blog/coaching-website-cost/). Code Bunny coaching websites start from $699.
+See our guide to [coaching website costs](/blog/coaching-website-cost/). With Code Bunny, a health coaching site starts at $699.
 
 === how-to-get-interior-design-clients
 title: How to Get Interior Design Clients (Including Your First and High-End Ones)
@@ -425,7 +425,7 @@ High-end clients buy confidence. They want to see that you've handled projects l
 
 ## Turn enquiries into the right projects
 
-A blank contact form brings in everything from a cushion to a full renovation. Ask about the type of project, the space, the timeline and the budget range. You'll reply faster to the right people. See [contact form best practices](/blog/contact-form-best-practices/).
+If your form only asks for a name and a message, the same week can bring a request to style one shelf and a request for a whole-house renovation. Ask what kind of project it is, which rooms, when they want to start and a budget range. You'll reply faster to the right people. See [contact form best practices](/blog/contact-form-best-practices/).
 
 ## Frequently asked questions
 
@@ -444,7 +444,7 @@ seo: Best Website Builder for Interior Designers (2026 Comparison)
 desc: The best website builder for interior designers depends on your portfolio and how you win clients. Squarespace, Showit, Wix, WordPress and custom, compared honestly.
 cat: local
 kw: best website builder for interior designers, best website builder for interior design, website builder for interior designers, website for interior designers, website for interior design, is wordpress good for interior designers
-takeaways: Squarespace is the easiest way for an interior designer to get a clean portfolio online | Showit gives more design freedom; WordPress gives full control and strong blogging | A custom site makes sense when you want to rank locally and look as considered as your work | Whatever you use, project pages and a qualifying enquiry form matter more than the platform
+takeaways: Squarespace is the easiest way for an interior designer to get a clean portfolio online | Showit gives more design freedom; WordPress gives full control and strong blogging | A custom site makes sense when you want to rank locally and look as considered as your work | Whatever you use, project pages and an enquiry form that filters matter more than the platform
 date: 2026-12-15
 updated: 2026-12-15
 ---
@@ -458,7 +458,7 @@ For an interior designer, the website is part of the portfolio. Clients judge yo
 
 | Builder | Best for | Watch out for |
 |---|---|---|
-| Squarespace | A clean, simple portfolio set up quickly | Popular templates make sites look alike |
+| Squarespace | Getting a tidy portfolio live in a weekend | Popular templates make sites look alike |
 | Showit | A distinct look without code | More to learn; blog runs separately on WordPress |
 | Wix | Drag-and-drop freedom and many templates | Easy to make pages slow or cluttered |
 | WordPress | Blogging, product sales and full control | Updates, plugins and security are yours to manage |
@@ -466,18 +466,18 @@ For an interior designer, the website is part of the portfolio. Clients judge yo
 
 ## Is WordPress good for interior designers?
 
-Yes, if you write regularly or want to sell furniture and decor, because WordPress has strong blogging and shop tools. The trade-off is upkeep: plugins, updates and security. See [WordPress vs custom](/blog/wordpress-vs-custom-website/).
+Yes, if you write regularly or want to sell furniture and decor, because WordPress has strong blogging and shop tools. The trade-off is regular upkeep to keep it fast and safe. See [WordPress vs custom](/blog/wordpress-vs-custom-website/).
 
 [[cta]]
 
 ## What matters more than the builder
 
-- **Project pages, not just a gallery.** Each project with the brief, your thinking and the finished rooms.
+- **A page for every project.** The brief, the decisions you made and the finished rooms, so visitors see how you think.
 - **Fast, sharp images.** Big photos that still load quickly on a phone. See [image SEO](/blog/image-seo/).
 - **A clear process page** from first meeting to install.
-- **A qualifying enquiry form** that asks about the project, timeline and budget.
+- **An enquiry form that filters**, asking the project type, when they want to start and a budget range.
 
-Our [interior designer website guide](/blog/interior-designer-website/) covers each of these in detail.
+For page-by-page detail, read our [interior designer website guide](/blog/interior-designer-website/).
 
 ## When to choose custom
 
@@ -500,7 +500,7 @@ seo: Why Is My Website Not Getting Traffic? 10 Common Reasons (and How to Fix Th
 desc: Why your website isn't getting traffic, from indexing problems and no target keywords to slow pages and no links, and the practical fixes for each one.
 cat: seo
 kw: why is my website not getting traffic, website not getting traffic, why is my website getting zero traffic, why is my website getting no traffic, how to get traffic to my website, website traffic dropped
-takeaways: First check that Google has indexed your site, then check which searches you appear for in Search Console | Most small sites get no traffic because no page is written for what customers actually search | Slow pages, thin content and no links hold good pages back | Traffic without enquiries is a conversion problem, not a traffic problem
+takeaways: First check that Google has indexed your site, then check which searches you appear for in Search Console | Most small sites get no traffic because no page is written for what customers actually search | Slow pages, thin content and no links hold good pages back | If visitors arrive but never enquire, fix the pages they land on before chasing more visitors
 date: 2026-12-15
 updated: 2026-12-15
 ---
@@ -534,7 +534,7 @@ Your page title is what people see in Google. If it says "Home" or only your bus
 
 ## 6. No other sites link to you
 
-Links from other websites tell Google your site is trusted. Directories, suppliers, partners, local press and associations are good places to start.
+When respected sites link to yours, Google takes it as a sign your site can be trusted. Directories, suppliers, partners, local press and associations are good places to start.
 
 ## 7. Your Google Business Profile is missing or empty
 

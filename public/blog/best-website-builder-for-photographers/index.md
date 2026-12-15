@@ -49,7 +49,7 @@ Wix has hundreds of templates and lets you move anything anywhere. That freedom 
 
 ## WordPress: for photographers who blog
 
-WordPress gives you full control and the best blogging tools, which matters if you write real-wedding and venue posts (/blog/wedding-photographer-blog-ideas/). You also take on plugins, updates and security. See WordPress vs custom (/blog/wordpress-vs-custom-website/) for the longer comparison.
+WordPress gives you full control and the best blogging tools, which matters if you write real-wedding and venue posts (/blog/wedding-photographer-blog-ideas/). In return, keeping it updated and secure becomes your job. See WordPress vs custom (/blog/wordpress-vs-custom-website/) for the longer comparison.
 
 ## What is the best free website builder for photographers?
 

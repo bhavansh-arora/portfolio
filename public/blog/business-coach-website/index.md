@@ -53,7 +53,7 @@ Owners search for things like "business coach for contractors" or "leadership co
 ## Frequently asked questions
 
 ### How much does a business coach website cost?
-It depends on the number of pages and features. Our guide to coaching website costs (/blog/coaching-website-cost/) gives typical ranges, and Code Bunny coaching websites start from $699.
+It depends on the number of pages and features. Our guide to coaching website costs (/blog/coaching-website-cost/) gives typical ranges, and our own prices start at $699 for a business coaching site.
 
 ### Should a business coach show prices on the website?
 Showing a starting price or programme length helps people decide whether to book a call. Many coaches show packages without exact prices and discuss the price on the call.

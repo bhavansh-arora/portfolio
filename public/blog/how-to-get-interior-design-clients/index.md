@@ -48,7 +48,7 @@ High-end clients buy confidence. They want to see that you've handled projects l
 
 ## Turn enquiries into the right projects
 
-A blank contact form brings in everything from a cushion to a full renovation. Ask about the type of project, the space, the timeline and the budget range. You'll reply faster to the right people. See contact form best practices (/blog/contact-form-best-practices/).
+If your form only asks for a name and a message, the same week can bring a request to style one shelf and a request for a whole-house renovation. Ask what kind of project it is, which rooms, when they want to start and a budget range. You'll reply faster to the right people. See contact form best practices (/blog/contact-form-best-practices/).
 
 ## Frequently asked questions
 
