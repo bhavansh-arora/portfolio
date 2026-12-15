@@ -87,6 +87,7 @@
 - [How to Choose a Domain Name for Your Business](https://web.codebunny.net/blog/domain-name-tips/): Practical rules for choosing a business domain name: length, extensions, keywords, what to avoid, and how to protect it once you've bought it.
 - [Website Maintenance: What It Is, What It Costs and What You Can Skip](https://web.codebunny.net/blog/website-maintenance-guide/): What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
 - [Why You Should See a Website Preview Before You Pay](https://web.codebunny.net/blog/free-website-mockup-before-paying/): Paying a deposit for a website you've never seen is a leap of faith. Here's why a free preview is a better way to hire a designer, and how ours works.
+- [WordPress vs a Custom Website: Which Is Right for Your Business?](https://web.codebunny.net/blog/wordpress-vs-custom-website/): WordPress or a custom-built website? An honest comparison of cost, speed, security, editing and SEO, and how to decide which fits your business.
 
 ## Guides: Websites for Coaches
 - [How to Build a Life Coach Website That Books Discovery Calls](https://web.codebunny.net/blog/website-for-life-coaches/): A step-by-step guide to building a life coach website that builds trust, explains your offer clearly and turns visitors into booked discovery calls.
