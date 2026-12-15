@@ -150,6 +150,7 @@
 - [Solar CRM Software: What Installers Actually Need (and When to Build Your Own)](https://web.codebunny.net/blog/solar-crm-software/): What a solar installer needs from a CRM: lead sources, follow-up, surveys, proposals, installs and aftercare. When an off-the-shelf solar CRM fits and when a custom one pays off.
 - [Solar Referral Programs: How to Turn Happy Customers Into Your Best Lead Source](https://web.codebunny.net/blog/solar-referral-program/): How to run a solar referral program: when to ask, what reward to offer, how to make sharing easy, and how to track referrals so past customers keep sending new ones.
 - [21 Solar Marketing Ideas That Bring In Quote Requests](https://web.codebunny.net/blog/solar-marketing-ideas/): Practical solar marketing ideas for installers: local SEO, reviews, ads, referrals, content, partnerships and follow-up, with a simple 90-day marketing plan to put them in order.
+- [Solar Leads Pricing: Exclusive, Shared, Aged and Pay-Per-Sale Leads Compared](https://web.codebunny.net/blog/solar-leads-pricing/): How solar lead pricing works: exclusive vs shared vs aged leads, appointments and pay-per-sale deals, what drives the price, how to work out your real cost per signed job, and when your own leads are cheaper.
 
 ## Guides: Local Business
 - [Local SEO for Small Businesses: The Complete 2026 Guide](https://web.codebunny.net/blog/local-seo-guide/): A complete local SEO guide for small businesses: Google Business Profile, reviews, on-page signals, citations, local content and how to appear in map results.
