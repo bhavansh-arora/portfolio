@@ -119,6 +119,7 @@ desc: Fifteen proven ways for solar installers to generate qualified leads from 
 cat: solar
 kw: solar lead generation, solar leads, how to get solar leads, solar marketing
 takeaways: Leads you generate yourself convert far better than bought, shared leads | Your website, Google Business Profile and reviews form the foundation | Calculators and incentive guides capture people still researching | Speed of follow-up often matters more than lead volume
+updated: 2026-12-15
 ---
 Buying leads from aggregators feels easy until you notice the same homeowner was sold to four other installers. Exclusive leads from your own marketing cost less over time and close at much higher rates, because the customer chose *you*.
 
@@ -194,6 +195,27 @@ Most leads aren't ready immediately. A short series (how solar works, incentives
 
 Builders, roofers, electricians, EV dealers and estate agents all meet homeowners at decision points. Offer a simple referral arrangement.
 
+## Which ideas to start with
+
+Fifteen ideas is too many to start at once. Pick by where your business is today:
+
+| Your situation | Start with | Add next |
+|---|---|---|
+| New installer, few reviews | 4. Google Business Profile, 5. reviews, 3. quote form | 6. local SEO, 10. case studies |
+| Established, busy with word of mouth | 1. a website that converts, 11. referral programme | 7. incentive content, 14. email nurture |
+| Expanding into new towns | 6. local SEO with service area pages, 9. Google Ads | 12. neighbour letters |
+| Adding batteries or EV chargers | 14. email to past customers, 13. project video | dedicated product pages |
+
+## A 90-day plan
+
+**Days 1 to 30: fix the foundations.** Shorten the quote form, complete your Google Business Profile, check the site loads quickly on a phone, and ask for a review after every install.
+
+**Days 31 to 60: build pages that rank.** Publish one [service area page](/blog/solar-service-area-pages/) a week for towns where you've already installed, each with a real local project. Write or update your incentives page.
+
+**Days 61 to 90: add proof and follow-up.** Turn three recent installs into case studies, launch the referral offer and set up a short email sequence for people who asked for a quote but didn't book.
+
+At the end of the 90 days, check cost per quote by source and put next quarter's budget where it's lowest.
+
 ## Don't waste the leads you get
 
 Lead generation is only half the job.
@@ -228,6 +250,9 @@ It depends on traffic and conversion rate. A well-built site typically converts 
 
 ### What's the fastest way to get more leads?
 Fix your website's quote path and response time, then turn on tightly targeted Google Ads while SEO builds.
+
+### How many reviews does a solar company need?
+Enough recent ones that a homeowner can see you're installing this year, not just a total. Ask after every install, reply to every review, and show the newest ones next to your quote form.
 
 === solar-seo
 title: SEO for Solar Companies: Rank in Every Town You Serve
@@ -356,6 +381,7 @@ desc: Why a solar savings calculator is one of the best lead-generation tools fo
 cat: solar
 kw: solar savings calculator, solar calculator for website, solar roi calculator, solar lead capture
 takeaways: A calculator turns a generic pitch into a personal number | Ask for as little as possible: location and monthly bill are enough | Show a useful estimate first, then offer a detailed quote in exchange for contact details | Be transparent about assumptions so the numbers build trust
+updated: 2026-12-15
 ---
 Every solar visitor arrives with the same question: *what would I save?* Most websites answer with "book a free consultation to find out". A calculator answers on the spot, and that changes the whole conversation.
 
@@ -411,6 +437,29 @@ We recommend the second.
 - Don't inflate savings; a sales call that disappoints kills the deal
 - Update rates and incentives regularly
 
+## The maths, step by step
+
+A savings calculator does five sums. Here they are with an illustration. The assumptions below are made up to show the method, not real prices for any market, so use your own local figures.
+
+**Assumptions:** electricity at $0.20 per kWh, 4.5 peak sun hours a day, 80% system performance, half the solar power used in the home, export paid at $0.08 per kWh.
+
+1. **Yearly use.** A $150 monthly bill at $0.20 per kWh is 750 kWh a month, or about 9,000 kWh a year.
+2. **What 1 kW produces.** 4.5 hours × 365 days × 80% is about 1,314 kWh a year.
+3. **System size.** 9,000 ÷ 1,314 is about **6.8 kW** to cover the year's use.
+4. **Yearly savings.** About 4,500 kWh used at home saves $900, and about 4,500 kWh exported earns $360: roughly **$1,260 a year**.
+5. **Payback.** Your installed price after incentives, divided by the yearly savings.
+
+To show a range, run the same sums with the assumptions 15% lower and 15% higher. That's where "$1,100 to $1,400 a year" comes from, and why it's more honest than one exact figure.
+
+## Batteries and EV chargers
+
+Two optional toggles make the estimate far more useful:
+
+- **"I'm thinking about a battery."** A battery raises the share of solar power used at home. Where export rates are low, that's where most of the extra savings come from.
+- **"I have, or plan to buy, an electric car."** Ask roughly how many miles or kilometres they drive a year and add the charging to their yearly use. A bigger system often makes sense, and the visitor sees why.
+
+Both answers also tell your sales team which products to talk about on the first call.
+
 ## How it works under the hood
 
 A basic calculator needs:
@@ -458,3 +507,7 @@ Yes. Submissions can go straight to HubSpot, GoHighLevel, Pipedrive, a spreadshe
 
 ### Should I use a third-party calculator widget?
 They're quick to add but often slow, generic and branded by someone else. A custom calculator matches your site and keeps the lead data yours.
+
+### Should the calculator show a system price?
+Show a price range only if it holds for most homes in your area. Otherwise, show savings and payback, and say the exact price is confirmed after a free survey.
+

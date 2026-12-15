@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/solar-website-trust-signals/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Solar & Energy · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Solar & Energy · 4 min read
 
 > The trust signals that reassure solar buyers, from accreditations and warranties to reviews and real project photos, and where to place them on your website.
 
@@ -81,6 +81,27 @@ Industry awards or local news coverage add third-party validation.
 
 The site itself is a trust signal. Fast, modern, error-free and secure (HTTPS) says "this company pays attention". Slow and dated says the opposite. More general principles in 20 website trust signals (/blog/website-trust-signals/).
 
+## Match the proof to the stage of the decision
+
+Solar buyers don't need every signal at once. What reassures them changes as they get closer to signing:
+
+| Stage | What they're asking | Signals that answer it |
+|---|---|---|
+| First visit | "Are these people real and local?" | Review rating, years in business, real install photos |
+| Comparing installers | "Why them and not the others?" | Warranties spelled out, manufacturer partners, case studies with numbers, a clear process |
+| Ready to sign | "What if something goes wrong?" | Insurance, aftercare and monitoring, finance options, the name of the person who'll call |
+
+Put first-visit signals above the fold, comparison signals on service pages, and sign-up signals next to the quote form and on the proposal itself.
+
+## Get reviews that do the selling
+
+A five-star rating helps. A review that says "our March bill was £18 instead of £140" helps far more. To get reviews like that:
+
+- **Ask twice:** once after install day, and again after the first bill arrives.
+- **Prompt with questions:** which town they're in, what they had installed, what changed on their bill, how the crew left the site.
+- **Reply to every review,** especially the critical ones. A calm, specific reply often reassures buyers more than the review itself.
+- **Show the newest reviews first,** with dates, next to the quote form.
+
 ## Where to place them
 
 | Location | Signals |
@@ -106,6 +127,9 @@ Lean on your team's individual experience, manufacturer training, strong warrant
 
 ### Should we show prices?
 Typical ranges build trust and filter enquiries. Exact quotes follow a survey.
+
+### Can we show our Google reviews on our own website?
+Yes. Embed them, or quote a few with the reviewer's first name and a link to your Google profile. Keep them current, because old reviews make a business look quiet.
 
 ---
 

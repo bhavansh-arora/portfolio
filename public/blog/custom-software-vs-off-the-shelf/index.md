@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/custom-software-vs-off-the-shelf/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Apps, AI & E-commerce · 3 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Apps, AI & E-commerce · 4 min read
 
 > When off-the-shelf tools are enough, when custom software or automation pays for itself, and how to scope a small first build without overspending.
 
@@ -67,6 +67,25 @@ Small builds are quicker to deliver, cheaper to get wrong and teach you what the
 - Agree what "done" looks like before anyone writes code
 - Ask for a fixed quote for that scope, not an open-ended estimate
 
+## A quick decision table
+
+| Situation | Buy | Connect | Build |
+|---|---|---|---|
+| The tool fits 80% of the job | ✓ | | |
+| Two good tools that don't talk to each other | | ✓ | |
+| The same data typed into two places every day | | ✓ | |
+| A process that's how you win work, and no tool does it | | | ✓ |
+| Customers need their own portal or app | | | ✓ |
+| You've hit a plan limit and the next tier is far too big | | ✓ | ✓ |
+
+"Connect" means a small integration or automation between tools you already have. It's usually the cheapest of the three and the quickest to show results.
+
+## An example of starting small
+
+Picture a cleaning company that takes bookings on its website, keeps jobs in a spreadsheet and sends invoices from an accounting app. Every evening someone copies the day's bookings into the spreadsheet, then into the accounting app.
+
+The first build isn't a new booking platform. It's one automation: each booking goes straight into the spreadsheet and creates a draft invoice. Once that has run for a month, the business knows exactly what a fuller system would need to do, or that it doesn't need one at all.
+
 ## Own the code and the data
 
 Whoever builds it, make sure you get the source code, the accounts and your data. If the developer disappears, you should be able to hand everything to someone else. See website ownership explained (/blog/website-ownership-explained/); the same rules apply to software.
@@ -85,6 +104,9 @@ Usually, yes: CRMs, Google Workspace, Stripe (/blog/stripe-payments-website/), A
 
 ### Who owns the software you build?
 You do: full source code, accounts and data.
+
+### What's the difference between automation and custom software?
+Automation connects tools you already use so data moves between them without anyone typing it. Custom software is a new tool built for your business, such as a portal, a dashboard or an app. Most businesses should start with automation.
 
 ---
 

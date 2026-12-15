@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/solar-company-website-cost/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Solar & Energy · 5 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Solar & Energy · 6 min read
 
 > What a solar installer website costs in 2026, from templates to agencies, what drives the price, and how to judge it against what you pay for leads.
 
@@ -92,6 +92,28 @@ Calculators, grant journeys and large sets of service area pages (/blog/local-la
 
 We've built live solar sites for installers in Ireland, Southern California, Ontario and New Zealand:
 
+## Questions to ask before you sign a quote
+
+Two quotes with the same price can be very different deals. Ask every builder these seven questions, and ask for the answers in writing:
+
+1. **Who owns the domain, the code and the content?** If it isn't you, the low price is a rental. See website ownership explained (/blog/website-ownership-explained/).
+2. **What exactly is included in year one,** and what does year two cost: hosting, maintenance, backups, small edits?
+3. **Who updates grant and rebate figures** when they change, and how quickly?
+4. **How many service area pages are included,** and will each one have its own content and projects, or just a swapped town name?
+5. **Where do quote requests go?** Your inbox, your CRM, or both, and is each one tagged with its source?
+6. **How fast does the homepage load on a phone?** Ask to see a live site they built and test it yourself.
+7. **What happens if you leave?** Can you take the whole site to another host?
+
+Vague answers to questions 1, 2 and 7 are the ones that get expensive later.
+
+## Red flags in a solar website quote
+
+- **A monthly fee that never ends** and a contract that says the site stays with the agency if you stop paying.
+- **"Unlimited location pages"** generated from one template. Google tends to ignore near-identical pages, and so do homeowners.
+- **Guaranteed rankings,** such as "page one in 30 days". Nobody controls Google's results.
+- **A "custom calculator"** that turns out to be a third-party widget with someone else's branding.
+- **No mention of speed, analytics or lead tracking** anywhere in the proposal.
+
 ## Frequently asked questions
 
 ### How much does a solar company website cost?
@@ -105,6 +127,9 @@ Not on day one, but it's the feature most likely to turn a researching homeowner
 
 ### Will I own my website?
 With Code Bunny, yes: the domain, the code and the content are yours.
+
+### Is it better to pay for a solar website upfront or monthly?
+Either can work. Monthly plans help cash flow, but add up the total over three years and check who owns the site if you stop paying. An upfront build you own is usually cheaper over the life of the site.
 
 ---
 

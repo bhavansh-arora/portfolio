@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/coaching-website-cost/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Websites for Coaches · 3 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Websites for Coaches · 4 min read
 
 > What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked discovery calls.
 
@@ -52,6 +52,32 @@ The useful question isn't "what does it cost?" but "how many calls does it need 
 
 If one new client is worth a few hundred dollars or more to you, a site that books one or two extra discovery calls a month pays for itself quickly. A cheaper site that books none costs more in the end.
 
+## What you can skip at the start
+
+A first coaching site doesn't need everything a big brand has. You can leave these out until they earn their place:
+
+- **A blog,** until you can publish at least once a month.
+- **A membership area,** until you have a course people are asking for.
+- **A custom booking system.** Calendly or a similar tool does the job.
+- **Dozens of pages.** Five is enough: Home, About, Work with me, a page for your main programme, and Book a call.
+
+## When it's worth spending more
+
+Spend more on the site when:
+
+- **Your offer is high-ticket.** Clients paying thousands will read every page before they book.
+- **You run group programmes or launches,** which need their own sales pages and email capture.
+- **You get visitors but few bookings.** That's usually the copy and the booking path, not the design.
+- **You're changing niche or rebranding,** and the old site is sending the wrong people.
+
+## Questions to ask a web designer before you pay
+
+1. Will you help me with the words, or do I supply all the copy?
+2. Can I change text and photos myself after launch?
+3. Who owns the domain and the site?
+4. What's included after the first year, and what does it cost?
+5. Can I see live coaching sites you've built, and how they book calls?
+
 ## What a coaching website from Code Bunny costs
 
 Our coaching websites start from **$699**, with a fixed written quote. That includes:
@@ -74,6 +100,9 @@ It works well for selling courses. Many coaches use a custom site for their bran
 
 ### How long does a coaching website take?
 About two weeks for a standard site once your copy and photos are ready.
+
+### Do coaches need a blog?
+Not at the start. A blog helps when you can publish useful posts regularly. Until then, a strong About page, clear programme pages and a simple booking step matter more.
 
 ---
 

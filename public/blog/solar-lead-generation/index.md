@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/solar-lead-generation/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Solar & Energy · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Solar & Energy · 4 min read
 
 > Fifteen proven ways for solar installers to generate qualified leads from their website, Google, reviews, referrals and content, without buying shared leads.
 
@@ -84,6 +84,27 @@ Most leads aren't ready immediately. A short series (how solar works, incentives
 
 Builders, roofers, electricians, EV dealers and estate agents all meet homeowners at decision points. Offer a simple referral arrangement.
 
+## Which ideas to start with
+
+Fifteen ideas is too many to start at once. Pick by where your business is today:
+
+| Your situation | Start with | Add next |
+|---|---|---|
+| New installer, few reviews | 4. Google Business Profile, 5. reviews, 3. quote form | 6. local SEO, 10. case studies |
+| Established, busy with word of mouth | 1. a website that converts, 11. referral programme | 7. incentive content, 14. email nurture |
+| Expanding into new towns | 6. local SEO with service area pages, 9. Google Ads | 12. neighbour letters |
+| Adding batteries or EV chargers | 14. email to past customers, 13. project video | dedicated product pages |
+
+## A 90-day plan
+
+**Days 1 to 30: fix the foundations.** Shorten the quote form, complete your Google Business Profile, check the site loads quickly on a phone, and ask for a review after every install.
+
+**Days 31 to 60: build pages that rank.** Publish one service area page (/blog/solar-service-area-pages/) a week for towns where you've already installed, each with a real local project. Write or update your incentives page.
+
+**Days 61 to 90: add proof and follow-up.** Turn three recent installs into case studies, launch the referral offer and set up a short email sequence for people who asked for a quote but didn't book.
+
+At the end of the 90 days, check cost per quote by source and put next quarter's budget where it's lowest.
+
 ## Don't waste the leads you get
 
 Lead generation is only half the job.
@@ -116,6 +137,9 @@ It depends on traffic and conversion rate. A well-built site typically converts 
 
 ### What's the fastest way to get more leads?
 Fix your website's quote path and response time, then turn on tightly targeted Google Ads while SEO builds.
+
+### How many reviews does a solar company need?
+Enough recent ones that a homeowner can see you're installing this year, not just a total. Ask after every install, reply to every review, and show the newest ones next to your quote form.
 
 ---
 

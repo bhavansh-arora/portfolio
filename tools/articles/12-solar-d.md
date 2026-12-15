@@ -6,6 +6,7 @@ cat: solar
 kw: solar company website cost, solar website design cost, solar installer website price, how much does a solar website cost
 takeaways: A solar website costs anywhere from a few hundred dollars to $50,000+, depending on who builds it and what it has to do | The features that win quotes (a savings calculator, a short quote form, grant pages, service area pages) matter more than page count | Judge the price against your cost per lead, not against a Wix subscription | At Code Bunny, solar websites start from $699 with a fixed written quote and a free homepage preview before you pay
 date: 2026-12-12
+updated: 2026-12-15
 ---
 Most solar installers ask about website cost the same way they'd ask about a van: what's the number, and what do I get? The honest answer is that the range is huge, because "a website" can mean a three-page brochure or a lead machine with a calculator, grant journeys and a page for every town you serve.
 
@@ -91,6 +92,28 @@ We've built live solar sites for installers in Ireland, Southern California, Ont
 
 [[work:ecohorizon,lisolarenergy,sunflow,watthaus]]
 
+## Questions to ask before you sign a quote
+
+Two quotes with the same price can be very different deals. Ask every builder these seven questions, and ask for the answers in writing:
+
+1. **Who owns the domain, the code and the content?** If it isn't you, the low price is a rental. See [website ownership explained](/blog/website-ownership-explained/).
+2. **What exactly is included in year one,** and what does year two cost: hosting, maintenance, backups, small edits?
+3. **Who updates grant and rebate figures** when they change, and how quickly?
+4. **How many service area pages are included,** and will each one have its own content and projects, or just a swapped town name?
+5. **Where do quote requests go?** Your inbox, your CRM, or both, and is each one tagged with its source?
+6. **How fast does the homepage load on a phone?** Ask to see a live site they built and test it yourself.
+7. **What happens if you leave?** Can you take the whole site to another host?
+
+Vague answers to questions 1, 2 and 7 are the ones that get expensive later.
+
+## Red flags in a solar website quote
+
+- **A monthly fee that never ends** and a contract that says the site stays with the agency if you stop paying.
+- **"Unlimited location pages"** generated from one template. Google tends to ignore near-identical pages, and so do homeowners.
+- **Guaranteed rankings,** such as "page one in 30 days". Nobody controls Google's results.
+- **A "custom calculator"** that turns out to be a third-party widget with someone else's branding.
+- **No mention of speed, analytics or lead tracking** anywhere in the proposal.
+
 ## Frequently asked questions
 
 ### How much does a solar company website cost?
@@ -105,6 +128,9 @@ Not on day one, but it's the feature most likely to turn a researching homeowner
 ### Will I own my website?
 With Code Bunny, yes: the domain, the code and the content are yours.
 
+### Is it better to pay for a solar website upfront or monthly?
+Either can work. Monthly plans help cash flow, but add up the total over three years and check who owns the site if you stop paying. An upfront build you own is usually cheaper over the life of the site.
+
 === solar-leads-vs-own-website
 title: Buying Solar Leads vs Building Your Own: The Real Cost per Quote
 seo: Buying Solar Leads vs Your Own Website: Real Cost per Quote (2026)
@@ -113,6 +139,7 @@ cat: solar
 kw: buying solar leads, solar leads cost, exclusive solar leads, solar lead generation website
 takeaways: Bought solar leads typically cost $25 to $150 when shared and $100 to $300 when exclusive | A shared lead is sold to several installers, so you're racing others to the phone | Your own website's leads come to you alone, and the cost per lead falls every month the site keeps ranking | Most installers do best with a mix: buy leads to fill this month, build your own so you need fewer next year
 date: 2026-12-12
+updated: 2026-12-15
 ---
 If you install solar, you've probably been pitched by a lead seller this month. Buying leads is fast, and when the pipeline is empty it can feel like the only option. But it's also one of the most expensive ways to get a quote request, and it never gets cheaper.
 
@@ -172,6 +199,37 @@ A custom solar site from a small studio usually costs $700 to $10,000. Ours star
 
 [[work:ecohorizon,sunflow]]
 
+## How to track cost per quote by source
+
+You can only move budget with confidence if you know where each quote came from. Set this up once:
+
+- **A separate phone number per channel.** Call tracking numbers for your website, your Google Business Profile and any lead seller show which source rang.
+- **Tagged links.** Add UTM tags to every ad, social post and email link so your analytics shows the source of each form.
+- **One optional question at the end of the form:** "How did you hear about us?"
+- **A source field in your CRM** that is filled in for every lead, including the ones that arrive by phone.
+
+Then, once a month, fill in one simple sheet:
+
+| Source | Spend | Quote requests | Site surveys | Signed jobs | Cost per signed job |
+|---|---|---|---|---|---|
+| Lead seller | | | | | |
+| Website (organic) | | | | | |
+| Google Ads | | | | | |
+| Referrals | | | | | |
+
+Compare sources on **cost per signed job**, not cost per lead. A cheap lead that never answers the phone costs more than an expensive one that signs.
+
+## When buying leads still makes sense
+
+Bought leads aren't always the wrong call. They earn their place when:
+
+- **You're opening a new territory** where you have no reviews or rankings yet.
+- **Your crews have gaps next month** and you need volume now, not in a quarter.
+- **You're testing demand for a new product,** such as batteries or EV chargers, before you build pages for it.
+- **A seller offers exclusive, recently verified leads** and credits bad data without a fight.
+
+In each case, treat bought leads as a tool with an end date. Put part of the same budget into pages on your own site, so the pipeline you build keeps working after you stop paying.
+
 ## Frequently asked questions
 
 ### Are exclusive solar leads worth it?
@@ -182,6 +240,9 @@ Expect a few months for local search rankings, faster if you already have review
 
 ### Can I do both?
 Yes, and most growing installers do. Buy leads to fill this quarter and build your own pipeline for next year.
+
+### What's a good cost per signed solar job?
+It depends on your average job value and margin, so work it out backwards. Decide what share of a typical job's gross margin you're willing to spend to win it, then compare every lead source against that number rather than a national average.
 
 === best-website-platform-solar-installers
 title: Best Website Platform for Solar Installers: WordPress, Wix, Squarespace or Custom?

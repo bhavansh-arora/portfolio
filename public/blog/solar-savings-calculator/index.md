@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/solar-savings-calculator/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Solar & Energy · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Solar & Energy · 4 min read
 
 > Why a solar savings calculator is one of the best lead-generation tools for installers, what it should include, and how to make its estimates trustworthy.
 
@@ -66,6 +66,29 @@ We recommend the second.
 - Don't inflate savings; a sales call that disappoints kills the deal
 - Update rates and incentives regularly
 
+## The maths, step by step
+
+A savings calculator does five sums. Here they are with an illustration. The assumptions below are made up to show the method, not real prices for any market, so use your own local figures.
+
+**Assumptions:** electricity at $0.20 per kWh, 4.5 peak sun hours a day, 80% system performance, half the solar power used in the home, export paid at $0.08 per kWh.
+
+1. **Yearly use.** A $150 monthly bill at $0.20 per kWh is 750 kWh a month, or about 9,000 kWh a year.
+2. **What 1 kW produces.** 4.5 hours × 365 days × 80% is about 1,314 kWh a year.
+3. **System size.** 9,000 ÷ 1,314 is about **6.8 kW** to cover the year's use.
+4. **Yearly savings.** About 4,500 kWh used at home saves $900, and about 4,500 kWh exported earns $360: roughly **$1,260 a year**.
+5. **Payback.** Your installed price after incentives, divided by the yearly savings.
+
+To show a range, run the same sums with the assumptions 15% lower and 15% higher. That's where "$1,100 to $1,400 a year" comes from, and why it's more honest than one exact figure.
+
+## Batteries and EV chargers
+
+Two optional toggles make the estimate far more useful:
+
+- **"I'm thinking about a battery."** A battery raises the share of solar power used at home. Where export rates are low, that's where most of the extra savings come from.
+- **"I have, or plan to buy, an electric car."** Ask roughly how many miles or kilometres they drive a year and add the charging to their yearly use. A bigger system often makes sense, and the visitor sees why.
+
+Both answers also tell your sales team which products to talk about on the first call.
+
 ## How it works under the hood
 
 A basic calculator needs:
@@ -109,6 +132,9 @@ Yes. Submissions can go straight to HubSpot, GoHighLevel, Pipedrive, a spreadshe
 
 ### Should I use a third-party calculator widget?
 They're quick to add but often slow, generic and branded by someone else. A custom calculator matches your site and keeps the lead data yours.
+
+### Should the calculator show a system price?
+Show a price range only if it holds for most homes in your area. Otherwise, show savings and payback, and say the exact price is confirmed after a free survey.
 
 ---
 

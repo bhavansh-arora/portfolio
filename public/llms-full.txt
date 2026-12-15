@@ -4309,7 +4309,7 @@ Usually three to five weeks, including the calculator and CRM integration.
 
 # Solar Lead Generation: 15 Ways to Get More Quote Requests
 URL: https://web.codebunny.net/blog/solar-lead-generation/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 Fifteen proven ways for solar installers to generate qualified leads from their website, Google, reviews, referrals and content, without buying shared leads.
 
@@ -4391,6 +4391,27 @@ Most leads aren't ready immediately. A short series (how solar works, incentives
 
 Builders, roofers, electricians, EV dealers and estate agents all meet homeowners at decision points. Offer a simple referral arrangement.
 
+## Which ideas to start with
+
+Fifteen ideas is too many to start at once. Pick by where your business is today:
+
+| Your situation | Start with | Add next |
+|---|---|---|
+| New installer, few reviews | 4. Google Business Profile, 5. reviews, 3. quote form | 6. local SEO, 10. case studies |
+| Established, busy with word of mouth | 1. a website that converts, 11. referral programme | 7. incentive content, 14. email nurture |
+| Expanding into new towns | 6. local SEO with service area pages, 9. Google Ads | 12. neighbour letters |
+| Adding batteries or EV chargers | 14. email to past customers, 13. project video | dedicated product pages |
+
+## A 90-day plan
+
+**Days 1 to 30: fix the foundations.** Shorten the quote form, complete your Google Business Profile, check the site loads quickly on a phone, and ask for a review after every install.
+
+**Days 31 to 60: build pages that rank.** Publish one service area page (/blog/solar-service-area-pages/) a week for towns where you've already installed, each with a real local project. Write or update your incentives page.
+
+**Days 61 to 90: add proof and follow-up.** Turn three recent installs into case studies, launch the referral offer and set up a short email sequence for people who asked for a quote but didn't book.
+
+At the end of the 90 days, check cost per quote by source and put next quarter's budget where it's lowest.
+
 ## Don't waste the leads you get
 
 Lead generation is only half the job.
@@ -4423,6 +4444,9 @@ It depends on traffic and conversion rate. A well-built site typically converts 
 
 ### What's the fastest way to get more leads?
 Fix your website's quote path and response time, then turn on tightly targeted Google Ads while SEO builds.
+
+### How many reviews does a solar company need?
+Enough recent ones that a homeowner can see you're installing this year, not just a total. Ask after every install, reply to every review, and show the newest ones next to your quote form.
 
 ---
 
@@ -4554,7 +4578,7 @@ You need useful content. Guides, FAQs and case studies matter more than a tradit
 
 # Should Your Solar Website Have a Savings Calculator?
 URL: https://web.codebunny.net/blog/solar-savings-calculator/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 Why a solar savings calculator is one of the best lead-generation tools for installers, what it should include, and how to make its estimates trustworthy.
 
@@ -4618,6 +4642,29 @@ We recommend the second.
 - Don't inflate savings; a sales call that disappoints kills the deal
 - Update rates and incentives regularly
 
+## The maths, step by step
+
+A savings calculator does five sums. Here they are with an illustration. The assumptions below are made up to show the method, not real prices for any market, so use your own local figures.
+
+**Assumptions:** electricity at $0.20 per kWh, 4.5 peak sun hours a day, 80% system performance, half the solar power used in the home, export paid at $0.08 per kWh.
+
+1. **Yearly use.** A $150 monthly bill at $0.20 per kWh is 750 kWh a month, or about 9,000 kWh a year.
+2. **What 1 kW produces.** 4.5 hours × 365 days × 80% is about 1,314 kWh a year.
+3. **System size.** 9,000 ÷ 1,314 is about **6.8 kW** to cover the year's use.
+4. **Yearly savings.** About 4,500 kWh used at home saves $900, and about 4,500 kWh exported earns $360: roughly **$1,260 a year**.
+5. **Payback.** Your installed price after incentives, divided by the yearly savings.
+
+To show a range, run the same sums with the assumptions 15% lower and 15% higher. That's where "$1,100 to $1,400 a year" comes from, and why it's more honest than one exact figure.
+
+## Batteries and EV chargers
+
+Two optional toggles make the estimate far more useful:
+
+- **"I'm thinking about a battery."** A battery raises the share of solar power used at home. Where export rates are low, that's where most of the extra savings come from.
+- **"I have, or plan to buy, an electric car."** Ask roughly how many miles or kilometres they drive a year and add the charging to their yearly use. A bigger system often makes sense, and the visitor sees why.
+
+Both answers also tell your sales team which products to talk about on the first call.
+
 ## How it works under the hood
 
 A basic calculator needs:
@@ -4662,11 +4709,14 @@ Yes. Submissions can go straight to HubSpot, GoHighLevel, Pipedrive, a spreadshe
 ### Should I use a third-party calculator widget?
 They're quick to add but often slow, generic and branded by someone else. A custom calculator matches your site and keeps the lead data yours.
 
+### Should the calculator show a system price?
+Show a price range only if it holds for most homes in your area. Otherwise, show savings and payback, and say the exact price is confirmed after a free survey.
+
 ---
 
 # Designing a Solar Quote Form That Converts
 URL: https://web.codebunny.net/blog/solar-quote-form/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 How to design a solar quote request form that homeowners actually finish: which fields to ask, multi-step layouts, trust cues and what to do after submission.
 
@@ -4762,6 +4812,34 @@ Not everyone likes forms. Next to it, offer:
 - WhatsApp (/blog/whatsapp-for-business-website/) or SMS
 - A callback request with a single phone field
 
+## Three visitors, one form
+
+The same form has to work for very different people. Branching on the first answer keeps it short for each of them:
+
+- **A homeowner on their phone at 9pm,** who came from a Facebook ad. They want a rough number, not a call tonight. After the bill question, offer "email me my estimate" and ask for the best time to call.
+- **A farm owner** looking at a shed roof. Choosing "farm" adds one question about annual usage and roof area, and sends the lead to whoever handles agricultural jobs.
+- **A business owner.** Choosing "business" asks for the company name and their role, so the commercial team knows whether they're speaking to the decision-maker.
+
+Each visitor answers four or five questions, but you still get what you need to route the lead.
+
+## The answers that predict a good lead
+
+A few answers tell you more than all the rest:
+
+- **Owner or renter.** Renters usually can't sign, so ask it gently and early.
+- **Bill range.** Bigger bills usually mean bigger systems and better savings.
+- **Timeline.** "As soon as possible" gets a call today. "Just researching" gets a helpful email.
+- **Shading.** Heavy shade means setting honest expectations before a survey.
+
+Use these to score each lead and call the hottest first. See speed to lead (/blog/solar-lead-generation/) for why the first hour matters.
+
+## Mistakes we see most
+
+- **Puzzle CAPTCHAs** before the submit button. Use invisible spam checks instead.
+- **Error messages that clear the form,** so a visitor who mistypes an email has to start again.
+- **Leads sent to a shared inbox** that nobody checks at weekends, when many homeowners do their research.
+- **No confirmation page,** so people aren't sure it worked and submit twice, or give up.
+
 ## Test and improve
 
 Track how many people start the form versus finish it. If lots drop at a particular step, simplify that step. Small changes, such as removing one field or rewording a button, can lift completions noticeably.
@@ -4780,6 +4858,9 @@ A button to it should be. Put the full form on a dedicated quote page and at the
 
 ### Can the form integrate with our CRM?
 Yes. Most CRMs accept web form data directly or through tools like Zapier.
+
+### How many steps should a solar quote form have?
+Usually three short steps: the property, what they want and their contact details. More than four starts to feel like paperwork. If you need more detail, ask for it on the thank-you page or the first call.
 
 ---
 
@@ -4900,7 +4981,7 @@ No. Service area pages are designed for businesses that travel to customers.
 
 # Trust Signals Every Solar Website Needs
 URL: https://web.codebunny.net/blog/solar-website-trust-signals/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-15
 
 The trust signals that reassure solar buyers, from accreditations and warranties to reviews and real project photos, and where to place them on your website.
 
@@ -4979,6 +5060,27 @@ Industry awards or local news coverage add third-party validation.
 
 The site itself is a trust signal. Fast, modern, error-free and secure (HTTPS) says "this company pays attention". Slow and dated says the opposite. More general principles in 20 website trust signals (/blog/website-trust-signals/).
 
+## Match the proof to the stage of the decision
+
+Solar buyers don't need every signal at once. What reassures them changes as they get closer to signing:
+
+| Stage | What they're asking | Signals that answer it |
+|---|---|---|
+| First visit | "Are these people real and local?" | Review rating, years in business, real install photos |
+| Comparing installers | "Why them and not the others?" | Warranties spelled out, manufacturer partners, case studies with numbers, a clear process |
+| Ready to sign | "What if something goes wrong?" | Insurance, aftercare and monitoring, finance options, the name of the person who'll call |
+
+Put first-visit signals above the fold, comparison signals on service pages, and sign-up signals next to the quote form and on the proposal itself.
+
+## Get reviews that do the selling
+
+A five-star rating helps. A review that says "our March bill was £18 instead of £140" helps far more. To get reviews like that:
+
+- **Ask twice:** once after install day, and again after the first bill arrives.
+- **Prompt with questions:** which town they're in, what they had installed, what changed on their bill, how the crew left the site.
+- **Reply to every review,** especially the critical ones. A calm, specific reply often reassures buyers more than the review itself.
+- **Show the newest reviews first,** with dates, next to the quote form.
+
 ## Where to place them
 
 | Location | Signals |
@@ -5004,6 +5106,9 @@ Lean on your team's individual experience, manufacturer training, strong warrant
 
 ### Should we show prices?
 Typical ranges build trust and filter enquiries. Exact quotes follow a survey.
+
+### Can we show our Google reviews on our own website?
+Yes. Embed them, or quote a few with the reviewer's first name and a link to your Google profile. Keep them current, because old reviews make a business look quiet.
 
 ---
 
@@ -5549,7 +5654,7 @@ Yes. Each is a chance to match a specific search, and structured answers are fav
 
 # How Much Does a Solar Company Website Cost in 2026?
 URL: https://web.codebunny.net/blog/solar-company-website-cost/
-Author: Bhavansh Arora · Updated 2026-12-12
+Author: Bhavansh Arora · Updated 2026-12-15
 
 What a solar installer website costs in 2026, from templates to agencies, what drives the price, and how to judge it against what you pay for leads.
 
@@ -5639,6 +5744,28 @@ Calculators, grant journeys and large sets of service area pages (/blog/local-la
 
 We've built live solar sites for installers in Ireland, Southern California, Ontario and New Zealand:
 
+## Questions to ask before you sign a quote
+
+Two quotes with the same price can be very different deals. Ask every builder these seven questions, and ask for the answers in writing:
+
+1. **Who owns the domain, the code and the content?** If it isn't you, the low price is a rental. See website ownership explained (/blog/website-ownership-explained/).
+2. **What exactly is included in year one,** and what does year two cost: hosting, maintenance, backups, small edits?
+3. **Who updates grant and rebate figures** when they change, and how quickly?
+4. **How many service area pages are included,** and will each one have its own content and projects, or just a swapped town name?
+5. **Where do quote requests go?** Your inbox, your CRM, or both, and is each one tagged with its source?
+6. **How fast does the homepage load on a phone?** Ask to see a live site they built and test it yourself.
+7. **What happens if you leave?** Can you take the whole site to another host?
+
+Vague answers to questions 1, 2 and 7 are the ones that get expensive later.
+
+## Red flags in a solar website quote
+
+- **A monthly fee that never ends** and a contract that says the site stays with the agency if you stop paying.
+- **"Unlimited location pages"** generated from one template. Google tends to ignore near-identical pages, and so do homeowners.
+- **Guaranteed rankings,** such as "page one in 30 days". Nobody controls Google's results.
+- **A "custom calculator"** that turns out to be a third-party widget with someone else's branding.
+- **No mention of speed, analytics or lead tracking** anywhere in the proposal.
+
 ## Frequently asked questions
 
 ### How much does a solar company website cost?
@@ -5653,11 +5780,14 @@ Not on day one, but it's the feature most likely to turn a researching homeowner
 ### Will I own my website?
 With Code Bunny, yes: the domain, the code and the content are yours.
 
+### Is it better to pay for a solar website upfront or monthly?
+Either can work. Monthly plans help cash flow, but add up the total over three years and check who owns the site if you stop paying. An upfront build you own is usually cheaper over the life of the site.
+
 ---
 
 # Buying Solar Leads vs Building Your Own: The Real Cost per Quote
 URL: https://web.codebunny.net/blog/solar-leads-vs-own-website/
-Author: Bhavansh Arora · Updated 2026-12-12
+Author: Bhavansh Arora · Updated 2026-12-15
 
 Shared solar leads cost $25 to $150 and exclusive ones up to $300. Here's how to compare that with leads from your own website, with a worked example.
 
@@ -5721,6 +5851,37 @@ The point isn't to stop buying leads tomorrow. It's to stop relying on them fore
 
 A custom solar site from a small studio usually costs $700 to $10,000. Ours start from $699, including a year of hosting and maintenance, with a fixed written quote. The full breakdown is in how much does a solar company website cost? (/blog/solar-company-website-cost/)
 
+## How to track cost per quote by source
+
+You can only move budget with confidence if you know where each quote came from. Set this up once:
+
+- **A separate phone number per channel.** Call tracking numbers for your website, your Google Business Profile and any lead seller show which source rang.
+- **Tagged links.** Add UTM tags to every ad, social post and email link so your analytics shows the source of each form.
+- **One optional question at the end of the form:** "How did you hear about us?"
+- **A source field in your CRM** that is filled in for every lead, including the ones that arrive by phone.
+
+Then, once a month, fill in one simple sheet:
+
+| Source | Spend | Quote requests | Site surveys | Signed jobs | Cost per signed job |
+|---|---|---|---|---|---|
+| Lead seller | | | | | |
+| Website (organic) | | | | | |
+| Google Ads | | | | | |
+| Referrals | | | | | |
+
+Compare sources on **cost per signed job**, not cost per lead. A cheap lead that never answers the phone costs more than an expensive one that signs.
+
+## When buying leads still makes sense
+
+Bought leads aren't always the wrong call. They earn their place when:
+
+- **You're opening a new territory** where you have no reviews or rankings yet.
+- **Your crews have gaps next month** and you need volume now, not in a quarter.
+- **You're testing demand for a new product,** such as batteries or EV chargers, before you build pages for it.
+- **A seller offers exclusive, recently verified leads** and credits bad data without a fight.
+
+In each case, treat bought leads as a tool with an end date. Put part of the same budget into pages on your own site, so the pipeline you build keeps working after you stop paying.
+
 ## Frequently asked questions
 
 ### Are exclusive solar leads worth it?
@@ -5731,6 +5892,9 @@ Expect a few months for local search rankings, faster if you already have review
 
 ### Can I do both?
 Yes, and most growing installers do. Buy leads to fill this quarter and build your own pipeline for next year.
+
+### What's a good cost per signed solar job?
+It depends on your average job value and margin, so work it out backwards. Decide what share of a typical job's gross margin you're willing to spend to win it, then compare every lead source against that number rather than a national average.
 
 ---
 
@@ -12022,7 +12186,7 @@ They can be, with clearly separate paths. Some studios run two sites; most do fi
 
 # Consultant Website: What to Include to Win More Clients
 URL: https://web.codebunny.net/blog/consultant-website/
-Author: Bhavansh Arora · Updated 2026-12-12
+Author: Bhavansh Arora · Updated 2026-12-15
 
 What an independent consultant or small advisory firm's website needs to win the first meeting: positioning, case studies, engagement options and an easy booking step.
 
@@ -12088,6 +12252,25 @@ B2B decisions involve several people. Help the person who found you to sell you 
 
 A booking link (Calendly, TidyCal or similar) on every page, with a short form asking for company, role and the problem they want to discuss. Busy executives won't fill in twelve fields. See how to build a discovery call booking funnel (/blog/discovery-call-booking-funnel/).
 
+## A homepage outline for a consultant
+
+If you're starting from a blank page, this order works for most independent consultants and small firms:
+
+1. **A one-line promise:** the problem you fix, for whom, and the result. For example, "We help family-owned manufacturers cut lead times without new hires."
+2. **Three engagement options,** each with who it's for and what happens: a diagnostic, a project, ongoing advice.
+3. **Two short case studies** with the starting point, what you did and a number that changed.
+4. **Your method,** named and shown in three or four steps.
+5. **Credentials and logos,** where you have permission to show them.
+6. **A short "about me"** with a real photo, not a stock handshake.
+7. **One booking step:** a short form or a calendar link for a first call.
+
+## Common mistakes on consultant websites
+
+- **Describing services, not outcomes.** "Strategy, operations, transformation" tells a buyer nothing about their problem.
+- **Hiding the booking step** behind a generic contact page.
+- **One long page for every kind of client.** A CFO and a founder want different proof. Give each its own path.
+- **No proof at all,** because client work is confidential. Anonymised case studies ("a 40-person logistics firm") still work.
+
 ## Examples
 
 Consulting and executive coaching sites we've built, from New Zealand to North America:
@@ -12103,11 +12286,14 @@ Publishing a fixed price for a first diagnostic or a "most engagements start at"
 ### What pages does a consultant website need?
 A homepage with clear positioning, services or engagement options, case studies, an about page with credentials, insights or speaking, and a booking page.
 
+### How long should a consultant's case study be?
+Short enough to read in a minute: the client's situation, what you did, and one or two results with numbers. Put the longer story on its own page for people who want it.
+
 ---
 
 # How Much Does a Coaching Website Cost in 2026?
 URL: https://web.codebunny.net/blog/coaching-website-cost/
-Author: Bhavansh Arora · Updated 2026-12-12
+Author: Bhavansh Arora · Updated 2026-12-15
 
 What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked discovery calls.
 
@@ -12157,6 +12343,32 @@ The useful question isn't "what does it cost?" but "how many calls does it need 
 
 If one new client is worth a few hundred dollars or more to you, a site that books one or two extra discovery calls a month pays for itself quickly. A cheaper site that books none costs more in the end.
 
+## What you can skip at the start
+
+A first coaching site doesn't need everything a big brand has. You can leave these out until they earn their place:
+
+- **A blog,** until you can publish at least once a month.
+- **A membership area,** until you have a course people are asking for.
+- **A custom booking system.** Calendly or a similar tool does the job.
+- **Dozens of pages.** Five is enough: Home, About, Work with me, a page for your main programme, and Book a call.
+
+## When it's worth spending more
+
+Spend more on the site when:
+
+- **Your offer is high-ticket.** Clients paying thousands will read every page before they book.
+- **You run group programmes or launches,** which need their own sales pages and email capture.
+- **You get visitors but few bookings.** That's usually the copy and the booking path, not the design.
+- **You're changing niche or rebranding,** and the old site is sending the wrong people.
+
+## Questions to ask a web designer before you pay
+
+1. Will you help me with the words, or do I supply all the copy?
+2. Can I change text and photos myself after launch?
+3. Who owns the domain and the site?
+4. What's included after the first year, and what does it cost?
+5. Can I see live coaching sites you've built, and how they book calls?
+
 ## What a coaching website from Code Bunny costs
 
 Our coaching websites start from **$699**, with a fixed written quote. That includes:
@@ -12180,11 +12392,14 @@ It works well for selling courses. Many coaches use a custom site for their bran
 ### How long does a coaching website take?
 About two weeks for a standard site once your copy and photos are ready.
 
+### Do coaches need a blog?
+Not at the start. A blog helps when you can publish useful posts regularly. Until then, a strong About page, clear programme pages and a simple booking step matter more.
+
 ---
 
 # Custom Software vs Off-the-Shelf Tools: When Should a Small Business Build Its Own?
 URL: https://web.codebunny.net/blog/custom-software-vs-off-the-shelf/
-Author: Bhavansh Arora · Updated 2026-12-12
+Author: Bhavansh Arora · Updated 2026-12-15
 
 When off-the-shelf tools are enough, when custom software or automation pays for itself, and how to scope a small first build without overspending.
 
@@ -12249,6 +12464,25 @@ Small builds are quicker to deliver, cheaper to get wrong and teach you what the
 - Agree what "done" looks like before anyone writes code
 - Ask for a fixed quote for that scope, not an open-ended estimate
 
+## A quick decision table
+
+| Situation | Buy | Connect | Build |
+|---|---|---|---|
+| The tool fits 80% of the job | ✓ | | |
+| Two good tools that don't talk to each other | | ✓ | |
+| The same data typed into two places every day | | ✓ | |
+| A process that's how you win work, and no tool does it | | | ✓ |
+| Customers need their own portal or app | | | ✓ |
+| You've hit a plan limit and the next tier is far too big | | ✓ | ✓ |
+
+"Connect" means a small integration or automation between tools you already have. It's usually the cheapest of the three and the quickest to show results.
+
+## An example of starting small
+
+Picture a cleaning company that takes bookings on its website, keeps jobs in a spreadsheet and sends invoices from an accounting app. Every evening someone copies the day's bookings into the spreadsheet, then into the accounting app.
+
+The first build isn't a new booking platform. It's one automation: each booking goes straight into the spreadsheet and creates a draft invoice. Once that has run for a month, the business knows exactly what a fuller system would need to do, or that it doesn't need one at all.
+
 ## Own the code and the data
 
 Whoever builds it, make sure you get the source code, the accounts and your data. If the developer disappears, you should be able to hand everything to someone else. See website ownership explained (/blog/website-ownership-explained/); the same rules apply to software.
@@ -12267,6 +12501,9 @@ Usually, yes: CRMs, Google Workspace, Stripe (/blog/stripe-payments-website/), A
 
 ### Who owns the software you build?
 You do: full source code, accounts and data.
+
+### What's the difference between automation and custom software?
+Automation connects tools you already use so data moves between them without anyone typing it. Custom software is a new tool built for your business, such as a portal, a dashboard or an app. Most businesses should start with automation.
 
 ---
 

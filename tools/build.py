@@ -731,6 +731,7 @@ def build_home():
 
 {quotes_block()}
 {latest}
+{home_guides() if ARTICLES else ''}
 {faq_block(HOME_FAQ)}
 {cta_block()}
 """
@@ -799,6 +800,7 @@ def build_services():
 </div></section>
 {process_block(light=True)}
 {related_guides(SVC_BLOG.get(s['slug']), "Guides on <em>" + esc(s['short'].lower()) + ".</em>")}
+{guide_list(SVC_BLOG.get(s['slug']) or [], "All our guides on <em>" + esc(s['short'].lower()) + ".</em>")}
 {faq_block(s['faq'])}
 <section class="section-tight"><div class="wrap"><span class="eyebrow rv">More services</span><div class="svc-list" style="margin-top:28px">{others}</div></div></section>
 {cta_block()}"""
@@ -856,6 +858,7 @@ def build_industries():
 {samp_block}
 {process_block(light=True)}
 {related_guides([ind.get('blog') or IND_BLOG[ind['slug']]], "Free guides for <em>" + esc(ind['name'].lower()) + ".</em>")}
+{guide_list([ind.get('blog') or IND_BLOG[ind['slug']]], "All our guides for <em>" + esc(ind['name'].lower()) + ".</em>", first=IND_FIRST.get(ind['slug'], ()))}
 {faq_block(ind['faq'])}
 {cta_block(proof=ind['slug'] in ('photographers', 'video-production'))}"""
         svc_schema = {"@type": "Service", "name": ind["title"], "serviceType": "Website design", "description": ind["desc"], "provider": {"@id": ORG_ID}, "audience": {"@type": "BusinessAudience", "name": ind["name"]}, "url": BASE + path}
@@ -1107,7 +1110,9 @@ def build_blog():
         cr = "".join(f'<li><a href="{u}">{esc(n)}</a></li>' if i < len(trail) - 1 else f'<li aria-current="page">{esc(n)}</li>' for i, (n, u) in enumerate(trail))
         toc_html = "".join(f'<li><a href="#{i}">{inline_md(t)}</a></li>' for i, t in toc)
         tk = "".join(f"<li>{icon('check')}<span>{inline_md(t)}</span></li>" for t in a["takeaways"])
-        related = [x for x in ARTICLES if x["cat"] == a["cat"] and x["slug"] != a["slug"]][:3]
+        same = [x for x in ARTICLES if x["cat"] == a["cat"]]
+        k = same.index(a)
+        related = [same[(k + j) % len(same)] for j in range(1, min(4, len(same)))]
         if len(related) < 3:
             related += [x for x in ARTICLES if x["slug"] != a["slug"] and x not in related][: 3 - len(related)]
         body = f"""<article class="post">
@@ -1221,6 +1226,55 @@ def cat_chips(active):
 
 def related_guides(cats, title):
     return blog_teasers(3, cats=cats, title=title)
+
+
+# Industry-specific guides that sit in a broader blog category, listed first on that industry's page.
+IND_FIRST = {
+    "consultants": ["consultant-website", "executive-coach-website", "coaching-website-cost"],
+    "video-production": ["video-production-company-website", "wedding-videographer-website"],
+    "salons-spas": ["salon-website-guide", "barbershop-website", "online-booking-for-small-business"],
+    "dentists-clinics": ["dental-website-guide", "medical-clinic-website"],
+    "education": ["school-website"],
+    "manufacturing": ["manufacturer-website-b2b"],
+    "local-business": ["local-seo-guide", "google-business-profile-optimization"],
+}
+
+
+def guide_list(cats, title, first=(), exclude=()):
+    """Plain text links to every guide in the given categories, so each one is one click from a strong page."""
+    pool = [a for a in ARTICLES if a["cat"] in cats and a["slug"] not in exclude]
+    order = {s: i for i, s in enumerate(first)}
+    pool.sort(key=lambda a: order.get(a["slug"], len(order)))
+    if len(pool) < 2:
+        return ""
+    items = "".join(f'<li><a href="/blog/{a["slug"]}/">{esc(a["title"])}</a></li>' for a in pool)
+    return f"""<section class="section-tight"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Every guide</span><h2 class="h2">{title}</h2></div></div>
+  <ul class="guide-list rv">{items}</ul>
+</div></section>"""
+
+
+# Homepage: the main guides for each audience, grouped.
+HOME_GUIDES = [
+    ("Solar & energy", "/industries/solar/", ["solar-company-website-cost", "solar-leads-vs-own-website", "solar-website-losing-quotes", "best-website-platform-solar-installers", "solar-lead-generation", "solar-quote-form"]),
+    ("Coaches & consultants", "/industries/coaches/", ["coaching-website-cost", "consultant-website", "website-for-life-coaches", "executive-coach-website", "coach-about-page", "coaching-niche-positioning"]),
+    ("Photographers & filmmakers", "/industries/photographers/", ["wedding-photographer-website-guide", "wedding-photographer-seo", "wedding-photography-pricing-page", "wedding-videographer-website", "wedding-inquiry-form", "venue-pages-for-photographers"]),
+    ("Local businesses", "/industries/local-business/", ["local-seo-guide", "google-business-profile-optimization", "dental-website-guide", "salon-website-guide", "tradesperson-website", "restaurant-website-guide"]),
+    ("Costs, planning & software", "/services/website-design/", ["how-long-does-it-take-to-build-a-website", "custom-website-vs-wix-squarespace", "what-pages-should-a-small-business-website-have", "website-ownership-explained", "custom-software-vs-off-the-shelf", "ai-chatbot-for-small-business"]),
+]
+
+
+def home_guides():
+    by = {a["slug"]: a for a in ARTICLES}
+    cols = ""
+    for name, href, slugs in HOME_GUIDES:
+        links = "".join(f'<li><a href="/blog/{s}/">{esc(by[s]["title"])}</a></li>' for s in slugs if s in by)
+        if links:
+            cols += f'<div class="rv"><h3 class="h3"><a href="{href}">{esc(name)}</a></h3><ul class="guide-list guide-col">{links}</ul></div>'
+    return f"""<section class="section-tight" aria-labelledby="hg-h"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Guides by industry</span><h2 class="h2" id="hg-h">Start with the guide <em>for your business.</em></h2></div><p class="lead rv rv-d1"><a class="link-arrow" href="/blog/">All {len(ARTICLES)} articles</a></p></div>
+  <div class="guide-cols">{cols}</div>
+</div></section>"""
 
 
 

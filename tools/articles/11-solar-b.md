@@ -4,6 +4,7 @@ desc: How to design a solar quote request form that homeowners actually finish: 
 cat: solar
 kw: solar quote form, solar lead form, quote request form design, solar contact form
 takeaways: Start with three to five easy fields and ask the rest on step two | Multi-step forms with a progress bar outperform one long page | Reassure at the point of submission: no obligation, no spam, fast response | Route every lead to your CRM and reply within minutes
+updated: 2026-12-15
 ---
 A homeowner has read your page, likes what they see and clicks "Get a quote". Then they meet a 14-field form asking for their roof pitch and annual kilowatt-hours. Half of them leave.
 
@@ -93,6 +94,34 @@ Not everyone likes forms. Next to it, offer:
 - [WhatsApp](/blog/whatsapp-for-business-website/) or SMS
 - A callback request with a single phone field
 
+## Three visitors, one form
+
+The same form has to work for very different people. Branching on the first answer keeps it short for each of them:
+
+- **A homeowner on their phone at 9pm,** who came from a Facebook ad. They want a rough number, not a call tonight. After the bill question, offer "email me my estimate" and ask for the best time to call.
+- **A farm owner** looking at a shed roof. Choosing "farm" adds one question about annual usage and roof area, and sends the lead to whoever handles agricultural jobs.
+- **A business owner.** Choosing "business" asks for the company name and their role, so the commercial team knows whether they're speaking to the decision-maker.
+
+Each visitor answers four or five questions, but you still get what you need to route the lead.
+
+## The answers that predict a good lead
+
+A few answers tell you more than all the rest:
+
+- **Owner or renter.** Renters usually can't sign, so ask it gently and early.
+- **Bill range.** Bigger bills usually mean bigger systems and better savings.
+- **Timeline.** "As soon as possible" gets a call today. "Just researching" gets a helpful email.
+- **Shading.** Heavy shade means setting honest expectations before a survey.
+
+Use these to score each lead and call the hottest first. See [speed to lead](/blog/solar-lead-generation/) for why the first hour matters.
+
+## Mistakes we see most
+
+- **Puzzle CAPTCHAs** before the submit button. Use invisible spam checks instead.
+- **Error messages that clear the form,** so a visitor who mistypes an email has to start again.
+- **Leads sent to a shared inbox** that nobody checks at weekends, when many homeowners do their research.
+- **No confirmation page,** so people aren't sure it worked and submit twice, or give up.
+
 ## Test and improve
 
 Track how many people start the form versus finish it. If lots drop at a particular step, simplify that step. Small changes, such as removing one field or rewording a button, can lift completions noticeably.
@@ -113,6 +142,9 @@ A button to it should be. Put the full form on a dedicated quote page and at the
 
 ### Can the form integrate with our CRM?
 Yes. Most CRMs accept web form data directly or through tools like Zapier.
+
+### How many steps should a solar quote form have?
+Usually three short steps: the property, what they want and their contact details. More than four starts to feel like paperwork. If you need more detail, ask for it on the thank-you page or the first call.
 
 === solar-service-area-pages
 title: Service Area Pages for Solar Installers (Without Thin Content)
@@ -232,6 +264,7 @@ desc: The trust signals that reassure solar buyers, from accreditations and warr
 cat: solar
 kw: solar website trust signals, solar company credibility, solar installer accreditation, solar reviews
 takeaways: Solar is a high-cost, long-term purchase, so buyers look hard for reasons to trust you | Accreditations, warranties and years in business belong near the top of the page | Real photos and local reviews beat stock imagery and generic claims | Transparency about price, process and aftercare is itself a trust signal
+updated: 2026-12-15
 ---
 A solar system costs thousands and lasts 25 years. Buyers have heard stories about cowboy installers and companies that vanished before the warranty did. Before they'll hand over their details, they need evidence you're not one of them.
 
@@ -304,6 +337,27 @@ Industry awards or local news coverage add third-party validation.
 
 The site itself is a trust signal. Fast, modern, error-free and secure (HTTPS) says "this company pays attention". Slow and dated says the opposite. More general principles in [20 website trust signals](/blog/website-trust-signals/).
 
+## Match the proof to the stage of the decision
+
+Solar buyers don't need every signal at once. What reassures them changes as they get closer to signing:
+
+| Stage | What they're asking | Signals that answer it |
+|---|---|---|
+| First visit | "Are these people real and local?" | Review rating, years in business, real install photos |
+| Comparing installers | "Why them and not the others?" | Warranties spelled out, manufacturer partners, case studies with numbers, a clear process |
+| Ready to sign | "What if something goes wrong?" | Insurance, aftercare and monitoring, finance options, the name of the person who'll call |
+
+Put first-visit signals above the fold, comparison signals on service pages, and sign-up signals next to the quote form and on the proposal itself.
+
+## Get reviews that do the selling
+
+A five-star rating helps. A review that says "our March bill was £18 instead of £140" helps far more. To get reviews like that:
+
+- **Ask twice:** once after install day, and again after the first bill arrives.
+- **Prompt with questions:** which town they're in, what they had installed, what changed on their bill, how the crew left the site.
+- **Reply to every review,** especially the critical ones. A calm, specific reply often reassures buyers more than the review itself.
+- **Show the newest reviews first,** with dates, next to the quote form.
+
 ## Where to place them
 
 | Location | Signals |
@@ -331,6 +385,9 @@ Lean on your team's individual experience, manufacturer training, strong warrant
 
 ### Should we show prices?
 Typical ranges build trust and filter enquiries. Exact quotes follow a survey.
+
+### Can we show our Google reviews on our own website?
+Yes. Embed them, or quote a few with the reviewer's first name and a link to your Google profile. Keep them current, because old reviews make a business look quiet.
 
 === solar-incentives-content
 title: How to Explain Solar Incentives and Grants on Your Website

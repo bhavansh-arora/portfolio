@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/solar-leads-vs-own-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Solar & Energy · 4 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Solar & Energy · 5 min read
 
 > Shared solar leads cost $25 to $150 and exclusive ones up to $300. Here's how to compare that with leads from your own website, with a worked example.
 
@@ -66,6 +66,37 @@ The point isn't to stop buying leads tomorrow. It's to stop relying on them fore
 
 A custom solar site from a small studio usually costs $700 to $10,000. Ours start from $699, including a year of hosting and maintenance, with a fixed written quote. The full breakdown is in how much does a solar company website cost? (/blog/solar-company-website-cost/)
 
+## How to track cost per quote by source
+
+You can only move budget with confidence if you know where each quote came from. Set this up once:
+
+- **A separate phone number per channel.** Call tracking numbers for your website, your Google Business Profile and any lead seller show which source rang.
+- **Tagged links.** Add UTM tags to every ad, social post and email link so your analytics shows the source of each form.
+- **One optional question at the end of the form:** "How did you hear about us?"
+- **A source field in your CRM** that is filled in for every lead, including the ones that arrive by phone.
+
+Then, once a month, fill in one simple sheet:
+
+| Source | Spend | Quote requests | Site surveys | Signed jobs | Cost per signed job |
+|---|---|---|---|---|---|
+| Lead seller | | | | | |
+| Website (organic) | | | | | |
+| Google Ads | | | | | |
+| Referrals | | | | | |
+
+Compare sources on **cost per signed job**, not cost per lead. A cheap lead that never answers the phone costs more than an expensive one that signs.
+
+## When buying leads still makes sense
+
+Bought leads aren't always the wrong call. They earn their place when:
+
+- **You're opening a new territory** where you have no reviews or rankings yet.
+- **Your crews have gaps next month** and you need volume now, not in a quarter.
+- **You're testing demand for a new product,** such as batteries or EV chargers, before you build pages for it.
+- **A seller offers exclusive, recently verified leads** and credits bad data without a fight.
+
+In each case, treat bought leads as a tool with an end date. Put part of the same budget into pages on your own site, so the pipeline you build keeps working after you stop paying.
+
 ## Frequently asked questions
 
 ### Are exclusive solar leads worth it?
@@ -76,6 +107,9 @@ Expect a few months for local search rankings, faster if you already have review
 
 ### Can I do both?
 Yes, and most growing installers do. Buy leads to fill this quarter and build your own pipeline for next year.
+
+### What's a good cost per signed solar job?
+It depends on your average job value and margin, so work it out backwards. Decide what share of a typical job's gross margin you're willing to spend to win it, then compare every lead source against that number rather than a national average.
 
 ---
 

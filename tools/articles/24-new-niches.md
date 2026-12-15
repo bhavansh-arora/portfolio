@@ -102,6 +102,7 @@ cat: coaches
 kw: consultant website, consulting website design, website for consultants, independent consultant website
 takeaways: Buyers check you out before they reply, so lead with the problem you solve and for whom | Short case studies are the most persuasive page a consultant can have | Show how an engagement works, from a first diagnostic to a retainer | Make it easy for the person who found you to share you with the people who sign off
 date: 2026-12-12
+updated: 2026-12-15
 ---
 Most consulting work still starts with a referral or a LinkedIn conversation. Then, before anyone replies to your email, they look you up. Your website has about a minute to confirm that you're the right person for their problem.
 
@@ -161,6 +162,25 @@ B2B decisions involve several people. Help the person who found you to sell you 
 
 A booking link (Calendly, TidyCal or similar) on every page, with a short form asking for company, role and the problem they want to discuss. Busy executives won't fill in twelve fields. See [how to build a discovery call booking funnel](/blog/discovery-call-booking-funnel/).
 
+## A homepage outline for a consultant
+
+If you're starting from a blank page, this order works for most independent consultants and small firms:
+
+1. **A one-line promise:** the problem you fix, for whom, and the result. For example, "We help family-owned manufacturers cut lead times without new hires."
+2. **Three engagement options,** each with who it's for and what happens: a diagnostic, a project, ongoing advice.
+3. **Two short case studies** with the starting point, what you did and a number that changed.
+4. **Your method,** named and shown in three or four steps.
+5. **Credentials and logos,** where you have permission to show them.
+6. **A short "about me"** with a real photo, not a stock handshake.
+7. **One booking step:** a short form or a calendar link for a first call.
+
+## Common mistakes on consultant websites
+
+- **Describing services, not outcomes.** "Strategy, operations, transformation" tells a buyer nothing about their problem.
+- **Hiding the booking step** behind a generic contact page.
+- **One long page for every kind of client.** A CFO and a founder want different proof. Give each its own path.
+- **No proof at all,** because client work is confidential. Anonymised case studies ("a 40-person logistics firm") still work.
+
 ## Examples
 
 Consulting and executive coaching sites we've built, from New Zealand to North America:
@@ -178,6 +198,9 @@ Publishing a fixed price for a first diagnostic or a "most engagements start at"
 ### What pages does a consultant website need?
 A homepage with clear positioning, services or engagement options, case studies, an about page with credentials, insights or speaking, and a booking page.
 
+### How long should a consultant's case study be?
+Short enough to read in a minute: the client's situation, what you did, and one or two results with numbers. Put the longer story on its own page for people who want it.
+
 === coaching-website-cost
 title: How Much Does a Coaching Website Cost in 2026?
 seo: Coaching Website Cost in 2026: DIY, Kajabi, Freelancer or Custom?
@@ -186,6 +209,7 @@ cat: coaches
 kw: coaching website cost, life coach website cost, how much does a coaching website cost, coach website price
 takeaways: A coaching website can cost nothing but your time or several thousand dollars, depending on who builds it | Kajabi and similar platforms bundle courses and email, but you pay every month and the site can feel templated | What matters is how many discovery calls the site books, not the number of pages | Code Bunny coaching websites start from $699, including a year of hosting and maintenance
 date: 2026-12-12
+updated: 2026-12-15
 ---
 Every coach reaches the point where the free template isn't good enough any more. Then comes the question: how much should a proper coaching [website cost](/blog/how-much-does-a-website-cost-small-business/)?
 
@@ -229,6 +253,32 @@ The useful question isn't "what does it cost?" but "how many calls does it need 
 
 If one new client is worth a few hundred dollars or more to you, a site that books one or two extra discovery calls a month pays for itself quickly. A cheaper site that books none costs more in the end.
 
+## What you can skip at the start
+
+A first coaching site doesn't need everything a big brand has. You can leave these out until they earn their place:
+
+- **A blog,** until you can publish at least once a month.
+- **A membership area,** until you have a course people are asking for.
+- **A custom booking system.** Calendly or a similar tool does the job.
+- **Dozens of pages.** Five is enough: Home, About, Work with me, a page for your main programme, and Book a call.
+
+## When it's worth spending more
+
+Spend more on the site when:
+
+- **Your offer is high-ticket.** Clients paying thousands will read every page before they book.
+- **You run group programmes or launches,** which need their own sales pages and email capture.
+- **You get visitors but few bookings.** That's usually the copy and the booking path, not the design.
+- **You're changing niche or rebranding,** and the old site is sending the wrong people.
+
+## Questions to ask a web designer before you pay
+
+1. Will you help me with the words, or do I supply all the copy?
+2. Can I change text and photos myself after launch?
+3. Who owns the domain and the site?
+4. What's included after the first year, and what does it cost?
+5. Can I see live coaching sites you've built, and how they book calls?
+
 ## What a coaching website from Code Bunny costs
 
 Our coaching websites start from **$699**, with a fixed written quote. That includes:
@@ -254,6 +304,9 @@ It works well for selling courses. Many coaches use a custom site for their bran
 ### How long does a coaching website take?
 About two weeks for a standard site once your copy and photos are ready.
 
+### Do coaches need a blog?
+Not at the start. A blog helps when you can publish useful posts regularly. Until then, a strong About page, clear programme pages and a simple booking step matter more.
+
 === custom-software-vs-off-the-shelf
 title: Custom Software vs Off-the-Shelf Tools: When Should a Small Business Build Its Own?
 seo: Custom Software vs Off-the-Shelf for Small Business: When to Build Your Own
@@ -262,6 +315,7 @@ cat: tech
 kw: custom software for small business, custom software vs off the shelf, business automation development, small business software development
 takeaways: Start with off-the-shelf tools; build only where they force workarounds that cost hours every week | The best first build is usually a small automation or internal tool, not a whole platform | Add up the hours a workaround costs before you decide what a build is worth | Own the code and the data, whoever builds it
 date: 2026-12-12
+updated: 2026-12-15
 ---
 Small businesses run on subscriptions: a CRM, a [booking tool](/blog/online-booking-for-small-business/), a spreadsheet, an email platform, an accounting app. Most of the time that's the right call. But at some point the gaps between those tools start costing real hours, and someone asks: should we just build our own?
 
@@ -320,6 +374,25 @@ Small builds are quicker to deliver, cheaper to get wrong and teach you what the
 - Agree what "done" looks like before anyone writes code
 - Ask for a fixed quote for that scope, not an open-ended estimate
 
+## A quick decision table
+
+| Situation | Buy | Connect | Build |
+|---|---|---|---|
+| The tool fits 80% of the job | ✓ | | |
+| Two good tools that don't talk to each other | | ✓ | |
+| The same data typed into two places every day | | ✓ | |
+| A process that's how you win work, and no tool does it | | | ✓ |
+| Customers need their own portal or app | | | ✓ |
+| You've hit a plan limit and the next tier is far too big | | ✓ | ✓ |
+
+"Connect" means a small integration or automation between tools you already have. It's usually the cheapest of the three and the quickest to show results.
+
+## An example of starting small
+
+Picture a cleaning company that takes bookings on its website, keeps jobs in a spreadsheet and sends invoices from an accounting app. Every evening someone copies the day's bookings into the spreadsheet, then into the accounting app.
+
+The first build isn't a new booking platform. It's one automation: each booking goes straight into the spreadsheet and creates a draft invoice. Once that has run for a month, the business knows exactly what a fuller system would need to do, or that it doesn't need one at all.
+
 ## Own the code and the data
 
 Whoever builds it, make sure you get the source code, the accounts and your data. If the developer disappears, you should be able to hand everything to someone else. See [website ownership explained](/blog/website-ownership-explained/); the same rules apply to software.
@@ -340,3 +413,7 @@ Usually, yes: CRMs, Google Workspace, [Stripe](/blog/stripe-payments-website/), 
 
 ### Who owns the software you build?
 You do: full source code, accounts and data.
+
+### What's the difference between automation and custom software?
+Automation connects tools you already use so data moves between them without anyone typing it. Custom software is a new tool built for your business, such as a portal, a dashboard or an app. Most businesses should start with automation.
+

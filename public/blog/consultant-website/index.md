@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/consultant-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Websites for Coaches · 3 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Websites for Coaches · 4 min read
 
 > What an independent consultant or small advisory firm's website needs to win the first meeting: positioning, case studies, engagement options and an easy booking step.
 
@@ -68,6 +68,25 @@ B2B decisions involve several people. Help the person who found you to sell you 
 
 A booking link (Calendly, TidyCal or similar) on every page, with a short form asking for company, role and the problem they want to discuss. Busy executives won't fill in twelve fields. See how to build a discovery call booking funnel (/blog/discovery-call-booking-funnel/).
 
+## A homepage outline for a consultant
+
+If you're starting from a blank page, this order works for most independent consultants and small firms:
+
+1. **A one-line promise:** the problem you fix, for whom, and the result. For example, "We help family-owned manufacturers cut lead times without new hires."
+2. **Three engagement options,** each with who it's for and what happens: a diagnostic, a project, ongoing advice.
+3. **Two short case studies** with the starting point, what you did and a number that changed.
+4. **Your method,** named and shown in three or four steps.
+5. **Credentials and logos,** where you have permission to show them.
+6. **A short "about me"** with a real photo, not a stock handshake.
+7. **One booking step:** a short form or a calendar link for a first call.
+
+## Common mistakes on consultant websites
+
+- **Describing services, not outcomes.** "Strategy, operations, transformation" tells a buyer nothing about their problem.
+- **Hiding the booking step** behind a generic contact page.
+- **One long page for every kind of client.** A CFO and a founder want different proof. Give each its own path.
+- **No proof at all,** because client work is confidential. Anonymised case studies ("a 40-person logistics firm") still work.
+
 ## Examples
 
 Consulting and executive coaching sites we've built, from New Zealand to North America:
@@ -82,6 +101,9 @@ Publishing a fixed price for a first diagnostic or a "most engagements start at"
 
 ### What pages does a consultant website need?
 A homepage with clear positioning, services or engagement options, case studies, an about page with credentials, insights or speaking, and a booking page.
+
+### How long should a consultant's case study be?
+Short enough to read in a minute: the client's situation, what you did, and one or two results with numbers. Put the longer story on its own page for people who want it.
 
 ---
 
