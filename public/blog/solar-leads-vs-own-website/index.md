@@ -2,9 +2,9 @@
 
 Source: https://web.codebunny.net/blog/solar-leads-vs-own-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Solar & Energy · 5 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Solar & Energy · 7 min read
 
-> Shared solar leads cost $25 to $150 and exclusive ones up to $300. Here's how to compare that with leads from your own website, with a worked example.
+> Solar leads pricing: shared leads cost $25 to $150, exclusive up to $300. Lead types, vendor questions, and how bought leads compare with your own website.
 
 ## Key takeaways
 - Bought solar leads typically cost $25 to $150 when shared and $100 to $300 when exclusive
@@ -27,6 +27,19 @@ We build websites for solar companies (/industries/solar/), so we see both sides
 
 Prices vary by state or region, how fresh the lead is, and how much the seller has checked it.
 
+## The main types of solar leads
+
+"A solar lead" can mean a homeowner who filled in a form an hour ago and talks only to you, or a name from a list that five installers called last year. That's why prices vary so much.
+
+- **Shared leads:** the same homeowner is sold to several installers, often three to five. Cheapest per lead, but you're racing other companies to the phone.
+- **Exclusive leads:** sold to you only. They cost more per lead, but there's no race and the homeowner is usually easier to reach.
+- **Aged leads:** weeks or months old, sold cheaply in bulk. Most have already spoken to installers or gone cold, so expect low contact rates.
+- **Live transfers:** a call centre qualifies the homeowner and puts the call through to you while they're on the line, priced higher than form leads.
+- **Booked appointments:** the vendor books a survey in your calendar. Agree clear rules on what counts as a valid appointment.
+- **Pay-per-sale or revenue share:** you pay only when a lead signs. The fee per sale is much higher, and you need clean tracking to agree which sales count.
+
+The price also rises with freshness, qualification checks (homeowner, bill size, roof, timeframe), competition in your area and whether the lead is commercial (/blog/commercial-solar-website/). Ask any vendor exactly how each lead was generated: "online" can mean a search for "solar installers near me" or a click on a "free solar panels" ad.
+
 ## The hidden costs of bought leads
 
 **You're sharing.** A shared lead goes to several installers at once. The homeowner gets three or four calls within the hour and often picks whoever rang first, or whoever was cheapest.
@@ -36,6 +49,16 @@ Prices vary by state or region, how fresh the lead is, and how much the seller h
 **You build someone else's brand.** The homeowner remembers the comparison site, not you. Next time, they go back to the comparison site.
 
 **It stops the day you stop paying.** There's no compounding. Month 12 costs the same as month 1.
+
+## Questions to ask a lead vendor
+
+- How was each lead generated, and what did the ad or page promise?
+- How many installers receive the same lead, and how old is it when I get it?
+- What qualification checks are made?
+- What's your return or credit policy for wrong numbers, renters or duplicates?
+- Can I cap volume, pause at any time, and see a sample of recent leads first?
+
+Be careful with any vendor who can't answer these clearly, promises guaranteed sales, or asks for a long contract before a trial. Once you're buying, log wrong numbers, homeowners who don't remember asking, renters and leads outside your area, claim credits where the policy allows, and drop sources that keep sending them.
 
 ## What leads from your own website cost
 
@@ -101,6 +124,12 @@ In each case, treat bought leads as a tool with an end date. Put part of the sam
 
 ### Are exclusive solar leads worth it?
 They cost more per lead than shared ones but you're not racing other installers, so the cost per signed job is often similar or lower.
+
+### What are aged solar leads?
+Leads that are weeks or months old, sold cheaply in bulk. Most have already talked to other installers, so contact and close rates are low. They suit teams with time to call and nurture.
+
+### Is pay-per-sale better than paying per lead?
+It moves the risk to the vendor, but the fee per sale is much higher, and you need clear tracking and terms on which sales count.
 
 ### How long until a new solar website brings in leads?
 Expect a few months for local search rankings, faster if you already have reviews and a Google Business Profile.

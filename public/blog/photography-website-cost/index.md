@@ -46,7 +46,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 Photographer platforms are convenient: your website, client galleries and sometimes invoicing in one place. The trade-offs are the monthly bill, templates that look like other photographers' sites, and less control over speed and SEO.
 
-A custom site gives you a design that feels like your work, loads fast (/blog/core-web-vitals-explained/) and is built to rank for "[your city] wedding photographer". You can still keep Pixieset or another platform for client galleries and link to it. Our guide to Squarespace vs custom for photographers (/blog/squarespace-vs-custom-for-photographers/) compares them in detail.
+A custom site gives you a design that feels like your work, loads fast (/blog/core-web-vitals-explained/) and is built to rank for "[your city] wedding photographer". You can still keep Pixieset or another platform for client galleries and link to it. Our guide to the best website builder for photographers (/blog/best-website-builder-for-photographers/) compares them in detail.
 
 ## Judge the price in bookings
 

@@ -85,7 +85,7 @@ Put an enquiry button in the header on every page. On mobile, make it sticky. An
 
 ## Template or custom?
 
-[Squarespace](/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same [templates](/templates/), load faster, and rank better. We compare them in [Squarespace vs custom websites for photographers](/blog/squarespace-vs-custom-for-photographers/).
+[Squarespace](/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same [templates](/templates/), load faster, and rank better. We compare them in [the best website builder for photographers](/blog/best-website-builder-for-photographers/).
 
 ## Frequently asked questions
 

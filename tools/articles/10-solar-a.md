@@ -115,9 +115,9 @@ Usually three to five weeks, including the calculator and CRM integration.
 
 === solar-lead-generation
 title: Solar Lead Generation: 15 Ways to Get More Quote Requests
-desc: Fifteen proven ways for solar installers to generate qualified leads from their website, Google, reviews, referrals and content, without buying shared leads.
+desc: Fifteen proven ways for solar installers to get leads online, free and paid, without door knocking or buying shared leads, plus how to win commercial solar leads.
 cat: solar
-kw: solar lead generation, solar leads, how to get solar leads, solar marketing
+kw: solar lead generation, solar leads, how to get solar leads, how to get solar leads online, how to get solar leads without door knocking, how to get solar leads for free, commercial solar leads
 takeaways: Leads you generate yourself convert far better than bought, shared leads | Your website, Google Business Profile and reviews form the foundation | Calculators and incentive guides capture people still researching | Speed of follow-up often matters more than lead volume
 updated: 2026-12-15
 ---
@@ -195,6 +195,22 @@ Most leads aren't ready immediately. A short series (how solar works, incentives
 
 Builders, roofers, electricians, EV dealers and estate agents all meet homeowners at decision points. Offer a simple referral arrangement.
 
+## How to get solar leads for free, without door knocking
+
+Door knocking still works for some companies, but it's hard on staff, depends on the weather and gets harder to hire for. More homeowners now start their solar research on Google, so you can meet them there instead.
+
+The free sources are ideas 4 to 8, 11 and 15 above: a fully filled-in Google Business Profile, reviews from every customer, a page for each town you serve, helpful answers to the questions homeowners search, and referrals from past customers and local trades. They cost time rather than ad money, take a few months to build up, and keep bringing in quote requests once they're set up. Paid sources such as [Google Ads](/blog/google-ads-for-solar-companies/) and [Facebook ads](/blog/facebook-ads-for-solar-companies/) work in weeks but stop when you stop paying. Bought leads fill gaps, and [buying leads vs building your own](/blog/solar-leads-vs-own-website/) shows how to compare their real cost.
+
+## How to get commercial solar leads
+
+Commercial buyers are business owners, facility managers and finance teams, so they decide differently from homeowners. They search for things like "commercial solar installer [region]" and "solar for warehouses", compare payback and want proof from similar buildings. The ideas above still apply, with three changes:
+
+- **Give commercial its own pages.** A page for each building type you serve, such as warehouses, farms, offices or schools, ranks for those searches and speaks to that buyer. See [commercial solar websites](/blog/commercial-solar-website/).
+- **Show commercial case studies.** System size, building type and what the project involved matter more to a business than a homeowner's review.
+- **Build B2B referral partners.** Electrical contractors, energy consultants, accountants and commercial property managers meet these buyers first.
+
+LinkedIn and industry events help too, because the person who decides is often easier to reach there than through a search ad.
+
 ## Which ideas to start with
 
 Fifteen ideas is too many to start at once. Pick by where your business is today:
@@ -247,6 +263,12 @@ They can fill gaps, but shared leads are contacted by several installers and clo
 
 ### How many leads does a website generate?
 It depends on traffic and conversion rate. A well-built site typically converts 3 to 8% of visitors into enquiries.
+
+### How can I get solar leads for free?
+Your Google Business Profile, reviews, referrals, partnerships and useful content on your website. They cost time rather than ad money and take a few months to build up.
+
+### Are online solar leads better than door knocking leads?
+Online leads usually start more interested because they came looking. Door knocking reaches people who weren't looking. Many companies use online leads to reduce, not always replace, door knocking.
 
 ### What's the fastest way to get more leads?
 Fix your website's quote path and response time, then turn on tightly targeted Google Ads while SEO builds.

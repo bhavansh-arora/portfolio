@@ -26,7 +26,7 @@ Before choosing a template, write one sentence about your ideal client: "Couples
 | WordPress with a photography theme | Flexibility, blogging | Plugins, updates and speed need looking after |
 | Custom-built site | Standing out, speed, SEO | Higher upfront cost |
 
-We compare the first and last in Squarespace vs custom websites for photographers (/blog/squarespace-vs-custom-for-photographers/).
+We compare them all in the best website builder for photographers (/blog/best-website-builder-for-photographers/).
 
 ## Step 3: Curate your portfolio
 

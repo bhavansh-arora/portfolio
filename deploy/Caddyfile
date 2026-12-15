@@ -22,6 +22,14 @@ web.codebunny.net {
 	redir /marketplace.html /templates/ permanent
 	redir /contact.html /contact/?{query} permanent
 
+	# Blog posts merged into the main post on the same topic (Dec 2026)
+	redir /blog/how-to-get-solar-leads-online/* /blog/solar-lead-generation/ permanent
+	redir /blog/how-to-get-solar-leads-online /blog/solar-lead-generation/ permanent
+	redir /blog/solar-leads-pricing/* /blog/solar-leads-vs-own-website/ permanent
+	redir /blog/solar-leads-pricing /blog/solar-leads-vs-own-website/ permanent
+	redir /blog/squarespace-vs-custom-for-photographers/* /blog/best-website-builder-for-photographers/ permanent
+	redir /blog/squarespace-vs-custom-for-photographers /blog/best-website-builder-for-photographers/ permanent
+
 	# Caching: fingerprinted CSS/JS + fonts forever, images 30 days, HTML always fresh
 	@immutable path /assets/css/* /assets/js/* /assets/fonts/*
 	header @immutable Cache-Control "public, max-age=31536000, immutable"

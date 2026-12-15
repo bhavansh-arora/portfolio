@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/best-website-builder-for-photographers/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Photographers & Filmmakers · 4 min read
+Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Photographers & Filmmakers · 5 min read
 
 > The best website builder for photographers depends on what you shoot and how you book. An honest look at Showit, Pixieset, Squarespace, Wix, WordPress and custom.
 
@@ -63,7 +63,23 @@ Builders are a good start. They start costing you when:
 - **You don't show up for local searches.** Ranking for "[your city] wedding photographer" takes pages written for it. See wedding photographer SEO (/blog/wedding-photographer-seo/).
 - **Your site looks like everyone else's.** When the template is popular, your work blends in.
 
-A custom site is built around your work, loads fast and is set up to rank. You can still keep Pixieset or another platform for client galleries and link to it. Our guide to Squarespace vs custom for photographers (/blog/squarespace-vs-custom-for-photographers/) goes deeper, and what a photography website costs (/blog/photography-website-cost/) covers the prices.
+A custom site is built around your work, loads fast and is set up to rank. You can still keep Pixieset or another platform for client galleries and link to it. What a photography website costs (/blog/photography-website-cost/) covers the prices.
+
+Consider switching when you're booking consistently and want to raise prices, you're in a crowded market and look like your competitors, or your site is still slow after you've optimised the images.
+
+## Squarespace vs custom: cost and ownership
+
+| | Template builder | Custom website |
+| --- | --- | --- |
+| Upfront cost | $0 to $500 (plus template) | $2,500 to $8,000 |
+| Monthly cost | $16 to $40 | $5 to $30 hosting |
+| Look | Shared with thousands of others | Unique to you |
+| SEO control | Basics covered | Full control |
+| Ownership | Rented | Yours |
+
+**"But I need to update it myself."** A fair concern, and a solvable one. A custom site can include a simple editor and blog. Dan Reynolds Photography launched with exactly that: the team adds their own posts and updates content without touching code.
+
+**A middle option.** A focused custom homepage and core pages, connected to your existing gallery tool (Pixieset, Pic-Time) for client galleries. You get a distinctive front door without rebuilding everything.
 
 ## How to choose in five minutes
 
@@ -80,6 +96,9 @@ Showit and Pixieset are the most popular with wedding photographers, and Squares
 
 ### Is Pixieset or Squarespace better for photographers?
 Pixieset is better if you want your website and client galleries in one place. Squarespace gives you more design choice and a more general set of tools. Many photographers use a custom or Squarespace site for marketing and Pixieset just for galleries.
+
+### Is Showit better than Squarespace for photographers?
+Showit offers more design freedom; Squarespace is simpler. Both are solid template platforms with similar limits on speed and standing out.
 
 ### Is Showit worth it for photographers?
 It's worth it if design freedom matters to you and you're happy to spend time learning it. If you'd rather not design the site yourself, a simpler builder or a designer is a better use of your time.

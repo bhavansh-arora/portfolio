@@ -11,6 +11,7 @@ import datetime
 import html
 import json
 import os
+import shutil
 from urllib.parse import quote
 
 from blog import CATEGORIES as BCATS, load_articles, render as render_md, inline as inline_md, plain as plain_md
@@ -1333,6 +1334,20 @@ def build_redirect_stubs():
     """Old URLs from the previous site. The Caddyfile 301s these; stubs are a fallback."""
     for old, new in {"about.html": "/about/", "contact.html": "/contact/", "marketplace.html": "/templates/"}.items():
         open(os.path.join(OUT, old), "w").write(f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{BASE}{new}"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url={new}"><script>location.replace("{new}"+location.search)</script><a href="{new}">This page has moved</a>')
+    # Blog posts merged into the main post on the same topic. Caddy 301s these; stubs cover GitHub Pages.
+    for old, new in MERGED_POSTS.items():
+        d = os.path.join(OUT, "blog", old)
+        if os.path.isdir(d):
+            shutil.rmtree(d)
+        os.makedirs(d)
+        open(os.path.join(d, "index.html"), "w").write(f'<!doctype html><meta charset="utf-8"><title>Moved</title><link rel="canonical" href="{BASE}/blog/{new}/"><meta name="robots" content="noindex"><meta http-equiv="refresh" content="0; url=/blog/{new}/"><script>location.replace("/blog/{new}/")</script><a href="/blog/{new}/">This page has moved</a>')
+
+
+MERGED_POSTS = {
+    "how-to-get-solar-leads-online": "solar-lead-generation",
+    "solar-leads-pricing": "solar-leads-vs-own-website",
+    "squarespace-vs-custom-for-photographers": "best-website-builder-for-photographers",
+}
 
 
 

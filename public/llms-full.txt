@@ -2928,7 +2928,7 @@ Put an enquiry button in the header on every page. On mobile, make it sticky. An
 
 ## Template or custom?
 
-Squarespace (/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same templates (/templates/), load faster, and rank better. We compare them in Squarespace vs custom websites for photographers (/blog/squarespace-vs-custom-for-photographers/).
+Squarespace (/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same templates (/templates/), load faster, and rank better. We compare them in the best website builder for photographers (/blog/best-website-builder-for-photographers/).
 
 ## Frequently asked questions
 
@@ -4091,110 +4091,6 @@ Keep prices on your pricing or packages page, and link to it from the end of you
 
 ---
 
-# Squarespace vs Custom Websites for Photographers
-URL: https://web.codebunny.net/blog/squarespace-vs-custom-for-photographers/
-Author: Bhavansh Arora · Updated 2026-11-16
-
-An honest comparison of Squarespace, Showit, Pixieset and custom-built websites for wedding photographers: cost, speed, SEO, design freedom and when to switch.
-
-Key takeaways:
-- Templates are a sensible start when you're new and still finding your style
-- Custom wins on speed, uniqueness and SEO control, which matter most in competitive cities
-- The biggest cost of a template is looking like everyone else
-- Switching platforms is safe if redirects are handled properly
-
-Most wedding photographers (/industries/photographers/) start on Squarespace (/blog/custom-website-vs-wix-squarespace/), Showit, Pixieset or a similar builder, and for good reason: they're affordable, attractive and quick to set up. The question isn't whether they're good. It's whether they're still the right tool once your business depends on standing out.
-
-## The quick comparison
-
-| | Template platform | Custom website |
-| --- | --- | --- |
-| Upfront cost | $0 to $500 (plus template) | $2,500 to $8,000 |
-| Monthly cost | $16 to $40 | $5 to $30 hosting |
-| Look | Shared with thousands of others | Unique to you |
-| Speed | Average, depends on template | Fast when built well |
-| SEO control | Basics covered | Full control |
-| Editing | Easy drag and drop | Easy if an editor is built in |
-| Ownership | Rented | Yours |
-
-## Where templates shine
-
-- **Speed to launch.** You can be live in a weekend.
-- **Low cost.** Ideal in year one.
-- **Easy editing.** Swap images whenever you like.
-- **Integrations.** Galleries, booking and email tools plug in.
-
-If you're in your first couple of seasons, use a template and spend your money on education and gear.
-
-## Where they hold you back
-
-### Sameness
-
-Popular photography templates (/templates/) are used by thousands of studios. When a couple has five tabs open and three share a layout, your work has to do all the differentiating.
-
-### Speed
-
-Builders load a lot of platform code on every page. Add 40 images and the mobile experience suffers. Custom sites ship only what the page needs. See photography website speed (/blog/photography-website-speed/).
-
-### SEO depth
-
-You can rank on a template; many do. In a competitive city, the extra control of a custom build (clean code, precise schema, fast load times, flexible venue pages) is an edge. See SEO for wedding photographers (/blog/wedding-photographer-seo/).
-
-### Design limits
-
-Want a film-strip hero, an availability checker, or a layout the template doesn't support? You're fighting the tool.
-
-## What custom gives you
-
-- A design built around *your* style, not adapted from someone else's
-- Performance engineered for image-heavy pages
-- Features made for how you work
-- Full ownership of code and content
-
-These are all custom builds, and none could be mistaken for a template:
-
-## "But I need to update it myself"
-
-A fair concern, and a solvable one. A custom site can include a simple editor and blog. Dan Reynolds Photography launched with exactly that: the team adds their own posts and updates content without touching code.
-
-## When to make the switch
-
-Consider going custom when:
-
-- You're booking consistently and want to raise prices
-- You're in a crowded market and look like your competitors
-- Your site is slow and you've already optimised images
-- You want to invest seriously in SEO
-- You're embarrassed by how "template" it feels
-
-## Switching without losing rankings
-
-Moving platforms is safe when done properly:
-
-1. List every existing URL
-2. Redirect each to its new equivalent
-3. Keep page titles and content that already rank
-4. Resubmit your sitemap in Search Console (/blog/google-search-console-guide/)
-
-Full process in how to redesign without losing SEO (/blog/seo-migration-redesign/).
-
-## A middle option
-
-A focused custom homepage and core pages, connected to your existing gallery delivery tool (Pixieset, Pic-Time) for client galleries. You get a distinctive front door without rebuilding everything. For Showit, Wix and WordPress too, see the best website builder for photographers (/blog/best-website-builder-for-photographers/).
-
-## Frequently asked questions
-
-### Is Showit better than Squarespace for photographers?
-Showit offers more design freedom; Squarespace is simpler. Both are solid template platforms with similar limitations.
-
-### Will a custom site get me more bookings?
-A site that's faster, more distinctive and better optimised usually converts more visitors. The work still has to be good.
-
-### Can I see what custom would look like before deciding?
-Yes. We'll design a free preview (/free-website-preview/) of your homepage (/blog/homepage-design-best-practices/) to compare with your current site.
-
----
-
 # How Wedding Vendors Can Get More Reviews (Without Feeling Awkward)
 URL: https://web.codebunny.net/blog/reviews-for-wedding-vendors/
 Author: Bhavansh Arora · Updated 2026-11-16
@@ -4428,7 +4324,7 @@ Usually three to five weeks, including the calculator and CRM integration.
 URL: https://web.codebunny.net/blog/solar-lead-generation/
 Author: Bhavansh Arora · Updated 2026-12-15
 
-Fifteen proven ways for solar installers to generate qualified leads from their website, Google, reviews, referrals and content, without buying shared leads.
+Fifteen proven ways for solar installers to get leads online, free and paid, without door knocking or buying shared leads, plus how to win commercial solar leads.
 
 Key takeaways:
 - Leads you generate yourself convert far better than bought, shared leads
@@ -4508,6 +4404,22 @@ Most leads aren't ready immediately. A short series (how solar works, incentives
 
 Builders, roofers, electricians, EV dealers and estate agents all meet homeowners at decision points. Offer a simple referral arrangement.
 
+## How to get solar leads for free, without door knocking
+
+Door knocking still works for some companies, but it's hard on staff, depends on the weather and gets harder to hire for. More homeowners now start their solar research on Google, so you can meet them there instead.
+
+The free sources are ideas 4 to 8, 11 and 15 above: a fully filled-in Google Business Profile, reviews from every customer, a page for each town you serve, helpful answers to the questions homeowners search, and referrals from past customers and local trades. They cost time rather than ad money, take a few months to build up, and keep bringing in quote requests once they're set up. Paid sources such as Google Ads (/blog/google-ads-for-solar-companies/) and Facebook ads (/blog/facebook-ads-for-solar-companies/) work in weeks but stop when you stop paying. Bought leads fill gaps, and buying leads vs building your own (/blog/solar-leads-vs-own-website/) shows how to compare their real cost.
+
+## How to get commercial solar leads
+
+Commercial buyers are business owners, facility managers and finance teams, so they decide differently from homeowners. They search for things like "commercial solar installer [region]" and "solar for warehouses", compare payback and want proof from similar buildings. The ideas above still apply, with three changes:
+
+- **Give commercial its own pages.** A page for each building type you serve, such as warehouses, farms, offices or schools, ranks for those searches and speaks to that buyer. See commercial solar websites (/blog/commercial-solar-website/).
+- **Show commercial case studies.** System size, building type and what the project involved matter more to a business than a homeowner's review.
+- **Build B2B referral partners.** Electrical contractors, energy consultants, accountants and commercial property managers meet these buyers first.
+
+LinkedIn and industry events help too, because the person who decides is often easier to reach there than through a search ad.
+
 ## Which ideas to start with
 
 Fifteen ideas is too many to start at once. Pick by where your business is today:
@@ -4558,6 +4470,12 @@ They can fill gaps, but shared leads are contacted by several installers and clo
 
 ### How many leads does a website generate?
 It depends on traffic and conversion rate. A well-built site typically converts 3 to 8% of visitors into enquiries.
+
+### How can I get solar leads for free?
+Your Google Business Profile, reviews, referrals, partnerships and useful content on your website. They cost time rather than ad money and take a few months to build up.
+
+### Are online solar leads better than door knocking leads?
+Online leads usually start more interested because they came looking. Door knocking reaches people who weren't looking. Many companies use online leads to reduce, not always replace, door knocking.
 
 ### What's the fastest way to get more leads?
 Fix your website's quote path and response time, then turn on tightly targeted Google Ads while SEO builds.
@@ -5975,7 +5893,7 @@ Either can work. Monthly plans help cash flow, but add up the total over three y
 URL: https://web.codebunny.net/blog/solar-leads-vs-own-website/
 Author: Bhavansh Arora · Updated 2026-12-15
 
-Shared solar leads cost $25 to $150 and exclusive ones up to $300. Here's how to compare that with leads from your own website, with a worked example.
+Solar leads pricing: shared leads cost $25 to $150, exclusive up to $300. Lead types, vendor questions, and how bought leads compare with your own website.
 
 Key takeaways:
 - Bought solar leads typically cost $25 to $150 when shared and $100 to $300 when exclusive
@@ -5998,6 +5916,19 @@ We build websites for solar companies (/industries/solar/), so we see both sides
 
 Prices vary by state or region, how fresh the lead is, and how much the seller has checked it.
 
+## The main types of solar leads
+
+"A solar lead" can mean a homeowner who filled in a form an hour ago and talks only to you, or a name from a list that five installers called last year. That's why prices vary so much.
+
+- **Shared leads:** the same homeowner is sold to several installers, often three to five. Cheapest per lead, but you're racing other companies to the phone.
+- **Exclusive leads:** sold to you only. They cost more per lead, but there's no race and the homeowner is usually easier to reach.
+- **Aged leads:** weeks or months old, sold cheaply in bulk. Most have already spoken to installers or gone cold, so expect low contact rates.
+- **Live transfers:** a call centre qualifies the homeowner and puts the call through to you while they're on the line, priced higher than form leads.
+- **Booked appointments:** the vendor books a survey in your calendar. Agree clear rules on what counts as a valid appointment.
+- **Pay-per-sale or revenue share:** you pay only when a lead signs. The fee per sale is much higher, and you need clean tracking to agree which sales count.
+
+The price also rises with freshness, qualification checks (homeowner, bill size, roof, timeframe), competition in your area and whether the lead is commercial (/blog/commercial-solar-website/). Ask any vendor exactly how each lead was generated: "online" can mean a search for "solar installers near me" or a click on a "free solar panels" ad.
+
 ## The hidden costs of bought leads
 
 **You're sharing.** A shared lead goes to several installers at once. The homeowner gets three or four calls within the hour and often picks whoever rang first, or whoever was cheapest.
@@ -6007,6 +5938,16 @@ Prices vary by state or region, how fresh the lead is, and how much the seller h
 **You build someone else's brand.** The homeowner remembers the comparison site, not you. Next time, they go back to the comparison site.
 
 **It stops the day you stop paying.** There's no compounding. Month 12 costs the same as month 1.
+
+## Questions to ask a lead vendor
+
+- How was each lead generated, and what did the ad or page promise?
+- How many installers receive the same lead, and how old is it when I get it?
+- What qualification checks are made?
+- What's your return or credit policy for wrong numbers, renters or duplicates?
+- Can I cap volume, pause at any time, and see a sample of recent leads first?
+
+Be careful with any vendor who can't answer these clearly, promises guaranteed sales, or asks for a long contract before a trial. Once you're buying, log wrong numbers, homeowners who don't remember asking, renters and leads outside your area, claim credits where the policy allows, and drop sources that keep sending them.
 
 ## What leads from your own website cost
 
@@ -6072,6 +6013,12 @@ In each case, treat bought leads as a tool with an end date. Put part of the sam
 
 ### Are exclusive solar leads worth it?
 They cost more per lead than shared ones but you're not racing other installers, so the cost per signed job is often similar or lower.
+
+### What are aged solar leads?
+Leads that are weeks or months old, sold cheaply in bulk. Most have already talked to other installers, so contact and close rates are low. They suit teams with time to call and nurture.
+
+### Is pay-per-sale better than paying per lead?
+It moves the risk to the vendor, but the fee per sale is much higher, and you need clear tracking and terms on which sales count.
 
 ### How long until a new solar website brings in leads?
 Expect a few months for local search rankings, faster if you already have reviews and a Google Business Profile.
@@ -7905,7 +7852,7 @@ When you look at interior design websites you admire, you'll notice the same pat
 
 ## Template or custom?
 
-A template can be a good start if you're new and need a portfolio online quickly. Choose one with large images, clean type and room for project stories. As your studio grows, a custom site lets you shape the experience around your style, add features like room-by-room filtering, and build SEO pages for the areas you serve. See Squarespace vs custom websites (/blog/squarespace-vs-custom-for-photographers/) for the same trade-off from a photographer's point of view, or compare platforms in the best website builder for interior designers (/blog/best-website-builder-for-interior-designers/).
+A template can be a good start if you're new and need a portfolio online quickly. Choose one with large images, clean type and room for project stories. As your studio grows, a custom site lets you shape the experience around your style, add features like room-by-room filtering, and build SEO pages for the areas you serve. See the best website builder for photographers (/blog/best-website-builder-for-photographers/) for the same trade-off from a photographer's point of view, or compare platforms in the best website builder for interior designers (/blog/best-website-builder-for-interior-designers/).
 
 ## Keep the portfolio fresh
 
@@ -13312,90 +13259,6 @@ One per main ad theme and area to start with: usually your main town, batteries 
 
 ---
 
-# How to Get Solar Leads Online Without Door Knocking
-URL: https://web.codebunny.net/blog/how-to-get-solar-leads-online/
-Author: Bhavansh Arora · Updated 2026-12-15
-
-Ways for solar installers to get leads online instead of door knocking: your website, Google Business Profile, reviews, content, ads, referrals and partnerships, and what each one needs.
-
-Key takeaways:
-- Online leads come to you already interested, which makes them easier to close than cold doors
-- Free sources (Google Business Profile, reviews, referrals, content) take months but keep working
-- Paid sources (Google and Facebook ads) work in weeks but stop when you stop paying
-- All of them need a website that turns visits into quote requests
-
-Door knocking still works for some solar companies, but it's hard on staff, depends on the weather and gets harder to hire for. The good news is that more homeowners now start their solar research on Google, and you can meet them there.
-
-Here are the main ways to get solar leads online, split into free and paid, with what each one needs to work.
-
-## How do I get solar leads for free?
-
-Start with a fully filled-in Google Business Profile, reviews from every customer, a page for each town you serve, helpful answers to the questions homeowners search, and referrals from past customers and local trades. These cost time rather than ad money, and they keep bringing in quote requests once they're set up.
-
-## Free sources (they take time, then keep working)
-
-**1. Your Google Business Profile.** For "solar installers near me", the map results often sit above everything else. Fill in every field, pick the right categories, add your service areas, post install photos every week and answer questions. See our Google Business Profile guide (/blog/google-business-profile-optimization/).
-
-**2. Reviews.** Reviews decide which installer a homeowner calls from the map. Ask every customer twice: after install day and after their first bill. Reply to all of them.
-
-**3. Service area pages.** One useful page for each town you serve, with real local installs and local details, helps you appear when people search "solar panels [town]". Read service area pages without thin content (/blog/solar-service-area-pages/).
-
-**4. Helpful content.** Homeowners search questions like "do solar panels work in winter" or "how do I get a solar grant". Answering them well on your site brings research traffic you can turn into leads with a calculator or a guide.
-
-**5. Referrals.** Your past customers are your cheapest source. A simple referral reward and a reminder email after the first good bill can bring a steady stream. See solar referral programs (/blog/solar-referral-program/).
-
-**6. Partnerships.** Roofers, electricians, builders, estate agents and EV dealers meet homeowners at the right moment. A simple referral agreement with two or three local businesses can bring warm leads.
-
-## Paid sources (quick, but stop when you stop paying)
-
-**7. Google Ads.** Catch people who are searching right now. Start with buying searches in your main area. See Google Ads for solar companies (/blog/google-ads-for-solar-companies/).
-
-**8. Facebook and Instagram ads.** Reach homeowners before they search. They need fast follow-up. See Facebook ads for solar companies (/blog/facebook-ads-for-solar-companies/).
-
-**9. Bought leads.** Quick, but often shared with other installers. Use them for gaps, and track cost per signed job. See buying leads vs building your own (/blog/solar-leads-vs-own-website/).
-
-## How do I get commercial solar leads?
-
-Commercial buyers are business owners, facility managers and finance teams, so they decide differently from homeowners. They search for things like "commercial solar installer [region]" and "solar for warehouses", compare payback and want proof from similar buildings. The free methods above still apply, with three changes:
-
-- **Give commercial its own pages.** A page for each building type you serve, such as warehouses, farms, offices or schools, ranks for those searches and speaks to that buyer. See commercial solar websites (/blog/commercial-solar-website/).
-- **Show commercial case studies.** System size, building type and what the project involved matter more to a business than a homeowner's review.
-- **Build B2B referral partners.** Electrical contractors, energy consultants, accountants and commercial property managers meet these buyers first.
-
-LinkedIn and industry events help too, because the person who decides is often easier to reach there than through a search ad.
-
-## Which to start with
-
-| Your situation | Start with | Then add |
-|---|---|---|
-| New company, no reviews | Google Business Profile, reviews, Google Ads in one area | Service area pages |
-| Established, busy from referrals | Referral program, service area pages | Content, Google Ads for gaps |
-| Moving away from door knocking | Google Ads, Facebook ads, fast follow-up | Business Profile and content for the long term |
-
-## The one thing all of them need
-
-Every online source sends people to your website or your profile. If the site is slow, vague or hides the quote form, you pay for that in every channel. Before spending on ads, check the basics: a clear headline, a quote form on every page, local proof and fast loading on a phone. Our solar company website guide (/blog/solar-company-website-guide/) covers what to fix first.
-
-## Speed to lead
-
-Online leads are interested but not committed. Call within minutes, text if they don't answer, and follow up a few times over the next week. A slow reply wastes the lead no matter how you got it.
-
-## Frequently asked questions
-
-### How can I get solar leads for free?
-Your Google Business Profile, reviews, referrals, partnerships and useful content on your website. They cost time rather than ad money and take a few months to build up.
-
-### What's the fastest way to get solar leads online?
-Google Ads in your main area, sent to a page built for the ad, with fast follow-up. You can get leads in the first week.
-
-### Are online solar leads better than door knocking leads?
-Online leads usually start more interested because they came looking. Door knocking reaches people who weren't looking. Many companies use online leads to reduce, not always replace, door knocking.
-
-### Do I need a website to get solar leads online?
-For most methods, yes. Ads, your Business Profile and referrals all send people to your website to check you out before they get in touch.
-
----
-
 # Solar CRM Software: What Installers Actually Need (and When to Build Your Own)
 URL: https://web.codebunny.net/blog/solar-crm-software/
 Author: Bhavansh Arora · Updated 2026-12-15
@@ -13794,7 +13657,7 @@ Before choosing a template, write one sentence about your ideal client: "Couples
 | WordPress with a photography theme | Flexibility, blogging | Plugins, updates and speed need looking after |
 | Custom-built site | Standing out, speed, SEO | Higher upfront cost |
 
-We compare the first and last in Squarespace vs custom websites for photographers (/blog/squarespace-vs-custom-for-photographers/).
+We compare them all in the best website builder for photographers (/blog/best-website-builder-for-photographers/).
 
 ## Step 3: Curate your portfolio
 
@@ -13850,111 +13713,6 @@ Showing starting prices or package ranges filters out poor-fit enquiries and bui
 
 ### How do photography websites get clients from Google?
 Through clear page titles with your type of photography and location, a Google Business Profile, reviews and regular blog posts about real shoots and places you work.
-
----
-
-# Solar Leads Pricing: Exclusive, Shared, Aged and Pay-Per-Sale Leads Compared
-URL: https://web.codebunny.net/blog/solar-leads-pricing/
-Author: Bhavansh Arora · Updated 2026-12-15
-
-How solar lead pricing works: exclusive vs shared vs aged leads, appointments and pay-per-sale deals, what drives the price, how to work out your real cost per signed job, and when your own leads are cheaper.
-
-Key takeaways:
-- The price per lead matters less than the cost per signed job, so track every lead to the end
-- Exclusive leads cost more per lead but often less per sale than shared leads
-- Aged leads are cheap because most have already spoken to other installers
-- Bought leads stop the day you stop paying, while leads from your own website keep coming
-
-If you've looked at buying solar leads, you've seen prices that vary wildly for what sounds like the same thing. That's because "a solar lead" can mean very different things: a homeowner who filled in a form an hour ago and talks only to you, or a name from a list that five installers called last year.
-
-This guide explains how solar lead pricing works, what drives the price, and how to work out what a lead really costs you.
-
-## The main types of solar leads
-
-**Shared leads.** The same homeowner is sold to several installers, often three to five. They're the cheapest per lead, but you're racing other companies to the phone, and the homeowner gets several calls in a short time.
-
-**Exclusive leads.** The lead is sold to you only. They cost more per lead, but there's no race, and the homeowner is usually easier to reach.
-
-**Aged leads.** Leads that are weeks or months old, sold cheaply in bulk. Most have already spoken to installers or gone cold. They can work for a patient, well-run calling team, but expect low contact rates.
-
-**Live transfers.** A call centre qualifies the homeowner and transfers the call to you while they're on the line. Priced higher than form leads because you speak to them right away.
-
-**Booked appointments.** The vendor books a survey or consultation in your calendar. These are priced per appointment, and you need clear rules about what counts as a valid appointment.
-
-**Pay-per-sale or revenue share.** You pay only when a lead signs. It sounds risk-free, but the fee per sale is much higher, and you need clean tracking to agree on which sales count.
-
-## What drives the price
-
-- **Exclusivity:** shared is cheapest, exclusive costs more.
-- **Freshness:** real-time leads cost more than leads that are days or months old.
-- **Qualification:** homeowner checks, credit or bill size, roof type and timeframe each add cost, and value.
-- **Location:** areas with strong solar demand and many competing installers cost more.
-- **Residential or commercial:** commercial solar (/blog/commercial-solar-website/) leads are rarer and usually priced higher.
-- **Source:** search ads, social ads, comparison sites and call centres produce leads of very different intent.
-
-Ask any vendor exactly how each lead was generated. "Online" can mean a search for "solar installers near me" or a click on a "free solar panels" ad.
-
-## Work out the real cost per signed job
-
-The price per lead is only the start. What matters is what you pay for each job you sign. Track these steps for every source:
-
-1. Leads bought
-2. Leads you reached
-3. Surveys booked
-4. Proposals sent
-5. Jobs signed
-
-Then divide the total spend on that source by the jobs signed.
-
-**An illustration with made-up numbers.** Say Source A sells cheap shared leads and Source B sells exclusive leads at three times the price. If you reach only a third of Source A's leads and few of them book surveys, while most of Source B's leads answer and book, Source B can easily end up cheaper per signed job, even though each lead costs more. The only way to know is to track your own numbers for a month or two.
-
-## Questions to ask a lead vendor
-
-- How was each lead generated, and what did the ad or page promise?
-- How many installers receive the same lead?
-- How old is a lead when I receive it?
-- What qualification checks are made?
-- What's your return or credit policy for wrong numbers, renters or duplicates?
-- Can I cap volume and pause at any time?
-- Can I see a sample of recent leads before I commit?
-
-Be careful with any vendor who can't answer these clearly, promises guaranteed sales, or asks for a long contract before a trial.
-
-## Red flags in lead quality
-
-- Many wrong or disconnected numbers.
-- Homeowners who don't remember asking for a quote.
-- Lots of renters or people outside your service area.
-- Leads that mention "free solar panels" offers you don't run.
-
-Log these, claim credits where the policy allows, and drop sources that keep sending them.
-
-## Bought leads vs your own leads
-
-Bought leads are useful for filling gaps and testing new areas. But they stop the day you stop paying, and the price tends to rise as more installers compete for them. Leads from your own website, Google Business Profile, reviews and referrals cost time to build, but they're exclusive to you and keep coming. Most installers do best with a mix that shifts towards their own leads over time.
-
-We compare the two in detail in buying solar leads vs building your own (/blog/solar-leads-vs-own-website/), and list ways to grow your own in how to get solar leads online (/blog/how-to-get-solar-leads-online/) and solar lead generation (/blog/solar-lead-generation/).
-
-## Whatever you buy, follow up fast
-
-Even the best lead is wasted if nobody calls it quickly. Call within minutes, text if there's no answer, and try several times over the next week. A simple solar CRM (/blog/solar-crm-software/) with instant alerts makes this much easier.
-
-## Frequently asked questions
-
-### How much do solar leads cost?
-It depends on whether they're shared or exclusive, how fresh they are, how well they're qualified and where you work. Ask vendors for their current prices in your area, then compare sources on cost per signed job, not cost per lead.
-
-### Are exclusive solar leads worth it?
-Often, yes. They cost more per lead but are easier to reach and don't involve racing other installers, so the cost per signed job can be lower. Test with a small budget and track results.
-
-### What are aged solar leads?
-Leads that are weeks or months old, sold cheaply in bulk. Most have already talked to other installers, so contact and close rates are low. They suit teams with time to call and nurture.
-
-### Is pay-per-sale better than paying per lead?
-It moves the risk to the vendor, but the fee per sale is much higher, and you need clear tracking and terms on which sales count. It suits installers with tight margins who can't afford to test.
-
-### Is it cheaper to generate your own solar leads?
-Over time, usually yes, because leads from your own website, reviews and referrals are exclusive and keep coming after you stop spending. They take months to build, so many installers buy leads while their own channels grow.
 
 ---
 
@@ -14495,7 +14253,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 Photographer platforms are convenient: your website, client galleries and sometimes invoicing in one place. The trade-offs are the monthly bill, templates that look like other photographers' sites, and less control over speed and SEO.
 
-A custom site gives you a design that feels like your work, loads fast (/blog/core-web-vitals-explained/) and is built to rank for "[your city] wedding photographer". You can still keep Pixieset or another platform for client galleries and link to it. Our guide to Squarespace vs custom for photographers (/blog/squarespace-vs-custom-for-photographers/) compares them in detail.
+A custom site gives you a design that feels like your work, loads fast (/blog/core-web-vitals-explained/) and is built to rank for "[your city] wedding photographer". You can still keep Pixieset or another platform for client galleries and link to it. Our guide to the best website builder for photographers (/blog/best-website-builder-for-photographers/) compares them in detail.
 
 ## Judge the price in bookings
 
@@ -14607,7 +14365,23 @@ Builders are a good start. They start costing you when:
 - **You don't show up for local searches.** Ranking for "[your city] wedding photographer" takes pages written for it. See wedding photographer SEO (/blog/wedding-photographer-seo/).
 - **Your site looks like everyone else's.** When the template is popular, your work blends in.
 
-A custom site is built around your work, loads fast and is set up to rank. You can still keep Pixieset or another platform for client galleries and link to it. Our guide to Squarespace vs custom for photographers (/blog/squarespace-vs-custom-for-photographers/) goes deeper, and what a photography website costs (/blog/photography-website-cost/) covers the prices.
+A custom site is built around your work, loads fast and is set up to rank. You can still keep Pixieset or another platform for client galleries and link to it. What a photography website costs (/blog/photography-website-cost/) covers the prices.
+
+Consider switching when you're booking consistently and want to raise prices, you're in a crowded market and look like your competitors, or your site is still slow after you've optimised the images.
+
+## Squarespace vs custom: cost and ownership
+
+| | Template builder | Custom website |
+| --- | --- | --- |
+| Upfront cost | $0 to $500 (plus template) | $2,500 to $8,000 |
+| Monthly cost | $16 to $40 | $5 to $30 hosting |
+| Look | Shared with thousands of others | Unique to you |
+| SEO control | Basics covered | Full control |
+| Ownership | Rented | Yours |
+
+**"But I need to update it myself."** A fair concern, and a solvable one. A custom site can include a simple editor and blog. Dan Reynolds Photography launched with exactly that: the team adds their own posts and updates content without touching code.
+
+**A middle option.** A focused custom homepage and core pages, connected to your existing gallery tool (Pixieset, Pic-Time) for client galleries. You get a distinctive front door without rebuilding everything.
 
 ## How to choose in five minutes
 
@@ -14624,6 +14398,9 @@ Showit and Pixieset are the most popular with wedding photographers, and Squares
 
 ### Is Pixieset or Squarespace better for photographers?
 Pixieset is better if you want your website and client galleries in one place. Squarespace gives you more design choice and a more general set of tools. Many photographers use a custom or Squarespace site for marketing and Pixieset just for galleries.
+
+### Is Showit better than Squarespace for photographers?
+Showit offers more design freedom; Squarespace is simpler. Both are solid template platforms with similar limits on speed and standing out.
 
 ### Is Showit worth it for photographers?
 It's worth it if design freedom matters to you and you're happy to spend time learning it. If you'd rather not design the site yourself, a simpler builder or a designer is a better use of your time.
