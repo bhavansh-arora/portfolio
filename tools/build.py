@@ -834,7 +834,7 @@ def build_industries():
         samp = "".join(wcard(dict(p, location="Sample design, not a client site"), sizes=sz) for p in samples)
         deck = (sorted(rel, key=lambda p: not p["featured"]) + samples)[:3]
         n_ex = len(rel) + len(samples)
-        chip1 = ("check", f"{len(rel)} live site{'s' if len(rel) != 1 else ''}", "in your industry") if rel else ("check", f"{len(samples)} sample designs", "for your industry")
+        chip1 = ("check", f"{len(rel)} live site{'s' if len(rel) != 1 else ''}", "in your industry") if rel else ("check", f"{len(samples)} sample design{'s' if len(samples) != 1 else ''}", "for your industry")
         across = f"our {len(rel)} live projects in your space" if len(rel) >= 3 else f"the {len(CLIENT_SITES)} live sites we've built"
         secs = "".join(f'<div class="rv rv-d{k}"><h3 class="h3">{esc(h)}</h3><p style="margin-top:12px">{inline_md(t)}</p></div>' for k, (h, t) in enumerate(ind.get("sections", [])))
         secs_block = f"""<section class="section"><div class="wrap">
