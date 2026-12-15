@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/website-conversion-rate-optimization/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Design & Conversion · 3 min read
+Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Design & Conversion · 4 min read
 
 > Practical conversion rate optimisation for small business websites: clearer messaging, stronger calls to action, proof, forms, speed and what to test first.
 
@@ -13,6 +13,10 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Design & Conversion · 3 
 - Shorter forms, faster pages and multiple contact options all remove friction
 
 Most small business websites convert between 1 and 3% of visitors into enquiries. The best convert 5 to 10%. Same traffic, three times the leads. The difference isn't magic. It's a series of small, sensible decisions that make it easier for a visitor to say yes.
+
+## Why is my website not getting leads?
+
+Usually because visitors can't tell within a few seconds what you do and who it's for, there's no single clear next step, or there's too little proof near the buttons. Fix the headline, repeat one call to action, put reviews beside it, shorten your form and check the site on a phone. If very few people visit at all, the problem is traffic, not the site.
 
 ## First, measure
 

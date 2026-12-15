@@ -1234,6 +1234,7 @@ def related_guides(cats, title):
 
 # Industry-specific guides that sit in a broader blog category, listed first on that industry's page.
 IND_FIRST = {
+    "interior-design": ["interior-designer-website", "interior-design-marketing"],
     "consultants": ["consultant-website", "executive-coach-website", "coaching-website-cost"],
     "video-production": ["video-production-company-website", "wedding-videographer-website"],
     "salons-spas": ["salon-website-guide", "barbershop-website", "online-booking-for-small-business"],

@@ -308,6 +308,10 @@ Most [coaches](/industries/coaches/) rely on referrals and social media. Both ar
 
 You don't need to become an SEO expert. You need to do a handful of things well.
 
+## How do I get coaching clients without social media?
+
+Get found where people already look for help: Google, referrals and partners. Give each coaching service its own page written for how people search, set up a Google Business Profile if you coach locally, ask happy clients for referrals and reviews, and offer a free discovery call on every page so a visitor from search has an easy next step.
+
 ## How people search for coaches
 
 Searches fall into three groups:

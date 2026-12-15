@@ -7,6 +7,10 @@ takeaways: Doubling your conversion rate is usually easier than doubling your tr
 ---
 Most small business websites convert between 1 and 3% of visitors into enquiries. The best convert 5 to 10%. Same traffic, three times the leads. The difference isn't magic. It's a series of small, sensible decisions that make it easier for a visitor to say yes.
 
+## Why is my website not getting leads?
+
+Usually because visitors can't tell within a few seconds what you do and who it's for, there's no single clear next step, or there's too little proof near the buttons. Fix the headline, repeat one call to action, put reviews beside it, shorten your form and check the site on a phone. If very few people visit at all, the problem is traffic, not the site.
+
 ## First, measure
 
 You can't improve what you don't track.

@@ -41,6 +41,7 @@
 - [Website Design for Schools, Training Providers & EdTech](https://web.codebunny.net/industries/education/): Learning centres, school programmes, course providers and EdTech.
 - [Website Design for Manufacturers & B2B Suppliers](https://web.codebunny.net/industries/manufacturing/): Fabricators, equipment makers and industrial suppliers.
 - [Website, App & Software Development for Startups and SaaS](https://web.codebunny.net/industries/startups-saas/): Founders who need a product site, an MVP, or automation built.
+- [Website Design for Interior Designers & Studios](https://web.codebunny.net/industries/interior-design/): Interior designers, decorators and design studios who want better-fit enquiries.
 
 ## Selected live work
 - [Dan Reynolds Photography](https://www.danreynoldsphotography.com/) (Chicago & Peoria, Illinois, USA): A cinematic, editorial site for a top-10 Illinois wedding photography and film duo, built to turn browsing couples into booked dates.
@@ -125,6 +126,7 @@
 - [How Wedding Vendors Can Get More Reviews (Without Feeling Awkward)](https://web.codebunny.net/blog/reviews-for-wedding-vendors/): A simple system for wedding photographers, videographers and vendors to collect more Google and platform reviews, with timing tips and message templates.
 - [Video Production Company Website: How to Turn Your Reel into Enquiries](https://web.codebunny.net/blog/video-production-company-website/): How to build a video production or media company website that loads fast, shows the right films to the right buyers and brings in enquiries you can quote.
 - [How to Make a Photography Website That Books Clients (Step by Step)](https://web.codebunny.net/blog/how-to-make-a-photography-website/): A step-by-step guide to making a photography website that books clients: choosing a platform, curating your portfolio, the pages you need, pricing, speed and SEO.
+- [How Much Does a Photography Website Cost in 2026?](https://web.codebunny.net/blog/photography-website-cost/): What a photography website costs in 2026, from DIY builders and photographer platforms to freelancers and custom studios, and what's worth paying for.
 
 ## Guides: Solar & Energy
 - [How to Build a Solar Company Website That Generates Leads](https://web.codebunny.net/blog/solar-company-website-guide/): A complete guide to solar company website design: the pages, calculators, trust signals and quote forms that turn researching homeowners into consultations.
@@ -189,6 +191,7 @@
 - [Google Search Console for Beginners: What to Check and Why](https://web.codebunny.net/blog/google-search-console-guide/): A beginner's guide to Google Search Console: setup, the reports that matter, how to find quick SEO wins and a simple monthly routine for small businesses.
 - [How Long Does SEO Take to Work? Honest Timelines](https://web.codebunny.net/blog/how-long-does-seo-take/): Realistic timelines for SEO results, what affects how fast you'll see them, what to expect month by month and how to speed things up.
 - [SEO vs Google Ads: Which Is Better for a Small Business?](https://web.codebunny.net/blog/seo-vs-google-ads/): An honest comparison of SEO and Google Ads for small businesses: cost, speed, trust, longevity and how to combine them for the best return.
+- [Why Is My Website Not Showing Up on Google? (And How to Fix It)](https://web.codebunny.net/blog/website-not-showing-on-google/): Why your website isn't showing up on Google, including new sites and Squarespace, Wix and Pixieset sites, and the step-by-step checks that fix it.
 
 ## Guides: Design & Conversion
 - [How to Get More Leads From Your Website (Without More Traffic)](https://web.codebunny.net/blog/website-conversion-rate-optimization/): Practical conversion rate optimisation for small business websites: clearer messaging, stronger calls to action, proof, forms, speed and what to test first.

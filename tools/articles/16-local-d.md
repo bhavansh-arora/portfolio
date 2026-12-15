@@ -7,7 +7,7 @@ kw: interior design website, interior design website ideas, interior design webs
 takeaways: Your portfolio is the product; show fewer, better projects with a story | Explain your process and services so clients know what working with you involves | A qualifying enquiry form saves time on poor-fit leads | The site's own design must reflect your taste
 updated: 2026-12-15
 ---
-An interior designer's website is judged twice: once for the work it shows and once for how the site itself looks and feels. If the typography is clumsy or the layout crowded, visitors assume your interiors are too. The site is part of the portfolio.
+An interior designer's website is judged twice: once for the work it shows and once for how the site itself looks and feels. If the typography is clumsy or the layout crowded, visitors assume your interiors are too. The site is part of the portfolio. Here's what to include, and how we approach it when we [design websites for interior designers](/industries/interior-design/).
 
 ## Lead with your best room
 

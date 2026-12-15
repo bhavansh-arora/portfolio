@@ -16,6 +16,10 @@ Door knocking still works for some solar companies, but it's hard on staff, depe
 
 Here are the main ways to get solar leads online, split into free and paid, with what each one needs to work.
 
+## How do I get solar leads for free?
+
+Start with a fully filled-in Google Business Profile, reviews from every customer, a page for each town you serve, helpful answers to the questions homeowners search, and referrals from past customers and local trades. These cost time rather than ad money, and they keep bringing in quote requests once they're set up.
+
 ## Free sources (they take time, then keep working)
 
 **1. Your Google Business Profile.** For "solar installers near me", the map results often sit above everything else. Fill in every field, pick the right categories, add your service areas, post install photos every week and answer questions. See our Google Business Profile guide (/blog/google-business-profile-optimization/).

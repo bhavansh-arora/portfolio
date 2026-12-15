@@ -10,6 +10,10 @@ More and more people skip the list of blue links and ask an AI: "who's a good we
 
 Optimising for these tools is sometimes called generative engine optimisation (GEO) or answer engine optimisation. The good news: it rewards the same things as good SEO, with a few additions.
 
+## How do I get my business to show up on ChatGPT?
+
+Make sure search engines can find and read your site, then state plainly on your homepage and About page who you are, what you do, who it's for and where. Answer the questions customers ask in clear headings, add schema markup, and keep your name, reviews and details consistent on Google and other sites, because ChatGPT and similar tools search the web and quote pages that answer directly.
+
 ## How AI assistants find and choose sources
 
 Broadly, they work in two ways:
