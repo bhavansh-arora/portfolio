@@ -191,12 +191,12 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <body>
 <div class="loader" aria-hidden="true"><span class="ld-orange"></span><span class="ld-black"></span>
   <div class="ld-stage">
-    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="" width="281" height="52"></span></div>
+    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny logo" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="281" height="52"></span></div>
     <div class="ld-tag"><span>Web design</span><i></i><span>Development</span><i></i><span>SEO</span></div>
   </div>
   <div class="ld-pct"><span></span></div>
 </div>
-<div class="pt" aria-hidden="true"><span class="pt-o"></span><span class="pt-k"></span><div class="pt-mark"><img src="/assets/img/brand/bunny.webp" alt="" width="56" height="56"><span class="pt-label"></span></div></div>
+<div class="pt" aria-hidden="true"><span class="pt-o"></span><span class="pt-k"></span><div class="pt-mark"><img src="/assets/img/brand/bunny.webp" alt="Code Bunny logo" width="56" height="56"><span class="pt-label"></span></div></div>
 <a class="skip" href="#main">Skip to content</a>
 """
 
@@ -207,7 +207,7 @@ def nav(active):
     return f"""<header class="nav" role="banner">
   <div class="wrap nav-inner">
     <a href="/" class="brand" aria-label="Code Bunny home">
-      <img class="bunny" src="/assets/img/brand/bunny.webp" alt="" width="34" height="34">
+      <img class="bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny logo" width="34" height="34">
       <img class="wordmark" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="118" height="22">
     </a>
     <nav class="nav-links" aria-label="Main">{links}</nav>
