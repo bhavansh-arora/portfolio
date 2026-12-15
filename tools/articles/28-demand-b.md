@@ -128,7 +128,7 @@ One rule runs through all of them: financial promotions are regulated. Check eve
 
 **6. Build pages for the areas you serve.** A useful page per town or city, with local property information and local reviews, helps you show up for "mortgage broker [town]". [Local landing pages](/blog/local-landing-pages/) explains how to avoid thin, copied pages.
 
-**7. Collect reviews after every completion.** Ask when the keys are handed over, when people are happiest. Reply to every review. A short, personal reply shows future guests you care.
+**7. Collect reviews after every completion.** Ask when the keys are handed over, when people are happiest. Reply to every review. A short, personal reply shows future borrowers you care.
 
 ## Grow through referrals
 
