@@ -1153,7 +1153,7 @@ def build_blog():
         art_schema = {
             "@type": "BlogPosting", "@id": BASE + path + "#article", "headline": a["title"], "description": a["desc"],
             "image": [f"{BASE}/assets/img/og/blog/{a['slug']}.jpg" if has_og(a) else f"{BASE}/assets/img/og/og-default.jpg"], "datePublished": a["date"], "dateModified": a["updated"],
-            "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/"},
+            "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/", "jobTitle": "Founder & Lead Developer", "image": BASE + "/assets/img/brand/bhavansh.webp", "worksFor": {"@id": ORG_ID}},
             "publisher": {"@id": ORG_ID}, "mainEntityOfPage": {"@id": BASE + path + "#webpage"}, "articleSection": c["name"],
             "keywords": a["kw"], "wordCount": a["words"], "inLanguage": "en", "isAccessibleForFree": True,
             "about": [{"@type": "Thing", "name": k} for k in a["kw"][:3]],
@@ -1203,7 +1203,7 @@ def build_blog():
                    "blogPost": [{"@type": "BlogPosting", "@id": f"{BASE}/blog/{a['slug']}/#article", "headline": a["title"], "url": f"{BASE}/blog/{a['slug']}/",
                                 "image": f"{BASE}/assets/img/og/blog/{a['slug']}.jpg" if has_og(a) else f"{BASE}/assets/img/og/og-default.jpg",
                                 "datePublished": a["date"], "dateModified": a["updated"],
-                                "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/"}} for a in ARTICLES]}
+                                "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/", "jobTitle": "Founder & Lead Developer", "image": BASE + "/assets/img/brand/bhavansh.webp", "worksFor": {"@id": ORG_ID}}} for a in ARTICLES]}
     page("/blog/", body, title="Blog: Website, SEO & Lead Generation Guides", desc=f"{len(ARTICLES)} free, practical guides on small business websites, SEO, AI search, web design and lead generation from the Code Bunny studio.", schema=[crumbs_schema([("Home", "/"), ("Blog", "/blog/")]), blog_schema], active="/blog/")
 
     # RSS
