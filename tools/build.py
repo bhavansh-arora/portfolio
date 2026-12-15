@@ -87,7 +87,7 @@ def org_graph():
             "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png", "width": 512, "height": 512},
             "image": BASE + "/assets/img/og/og-default.jpg",
             "email": SITE["email"],
-            "sameAs": [SITE["linkedin"], SITE["instagram"]],
+            "sameAs": [SITE["linkedin"], SITE["instagram"], SITE["youtube"]],
             "description": "Code Bunny is a web design and development studio building fast, SEO-ready websites, mobile apps and custom software for small businesses worldwide.",
             "slogan": "Websites that win you clients.",
             "founder": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Founder & Lead Developer"},
@@ -244,6 +244,7 @@ def footer():
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="{SITE['linkedin']}" target="_blank" rel="noopener me">LinkedIn</a></li>
         <li><a href="{SITE['instagram']}" target="_blank" rel="noopener me">Instagram</a></li>
+        <li><a href="{SITE['youtube']}" target="_blank" rel="noopener me">YouTube</a></li>
       </ul></div>
     </div>
     <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join(f"<i>{c}</i>" for c in "CodeBunny")}</span></div>
@@ -639,7 +640,7 @@ def build_home():
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap hero-copy">
-    <span class="eyebrow fade-up">Web design &amp; development studio</span>
+    <span class="eyebrow fade-up">Code Bunny · Web design &amp; development studio</span>
     <h1 class="h1" id="hero-h"><span class="line"><span>Websites that</span></span><span class="line"><span>win you <em>clients.</em></span></span></h1>
     <p class="hero-aside fade-up" aria-hidden="true"><svg viewBox="0 0 64 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="--len:90"><path d="M2 4c14 2 30 10 40 20M42 24l-2-10M42 24l-10-1"/></svg><span>and a lot of compliments</span><svg class="scribble" viewBox="0 0 200 14" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="--len:240"><path d="M2 9c40-6 80-7 120-4 25 2 50 3 76-1"/></svg></p>
     <div class="hero-visual" aria-hidden="true">
@@ -738,7 +739,7 @@ def build_home():
 {faq_block(HOME_FAQ)}
 {cta_block()}
 """
-    page("/", body, title="Web Design & Development Studio | Code Bunny",
+    page("/", body, title="Code Bunny | Web Design Studio for Coaches, Photographers & Solar",
          desc=f"Code Bunny designs fast, SEO-ready websites for coaches, photographers, solar and local businesses. {len(CLIENT_SITES)} live sites in {len(SITE['countries'])} countries. Free preview.",
          schema=[faq_schema(HOME_FAQ)], active="/", preload_img=None)
 
@@ -912,7 +913,7 @@ def build_about():
               ("globe", "Any time zone", "Clients from Hawaii to New Zealand. We work around your day.")]
     vals = "".join(f'<div class="card rv rv-d{i%3}"><span class="ic">{icon(a)}</span><h3>{b}</h3><p>{c}</p></div>' for i, (a, b, c) in enumerate(values))
     stack = ["HTML / CSS / JavaScript", "React", "Next.js", "React Native", "Node.js", "Python", "Tailwind CSS", "OpenAI API", "Stripe", "PostgreSQL", "MongoDB", "Vercel", "Caddy / Nginx", "Google Search Console", "GA4", "Figma"]
-    body = phero([("Home", "/"), ("About", "/about/")], "About Code Bunny", "A small studio with a <em>big-agency</em> standard.",
+    body = phero([("Home", "/"), ("About", "/about/")], "About Code Bunny", "Code Bunny is a small studio with a <em>big-agency</em> standard.",
                  f"Code Bunny is a founder-led web design and development studio. For {SITE['years']} years we've designed, built and shipped websites, apps and software for founders and small businesses around the world.",
                  art=deck_work([P["launchmint"], P["thrill-lands"], P["custombotify"]], [("zap", f"{SITE['years']} years", "designing and shipping"), ("check", f"{SITE['projects_delivered']}+ projects", "delivered"), ("globe", f"{len(SITE['countries'])} countries", "and every time zone")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap founder">

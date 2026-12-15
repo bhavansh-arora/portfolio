@@ -11,6 +11,7 @@ SITE = {
     # Business social profiles (footer links + Organization sameAs). Never the founder's personal profiles.
     "linkedin": "https://www.linkedin.com/company/codebunnyy/",
     "instagram": "https://www.instagram.com/codebunny.studio/",
+    "youtube": "https://www.youtube.com/@CodeBunnyStudio",
     "years": 5,
     "projects_delivered": 100,
     "countries": ["United States", "Canada", "United Kingdom", "Ireland", "Australia", "New Zealand", "India"],
