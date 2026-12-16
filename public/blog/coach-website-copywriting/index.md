@@ -97,7 +97,7 @@ Most visitors skim first and read second.
 - Say what happens: "Book a free 30-minute call"
 - Place one after every major section
 
-For more examples, see call-to-action examples that convert (/blog/call-to-action-examples/).
+For more examples, see call-to-action examples that convert (/blog/call-to-action-examples/), and to see this kind of copy on real sites, our coaching website examples (/blog/coaching-website-examples/).
 
 ## The read-aloud test
 

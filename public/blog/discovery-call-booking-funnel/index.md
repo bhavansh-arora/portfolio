@@ -16,7 +16,7 @@ Every coaching website (/industries/coaches/) is, underneath, a funnel with one 
 
 ## The five stages
 
-1. **Arrive.** From Instagram, LinkedIn, Google or a referral.
+1. **Arrive.** From Instagram, LinkedIn, Google or a referral. To bring in more people from Google, see SEO for coaches (/blog/seo-for-coaches/).
 2. **Recognise.** "This is for someone like me."
 3. **Trust.** Proof that you're credible and get results.
 4. **Decide.** A clear, low-risk invitation.

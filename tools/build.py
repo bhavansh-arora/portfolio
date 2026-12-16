@@ -336,7 +336,7 @@ def faq_block(faqs, light=False, title="Questions, <em>answered.</em>", eyebrow=
 </section>"""
 
 
-def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None, proof=True):
+def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None, proof=True, href="/free-website-preview/", btn="Get my free preview"):
     proof_html = ('<div class="cta-proof rv rv-d3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>&ldquo;I&#8217;m getting much better results from the site.&rdquo; <b>Daniel Reynolds, Dan Reynolds Photography</b></span></div>') if proof else ""
     lead = lead or f"Tell us about your business and we'll design a live homepage preview, free, usually {SITE['preview_turnaround']}. No card. No contract. No pressure."
     return f"""<section class="cta tone-dark" aria-labelledby="cta-h">
@@ -346,7 +346,7 @@ def cta_block(title="Want to see your new website <em>before you pay?</em>", lea
     {seal(cls="cta-seal")}
     <h2 class="h1 rv" id="cta-h">{title}</h2>
     <p class="lead rv rv-d1">{lead}</p>
-    <div class="hero-actions rv rv-d2"><a class="btn" href="/free-website-preview/">Get my free preview {ARROW}</a><a class="btn btn-ghost" href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
+    <div class="hero-actions rv rv-d2"><a class="btn" href="{href}">{btn} {ARROW}</a><a class="btn btn-ghost" href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
     <ul class="cta-trust rv rv-d3"><li>{icon('check')}Websites from {SITE['price_from']}</li><li>{icon('check')}No card or contract</li><li>{icon('check')}Fixed, written quote</li><li>{icon('check')}Reply within one business day</li><li>{icon('check')}You own everything</li></ul>
     {proof_html}
   </div>
@@ -682,7 +682,7 @@ def build_home():
     <div class="hero-row">
       <div>
         <p class="lead fade-up">Code Bunny designs and builds fast, SEO-ready websites for coaches, photographers, solar companies and local businesses. {len(CLIENT_SITES)} live sites across {len(SITE['countries'])} countries, and we'll design yours before you pay a cent.</p>
-        <div class="hero-actions fade-up d2"><a class="btn" href="/free-website-preview/">Get a free website preview {ARROW}</a><a class="btn btn-ghost" href="/work/">See our work</a></div>
+        <div class="hero-actions fade-up d2"><a class="btn" href="/free-website-preview/">Get my free homepage preview {ARROW}</a><a class="btn btn-ghost" href="/work/">See our work</a></div>
         <p class="hero-note fade-up d3"><span class="dot" aria-hidden="true"></span>Now taking 3 new projects this month</p>
         {seal(cls="hero-seal")}
       </div>
@@ -764,7 +764,7 @@ def build_home():
 {latest}
 {home_guides() if ARTICLES else ''}
 {faq_block(HOME_FAQ)}
-{cta_block()}
+{cta_block(btn="Get my free homepage preview")}
 """
     page("/", body, title="Code Bunny | Web Design Studio for Coaches, Photographers & Solar",
          desc=f"Code Bunny designs fast, SEO-ready websites for coaches, photographers, solar and local businesses. {len(CLIENT_SITES)} live sites in {len(SITE['countries'])} countries. Free preview.",
@@ -800,13 +800,14 @@ def build_services():
     cards = "".join(f'<a class="card rv rv-d{i%3}" href="/services/{s["slug"]}/"><span class="ic">{icon(s["icon"])}</span><h3>{s["name"]}</h3><p>{s["card"]}</p><span class="link-arrow" style="margin-top:auto;align-self:flex-start">Learn more</span></a>' for i, s in enumerate(SERVICES))
     body = phero([("Home", "/"), ("Services", "/services/")], "Services", "Design, build, rank. <em>Repeat.</em>",
                  "Six things we do exceptionally well, all aimed at the same goal: a website that brings you more customers.",
-                 f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>',
+                 f'<a class="btn" href="/free-website-preview/">Get my free homepage preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>',
                  art=deck_work([P["custombotify"], P["highfifteen"], P["thrill-lands"]],
                                [("zap", "Design · Build · Rank", "one team, start to finish"), ("spark", "Free preview", "see it before you pay"), ("shield", "You own it", "code, design and accounts")])) + f"""
-<section class="section" style="padding-top:0"><div class="wrap"><div class="cards-3">{cards}</div></div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><div class="cards-3">{cards}</div>
+<p class="lead rv" style="margin-top:40px">Not sure which you need? Start with a free homepage preview. We'll design it on a live link, then recommend the rest. <a class="link-arrow" href="/free-website-preview/">Get my free homepage preview</a></p></div></section>
 {process_block(light=True)}
 {faq_block(HOME_FAQ[1:5])}
-{cta_block()}"""
+{cta_block(btn="Get my free homepage preview")}"""
     page("/services/", body, title="Web Design, SEO, App & Software Services", desc="Website design and development, SEO, redesigns, e-commerce, mobile apps and AI automation from Code Bunny, a founder-led studio that ships fast.",
          schema=[crumbs_schema([("Home", "/"), ("Services", "/services/")]), faq_schema(HOME_FAQ[1:5])], active="/services/")
 
@@ -901,7 +902,7 @@ def build_industries():
 {samp_block}
 {near_block}
 {process_block(light=True)}
-{related_guides([ind.get('blog') or IND_BLOG[ind['slug']]], "Free guides for <em>" + esc(ind['name'].lower()) + ".</em>")}
+{related_guides([ind.get('blog') or IND_BLOG[ind['slug']]], "Free guides for <em>" + esc(ind['name'].lower()) + ".</em>", first=IND_FIRST.get(ind['slug'], ()))}
 {guide_list([ind.get('blog') or IND_BLOG[ind['slug']]], "All our guides for <em>" + esc(ind['name'].lower()) + ".</em>", first=IND_FIRST.get(ind['slug'], ()))}
 {faq_block(ind['faq'])}
 {cta_block(proof=ind['slug'] in ('photographers', 'video-production'))}"""
@@ -1027,6 +1028,7 @@ def build_preview():
     <div class="card rv rv-d1"><span class="kicker-num">02</span><h3 class="h3">We design your homepage</h3><p>A real, coded homepage with your branding and services, on a private live link.</p></div>
     <div class="card rv rv-d2"><span class="kicker-num">03</span><h3 class="h3">You decide</h3><p>Request tweaks, get a fixed quote for the full site, or walk away. Entirely your call.</p></div>
   </div>
+  <div class="hero-actions rv"><a class="btn btn-dark" href="#form">Start my free preview {ARROW}</a></div>
 </div></section>
 <section class="section"><div class="wrap">
   <div class="sec-head"><div class="rv"><span class="eyebrow">Live on codebunny.net</span><h2 class="h2">This is the level <em>you'll get.</em></h2></div><p class="lead rv rv-d1">Each of these is live on a codebunny.net link, exactly how your free preview will be delivered.</p></div>
@@ -1037,7 +1039,7 @@ def build_preview():
   <div class="form-shell">{preview_form(heading=False)}{preview_aside()}</div>
 </div></section>
 {faq_block(faqs, light=True)}
-{cta_block('Still on the fence? <em>Just ask.</em>', 'Message us on WhatsApp or email and we\'ll answer any question, no sales pitch.')}"""
+{cta_block('Still on the fence? <em>Just ask.</em>', 'Message us on WhatsApp or email and we\'ll answer any question, no sales pitch.', href="#form", btn="Claim my free preview")}"""
     offer = {"@type": "Offer", "name": "Free website preview", "price": "0", "priceCurrency": "USD", "description": "A free, custom-designed homepage preview on a live link, with no obligation.", "seller": {"@id": ORG_ID}, "url": BASE + "/free-website-preview/", "availability": "https://schema.org/InStock"}
     page("/free-website-preview/", body, title="Free Website Preview: See It Before You Pay", desc="Get a free, custom-designed homepage for your business on a live link. No card, no contract. See your new website before you pay with Code Bunny.",
          schema=[crumbs_schema([("Home", "/"), ("Free website preview", "/free-website-preview/")]), offer, faq_schema(faqs)], og_image="og-preview.jpg")
@@ -1093,8 +1095,11 @@ def blog_card(a, cls=""):
 </a>"""
 
 
-def blog_teasers(n=3, cats=None, title="Free guides to <em>grow your business.</em>", exclude=None):
+def blog_teasers(n=3, cats=None, title="Free guides to <em>grow your business.</em>", exclude=None, first=()):
     pool = [a for a in ARTICLES if (not cats or a["cat"] in cats) and a["slug"] != exclude]
+    if first:
+        order = {s: i for i, s in enumerate(first)}
+        pool.sort(key=lambda a: order.get(a["slug"], len(order)))
     if not pool:
         return ""
     picks = pool[:n]
@@ -1268,12 +1273,14 @@ def cat_chips(active):
     return f'<nav class="filters" aria-label="Blog categories">{chips}</nav>'
 
 
-def related_guides(cats, title):
-    return blog_teasers(3, cats=cats, title=title)
+def related_guides(cats, title, first=()):
+    return blog_teasers(3, cats=cats, title=title, first=first)
 
 
 # Industry-specific guides that sit in a broader blog category, listed first on that industry's page.
 IND_FIRST = {
+    "coaches": ["seo-for-coaches", "coaching-website-examples", "coaching-website-cost"],
+    "solar": ["solar-seo", "solar-website-losing-quotes", "solar-company-website-cost"],
     "interior-design": ["interior-designer-website", "interior-design-marketing", "how-to-get-interior-design-clients", "best-website-builder-for-interior-designers"],
     "law-firms": ["local-seo-guide", "google-business-profile-optimization"],
     "therapists": ["local-seo-guide", "online-booking-for-small-business"],

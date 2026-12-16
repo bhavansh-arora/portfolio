@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/website-copywriting-guide/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Design & Conversion · 3 min read
 
-> A practical guide to writing website copy for a small business: headlines, service pages, about pages, calls to action and editing tips that lift conversions.
+> How to write website copy for a small business: headlines, service pages, about pages, calls to action and the editing checks that make each line count.
 
 ## Key takeaways
 - Write about the customer's problem and outcome before you write about yourself

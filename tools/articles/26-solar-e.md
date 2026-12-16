@@ -87,7 +87,7 @@ Start with a budget you can afford to learn with for a month in one area, then s
 No. Send each ad to a page that matches its words and its town, with the quote form near the top. Homepages have too many exits for paid traffic.
 
 ### Are Google Ads better than buying solar leads?
-They're different. Bought leads are quick but shared and expensive over time. Google Ads leads are exclusive to you, and the landing pages you build keep helping your SEO. Many installers use both while their organic traffic grows.
+They're different. Bought leads are quick but shared and expensive over time. Google Ads leads are exclusive to you, and the landing pages you build keep helping your SEO. Many installers use both while their organic traffic grows. See [solar SEO](/blog/solar-seo/) for the organic side.
 
 ### How long does it take for Google Ads to work for solar?
 You'll see clicks on day one, but give it three to four weeks of weekly changes to the keywords and negatives before judging. Judge on surveys booked, not clicks.

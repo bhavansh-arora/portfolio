@@ -36,7 +36,7 @@ A live calendar on your site. No "email me to arrange a time".
 
 ## 6. A signature method or framework
 
-Naming your process (a four-step method, a framework with an acronym) makes your coaching tangible and memorable. Lasting Change Wellness, for example, builds its whole site around the S.H.I.N.E. method.
+Naming your process (a four-step method, a framework with an acronym) makes your coaching tangible and memorable. Lasting Change Wellness, for example, builds its whole site around the S.H.I.N.E. method. More sites like it are in our coaching website examples (/blog/coaching-website-examples/).
 
 ## 7. Clear programmes or packages
 

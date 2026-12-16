@@ -96,8 +96,8 @@ They can be, with clearly separate paths. Some studios run two sites; most do fi
 
 === consultant-website
 title: Consultant Website: What to Include to Win More Clients
-seo: Consultant Website Design: What to Include to Win More B2B Clients
-desc: What an independent consultant or small advisory firm's website needs to win the first meeting: positioning, case studies, engagement options and an easy booking step.
+seo: Consultant Website: 7 Things That Win the First Meeting
+desc: The 7 things a consultant website needs to win the first meeting: the problem you fix, case studies, how an engagement works and an easy booking step.
 cat: coaches
 kw: consultant website, consulting website design, website for consultants, independent consultant website
 takeaways: Buyers check you out before they reply, so lead with the problem you solve and for whom | Short case studies are the most persuasive page a consultant can have | Show how an engagement works, from a first diagnostic to a retainer | Make it easy for the person who found you to share you with the people who sign off
@@ -245,7 +245,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 ## Kajabi, Squarespace or custom?
 
-All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO.
+All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO. To see what custom-built coaching sites look like, browse these [coaching website examples](/blog/coaching-website-examples/).
 
 A custom site gives you a personal brand that feels like you, [loads fast](/blog/core-web-vitals-explained/) and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to [Squarespace vs custom](/blog/custom-website-vs-wix-squarespace/) compares them in detail.
 

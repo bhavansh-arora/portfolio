@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/google-business-profile-optimization/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min read
 
-> A step-by-step checklist to optimise your Google Business Profile: categories, description, services, photos, reviews, posts and the mistakes to avoid.
+> A step-by-step Google Business Profile optimization checklist: categories, description, services, photos, reviews, posts and the mistakes to avoid.
 
 ## Key takeaways
 - Complete every field; incomplete profiles are outranked by complete ones

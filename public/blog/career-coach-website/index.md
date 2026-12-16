@@ -70,7 +70,7 @@ Write the articles your clients are searching for:
 - "How to answer 'tell me about yourself'"
 - "How to negotiate salary without losing the offer"
 
-Each ranks on Google, shares well on LinkedIn and ends with an invitation to book. See how to write a blog post that ranks (/blog/how-to-write-a-blog-post-that-ranks/).
+Each ranks on Google, shares well on LinkedIn and ends with an invitation to book. See how to write a blog post that ranks (/blog/how-to-write-a-blog-post-that-ranks/), and for the wider plan, SEO for coaches (/blog/seo-for-coaches/).
 
 ## Lead magnets that work
 

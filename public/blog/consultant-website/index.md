@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/consultant-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Websites for Coaches · 4 min read
 
-> What an independent consultant or small advisory firm's website needs to win the first meeting: positioning, case studies, engagement options and an easy booking step.
+> The 7 things a consultant website needs to win the first meeting: the problem you fix, case studies, how an engagement works and an easy booking step.
 
 ## Key takeaways
 - Buyers check you out before they reply, so lead with the problem you solve and for whom

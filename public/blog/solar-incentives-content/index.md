@@ -16,7 +16,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Solar & Energy · 3 min r
 
 ## Why you need a dedicated page
 
-- It ranks for high-volume searches like "[country] solar grant"
+- It ranks for high-volume searches like "[country] solar grant" (more on that in solar SEO (/blog/solar-seo/))
 - It answers the biggest objection (cost) with good news
 - It positions you as the helpful expert
 - It gives sales teams a link to send

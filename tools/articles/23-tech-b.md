@@ -1,7 +1,7 @@
 === ecommerce-website-guide
 title: Building an E-commerce Website: Shopify vs Custom, and What You Need
-seo: E-commerce Website Guide: Shopify vs Custom Build
-desc: How to build an e-commerce website for a small business: choosing between Shopify and custom, essential pages, product pages that sell, checkout and SEO.
+seo: E-commerce Website Guide: Shopify vs Custom, Step by Step
+desc: How to build an e-commerce website for a small business: Shopify or custom, the pages you need, product pages that sell, checkout and SEO.
 cat: tech
 kw: ecommerce website guide, shopify vs custom ecommerce, build online store, ecommerce for small business
 takeaways: Shopify is the quickest route for most small stores; custom suits unusual needs or tight brand control | Product pages do the selling, so invest in photos, descriptions and reviews | A short, trustworthy checkout prevents abandoned carts | Plan for shipping, tax, returns and SEO before launch
@@ -145,7 +145,8 @@ Helpful content brings organic traffic and builds trust. Buying guides are espec
 
 === stripe-payments-website
 title: Accepting Payments on Your Website: Stripe, PayPal and Beyond
-desc: How small businesses can accept payments online: choosing a provider, fees, checkout options, deposits and subscriptions, security and common mistakes.
+seo: Accept Payments on Your Website: Stripe, PayPal & More
+desc: How to take payments on your website: picking Stripe, PayPal or another provider, fees, checkout options, deposits, subscriptions and mistakes to avoid.
 cat: tech
 kw: accept payments on website, stripe for small business, online payments small business, payment gateway
 takeaways: Stripe, PayPal and Square cover most small business needs | Hosted checkout pages are the simplest and most secure option | Offer the payment methods your customers already use, including wallets | Never handle card details yourself; let the provider do it

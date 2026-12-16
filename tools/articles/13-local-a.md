@@ -128,7 +128,7 @@ It's a branch of it. The same fundamentals apply, with extra weight on your busi
 
 === google-business-profile-optimization
 title: Google Business Profile Optimization Checklist (2026)
-desc: A step-by-step checklist to optimise your Google Business Profile: categories, description, services, photos, reviews, posts and the mistakes to avoid.
+desc: A step-by-step Google Business Profile optimization checklist: categories, description, services, photos, reviews, posts and the mistakes to avoid.
 cat: local
 kw: google business profile optimization, google my business checklist, optimize google business profile, google maps ranking
 takeaways: Complete every field; incomplete profiles are outranked by complete ones | The primary category is the most important single choice | Fresh photos, posts and review replies signal an active business | Never stuff keywords into your business name

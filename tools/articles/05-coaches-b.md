@@ -106,7 +106,7 @@ Every [coaching website](/industries/coaches/) is, underneath, a funnel with one
 
 ## The five stages
 
-1. **Arrive.** From Instagram, LinkedIn, Google or a referral.
+1. **Arrive.** From Instagram, LinkedIn, Google or a referral. To bring in more people from Google, see [SEO for coaches](/blog/seo-for-coaches/).
 2. **Recognise.** "This is for someone like me."
 3. **Trust.** Proof that you're credible and get results.
 4. **Decide.** A clear, low-risk invitation.
@@ -301,8 +301,8 @@ seo: SEO for Coaches: A Step-by-Step Guide to Getting Clients from Google
 desc: A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
 cat: coaches
 kw: seo for coaches, coaching seo, seo coaches, coach seo, seo for coaching business, life coach seo, seo for online coaches, get coaching clients from google
-takeaways: Clients search by niche and location, like "career coach Toronto", so build a page for each service | A Google Business Profile helps even if you coach online | Helpful articles answering client questions bring steady traffic | Clear, well-structured pages also help you appear in ChatGPT and Google AI answers
-updated: 2026-12-15
+takeaways: Clients search by niche and location, like "career coach Toronto", so build a page for each service | A Google Business Profile helps even if you coach online | Helpful articles answering client questions bring steady traffic | Clear, well-structured pages also help you appear in ChatGPT and Google AI answers | Search Console shows which searches you're close to winning, so you know what to improve next
+updated: 2026-12-16
 ---
 Most [coaches](/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
@@ -413,6 +413,57 @@ Check which of these have real searches with a free keyword tool, and give each 
 - A fast, mobile-friendly site with a clear "Book a call" button
 - Links from podcasts, guest articles and professional directories
 
+## What a coaching service page that ranks looks like
+
+Here's a worked example for a career coach who helps engineers move into management. Swap in your own niche and words.
+
+- **Page title:** "Career Coach for Engineers Moving into Management | [Your name]"
+- **Meta description:** "One-to-one coaching for engineers stepping into their first management role. Book a free call to see if it's a fit."
+- **Main heading:** "Career coaching for engineers becoming managers"
+- **Web address:** /career-coaching-for-engineers/
+
+Then the sections, in this order:
+
+1. Who it's for, in one or two sentences that use the client's own words: "You've been promoted, and nobody taught you how to manage people."
+2. The problems you help with, as a short list.
+3. How the coaching works: number of sessions, format, and what happens between sessions.
+4. One or two testimonials from clients who were in that exact situation ([how to collect and use coaching testimonials](/blog/coaching-testimonials/)).
+5. Your relevant background in a few lines, linking to your [about page](/blog/coach-about-page/).
+6. Three to five questions people ask before booking, each with a direct answer.
+7. A "Book a free call" button, repeated at the end.
+
+Each part either matches a search or answers a doubt, which is what helps a page both rank and convert. Write a separate page like this for each service, in fresh words each time. Pages that copy the same template text compete with each other.
+
+## Use Search Console to find quick wins
+
+Once your site has a few weeks of data, [Google Search Console](/blog/google-search-console-guide/) shows the searches you already appear for. Open the Performance report, sort by impressions and look for three things:
+
+- **Searches where you sit between position 5 and 20:** you're close. Add a section that answers that search directly, and link to the page from two or three of your other pages.
+- **Pages with impressions but no clicks:** the title probably doesn't match what people want. Rewrite it so it names the search and the result the client is after.
+- **Searches you didn't expect:** people may be looking for something you offer but haven't written a page for. That's your next page.
+
+A short check once a month tells you exactly where to spend your next hour of SEO.
+
+## SEO mistakes coaches often make
+
+- **Clever instead of clear:** "Unlock your radiant future" matches nothing anyone types. "Confidence coaching for women returning to work" does.
+- **One page for everything:** a single Services page listing five offers rarely ranks for any of them.
+- **Hiding the niche:** if you mostly coach lawyers, say so in titles and headings. Being specific is how small sites beat big ones. See [how to choose a coaching niche](/blog/coaching-niche-positioning/).
+- **Writing for other coaches:** words like "holding space" or "modalities" rarely appear in client searches. Use the words clients use on discovery calls.
+- **No next step:** an article that ranks but has no booking link wastes the visit.
+- **Stopping at month two:** new pages often take a few months to settle. Keep publishing and judge the results at month four to six.
+
+## Turn search visitors into discovery calls
+
+Ranking only matters if visitors book. Someone arriving from Google doesn't know you yet, so give them a low-pressure next step on every page:
+
+- A free discovery call button near the top and at the end. See [how to set up a discovery call booking funnel](/blog/discovery-call-booking-funnel/).
+- Something for people who aren't ready to talk, like a short self-assessment or checklist. See [lead magnet ideas for coaches](/blog/lead-magnets-for-coaches/).
+- Testimonials from people who had the problem the page is about.
+- A link from every article to the matching service page.
+
+For layouts that do this well, look through these [coaching website examples](/blog/coaching-website-examples/).
+
 ## How long will it take?
 
 Expect brand searches (your name) to work within weeks, niche and local terms within three to six months, and competitive terms longer. SEO compounds: the work you do this quarter keeps paying next year. More in [how long does SEO take?](/blog/how-long-does-seo-take/)
@@ -438,6 +489,9 @@ No. One genuinely helpful article a month beats four thin ones.
 
 ### What is SEO for coaches?
 It's making your coaching website easy for Google to understand and worth showing: pages for each service and niche, articles that answer client questions, a Google Business Profile, testimonials and links from podcasts and directories.
+
+### How do I find the searches my coaching site already shows up for?
+Use Google Search Console. The Performance report lists every search your pages appeared for, with impressions, clicks and average position, so you can see which pages are close to page one.
 
 === coaching-testimonials
 title: How to Use Testimonials on a Coaching Website
@@ -493,7 +547,7 @@ Named testimonials with photos are most powerful, but an honest anonymous one be
 - **Mini case studies** (150 to 300 words) for programme pages
 - **Video testimonials:** highly convincing and reusable on social
 - **Screenshots** of messages, with permission
-- **Google reviews** for extra credibility and SEO
+- **Google reviews** for extra credibility and SEO (see [SEO for coaches](/blog/seo-for-coaches/))
 
 Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a [WhatsApp](/blog/whatsapp-for-business-website/) from a client that simply says: "I got a lot of compliments on it."
 

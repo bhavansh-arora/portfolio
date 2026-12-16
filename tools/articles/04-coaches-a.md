@@ -15,7 +15,7 @@ The best coaching websites are built around one action, booking a free discovery
 
 ## Start with one goal
 
-Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One [call to action](/blog/call-to-action-examples/), repeated consistently.
+Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One [call to action](/blog/call-to-action-examples/), repeated consistently. Every one of these [coaching website examples](/blog/coaching-website-examples/) works this way.
 
 Before you design anything, decide what that call is named (First Step call, clarity call, chemistry session), how long it is, and how people book it.
 
@@ -131,7 +131,7 @@ A live calendar on your site. No "email me to arrange a time".
 
 ## 6. A signature method or framework
 
-Naming your process (a four-step method, a framework with an acronym) makes your coaching tangible and memorable. Lasting Change Wellness, for example, builds its whole site around the S.H.I.N.E. method.
+Naming your process (a four-step method, a framework with an acronym) makes your coaching tangible and memorable. Lasting Change Wellness, for example, builds its whole site around the S.H.I.N.E. method. More sites like it are in our [coaching website examples](/blog/coaching-website-examples/).
 
 ## 7. Clear programmes or packages
 
@@ -203,7 +203,7 @@ desc: Eleven real coaching websites across life, executive, wellness and career 
 cat: coaches
 kw: coaching website examples, best coaching websites, coaching website, coaching websites, life coach website examples, executive coach website examples, coaching website ideas
 takeaways: The best coaching sites lead with the client's problem, not the coach's biography | Each example uses one clear call to action, usually a free call | Distinct colour, typography and photography stop a site looking like a template | You can borrow structure from any of them without copying the style
-updated: 2026-12-15
+updated: 2026-12-16
 ---
 Looking at good examples is the fastest way to work out what you want from your own site. These eleven are all sites we designed and built at Code Bunny. For each, we've pulled out the one idea worth borrowing.
 
@@ -304,6 +304,50 @@ Across these examples, the best coaching websites share a short list of features
 - **Speed on a phone:** many visitors arrive from social media on a mobile.
 
 For the full design process, see our guide to [coaching website design](/blog/coaching-website-design/), and for the essentials, [coaching website must-haves](/blog/coaching-website-must-haves/).
+
+## Score your own coaching website
+
+Open your homepage on your phone and answer these ten questions honestly. Each "no" is a fix to make.
+
+1. Can a stranger tell who you help, and with what, within five seconds?
+2. Is the headline about the client rather than about you?
+3. Is there one main action, such as "Book a free call", visible without scrolling?
+4. Does that same action appear again at the end of the page?
+5. Is there a recent photo of you?
+6. Do at least two testimonials name the person and describe a real change?
+7. Does each coaching service have its own page?
+8. Can someone see how working with you starts, step by step?
+9. Does the page load quickly on mobile data?
+10. Is there something for visitors who aren't ready to book, like a short quiz or guide?
+
+Seven or more yeses is a solid base. Below that, start with questions 1 to 4, because they decide whether anyone books at all.
+
+## A homepage order that works for coaches
+
+You don't need to copy any example above to get the structure right. This order suits most coaching homepages:
+
+1. **Headline and sub-headline:** the change you help people make, and who for.
+2. **Main button:** book a free call.
+3. **"Is this you?":** three or four problems in the client's words.
+4. **How it works:** three simple steps from first call to results.
+5. **Proof:** testimonials, ideally with names and photos.
+6. **About you, briefly:** a photo, a few lines and credentials, linking to the full story.
+7. **Services or packages:** short summaries linking to each service page. See [how to present coaching packages](/blog/coaching-packages-page/).
+8. **Final call to action:** the same button, with a line that lowers the pressure, like "a relaxed 20-minute chat".
+
+Write every section in your own words. For help with the copy, see [coaching website copywriting](/blog/coach-website-copywriting/).
+
+## Mistakes to avoid on a coaching website
+
+- **Leading with your biography:** visitors want to know if you can help them before they want your story.
+- **Too many choices:** a newsletter, a course, a podcast and a booking link all at the top split attention.
+- **Vague testimonials:** "She's amazing!" persuades less than one specific sentence about what changed.
+- **Stock photos:** people hire a person, so show yourself.
+- **Hiding how to start:** if someone has to hunt for the booking link, many won't.
+
+## Getting your coaching website found
+
+A great site still needs visitors. Give each service its own page, use the words clients search for in your titles and headings, and answer common client questions in articles. Our step-by-step guide to [SEO for coaches](/blog/seo-for-coaches/) covers it, including a 90-day plan.
 
 ## Website builder or custom coaching website?
 

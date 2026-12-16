@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/tradesperson-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
 
-> What plumbers, electricians, roofers, builders and other trades need from a website to win more local jobs: trust, proof, service pages and easy contact.
+> What plumbers, electricians, roofers and builders need from a website to win more local jobs: trust, proof, service pages, area pages and easy contact.
 
 ## Key takeaways
 - Customers want to know you're local, reliable and available

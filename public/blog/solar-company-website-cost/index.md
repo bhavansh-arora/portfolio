@@ -34,7 +34,7 @@ Page count matters less than what the site has to do. These are the things that 
 - **The quote journey.** A plain contact form is cheap. A two-step quote form (/blog/solar-quote-form/) that routes leads to your CRM takes more work.
 - **A savings calculator.** A simple estimator adds to the build, and a custom one with your tariffs adds more.
 - **Grants and incentives.** Clear, current grant pages take careful writing and updates when the rules change.
-- **Service area pages.** Pages for 15 towns that each rank on their own are writing, not design, and that's where cheap builds cut corners.
+- **Service area pages.** Pages for 15 towns that each rank on their own are writing, not design, and that's where cheap builds cut corners. Our solar SEO guide (/blog/solar-seo/) explains what those pages need.
 - **Residential, commercial and farm audiences.** Each one needs its own page and its own proof.
 - **Content and photos.** If you supply real install photos and copy, the price drops.
 

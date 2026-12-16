@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/ecommerce-website-guide/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 3 min read
 
-> How to build an e-commerce website for a small business: choosing between Shopify and custom, essential pages, product pages that sell, checkout and SEO.
+> How to build an e-commerce website for a small business: Shopify or custom, the pages you need, product pages that sell, checkout and SEO.
 
 ## Key takeaways
 - Shopify is the quickest route for most small stores; custom suits unusual needs or tight brand control

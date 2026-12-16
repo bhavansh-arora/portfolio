@@ -246,7 +246,7 @@ These solar sites make their service region unmistakable:
 
 [[work:ecohorizon,lisolarenergy]]
 
-For the broader approach, see [how to create local landing pages that rank](/blog/local-landing-pages/).
+For the broader approach, see [how to create local landing pages that rank](/blog/local-landing-pages/), and for how area pages fit into a full local plan for installers, [solar SEO](/blog/solar-seo/).
 
 ## Gather local content as you work
 
@@ -433,7 +433,7 @@ takeaways: Incentives are one of the most searched solar topics, so a clear guid
 
 ## Why you need a dedicated page
 
-- It ranks for high-volume searches like "[country] solar grant"
+- It ranks for high-volume searches like "[country] solar grant" (more on that in [solar SEO](/blog/solar-seo/))
 - It answers the biggest objection (cost) with good news
 - It positions you as the helpful expert
 - It gives sales teams a link to send

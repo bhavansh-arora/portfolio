@@ -59,7 +59,7 @@ Named testimonials with photos are most powerful, but an honest anonymous one be
 - **Mini case studies** (150 to 300 words) for programme pages
 - **Video testimonials:** highly convincing and reusable on social
 - **Screenshots** of messages, with permission
-- **Google reviews** for extra credibility and SEO
+- **Google reviews** for extra credibility and SEO (see SEO for coaches (/blog/seo-for-coaches/))
 
 Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a WhatsApp (/blog/whatsapp-for-business-website/) from a client that simply says: "I got a lot of compliments on it."
 

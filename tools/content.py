@@ -148,6 +148,11 @@ INDUSTRIES = [
         "card": "Life, executive and wellness coaches who need more discovery calls.",
         "intro": "Your clients are buying a relationship before they buy a programme. We design coaching websites that feel warm, credible and personal, and make booking that first free call the easiest decision of their week.",
         "needs": ["A personal brand that feels premium and human, not templated", "A clear signature method or offer people can understand in seconds", "Discovery-call booking (Calendly, TidyCal or custom) on every page", "Testimonials, credentials (ICF, certifications) and media up front", "Packages and programme pages that pre-sell before the call", "Lead magnets and email capture to nurture not-ready-yet visitors"],
+        "sections": [
+            ("A page for each way you help", "One page that lists every offer rarely ranks for any of them. We give each programme or service its own page, written in the words your clients search for, like \"career coach for engineers\" or \"executive coaching for new managers\". Our guide to [SEO for coaches](/blog/seo-for-coaches/) shows how it works."),
+            ("Booking in one tap", "Every page leads to the same next step: a free discovery call. We put your calendar on your own site, so nobody is sent somewhere else to book, and the button stays easy to reach on a phone."),
+            ("Proof next to the button", "Named testimonials, your credentials and a plain explanation of how coaching with you works sit close to the booking button, where people decide. See how this looks on real sites in our [coaching website examples](/blog/coaching-website-examples/)."),
+        ],
         "faq": [("Can you integrate my booking calendar?", "Yes: Calendly, TidyCal, Acuity, Google Calendar booking pages or a custom form."), ("I don't have professional photos. Is that a problem?", "Not at all. We design around what you have and can recommend tasteful imagery until you do a shoot."), ("Can you help me explain my offer?", "Yes. We help shape your positioning, signature method and programme pages as part of the build.")],
     },
     {
@@ -168,6 +173,11 @@ INDUSTRIES = [
         "card": "Solar, battery and EV-charging installers who need qualified leads.",
         "intro": "Solar is a considered purchase. Homeowners research for weeks. We build solar websites that answer every question, show real savings, handle grant and incentive info, and capture the lead when they're ready.",
         "needs": ["Savings and payback calculators (ZIP or postcode based)", "Clear grant, rebate and incentive explainers", "Residential, commercial and agricultural service pages", "Quote forms that capture roof, usage and timeline details", "Local SEO for every town and service area you cover", "Certifications, warranties and reviews to build trust"],
+        "sections": [
+            ("A page for every town you cover", "Homeowners search for solar installers in their own town. We build a genuine page for each main area you serve, with local detail rather than a swapped town name, so you can show up in those searches. Our [solar SEO](/blog/solar-seo/) guide explains the full local plan."),
+            ("A quote form that qualifies the lead", "Short steps ask about the roof, the energy bill and the timeline, so you know who to call first. Each step is quick on a phone, and the form asks only what you need."),
+            ("Answers before the sales call", "Savings, grants and payback get clear answers on the site, so visitors reach the survey ready to talk. If your site gets visitors but few quotes, check it against these [12 signs your solar website is losing quotes](/blog/solar-website-losing-quotes/)."),
+        ],
         "faq": [("Can you build a solar savings calculator?", "Yes. See the Heliora template, which includes a ZIP-code savings and emissions estimator."), ("Can the quote form send leads to my CRM?", "Yes: HubSpot, GoHighLevel, Pipedrive, email or a Google Sheet."), ("Do you do service-area pages?", "Yes. Town and county pages are key for local solar SEO and we build them properly, not as thin duplicates.")],
     },
     {

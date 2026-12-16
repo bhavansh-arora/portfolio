@@ -1,6 +1,7 @@
 === tradesperson-website
 title: Websites for Trades and Home Services: Get More Calls and Quotes
-desc: What plumbers, electricians, roofers, builders and other trades need from a website to win more local jobs: trust, proof, service pages and easy contact.
+seo: Tradesperson Website: What Trades Need to Win More Calls
+desc: What plumbers, electricians, roofers and builders need from a website to win more local jobs: trust, proof, service pages, area pages and easy contact.
 cat: local
 kw: tradesperson website, website for plumbers, electrician website, contractor website design, home services website
 takeaways: Customers want to know you're local, reliable and available | Click-to-call and a short quote form should be on every page | Photos of real jobs and reviews do the selling | A page per service and per area brings in Google traffic

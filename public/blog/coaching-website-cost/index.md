@@ -44,7 +44,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 ## Kajabi, Squarespace or custom?
 
-All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO.
+All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO. To see what custom-built coaching sites look like, browse these coaching website examples (/blog/coaching-website-examples/).
 
 A custom site gives you a personal brand that feels like you, loads fast (/blog/core-web-vitals-explained/) and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to Squarespace vs custom (/blog/custom-website-vs-wix-squarespace/) compares them in detail.
 

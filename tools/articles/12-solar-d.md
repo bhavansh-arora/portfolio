@@ -30,7 +30,7 @@ Page count matters less than what the site has to do. These are the things that 
 - **The quote journey.** A plain contact form is cheap. A two-step [quote form](/blog/solar-quote-form/) that routes leads to your CRM takes more work.
 - **A savings calculator.** A simple estimator adds to the build, and a custom one with your tariffs adds more.
 - **Grants and incentives.** Clear, current grant pages take careful writing and updates when the rules change.
-- **Service area pages.** Pages for 15 towns that each rank on their own are writing, not design, and that's where cheap builds cut corners.
+- **Service area pages.** Pages for 15 towns that each rank on their own are writing, not design, and that's where cheap builds cut corners. Our [solar SEO guide](/blog/solar-seo/) explains what those pages need.
 - **Residential, commercial and farm audiences.** Each one needs its own page and its own proof.
 - **Content and photos.** If you supply real install photos and copy, the price drops.
 
@@ -336,8 +336,8 @@ Yes, if pages are redirected properly. See [SEO during a website migration](/blo
 
 === solar-website-losing-quotes
 title: 12 Signs Your Solar Website Is Losing Quotes (and How to Fix Them)
-seo: 12 Signs Your Solar Website Is Losing Quote Requests (and How to Fix Them)
-desc: Traffic but few quotes? Check your solar website against these 12 problems, from hidden quote forms to missing grant pages, with a fix for each.
+seo: Solar Website Not Getting Quotes? 12 Signs and Fixes
+desc: Visitors but few quote requests? Check your solar website for these 12 problems, from hidden quote forms to missing grant pages, and fix each one.
 cat: solar
 kw: solar website not getting leads, solar website conversion, solar website redesign, solar website problems
 takeaways: Most solar sites lose quotes through a handful of fixable problems, not a lack of traffic | The quote form, mobile speed and trust signals cause the biggest losses | Fix the cheap ones this week; redesign only when several of the 12 apply
@@ -383,7 +383,7 @@ A farmer and a homeowner have different questions. **Fix:** separate residential
 
 ## 9. You don't rank in the towns you serve
 
-If you cover 15 towns but have one "service areas" page listing them, you'll rank in few of them. **Fix:** a genuine page for each main town. See [solar service area pages without thin content](/blog/solar-service-area-pages/).
+If you cover 15 towns but have one "service areas" page listing them, you'll rank in few of them. **Fix:** a genuine page for each main town. See [solar service area pages without thin content](/blog/solar-service-area-pages/), and for the rest of your local search plan, [solar SEO](/blog/solar-seo/).
 
 ## 10. Batteries and EV chargers are a line in a list
 

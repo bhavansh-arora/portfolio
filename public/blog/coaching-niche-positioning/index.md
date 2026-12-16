@@ -79,7 +79,7 @@ You won't. Niching is about marketing focus, not a rule about who you can work w
 
 1. **Look at your best clients.** Who did you love working with and get great results for? What did they have in common?
 2. **Look at your own story.** Many coaches (/industries/coaches/) serve a past version of themselves.
-3. **Check demand.** Are people searching for it and paying for it?
+3. **Check demand.** Are people searching for it and paying for it? Our SEO for coaches (/blog/seo-for-coaches/) guide lists keyword ideas by niche to test.
 4. **Test.** Change your headline and LinkedIn bio for 90 days and see who shows up.
 
 ## Signs your positioning is working

@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/stripe-payments-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 3 min read
 
-> How small businesses can accept payments online: choosing a provider, fees, checkout options, deposits and subscriptions, security and common mistakes.
+> How to take payments on your website: picking Stripe, PayPal or another provider, fees, checkout options, deposits, subscriptions and mistakes to avoid.
 
 ## Key takeaways
 - Stripe, PayPal and Square cover most small business needs

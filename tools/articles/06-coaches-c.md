@@ -163,7 +163,7 @@ Write the articles your clients are searching for:
 - "How to answer 'tell me about yourself'"
 - "How to negotiate salary without losing the offer"
 
-Each ranks on Google, shares well on LinkedIn and ends with an invitation to book. See [how to write a blog post that ranks](/blog/how-to-write-a-blog-post-that-ranks/).
+Each ranks on Google, shares well on LinkedIn and ends with an invitation to book. See [how to write a blog post that ranks](/blog/how-to-write-a-blog-post-that-ranks/), and for the wider plan, [SEO for coaches](/blog/seo-for-coaches/).
 
 [[cta]]
 
@@ -278,7 +278,7 @@ You won't. Niching is about marketing focus, not a rule about who you can work w
 
 1. **Look at your best clients.** Who did you love working with and get great results for? What did they have in common?
 2. **Look at your own story.** Many [coaches](/industries/coaches/) serve a past version of themselves.
-3. **Check demand.** Are people searching for it and paying for it?
+3. **Check demand.** Are people searching for it and paying for it? Our [SEO for coaches](/blog/seo-for-coaches/) guide lists keyword ideas by niche to test.
 4. **Test.** Change your headline and LinkedIn bio for 90 days and see who shows up.
 
 ## Signs your positioning is working
@@ -395,7 +395,7 @@ Most visitors skim first and read second.
 - Say what happens: "Book a free 30-minute call"
 - Place one after every major section
 
-For more examples, see [call-to-action examples that convert](/blog/call-to-action-examples/).
+For more examples, see [call-to-action examples that convert](/blog/call-to-action-examples/), and to see this kind of copy on real sites, our [coaching website examples](/blog/coaching-website-examples/).
 
 ## The read-aloud test
 

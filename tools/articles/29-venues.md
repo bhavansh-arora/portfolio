@@ -1,7 +1,7 @@
 === seo-for-wedding-venues
 title: SEO for Wedding Venues: How to Get Found by Couples on Google
-seo: SEO for Wedding Venues: A Practical Guide to Getting More Enquiries
-desc: A practical SEO guide for wedding venues: the searches couples make, the pages your venue website needs, Google Business Profile, reviews, real weddings, supplier links and a 90-day plan.
+seo: Wedding Venue SEO: How to Get Found by Couples on Google
+desc: Wedding venue SEO in plain steps: the searches couples make, the pages your venue site needs, your Google profile, reviews and a 90-day plan.
 cat: local
 kw: seo for wedding venues, wedding venue seo, wedding venue marketing, google business profile for wedding venues, wedding venue website, how to get more wedding venue enquiries
 takeaways: Couples search by area, style and size, such as "barn wedding venue [county]", so build pages around those searches | Your Google Business Profile and reviews decide whether you appear in the map | Real-wedding posts and supplier links are the content and links most venues already have | A clear pricing guide and an easy enquiry form turn visits into viewings

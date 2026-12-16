@@ -89,7 +89,7 @@ List your service areas and target customers, pick three or four channels, set a
 It depends on your margins, area and how fast you want to grow. Start with a budget you can sustain for three months, track cost per signed job, and increase spend only on channels that pay back.
 
 ### Do solar companies need a marketing agency?
-Not always. Many installers handle referrals, partnerships and community marketing in-house, and get outside help for the website, SEO and ads.
+Not always. Many installers handle referrals, partnerships and community marketing in-house, and get outside help for the website, SEO and ads. If you want to do the search side yourself, start with solar SEO (/blog/solar-seo/).
 
 ---
 

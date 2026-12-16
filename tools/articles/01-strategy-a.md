@@ -95,7 +95,8 @@ Upfront builds usually cost less over three years and leave you owning the site.
 
 === custom-website-vs-wix-squarespace
 title: Custom Website vs Wix vs Squarespace: Which Should You Choose?
-desc: An honest comparison of custom-built websites and DIY builders like Wix and Squarespace: cost, speed, SEO, flexibility and when each one makes sense.
+seo: Squarespace vs Custom Website (and Wix): Which Is Worth It?
+desc: Squarespace, Wix or a custom website? Compare cost, speed, SEO and flexibility, and see which one fits your business now and as it grows.
 cat: strategy
 kw: custom website vs wix, squarespace vs custom website, website builder vs web designer
 takeaways: Builders are the right choice when you're just starting out and speed matters more than polish | Custom sites win on speed, flexibility, SEO control and standing out from competitors | The real cost of DIY is your time and the leads a generic site doesn't convert | Many businesses start on a builder and move to custom once the website becomes a sales channel

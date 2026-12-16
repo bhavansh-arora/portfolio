@@ -1,7 +1,7 @@
 === website-copywriting-guide
 title: Website Copywriting for Small Businesses: Words That Win Customers
-seo: Website Copywriting Guide for Small Businesses
-desc: A practical guide to writing website copy for a small business: headlines, service pages, about pages, calls to action and editing tips that lift conversions.
+seo: Website Copywriting: How to Write Copy That Wins Customers
+desc: How to write website copy for a small business: headlines, service pages, about pages, calls to action and the editing checks that make each line count.
 cat: design
 kw: website copywriting, small business website copy, how to write website content, web copy tips
 takeaways: Write about the customer's problem and outcome before you write about yourself | Clear beats clever; use the words your customers use | Break text into short sections with meaningful headings | Every page should lead to one next step

@@ -2,9 +2,9 @@
 
 Source: https://web.codebunny.net/blog/solar-website-losing-quotes/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Solar & Energy · 3 min read
+Published: 2026-12-12 · Updated: 2026-12-12 · Topic: Solar & Energy · 4 min read
 
-> Traffic but few quotes? Check your solar website against these 12 problems, from hidden quote forms to missing grant pages, with a fix for each.
+> Visitors but few quote requests? Check your solar website for these 12 problems, from hidden quote forms to missing grant pages, and fix each one.
 
 ## Key takeaways
 - Most solar sites lose quotes through a handful of fixable problems, not a lack of traffic
@@ -49,7 +49,7 @@ A farmer and a homeowner have different questions. **Fix:** separate residential
 
 ## 9. You don't rank in the towns you serve
 
-If you cover 15 towns but have one "service areas" page listing them, you'll rank in few of them. **Fix:** a genuine page for each main town. See solar service area pages without thin content (/blog/solar-service-area-pages/).
+If you cover 15 towns but have one "service areas" page listing them, you'll rank in few of them. **Fix:** a genuine page for each main town. See solar service area pages without thin content (/blog/solar-service-area-pages/), and for the rest of your local search plan, solar SEO (/blog/solar-seo/).
 
 ## 10. Batteries and EV chargers are a line in a list
 

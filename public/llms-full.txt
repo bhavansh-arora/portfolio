@@ -162,7 +162,7 @@ Upfront builds usually cost less over three years and leave you owning the site.
 URL: https://web.codebunny.net/blog/custom-website-vs-wix-squarespace/
 Author: Bhavansh Arora · Updated 2026-11-16
 
-An honest comparison of custom-built websites and DIY builders like Wix and Squarespace: cost, speed, SEO, flexibility and when each one makes sense.
+Squarespace, Wix or a custom website? Compare cost, speed, SEO and flexibility, and see which one fits your business now and as it grows.
 
 Key takeaways:
 - Builders are the right choice when you're just starting out and speed matters more than polish
@@ -1351,7 +1351,7 @@ The best coaching websites are built around one action, booking a free discovery
 
 ## Start with one goal
 
-Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action (/blog/call-to-action-examples/), repeated consistently.
+Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action (/blog/call-to-action-examples/), repeated consistently. Every one of these coaching website examples (/blog/coaching-website-examples/) works this way.
 
 Before you design anything, decide what that call is named (First Step call, clarity call, chemistry session), how long it is, and how people book it.
 
@@ -1470,7 +1470,7 @@ A live calendar on your site. No "email me to arrange a time".
 
 ## 6. A signature method or framework
 
-Naming your process (a four-step method, a framework with an acronym) makes your coaching tangible and memorable. Lasting Change Wellness, for example, builds its whole site around the S.H.I.N.E. method.
+Naming your process (a four-step method, a framework with an acronym) makes your coaching tangible and memorable. Lasting Change Wellness, for example, builds its whole site around the S.H.I.N.E. method. More sites like it are in our coaching website examples (/blog/coaching-website-examples/).
 
 ## 7. Clear programmes or packages
 
@@ -1535,7 +1535,7 @@ Yes, with a builder like Squarespace (/blog/custom-website-vs-wix-squarespace/).
 
 # 11 Coaching Website Examples (and What Makes Each One Work)
 URL: https://web.codebunny.net/blog/coaching-website-examples/
-Author: Bhavansh Arora · Updated 2026-12-15
+Author: Bhavansh Arora · Updated 2026-12-16
 
 Eleven real coaching websites across life, executive, wellness and career coaching, with a breakdown of what each one does well and what you can borrow.
 
@@ -1634,6 +1634,50 @@ Across these examples, the best coaching websites share a short list of features
 - **Speed on a phone:** many visitors arrive from social media on a mobile.
 
 For the full design process, see our guide to coaching website design (/blog/coaching-website-design/), and for the essentials, coaching website must-haves (/blog/coaching-website-must-haves/).
+
+## Score your own coaching website
+
+Open your homepage on your phone and answer these ten questions honestly. Each "no" is a fix to make.
+
+1. Can a stranger tell who you help, and with what, within five seconds?
+2. Is the headline about the client rather than about you?
+3. Is there one main action, such as "Book a free call", visible without scrolling?
+4. Does that same action appear again at the end of the page?
+5. Is there a recent photo of you?
+6. Do at least two testimonials name the person and describe a real change?
+7. Does each coaching service have its own page?
+8. Can someone see how working with you starts, step by step?
+9. Does the page load quickly on mobile data?
+10. Is there something for visitors who aren't ready to book, like a short quiz or guide?
+
+Seven or more yeses is a solid base. Below that, start with questions 1 to 4, because they decide whether anyone books at all.
+
+## A homepage order that works for coaches
+
+You don't need to copy any example above to get the structure right. This order suits most coaching homepages:
+
+1. **Headline and sub-headline:** the change you help people make, and who for.
+2. **Main button:** book a free call.
+3. **"Is this you?":** three or four problems in the client's words.
+4. **How it works:** three simple steps from first call to results.
+5. **Proof:** testimonials, ideally with names and photos.
+6. **About you, briefly:** a photo, a few lines and credentials, linking to the full story.
+7. **Services or packages:** short summaries linking to each service page. See how to present coaching packages (/blog/coaching-packages-page/).
+8. **Final call to action:** the same button, with a line that lowers the pressure, like "a relaxed 20-minute chat".
+
+Write every section in your own words. For help with the copy, see coaching website copywriting (/blog/coach-website-copywriting/).
+
+## Mistakes to avoid on a coaching website
+
+- **Leading with your biography:** visitors want to know if you can help them before they want your story.
+- **Too many choices:** a newsletter, a course, a podcast and a booking link all at the top split attention.
+- **Vague testimonials:** "She's amazing!" persuades less than one specific sentence about what changed.
+- **Stock photos:** people hire a person, so show yourself.
+- **Hiding how to start:** if someone has to hunt for the booking link, many won't.
+
+## Getting your coaching website found
+
+A great site still needs visitors. Give each service its own page, use the words clients search for in your titles and headings, and answer common client questions in articles. Our step-by-step guide to SEO for coaches (/blog/seo-for-coaches/) covers it, including a 90-day plan.
 
 ## Website builder or custom coaching website?
 
@@ -1970,7 +2014,7 @@ Every coaching website (/industries/coaches/) is, underneath, a funnel with one 
 
 ## The five stages
 
-1. **Arrive.** From Instagram, LinkedIn, Google or a referral.
+1. **Arrive.** From Instagram, LinkedIn, Google or a referral. To bring in more people from Google, see SEO for coaches (/blog/seo-for-coaches/).
 2. **Recognise.** "This is for someone like me."
 3. **Trust.** Proof that you're credible and get results.
 4. **Decide.** A clear, low-risk invitation.
@@ -2164,7 +2208,7 @@ Start with one strong one. Add more later for different audiences or blog topics
 
 # SEO for Coaches: How to Get Coaching Clients from Google
 URL: https://web.codebunny.net/blog/seo-for-coaches/
-Author: Bhavansh Arora · Updated 2026-12-15
+Author: Bhavansh Arora · Updated 2026-12-16
 
 A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
 
@@ -2173,6 +2217,7 @@ Key takeaways:
 - A Google Business Profile helps even if you coach online
 - Helpful articles answering client questions bring steady traffic
 - Clear, well-structured pages also help you appear in ChatGPT and Google AI answers
+- Search Console shows which searches you're close to winning, so you know what to improve next
 
 Most coaches (/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
@@ -2281,6 +2326,57 @@ Check which of these have real searches with a free keyword tool, and give each 
 - A fast, mobile-friendly site with a clear "Book a call" button
 - Links from podcasts, guest articles and professional directories
 
+## What a coaching service page that ranks looks like
+
+Here's a worked example for a career coach who helps engineers move into management. Swap in your own niche and words.
+
+- **Page title:** "Career Coach for Engineers Moving into Management | [Your name]"
+- **Meta description:** "One-to-one coaching for engineers stepping into their first management role. Book a free call to see if it's a fit."
+- **Main heading:** "Career coaching for engineers becoming managers"
+- **Web address:** /career-coaching-for-engineers/
+
+Then the sections, in this order:
+
+1. Who it's for, in one or two sentences that use the client's own words: "You've been promoted, and nobody taught you how to manage people."
+2. The problems you help with, as a short list.
+3. How the coaching works: number of sessions, format, and what happens between sessions.
+4. One or two testimonials from clients who were in that exact situation (how to collect and use coaching testimonials (/blog/coaching-testimonials/)).
+5. Your relevant background in a few lines, linking to your about page (/blog/coach-about-page/).
+6. Three to five questions people ask before booking, each with a direct answer.
+7. A "Book a free call" button, repeated at the end.
+
+Each part either matches a search or answers a doubt, which is what helps a page both rank and convert. Write a separate page like this for each service, in fresh words each time. Pages that copy the same template text compete with each other.
+
+## Use Search Console to find quick wins
+
+Once your site has a few weeks of data, Google Search Console (/blog/google-search-console-guide/) shows the searches you already appear for. Open the Performance report, sort by impressions and look for three things:
+
+- **Searches where you sit between position 5 and 20:** you're close. Add a section that answers that search directly, and link to the page from two or three of your other pages.
+- **Pages with impressions but no clicks:** the title probably doesn't match what people want. Rewrite it so it names the search and the result the client is after.
+- **Searches you didn't expect:** people may be looking for something you offer but haven't written a page for. That's your next page.
+
+A short check once a month tells you exactly where to spend your next hour of SEO.
+
+## SEO mistakes coaches often make
+
+- **Clever instead of clear:** "Unlock your radiant future" matches nothing anyone types. "Confidence coaching for women returning to work" does.
+- **One page for everything:** a single Services page listing five offers rarely ranks for any of them.
+- **Hiding the niche:** if you mostly coach lawyers, say so in titles and headings. Being specific is how small sites beat big ones. See how to choose a coaching niche (/blog/coaching-niche-positioning/).
+- **Writing for other coaches:** words like "holding space" or "modalities" rarely appear in client searches. Use the words clients use on discovery calls.
+- **No next step:** an article that ranks but has no booking link wastes the visit.
+- **Stopping at month two:** new pages often take a few months to settle. Keep publishing and judge the results at month four to six.
+
+## Turn search visitors into discovery calls
+
+Ranking only matters if visitors book. Someone arriving from Google doesn't know you yet, so give them a low-pressure next step on every page:
+
+- A free discovery call button near the top and at the end. See how to set up a discovery call booking funnel (/blog/discovery-call-booking-funnel/).
+- Something for people who aren't ready to talk, like a short self-assessment or checklist. See lead magnet ideas for coaches (/blog/lead-magnets-for-coaches/).
+- Testimonials from people who had the problem the page is about.
+- A link from every article to the matching service page.
+
+For layouts that do this well, look through these coaching website examples (/blog/coaching-website-examples/).
+
 ## How long will it take?
 
 Expect brand searches (your name) to work within weeks, niche and local terms within three to six months, and competitive terms longer. SEO compounds: the work you do this quarter keeps paying next year. More in how long does SEO take? (/blog/how-long-does-seo-take/)
@@ -2306,6 +2402,9 @@ No. One genuinely helpful article a month beats four thin ones.
 
 ### What is SEO for coaches?
 It's making your coaching website easy for Google to understand and worth showing: pages for each service and niche, articles that answer client questions, a Google Business Profile, testimonials and links from podcasts and directories.
+
+### How do I find the searches my coaching site already shows up for?
+Use Google Search Console. The Performance report lists every search your pages appeared for, with impressions, clicks and average position, so you can see which pages are close to page one.
 
 ---
 
@@ -2368,7 +2467,7 @@ Named testimonials with photos are most powerful, but an honest anonymous one be
 - **Mini case studies** (150 to 300 words) for programme pages
 - **Video testimonials:** highly convincing and reusable on social
 - **Screenshots** of messages, with permission
-- **Google reviews** for extra credibility and SEO
+- **Google reviews** for extra credibility and SEO (see SEO for coaches (/blog/seo-for-coaches/))
 
 Real messages can be especially convincing because nobody wrote them for marketing. One of our own favourite pieces of feedback is a WhatsApp (/blog/whatsapp-for-business-website/) from a client that simply says: "I got a lot of compliments on it."
 
@@ -2581,7 +2680,7 @@ Write the articles your clients are searching for:
 - "How to answer 'tell me about yourself'"
 - "How to negotiate salary without losing the offer"
 
-Each ranks on Google, shares well on LinkedIn and ends with an invitation to book. See how to write a blog post that ranks (/blog/how-to-write-a-blog-post-that-ranks/).
+Each ranks on Google, shares well on LinkedIn and ends with an invitation to book. See how to write a blog post that ranks (/blog/how-to-write-a-blog-post-that-ranks/), and for the wider plan, SEO for coaches (/blog/seo-for-coaches/).
 
 ## Lead magnets that work
 
@@ -2697,7 +2796,7 @@ You won't. Niching is about marketing focus, not a rule about who you can work w
 
 1. **Look at your best clients.** Who did you love working with and get great results for? What did they have in common?
 2. **Look at your own story.** Many coaches (/industries/coaches/) serve a past version of themselves.
-3. **Check demand.** Are people searching for it and paying for it?
+3. **Check demand.** Are people searching for it and paying for it? Our SEO for coaches (/blog/seo-for-coaches/) guide lists keyword ideas by niche to test.
 4. **Test.** Change your headline and LinkedIn bio for 90 days and see who shows up.
 
 ## Signs your positioning is working
@@ -2817,7 +2916,7 @@ Most visitors skim first and read second.
 - Say what happens: "Book a free 30-minute call"
 - Place one after every major section
 
-For more examples, see call-to-action examples that convert (/blog/call-to-action-examples/).
+For more examples, see call-to-action examples that convert (/blog/call-to-action-examples/), and to see this kind of copy on real sites, our coaching website examples (/blog/coaching-website-examples/).
 
 ## The read-aloud test
 
@@ -5026,7 +5125,7 @@ Your profile's service areas should match the areas on your site. Consistency re
 
 These solar sites make their service region unmistakable:
 
-For the broader approach, see how to create local landing pages that rank (/blog/local-landing-pages/).
+For the broader approach, see how to create local landing pages that rank (/blog/local-landing-pages/), and for how area pages fit into a full local plan for installers, solar SEO (/blog/solar-seo/).
 
 ## Gather local content as you work
 
@@ -5222,7 +5321,7 @@ Key takeaways:
 
 ## Why you need a dedicated page
 
-- It ranks for high-volume searches like "[country] solar grant"
+- It ranks for high-volume searches like "[country] solar grant" (more on that in solar SEO (/blog/solar-seo/))
 - It answers the biggest objection (cost) with good news
 - It positions you as the helpful expert
 - It gives sales teams a link to send
@@ -5332,7 +5431,7 @@ For many installers, batteries and EV chargers have moved from optional extras t
 
 ## Why separate pages
 
-- People search for them directly: "home battery installation [town]", "EV charger installer near me"
+- People search for them directly: "home battery installation [town]", "EV charger installer near me". Solar SEO (/blog/solar-seo/) covers how to rank for local searches like these.
 - Each has its own questions and objections
 - Existing solar owners want to add them later
 - EV owners may not have solar yet and are a new audience
@@ -5765,7 +5864,7 @@ Page count matters less than what the site has to do. These are the things that 
 - **The quote journey.** A plain contact form is cheap. A two-step quote form (/blog/solar-quote-form/) that routes leads to your CRM takes more work.
 - **A savings calculator.** A simple estimator adds to the build, and a custom one with your tariffs adds more.
 - **Grants and incentives.** Clear, current grant pages take careful writing and updates when the rules change.
-- **Service area pages.** Pages for 15 towns that each rank on their own are writing, not design, and that's where cheap builds cut corners.
+- **Service area pages.** Pages for 15 towns that each rank on their own are writing, not design, and that's where cheap builds cut corners. Our solar SEO guide (/blog/solar-seo/) explains what those pages need.
 - **Residential, commercial and farm audiences.** Each one needs its own page and its own proof.
 - **Content and photos.** If you supply real install photos and copy, the price drops.
 
@@ -6071,7 +6170,7 @@ Yes, if pages are redirected properly. See SEO during a website migration (/blog
 URL: https://web.codebunny.net/blog/solar-website-losing-quotes/
 Author: Bhavansh Arora · Updated 2026-12-12
 
-Traffic but few quotes? Check your solar website against these 12 problems, from hidden quote forms to missing grant pages, with a fix for each.
+Visitors but few quote requests? Check your solar website for these 12 problems, from hidden quote forms to missing grant pages, and fix each one.
 
 Key takeaways:
 - Most solar sites lose quotes through a handful of fixable problems, not a lack of traffic
@@ -6116,7 +6215,7 @@ A farmer and a homeowner have different questions. **Fix:** separate residential
 
 ## 9. You don't rank in the towns you serve
 
-If you cover 15 towns but have one "service areas" page listing them, you'll rank in few of them. **Fix:** a genuine page for each main town. See solar service area pages without thin content (/blog/solar-service-area-pages/).
+If you cover 15 towns but have one "service areas" page listing them, you'll rank in few of them. **Fix:** a genuine page for each main town. See solar service area pages without thin content (/blog/solar-service-area-pages/), and for the rest of your local search plan, solar SEO (/blog/solar-seo/).
 
 ## 10. Batteries and EV chargers are a line in a list
 
@@ -6286,7 +6385,7 @@ It's a branch of it. The same fundamentals apply, with extra weight on your busi
 URL: https://web.codebunny.net/blog/google-business-profile-optimization/
 Author: Bhavansh Arora · Updated 2026-11-16
 
-A step-by-step checklist to optimise your Google Business Profile: categories, description, services, photos, reviews, posts and the mistakes to avoid.
+A step-by-step Google Business Profile optimization checklist: categories, description, services, photos, reviews, posts and the mistakes to avoid.
 
 Key takeaways:
 - Complete every field; incomplete profiles are outranked by complete ones
@@ -7243,7 +7342,7 @@ A big, appetising photo, the menu as real text, hours and location at a glance, 
 URL: https://web.codebunny.net/blog/tradesperson-website/
 Author: Bhavansh Arora · Updated 2026-12-15
 
-What plumbers, electricians, roofers, builders and other trades need from a website to win more local jobs: trust, proof, service pages and easy contact.
+What plumbers, electricians, roofers and builders need from a website to win more local jobs: trust, proof, service pages, area pages and easy contact.
 
 Key takeaways:
 - Customers want to know you're local, reliable and available
@@ -10248,7 +10347,7 @@ Yes, usually your main service plus location, in the title tag and headline.
 URL: https://web.codebunny.net/blog/call-to-action-examples/
 Author: Bhavansh Arora · Updated 2026-11-16
 
-Call-to-action examples for small business websites, with guidance on wording, placement, design and matching the CTA to where the visitor is in their decision.
+Call-to-action examples for small business websites: button wording that works, examples by industry, where to place each one and words to avoid.
 
 Key takeaways:
 - Good CTAs tell visitors exactly what they'll get when they click
@@ -10626,7 +10725,7 @@ Yes. Legal expectations aside, you're turning away customers if they can't use y
 URL: https://web.codebunny.net/blog/website-copywriting-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
-A practical guide to writing website copy for a small business: headlines, service pages, about pages, calls to action and editing tips that lift conversions.
+How to write website copy for a small business: headlines, service pages, about pages, calls to action and the editing checks that make each line count.
 
 Key takeaways:
 - Write about the customer's problem and outcome before you write about yourself
@@ -11884,7 +11983,7 @@ Yes. See our mobile app development service (/services/mobile-app-development/) 
 URL: https://web.codebunny.net/blog/ecommerce-website-guide/
 Author: Bhavansh Arora · Updated 2026-11-16
 
-How to build an e-commerce website for a small business: choosing between Shopify and custom, essential pages, product pages that sell, checkout and SEO.
+How to build an e-commerce website for a small business: Shopify or custom, the pages you need, product pages that sell, checkout and SEO.
 
 Key takeaways:
 - Shopify is the quickest route for most small stores; custom suits unusual needs or tight brand control
@@ -12031,7 +12130,7 @@ Helpful content brings organic traffic and builds trust. Buying guides are espec
 URL: https://web.codebunny.net/blog/stripe-payments-website/
 Author: Bhavansh Arora · Updated 2026-11-16
 
-How small businesses can accept payments online: choosing a provider, fees, checkout options, deposits and subscriptions, security and common mistakes.
+How to take payments on your website: picking Stripe, PayPal or another provider, fees, checkout options, deposits, subscriptions and mistakes to avoid.
 
 Key takeaways:
 - Stripe, PayPal and Square cover most small business needs
@@ -12520,7 +12619,7 @@ They can be, with clearly separate paths. Some studios run two sites; most do fi
 URL: https://web.codebunny.net/blog/consultant-website/
 Author: Bhavansh Arora · Updated 2026-12-15
 
-What an independent consultant or small advisory firm's website needs to win the first meeting: positioning, case studies, engagement options and an easy booking step.
+The 7 things a consultant website needs to win the first meeting: the problem you fix, case studies, how an engagement works and an easy booking step.
 
 Key takeaways:
 - Buyers check you out before they reply, so lead with the problem you solve and for whom
@@ -12667,7 +12766,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 ## Kajabi, Squarespace or custom?
 
-All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO.
+All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO. To see what custom-built coaching sites look like, browse these coaching website examples (/blog/coaching-website-examples/).
 
 A custom site gives you a personal brand that feels like you, loads fast (/blog/core-web-vitals-explained/) and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to Squarespace vs custom (/blog/custom-website-vs-wix-squarespace/) compares them in detail.
 
@@ -13031,7 +13130,7 @@ Start with a budget you can afford to learn with for a month in one area, then s
 No. Send each ad to a page that matches its words and its town, with the quote form near the top. Homepages have too many exits for paid traffic.
 
 ### Are Google Ads better than buying solar leads?
-They're different. Bought leads are quick but shared and expensive over time. Google Ads leads are exclusive to you, and the landing pages you build keep helping your SEO. Many installers use both while their organic traffic grows.
+They're different. Bought leads are quick but shared and expensive over time. Google Ads leads are exclusive to you, and the landing pages you build keep helping your SEO. Many installers use both while their organic traffic grows. See solar SEO (/blog/solar-seo/) for the organic side.
 
 ### How long does it take for Google Ads to work for solar?
 You'll see clicks on day one, but give it three to four weeks of weekly changes to the keywords and negatives before judging. Judge on surveys booked, not clicks.
@@ -13482,7 +13581,7 @@ List your service areas and target customers, pick three or four channels, set a
 It depends on your margins, area and how fast you want to grow. Start with a budget you can sustain for three months, track cost per signed job, and increase spend only on channels that pay back.
 
 ### Do solar companies need a marketing agency?
-Not always. Many installers handle referrals, partnerships and community marketing in-house, and get outside help for the website, SEO and ads.
+Not always. Many installers handle referrals, partnerships and community marketing in-house, and get outside help for the website, SEO and ads. If you want to do the search side yourself, start with solar SEO (/blog/solar-seo/).
 
 ---
 
@@ -13947,7 +14046,7 @@ You don't need exact prices, but explaining how you charge and the typical size 
 URL: https://web.codebunny.net/blog/seo-for-wedding-venues/
 Author: Bhavansh Arora · Updated 2026-12-15
 
-A practical SEO guide for wedding venues: the searches couples make, the pages your venue website needs, Google Business Profile, reviews, real weddings, supplier links and a 90-day plan.
+Wedding venue SEO in plain steps: the searches couples make, the pages your venue site needs, your Google profile, reviews and a 90-day plan.
 
 Key takeaways:
 - Couples search by area, style and size, such as "barn wedding venue [county]", so build pages around those searches

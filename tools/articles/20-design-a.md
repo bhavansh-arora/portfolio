@@ -264,7 +264,8 @@ Yes, usually your main service plus location, in the title tag and headline.
 
 === call-to-action-examples
 title: Call-to-Action Examples That Convert (and Why They Work)
-desc: Call-to-action examples for small business websites, with guidance on wording, placement, design and matching the CTA to where the visitor is in their decision.
+seo: Call-to-Action Examples and Button Text That Get Clicks
+desc: Call-to-action examples for small business websites: button wording that works, examples by industry, where to place each one and words to avoid.
 cat: design
 kw: call to action examples, cta examples, website call to action, cta button text
 takeaways: Good CTAs tell visitors exactly what they'll get when they click | Start with a verb and add a benefit or reassurance | Repeat one primary CTA throughout the page | Match the ask to the visitor's readiness: low-commitment first, bigger later

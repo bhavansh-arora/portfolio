@@ -22,7 +22,7 @@ The best coaching websites are built around one action, booking a free discovery
 
 ## Start with one goal
 
-Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action (/blog/call-to-action-examples/), repeated consistently.
+Almost every successful coaching site is built around a single action: **book a free discovery call.** Not "learn more", not "follow me on Instagram". One call to action (/blog/call-to-action-examples/), repeated consistently. Every one of these coaching website examples (/blog/coaching-website-examples/) works this way.
 
 Before you design anything, decide what that call is named (First Step call, clarity call, chemistry session), how long it is, and how people book it.
 

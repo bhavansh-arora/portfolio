@@ -100,7 +100,7 @@ Your profile's service areas should match the areas on your site. Consistency re
 
 These solar sites make their service region unmistakable:
 
-For the broader approach, see how to create local landing pages that rank (/blog/local-landing-pages/).
+For the broader approach, see how to create local landing pages that rank (/blog/local-landing-pages/), and for how area pages fit into a full local plan for installers, solar SEO (/blog/solar-seo/).
 
 ## Gather local content as you work
 

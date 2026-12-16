@@ -16,7 +16,7 @@ For many installers, batteries and EV chargers have moved from optional extras t
 
 ## Why separate pages
 
-- People search for them directly: "home battery installation [town]", "EV charger installer near me"
+- People search for them directly: "home battery installation [town]", "EV charger installer near me". Solar SEO (/blog/solar-seo/) covers how to rank for local searches like these.
 - Each has its own questions and objections
 - Existing solar owners want to add them later
 - EV owners may not have solar yet and are a new audience

@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/call-to-action-examples/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Design & Conversion · 3 min read
 
-> Call-to-action examples for small business websites, with guidance on wording, placement, design and matching the CTA to where the visitor is in their decision.
+> Call-to-action examples for small business websites: button wording that works, examples by industry, where to place each one and words to avoid.
 
 ## Key takeaways
 - Good CTAs tell visitors exactly what they'll get when they click
