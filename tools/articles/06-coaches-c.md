@@ -105,6 +105,8 @@ updated: 2026-12-12
 ---
 Career coaching clients are usually motivated and measurable. They want a new role, a promotion, a pivot or the confidence to ask for more. That makes your website easier to write than most coaching sites, as long as you're specific.
 
+If you'd rather have it built for you, see our [coaching website design](/industries/coaches/) service.
+
 ## Lead with outcomes
 
 Career coaching has something most coaching doesn't: clear results. Use them.
@@ -309,6 +311,8 @@ takeaways: Write to one person in the words they'd use themselves | Your headlin
 Design gets attention. Words get the booking. Most coaching websites lose people in the first sentence by talking about the coach when the visitor is thinking about themselves.
 
 Here's how to write copy that sounds like you and speaks to them.
+
+If you'd like the words and the design done together, see our [coaching website design](/industries/coaches/) service.
 
 ## Rule one: write to one person
 

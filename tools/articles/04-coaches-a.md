@@ -109,6 +109,8 @@ takeaways: Clarity about who you help beats clever design | Booking should be on
 ---
 Use this as a checklist against your current site. Score yourself honestly: most coaching websites we review are missing at least five.
 
+If you'd rather have it built for you, see our [coaching website design](/industries/coaches/) service.
+
 ## 1. A clear niche statement
 
 Within five seconds a visitor should know who you help and with what. "Career transition coaching for tech professionals" tells the right person they're in the right place.
@@ -206,6 +208,8 @@ takeaways: The best coaching sites lead with the client's problem, not the coach
 updated: 2026-12-16
 ---
 Looking at good examples is the fastest way to work out what you want from your own site. These eleven are all sites we designed and built at Code Bunny. For each, we've pulled out the one idea worth borrowing.
+
+Want one like these? See our [coaching website design](/industries/coaches/) service.
 
 ## 1. High Fifteen: executive coaching with attitude
 

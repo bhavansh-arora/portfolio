@@ -16,6 +16,8 @@ Every coach reaches the point where the free template isn't good enough any more
 
 We design websites for coaches (/industries/coaches/), and we've built eleven live coaching sites. Here's an honest breakdown of the options and what each one gets you.
 
+For our own prices and what's included, see our website design pricing (/pricing/).
+
 ## How much does a coaching website cost in 2026?
 
 Anywhere from $0 upfront on a DIY builder or Kajabi, where you pay a monthly plan instead, to about $500 to $2,500 with a freelancer and a template. A custom design from a small studio is roughly $700 to $8,000, and branding agencies start around $8,000.

@@ -16,6 +16,8 @@ People looking for a health or nutrition coach are usually tired of advice that 
 
 This guide is for health and nutrition coaches. For broader wellness practices, see our wellness coach website guide (/blog/wellness-coach-website/).
 
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service.
+
 ## What should a health coach website include?
 
 A clear statement of who you help and with what, your programme explained step by step, your training and credentials, testimonials, a free resource to join your list, and a simple way to book a call. Keep wording within what your qualifications allow you to say.

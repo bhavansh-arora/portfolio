@@ -16,6 +16,8 @@ Website builders have made it possible for anyone to get online in a weekend. So
 
 We build custom sites for a living, so you might expect a one-sided answer. You won't get one: there are situations where a builder is exactly the right call, and we'll tell you when.
 
+If you're already on a builder and thinking of moving, see our custom alternative to Showit and Squarespace (/showit-squarespace-alternative/).
+
 ## The quick comparison
 
 | | Wix / Squarespace | Custom website |

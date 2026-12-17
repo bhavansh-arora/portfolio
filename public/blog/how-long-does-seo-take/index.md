@@ -14,6 +14,8 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: SEO & AI Search · 3 min 
 
 "How long until we're on page one?" is the question every business asks and few agencies answer honestly. The truthful answer has a range and some conditions. Here's what to expect and why.
 
+A fast, well-built site gives SEO a head start, which is why on-page SEO is part of our custom website design services (/services/website-design/).
+
 ## The short version
 
 - **Brand searches** (your business name): days to weeks

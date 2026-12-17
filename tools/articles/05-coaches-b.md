@@ -9,6 +9,8 @@ Your about page is usually the second most-visited page on your site. People go 
 
 Here's a structure that answers the right one.
 
+Your about page is one part of a wider [coaching website](/industries/coaches/), so this guide focuses on that one page.
+
 ## The five-part structure
 
 ### 1. Start with them
@@ -501,6 +503,8 @@ kw: coaching testimonials, testimonials for coaches, how to get testimonials, cl
 takeaways: The best testimonials describe a before, an after and what changed | Ask clients specific questions instead of "can you write me a testimonial?" | Place proof next to every call to action, not only on one page | Always get written permission and respect confidentiality
 ---
 Coaching is invisible. There's no product photo, no before-and-after picture. Testimonials are how prospects see the result before they buy, which makes them the most persuasive content on your site.
+
+If you'd rather have it built for you, see our [coaching website design](/industries/coaches/) service.
 
 ## What makes a testimonial persuasive
 

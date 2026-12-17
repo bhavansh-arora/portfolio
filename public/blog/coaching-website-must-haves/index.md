@@ -14,6 +14,8 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Websites for Coaches · 3
 
 Use this as a checklist against your current site. Score yourself honestly: most coaching websites we review are missing at least five.
 
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service.
+
 ## 1. A clear niche statement
 
 Within five seconds a visitor should know who you help and with what. "Career transition coaching for tech professionals" tells the right person they're in the right place.

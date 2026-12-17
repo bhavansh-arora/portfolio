@@ -14,6 +14,8 @@ Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Websites for Coaches · 3
 
 A business coach is selling to people who think in results. Owners and leaders want to know what you fix, how you work and whether it's worked for people like them. Your website should answer those three things before anyone books a call.
 
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service.
+
 ## What should a business coach website include?
 
 A clear statement of who you coach and the result they get, proof such as case studies and testimonials with names and roles, a page for each programme or package, your method, and a simple way to book a short call. Credentials and your story matter, but they come after the outcome.

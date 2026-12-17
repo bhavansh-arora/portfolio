@@ -16,6 +16,8 @@ Design gets attention. Words get the booking. Most coaching websites lose people
 
 Here's how to write copy that sounds like you and speaks to them.
 
+If you'd like the words and the design done together, see our coaching website design (/industries/coaches/) service.
+
 ## Rule one: write to one person
 
 Picture a real client, ideally your favourite one. Write as if you're sending them a message. Use "you" twice as often as "I".

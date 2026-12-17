@@ -16,6 +16,8 @@ A redesign should make your site rank better: it's faster, clearer and better st
 
 Follow these steps and you'll keep what you've earned.
 
+If you'd like the move handled for you, see our website redesign services (/services/website-redesign/).
+
 ## Before: take stock
 
 ### 1. Crawl your current site

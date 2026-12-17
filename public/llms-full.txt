@@ -33,7 +33,7 @@ We're a remote-first studio and have shipped sites for clients in the United Sta
 
 
 ## Service: Website Design & Development (https://web.codebunny.net/services/website-design/)
-We design and build custom websites for service businesses, creatives and startups: every pixel considered, every page engineered to load fast, rank and convert.
+Code Bunny is a small, founder-led web design company. We design and build custom websites for small businesses, service businesses, creatives and startups: every pixel considered, every page engineered to load fast, rank and convert. Websites start from $699, with a fixed, written quote. See our pricing.
 Includes: Custom design, never a recycled theme; Mobile-first, responsive on every screen; Hand-coded for speed and 90+ Lighthouse scores; On-page SEO, schema and sitemap built in; Contact, booking and lead-capture forms; Analytics and Search Console setup; Copywriting help and content structure; Full source code and ownership.
 
 ## Service: SEO & Performance (https://web.codebunny.net/services/seo/)
@@ -73,6 +73,8 @@ Key takeaways:
 "How much does a website cost?" is the first question almost every business owner asks us, and the honest answer is a range. A website is closer to a renovation than a product on a shelf: the price depends on what you're building, who builds it and how much of the thinking is done for you.
 
 This guide gives you real numbers, explains what actually moves the price, and shows you how to budget without getting burned.
+
+If you want our own numbers, see Code Bunny's website pricing (/pricing/): sites start from $699, and our custom website design services for small businesses (/services/website-design/) come with a fixed, written quote.
 
 ## The short answer
 
@@ -173,6 +175,8 @@ Key takeaways:
 Website builders have made it possible for anyone to get online in a weekend. So why do businesses still pay for custom websites? Because "online" and "winning customers online" are different goals.
 
 We build custom sites for a living, so you might expect a one-sided answer. You won't get one: there are situations where a builder is exactly the right call, and we'll tell you when.
+
+If you're already on a builder and thinking of moving, see our custom alternative to Showit and Squarespace (/showit-squarespace-alternative/).
 
 ## The quick comparison
 
@@ -391,6 +395,8 @@ Websites rarely fail loudly. They just quietly stop pulling their weight: fewer 
 
 Here are twelve signs it's time for a change, roughly in order of how much they cost you.
 
+If several of these sound familiar, see our website redesign services (/services/website-redesign/).
+
 ## 1. It doesn't bring in enquiries
 
 The clearest sign of all. If people visit and leave without calling, booking or filling in a form, the site isn't doing its job. Check your analytics: if you get 500 visitors a month and two enquiries, the problem isn't traffic.
@@ -498,6 +504,8 @@ A redesign is the highest-leverage marketing project most small businesses ever 
 
 Work through it in order. Each phase builds on the one before.
 
+If you'd like help with any of the 30 steps, see our website redesign services (/services/website-redesign/).
+
 ## Phase 1: Before you touch anything
 
 1. **Write down the goal.** "Look more modern" isn't a goal. "Increase enquiries from 6 to 15 a month" is.
@@ -584,6 +592,8 @@ Key takeaways:
 You can build a successful business website with five pages. You can also build a failing one with fifty. What matters is that every page has a clear purpose and leads the visitor one step closer to getting in touch.
 
 Here's what to include, in priority order.
+
+For page plans by type of business, see website design by industry (/industries/).
 
 ## The five essentials
 
@@ -688,6 +698,8 @@ Key takeaways:
 Hiring a web designer is hard because you're buying something that doesn't exist yet. Portfolios all look good. Everyone says they do SEO. Prices range from a few hundred dollars to tens of thousands for what sounds like the same thing.
 
 These fifteen questions cut through it. Ask them on the first call and listen carefully to the answers.
+
+We're a web design company (/about/) ourselves, so read this as a checklist you can hold us to as well. See our custom website design services (/services/website-design/) and pricing (/pricing/).
 
 ## About their work
 
@@ -1448,6 +1460,8 @@ Key takeaways:
 
 Use this as a checklist against your current site. Score yourself honestly: most coaching websites we review are missing at least five.
 
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service.
+
 ## 1. A clear niche statement
 
 Within five seconds a visitor should know who you help and with what. "Career transition coaching for tech professionals" tells the right person they're in the right place.
@@ -1546,6 +1560,8 @@ Key takeaways:
 - You can borrow structure from any of them without copying the style
 
 Looking at good examples is the fastest way to work out what you want from your own site. These eleven are all sites we designed and built at Code Bunny. For each, we've pulled out the one idea worth borrowing.
+
+Want one like these? See our coaching website design (/industries/coaches/) service.
 
 ## 1. High Fifteen: executive coaching with attitude
 
@@ -1913,6 +1929,8 @@ Key takeaways:
 Your about page is usually the second most-visited page on your site. People go there with one question: *can I trust this person with something that matters to me?* Most about pages answer a different question: *what has this person done since university?*
 
 Here's a structure that answers the right one.
+
+Your about page is one part of a wider coaching website (/industries/coaches/), so this guide focuses on that one page.
 
 ## The five-part structure
 
@@ -2422,6 +2440,8 @@ Key takeaways:
 
 Coaching is invisible. There's no product photo, no before-and-after picture. Testimonials are how prospects see the result before they buy, which makes them the most persuasive content on your site.
 
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service.
+
 ## What makes a testimonial persuasive
 
 Compare:
@@ -2623,6 +2643,8 @@ Key takeaways:
 - Show a clear process from first call to new role
 
 Career coaching clients are usually motivated and measurable. They want a new role, a promotion, a pivot or the confidence to ask for more. That makes your website easier to write than most coaching sites, as long as you're specific.
+
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service.
 
 ## Lead with outcomes
 
@@ -2834,6 +2856,8 @@ Key takeaways:
 Design gets attention. Words get the booking. Most coaching websites lose people in the first sentence by talking about the coach when the visitor is thinking about themselves.
 
 Here's how to write copy that sounds like you and speaks to them.
+
+If you'd like the words and the design done together, see our coaching website design (/industries/coaches/) service.
 
 ## Rule one: write to one person
 
@@ -3171,6 +3195,8 @@ Key takeaways:
 - Explain your packages and deliverables clearly because couples don't know film jargon
 
 Film is the most emotional medium a wedding vendor has, and the hardest to present online. Video files are heavy, autoplay is unreliable and a single badly embedded player can add seconds to your load time (/blog/core-web-vitals-explained/). Get it right, though, and nothing sells better.
+
+Running a production company as well as weddings? See our website design for video production companies (/industries/video-production/).
 
 ## The hero: motion without the wait
 
@@ -3787,6 +3813,8 @@ Key takeaways:
 - Fast loading is designed in, not bolted on
 
 Templates (/templates/) have made wedding photography sites look increasingly alike. These six, all built by Code Bunny, show how much room there is to be distinctive while staying fast and easy to book.
+
+You can see more of the sites we've built in our portfolio of live client websites (/work/).
 
 ## 1. Dan Reynolds Photography — Chicago & Peoria, Illinois
 
@@ -5846,6 +5874,8 @@ Most solar installers ask about website cost the same way they'd ask about a van
 
 We design websites for solar companies (/industries/solar/), and this guide gives you real ranges, explains what moves the price, and shows how to work out what a site is worth to your business.
 
+For our own prices and what's included, see our website design pricing (/pricing/).
+
 ## The short answer
 
 | Who builds it | Typical upfront cost | What you usually get |
@@ -6107,6 +6137,8 @@ Every solar installer who's outgrown a one-page site asks the same thing: what s
 
 We build websites for solar companies (/industries/solar/) and have moved installers off all three big builders. Here's what actually differs, judged on the things that win quotes.
 
+If you're on Squarespace now and want a custom site, see our Squarespace alternative (/showit-squarespace-alternative/).
+
 ## What to judge a platform on
 
 A solar site has to handle a multi-step quote form, a savings calculator, a page for every town you cover, fast loading on a phone, local SEO controls, easy grant updates and ownership you can take with you. Why each one matters is in how to build a solar company website (/blog/solar-company-website-guide/). Here we only ask which platform handles them without a fight.
@@ -6261,6 +6293,8 @@ Key takeaways:
 - Steady, small actions every month beat one big push
 
 When someone nearby searches for what you do, Google shows a map with three businesses, then a list of websites. Local SEO is the work of getting into both. For most small businesses it's the highest-return marketing there is: the people searching are close, ready and looking for exactly what you sell.
+
+If your website itself is holding you back, see our website design for local and small businesses (/industries/local-business/).
 
 ## How Google decides local rankings
 
@@ -8451,6 +8485,8 @@ Technical SEO sounds intimidating, but for a small business website it comes dow
 
 Work through this checklist with your developer, or use it to audit your own site.
 
+If you'd rather start with these in place, technical SEO is built into our custom website design services (/services/website-design/).
+
 ## Crawling and indexing
 
 - [ ] **Your site is indexed.** Search `site:yourdomain.com` on Google. Your main pages should appear.
@@ -8938,6 +8974,8 @@ Key takeaways:
 A new website starts with no history, no links and no trust. Google doesn't know it exists. The first three months are about fixing that: getting found, getting understood and earning the first signs of credibility.
 
 Here's a realistic plan.
+
+If you're still planning the site, our custom website design services (/services/website-design/) include on-page SEO, schema and a sitemap from day one.
 
 ## Week 1: foundations
 
@@ -9579,6 +9617,8 @@ A redesign should make your site rank better: it's faster, clearer and better st
 
 Follow these steps and you'll keep what you've earned.
 
+If you'd like the move handled for you, see our website redesign services (/services/website-redesign/).
+
 ## Before: take stock
 
 ### 1. Crawl your current site
@@ -9855,6 +9895,8 @@ Key takeaways:
 - SEO compounds; early months feel slow and later months accelerate
 
 "How long until we're on page one?" is the question every business asks and few agencies answer honestly. The truthful answer has a range and some conditions. Here's what to expect and why.
+
+A fast, well-built site gives SEO a head start, which is why on-page SEO is part of our custom website design services (/services/website-design/).
 
 ## The short version
 
@@ -12738,6 +12780,8 @@ Every coach reaches the point where the free template isn't good enough any more
 
 We design websites for coaches (/industries/coaches/), and we've built eleven live coaching sites. Here's an honest breakdown of the options and what each one gets you.
 
+For our own prices and what's included, see our website design pricing (/pricing/).
+
 ## How much does a coaching website cost in 2026?
 
 Anywhere from $0 upfront on a DIY builder or Kajabi, where you pay a monthly plan instead, to about $500 to $2,500 with a freelancer and a template. A custom design from a small studio is roughly $700 to $8,000, and branding agencies start around $8,000.
@@ -13601,6 +13645,8 @@ A coaching website isn't a brochure. It has one main job: turning a curious visi
 
 This guide covers how to design a coaching website that books calls, whether you use a template or go custom.
 
+If you'd rather have it done for you, see our coaching website design service (/industries/coaches/).
+
 ## Start with the one action
 
 Decide what you want most visitors to do. For nearly every coach, it's booking a free discovery call. Every page should lead there:
@@ -14283,6 +14329,8 @@ Your website is often the first proof a couple or client sees of your work. So w
 
 Here's an honest breakdown of the options.
 
+For our own prices and what's included, see our website design pricing (/pricing/), or our photographer website design (/industries/photographers/) page.
+
 ## How much does a photography website cost?
 
 Anywhere from $0 upfront on a DIY builder or a photographer platform like Pixieset or Showit, where you pay a monthly plan instead, to about $500 to $2,500 with a freelancer and a template. A custom design from a small studio is roughly $700 to $8,000, and branding agencies start around $8,000.
@@ -14377,6 +14425,8 @@ Key takeaways:
 Every photographer hits the same question sooner or later: which website builder should I use? The honest answer is that it depends on what you shoot, how you deliver photos and how much you want Google to send you clients.
 
 Here's how the main options compare, and when it's worth leaving builders behind.
+
+If you're already on Showit or Squarespace and want more, see our custom alternative to Showit and Squarespace (/showit-squarespace-alternative/) and our photographer website design (/industries/photographers/).
 
 ## What is the best website builder for photographers?
 
@@ -14569,6 +14619,8 @@ Key takeaways:
 
 Most coaches ask the same question when they set up online: Kajabi, Squarespace or something else? The right answer depends on what you sell. A course business and a one-to-one coaching practice need very different things from a website.
 
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service, or how a custom site compares as a Showit and Squarespace alternative (/showit-squarespace-alternative/).
+
 ## What is the best website builder for coaches?
 
 If you sell **courses, memberships or group programmes**, Kajabi is built for that: courses, email and payments in one place. If you mainly sell **one-to-one coaching and discovery calls**, Squarespace is simpler and cheaper to run. If you want to **rank on Google and stand out**, a custom website built for your niche usually does better than either.
@@ -14642,6 +14694,8 @@ Key takeaways:
 
 A business coach is selling to people who think in results. Owners and leaders want to know what you fix, how you work and whether it's worked for people like them. Your website should answer those three things before anyone books a call.
 
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service.
+
 ## What should a business coach website include?
 
 A clear statement of who you coach and the result they get, proof such as case studies and testimonials with names and roles, a page for each programme or package, your method, and a simple way to book a short call. Credentials and your story matter, but they come after the outcome.
@@ -14706,6 +14760,8 @@ Key takeaways:
 People looking for a health or nutrition coach are usually tired of advice that didn't stick. They want someone who understands their situation and a plan they can follow. Your website's job is to show you're that person and make the first conversation easy.
 
 This guide is for health and nutrition coaches. For broader wellness practices, see our wellness coach website guide (/blog/wellness-coach-website/).
+
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service.
 
 ## What should a health coach website include?
 
@@ -14836,6 +14892,8 @@ Key takeaways:
 - Whatever you use, project pages and an enquiry form that filters matter more than the platform
 
 For an interior designer, the website is part of the portfolio. Clients judge your taste by how the site looks and feels, so the platform you choose matters more than it would for most businesses.
+
+If you're already on Showit or Squarespace and want more, see our custom alternative to Showit and Squarespace (/showit-squarespace-alternative/).
 
 ## What is the best website builder for interior designers?
 

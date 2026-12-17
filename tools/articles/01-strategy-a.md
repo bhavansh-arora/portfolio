@@ -9,6 +9,8 @@ takeaways: What you pay depends on scope, features and who builds it, not on pag
 
 This guide gives you real numbers, explains what actually moves the price, and shows you how to budget without getting burned.
 
+If you want our own numbers, see [Code Bunny's website pricing](/pricing/): sites start from $699, and our [custom website design services for small businesses](/services/website-design/) come with a fixed, written quote.
+
 ## The short answer
 
 Here are the typical ranges we see across the market in 2026 for a small business website:
@@ -104,6 +106,8 @@ takeaways: Builders are the right choice when you're just starting out and speed
 Website builders have made it possible for anyone to get online in a weekend. So why do businesses still pay for custom websites? Because "online" and "winning customers online" are different goals.
 
 We build custom sites for a living, so you might expect a one-sided answer. You won't get one: there are situations where a builder is exactly the right call, and we'll tell you when.
+
+If you're already on a builder and thinking of moving, see our [custom alternative to Showit and Squarespace](/showit-squarespace-alternative/).
 
 ## The quick comparison
 
@@ -313,6 +317,8 @@ takeaways: If enquiries have dropped or never came, the website is the first pla
 Websites rarely fail loudly. They just quietly stop pulling their weight: fewer enquiries, more "I couldn't find your prices" phone calls, an awkward pause when someone asks for your web address.
 
 Here are twelve signs it's time for a change, roughly in order of how much they cost you.
+
+If several of these sound familiar, see our [website redesign services](/services/website-redesign/).
 
 ## 1. It doesn't bring in enquiries
 

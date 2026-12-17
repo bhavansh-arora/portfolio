@@ -12,6 +12,8 @@ Every photographer hits the same question sooner or later: which website builder
 
 Here's how the main options compare, and when it's worth leaving builders behind.
 
+If you're already on Showit or Squarespace and want more, see our [custom alternative to Showit and Squarespace](/showit-squarespace-alternative/) and our [photographer website design](/industries/photographers/).
+
 ## What is the best website builder for photographers?
 
 For most photographers starting out, **Squarespace** is the easiest all-rounder and **Pixieset** is the most convenient if you want your website and client galleries in one place. **Showit** gives the most design freedom without code, which is why so many wedding photographers use it. Once you need your site to load fast with big images and rank for "[your city] photographer", a **custom website** usually pays for itself.
@@ -203,6 +205,8 @@ updated: 2026-12-15
 ---
 Most coaches ask the same question when they set up online: Kajabi, Squarespace or something else? The right answer depends on what you sell. A course business and a one-to-one coaching practice need very different things from a website.
 
+If you'd rather have it built for you, see our [coaching website design](/industries/coaches/) service, or how a custom site compares as a [Showit and Squarespace alternative](/showit-squarespace-alternative/).
+
 ## What is the best website builder for coaches?
 
 If you sell **courses, memberships or group programmes**, Kajabi is built for that: courses, email and payments in one place. If you mainly sell **one-to-one coaching and discovery calls**, Squarespace is simpler and cheaper to run. If you want to **rank on Google and stand out**, a custom website built for your niche usually does better than either.
@@ -276,6 +280,8 @@ updated: 2026-12-15
 ---
 A business coach is selling to people who think in results. Owners and leaders want to know what you fix, how you work and whether it's worked for people like them. Your website should answer those three things before anyone books a call.
 
+If you'd rather have it built for you, see our [coaching website design](/industries/coaches/) service.
+
 ## What should a business coach website include?
 
 A clear statement of who you coach and the result they get, proof such as case studies and testimonials with names and roles, a page for each programme or package, your method, and a simple way to book a short call. Credentials and your story matter, but they come after the outcome.
@@ -340,6 +346,8 @@ updated: 2026-12-15
 People looking for a health or nutrition coach are usually tired of advice that didn't stick. They want someone who understands their situation and a plan they can follow. Your website's job is to show you're that person and make the first conversation easy.
 
 This guide is for health and nutrition coaches. For broader wellness practices, see our [wellness coach website guide](/blog/wellness-coach-website/).
+
+If you'd rather have it built for you, see our [coaching website design](/industries/coaches/) service.
 
 ## What should a health coach website include?
 
@@ -468,6 +476,8 @@ date: 2026-12-15
 updated: 2026-12-15
 ---
 For an interior designer, the website is part of the portfolio. Clients judge your taste by how the site looks and feels, so the platform you choose matters more than it would for most businesses.
+
+If you're already on Showit or Squarespace and want more, see our [custom alternative to Showit and Squarespace](/showit-squarespace-alternative/).
 
 ## What is the best website builder for interior designers?
 

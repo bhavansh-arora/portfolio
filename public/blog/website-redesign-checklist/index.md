@@ -16,6 +16,8 @@ A redesign is the highest-leverage marketing project most small businesses ever 
 
 Work through it in order. Each phase builds on the one before.
 
+If you'd like help with any of the 30 steps, see our website redesign services (/services/website-redesign/).
+
 ## Phase 1: Before you touch anything
 
 1. **Write down the goal.** "Look more modern" isn't a goal. "Increase enquiries from 6 to 15 a month" is.

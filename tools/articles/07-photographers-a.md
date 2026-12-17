@@ -219,6 +219,8 @@ takeaways: Lead with a short, silent, looping clip and let couples choose to pre
 ---
 Film is the most emotional medium a wedding vendor has, and the hardest to present online. Video files are heavy, autoplay is unreliable and a single badly embedded player can add seconds to your [load time](/blog/core-web-vitals-explained/). Get it right, though, and nothing sells better.
 
+Running a production company as well as weddings? See our [website design for video production companies](/industries/video-production/).
+
 ## The hero: motion without the wait
 
 The strongest opening for a filmmaker's site is a short, silent background loop: 8 to 15 seconds of your best moments, compressed hard, with a still poster image that shows instantly while it loads.

@@ -14,6 +14,8 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Local Business · 3 min r
 
 When someone nearby searches for what you do, Google shows a map with three businesses, then a list of websites. Local SEO is the work of getting into both. For most small businesses it's the highest-return marketing there is: the people searching are close, ready and looking for exactly what you sell.
 
+If your website itself is holding you back, see our website design for local and small businesses (/industries/local-business/).
+
 ## How Google decides local rankings
 
 Google has said local results depend mainly on three things:

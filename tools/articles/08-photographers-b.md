@@ -320,6 +320,8 @@ updated: 2026-12-15
 ---
 [Templates](/templates/) have made wedding photography sites look increasingly alike. These six, all built by Code Bunny, show how much room there is to be distinctive while staying fast and easy to book.
 
+You can see more of the sites we've built in our [portfolio of live client websites](/work/).
+
 ## 1. Dan Reynolds Photography — Chicago & Peoria, Illinois
 
 A husband-and-wife photo and film team ranked among the top [photographers](/industries/photographers/) in Illinois. The homepage opens with a golden-hour frame and the line "Moments you'll see again", then moves through portfolio, films and investment.

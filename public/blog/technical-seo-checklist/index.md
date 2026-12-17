@@ -16,6 +16,8 @@ Technical SEO sounds intimidating, but for a small business website it comes dow
 
 Work through this checklist with your developer, or use it to audit your own site.
 
+If you'd rather start with these in place, technical SEO is built into our custom website design services (/services/website-design/).
+
 ## Crawling and indexing
 
 - [ ] **Your site is indexed.** Search `site:yourdomain.com` on Google. Your main pages should appear.

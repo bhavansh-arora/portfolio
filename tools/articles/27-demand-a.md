@@ -91,16 +91,18 @@ Not always. Many installers handle referrals, partnerships and community marketi
 
 === coaching-website-design
 title: Coaching Website Design: Layouts, Templates and Examples That Book Calls
-seo: Coaching Website Design That Books Discovery Calls
+seo: Coaching Website Layouts and Templates That Book Calls
 desc: How to design a coaching website that books discovery calls: page layout, colours and fonts, photos, booking flow, and when a template is enough.
 cat: coaches
-kw: coaching website design, life coaching website design, coaching website template, business coaching website design, coach website design
+kw: coaching website template, coaching website layout, life coaching website design, coach website design ideas
 takeaways: Good coaching website design leads visitors to one action: booking a discovery call | Put who you help and the result they want in the first screen, with your photo and a booking button | Templates are fine to start, but most coaches outgrow them when they need clear packages, SEO and their own booking flow | Design for phones first, because most visitors will see your site on one
 date: 2026-12-15
 ---
 A coaching website isn't a brochure. It has one main job: turning a curious visitor into a booked discovery call. Good design makes that path obvious. Poor design hides it under a slider, three menus and a wall of text.
 
 This guide covers how to design a coaching website that books calls, whether you use a template or go custom.
+
+If you'd rather have it done for you, see our [coaching website design service](/industries/coaches/).
 
 ## Start with the one action
 

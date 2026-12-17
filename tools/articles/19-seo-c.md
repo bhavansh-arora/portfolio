@@ -130,6 +130,8 @@ A redesign should make your site rank better: it's faster, clearer and better st
 
 Follow these steps and you'll keep what you've earned.
 
+If you'd like the move handled for you, see our [website redesign services](/services/website-redesign/).
+
 ## Before: take stock
 
 ### 1. Crawl your current site
@@ -396,6 +398,8 @@ kw: how long does seo take, seo timeline, when will seo work, seo results time
 takeaways: Most businesses see meaningful movement in three to six months and strong results in six to twelve | New sites, competitive markets and thin content all slow things down | Local and long-tail keywords pay off fastest | SEO compounds; early months feel slow and later months accelerate
 ---
 "How long until we're on page one?" is the question every business asks and few agencies answer honestly. The truthful answer has a range and some conditions. Here's what to expect and why.
+
+A fast, well-built site gives SEO a head start, which is why on-page SEO is part of our [custom website design services](/services/website-design/).
 
 ## The short version
 

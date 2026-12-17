@@ -14,6 +14,8 @@
 
 ## Key pages
 - [Free website preview](https://web.codebunny.net/free-website-preview/)
+- [Pricing](https://web.codebunny.net/pricing/)
+- [Showit & Squarespace alternative](https://web.codebunny.net/showit-squarespace-alternative/)
 - [Portfolio](https://web.codebunny.net/work/)
 - [Services](https://web.codebunny.net/services/)
 - [Blog](https://web.codebunny.net/blog/)
@@ -30,8 +32,8 @@
 - [Custom Software & AI Automation](https://web.codebunny.net/services/software-development/): Dashboards, APIs, internal tools and AI chatbots trained on your business.
 
 ## Industries
-- [Website Design for Coaches & Consultants](https://web.codebunny.net/industries/coaches/): Life, executive and wellness coaches who need more discovery calls.
-- [Websites for Wedding Photographers & Videographers](https://web.codebunny.net/industries/photographers/): Wedding photographers and filmmakers who want more enquiries.
+- [Coaching Website Design for Coaches & Consultants](https://web.codebunny.net/industries/coaches/): Life, executive and wellness coaches who need more discovery calls.
+- [Photographer Website Design for Weddings & Videographers](https://web.codebunny.net/industries/photographers/): Wedding photographers and filmmakers who want more enquiries.
 - [Website Design for Solar Companies & Installers](https://web.codebunny.net/industries/solar/): Solar, battery and EV-charging installers who need qualified leads.
 - [Website Design for Local & Small Businesses](https://web.codebunny.net/industries/local-business/): Salons, clinics, brokers, schools and trades that run on local search.
 - [Website Design for Consultants & Advisory Firms](https://web.codebunny.net/industries/consultants/): Independent consultants and small firms selling to businesses.

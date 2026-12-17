@@ -206,6 +206,8 @@ Your website still works, but it looks dated, loads slowly or just doesn't bring
 
 The short answer: **about the same as a new website**, because in most cases that's what a good redesign is. Here's how the numbers break down.
 
+For our own prices, see our [website pricing](/pricing/) and how our [website redesign services](/services/website-redesign/) work.
+
 ## Typical price ranges
 
 | Option | Typical range | Good for |

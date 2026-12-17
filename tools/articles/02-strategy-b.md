@@ -10,6 +10,8 @@ A redesign is the highest-leverage marketing project most small businesses ever 
 
 Work through it in order. Each phase builds on the one before.
 
+If you'd like help with any of the 30 steps, see our [website redesign services](/services/website-redesign/).
+
 ## Phase 1: Before you touch anything
 
 1. **Write down the goal.** "Look more modern" isn't a goal. "Increase enquiries from 6 to 15 a month" is.
@@ -91,6 +93,8 @@ takeaways: Five core pages cover most small businesses: home, about, services, p
 You can build a successful business website with five pages. You can also build a failing one with fifty. What matters is that every page has a clear purpose and leads the visitor one step closer to getting in touch.
 
 Here's what to include, in priority order.
+
+For page plans by type of business, see [website design by industry](/industries/).
 
 ## The five essentials
 
@@ -191,6 +195,8 @@ takeaways: Judge designers on live websites, not mockups or promises | Make sure
 Hiring a web designer is hard because you're buying something that doesn't exist yet. Portfolios all look good. Everyone says they do SEO. Prices range from a few hundred dollars to tens of thousands for what sounds like the same thing.
 
 These fifteen questions cut through it. Ask them on the first call and listen carefully to the answers.
+
+We're a [web design company](/about/) ourselves, so read this as a checklist you can hold us to as well. See our [custom website design services](/services/website-design/) and [pricing](/pricing/).
 
 ## About their work
 

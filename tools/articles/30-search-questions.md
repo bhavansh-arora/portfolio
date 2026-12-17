@@ -126,6 +126,8 @@ Your website is often the first proof a couple or client sees of your work. So w
 
 Here's an honest breakdown of the options.
 
+For our own prices and what's included, see our [website design pricing](/pricing/), or our [photographer website design](/industries/photographers/) page.
+
 ## How much does a photography website cost?
 
 Anywhere from $0 upfront on a DIY builder or a photographer platform like Pixieset or Showit, where you pay a monthly plan instead, to about $500 to $2,500 with a freelancer and a template. A custom design from a small studio is roughly $700 to $8,000, and branding agencies start around $8,000.

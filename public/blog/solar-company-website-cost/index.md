@@ -16,6 +16,8 @@ Most solar installers ask about website cost the same way they'd ask about a van
 
 We design websites for solar companies (/industries/solar/), and this guide gives you real ranges, explains what moves the price, and shows how to work out what a site is worth to your business.
 
+For our own prices and what's included, see our website design pricing (/pricing/).
+
 ## The short answer
 
 | Who builds it | Typical upfront cost | What you usually get |

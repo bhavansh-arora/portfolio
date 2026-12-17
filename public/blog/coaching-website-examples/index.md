@@ -14,6 +14,8 @@ Published: 2026-11-16 · Updated: 2026-12-16 · Topic: Websites for Coaches · 6
 
 Looking at good examples is the fastest way to work out what you want from your own site. These eleven are all sites we designed and built at Code Bunny. For each, we've pulled out the one idea worth borrowing.
 
+Want one like these? See our coaching website design (/industries/coaches/) service.
+
 ## 1. High Fifteen: executive coaching with attitude
 
 High Fifteen helps senior leaders build inclusive, high-performing cultures. The site is bold and confident, with a headline that names the stakes ("Cultures that perform under pressure") and a founder photo that's impossible to ignore.

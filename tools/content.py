@@ -62,10 +62,10 @@ HOME_FAQ = [
 SERVICES = [
     {
         "slug": "website-design", "name": "Website Design & Development", "short": "Custom websites",
-        "title": "Custom Website Design & Development Services",
-        "desc": "Custom-designed, hand-coded websites that load fast, rank on Google and turn visitors into customers. Get a free homepage preview from Code Bunny.",
+        "title": "Custom Website Design Services for Small Businesses",
+        "desc": "Custom website design services for small businesses from Code Bunny, a founder-led web design company. Hand-coded sites that load fast, rank and win customers.",
         "h1": "Websites that make you look like <em>the obvious choice.</em>",
-        "intro": "We design and build custom websites for service businesses, creatives and startups: every pixel considered, every page engineered to load fast, rank and convert.",
+        "intro": "Code Bunny is a small, founder-led web design company. We design and build custom websites for small businesses, service businesses, creatives and startups: every pixel considered, every page engineered to load fast, rank and convert. Websites start from $699, with a fixed, written quote. See <a href=\"/pricing/\">our pricing</a>.",
         "card": "Custom-designed, hand-coded sites that feel premium and load in a blink.",
         "icon": "layout",
         "includes": ["Custom design, never a recycled theme", "Mobile-first, responsive on every screen", "Hand-coded for speed and 90+ Lighthouse scores", "On-page SEO, schema and sitemap built in", "Contact, booking and lead-capture forms", "Analytics and Search Console setup", "Copywriting help and content structure", "Full source code and ownership"],
@@ -143,7 +143,7 @@ SERVICES = [
 INDUSTRIES = [
     {
         "slug": "coaches", "one": "coaching", "name": "Coaches & Consultants", "cats": ["coaching"], "img": "highfifteen",
-        "title": "Website Design for Coaches & Consultants",
+        "title": "Coaching Website Design for Coaches & Consultants", "kw": "Coaching website design for coaches &amp; consultants",
         "desc": "Websites for life coaches, executive coaches and consultants that build trust and fill your calendar with discovery calls. See 11 live coaching sites.",
         "h1": "Coaching websites that <em>fill your calendar.</em>",
         "card": "Life, executive and wellness coaches who need more discovery calls.",
@@ -158,7 +158,7 @@ INDUSTRIES = [
     },
     {
         "slug": "photographers", "one": "wedding photography", "name": "Wedding Photographers & Videographers", "cats": ["weddings"], "img": "dan-reynolds-photography",
-        "title": "Websites for Wedding Photographers & Videographers",
+        "title": "Photographer Website Design for Weddings & Videographers", "kw": "Photographer &amp; videographer website design",
         "desc": "Cinematic websites for wedding photographers and filmmakers that showcase your work, rank locally and book more couples. Portfolio sites by Code Bunny.",
         "h1": "Portfolio sites that <em>book the date.</em>",
         "card": "Wedding photographers and filmmakers who want more enquiries.",

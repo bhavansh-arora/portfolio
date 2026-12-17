@@ -16,6 +16,8 @@ Every solar installer who's outgrown a one-page site asks the same thing: what s
 
 We build websites for solar companies (/industries/solar/) and have moved installers off all three big builders. Here's what actually differs, judged on the things that win quotes.
 
+If you're on Squarespace now and want a custom site, see our Squarespace alternative (/showit-squarespace-alternative/).
+
 ## What to judge a platform on
 
 A solar site has to handle a multi-step quote form, a savings calculator, a page for every town you cover, fast loading on a phone, local SEO controls, easy grant updates and ownership you can take with you. Why each one matters is in how to build a solar company website (/blog/solar-company-website-guide/). Here we only ask which platform handles them without a fight.

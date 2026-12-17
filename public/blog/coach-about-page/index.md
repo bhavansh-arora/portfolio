@@ -16,6 +16,8 @@ Your about page is usually the second most-visited page on your site. People go 
 
 Here's a structure that answers the right one.
 
+Your about page is one part of a wider coaching website (/industries/coaches/), so this guide focuses on that one page.
+
 ## The five-part structure
 
 ### 1. Start with them

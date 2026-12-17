@@ -14,6 +14,8 @@ Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Local Business · 3 min r
 
 For an interior designer, the website is part of the portfolio. Clients judge your taste by how the site looks and feels, so the platform you choose matters more than it would for most businesses.
 
+If you're already on Showit or Squarespace and want more, see our custom alternative to Showit and Squarespace (/showit-squarespace-alternative/).
+
 ## What is the best website builder for interior designers?
 
 **Squarespace** is the easiest choice for a clean, image-led portfolio. **Showit** suits designers who want more creative freedom without code. **WordPress** fits designers who blog a lot or sell products. A **custom site** is worth it when you want to rank for "interior designer in [your city]" and have the site feel as considered as your interiors.

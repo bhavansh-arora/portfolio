@@ -91,7 +91,7 @@ def org_graph():
             "sameAs": [SITE["linkedin"], SITE["instagram"], SITE["youtube"], SITE["x"]],
             "description": "Code Bunny is a web design and development studio building fast, SEO-ready websites, mobile apps and custom software for small businesses worldwide.",
             "slogan": "Websites that win you clients.",
-            "founder": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Founder & Lead Developer", "sameAs": [SITE["x"]]},
+            "founder": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Web Designer & Founder", "sameAs": [SITE["x"]]},
             "areaServed": [{"@type": "Country", "name": c} for c in SITE["countries"]],
             "knowsAbout": ["Web design", "Web development", "Search engine optimization", "Mobile app development", "E-commerce", "AI chatbots", "React", "Next.js", "Node.js"],
             "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": SITE["email"], "telephone": "+" + SITE["whatsapp"], "availableLanguage": ["English", "Hindi"]}],
@@ -240,9 +240,9 @@ def footer():
         <div class="hero-actions"><a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a></div>
       </div>
       <div class="foot-col"><h3>Services</h3><ul>{svc}</ul></div>
-      <div class="foot-col"><h3>Industries</h3><ul>{ind}<li><a href="/templates/">Ready-made sites</a></li></ul></div>
+      <div class="foot-col"><h3>Industries</h3><ul>{ind}<li><a href="/industries/">All industries</a></li><li><a href="/showit-squarespace-alternative/">Showit &amp; Squarespace alternative</a></li><li><a href="/templates/">Ready-made sites</a></li></ul></div>
       <div class="foot-col"><h3>Studio</h3><ul>
-        <li><a href="/work/">Our work</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/blog/" data-nl-open>Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
+        <li><a href="/work/">Our work</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/blog/" data-nl-open>Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
         <li><a href="mailto:{SITE['email']}">{SITE['email']}</a></li>
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="{SITE['linkedin']}" target="_blank" rel="noopener me">LinkedIn</a></li>
@@ -253,7 +253,7 @@ def footer():
     </div>
     <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join(f"<i>{c}</i>" for c in "CodeBunny")}</span></div>
     <div class="foot-bottom">
-      <span>© <span data-year>{datetime.date.today().year}</span> Code Bunny. Web design &amp; development studio, founded by {SITE['founder']}.</span>
+      <span>© <span data-year>{datetime.date.today().year}</span> Code Bunny, a web design company founded by {SITE['founder']}.</span>
       <span><a href="/privacy/">Privacy</a> · <a href="/sitemap.xml">Sitemap</a></span>
     </div>
   </div>
@@ -360,7 +360,7 @@ class KW(str):
     """An eyebrow written as a keyword phrase; phero() puts it inside the H1."""
 
 
-SVC_KW = {"website-design": "Website design &amp; development services", "seo": "SEO services for small businesses",
+SVC_KW = {"website-design": "Custom website design services for small businesses", "seo": "SEO services for small businesses",
           "website-redesign": "Website redesign services", "ecommerce": "E-commerce &amp; booking website development",
           "mobile-app-development": "Mobile app development services", "software-development": "Custom software &amp; AI automation services"}
 
@@ -762,7 +762,7 @@ def build_home():
 
 <section class="section" aria-labelledby="f-h">
   <div class="wrap founder">
-    <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder &amp; lead developer</span></span></figcaption></figure>
+    <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder, web designer &amp; developer</span></span></figcaption></figure>
     <div>
       <span class="eyebrow rv">A note from the founder</span>
       <h2 class="sr-only" id="f-h">About the founder</h2>
@@ -902,7 +902,7 @@ def build_industries():
   <div class="sec-head"><div class="rv"><span class="eyebrow">Our work</span><h2 class="h2">Sites from <em>related industries.</em></h2></div><p class="lead rv rv-d1">{esc(ind.get('near_lead') or '')}</p></div>
   <div class="grid-work">{near_cards}</div>
 </div></section>""" if near else ""
-        body = phero(trail, KW(f"Website design for {ind['name'].lower()}"), ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
+        body = phero(trail, KW(ind.get("kw") or f"Website design for {ind['name'].lower()}"), ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
                      art=deck_work(deck, [chip1, ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What your site needs</span><h2 class="h2" style="margin-top:22px">Built around how <em>your customers</em> decide.</h2>
@@ -967,14 +967,14 @@ def build_about():
               ("globe", "Any time zone", "Clients from Hawaii to New Zealand. We work around your day.")]
     vals = "".join(f'<div class="card rv rv-d{i%3}"><span class="ic">{icon(a)}</span><h3>{b}</h3><p>{c}</p></div>' for i, (a, b, c) in enumerate(values))
     stack = ["HTML / CSS / JavaScript", "React", "Next.js", "React Native", "Node.js", "Python", "Tailwind CSS", "OpenAI API", "Stripe", "PostgreSQL", "MongoDB", "Vercel", "Caddy / Nginx", "Google Search Console", "GA4", "Figma"]
-    body = phero([("Home", "/"), ("About", "/about/")], KW("About Code Bunny, a web design studio"), "A small studio with a <em>big-agency</em> standard.",
+    body = phero([("Home", "/"), ("About", "/about/")], KW("About Code Bunny, a web design company"), "A small studio with a <em>big-agency</em> standard.",
                  f"Code Bunny is a founder-led web design and development studio. For {SITE['years']} years we've designed, built and shipped websites, apps and software for founders and small businesses around the world.",
                  art=deck_work([P["launchmint"], P["thrill-lands"], P["custombotify"]], [("zap", f"{SITE['years']} years", "designing and shipping"), ("check", f"{SITE['projects_delivered']}+ projects", "delivered"), ("globe", f"{len(SITE['countries'])} countries", "and every time zone")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap founder">
-  <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder &amp; lead developer</span></span></figcaption></figure>
+  <figure class="founder-photo rv"><img src="/assets/img/brand/bhavansh.webp" width="600" height="900" alt="Bhavansh Arora, founder of Code Bunny" loading="lazy"><figcaption><span><b>{SITE['founder']}</b><br><span class="muted">Founder, web designer &amp; developer</span></span></figcaption></figure>
   <div class="prose rv rv-d1">
     <h2>Hi, I'm Bhavansh.</h2>
-    <p>I founded Code Bunny with a simple belief: <strong>small businesses deserve websites as good as the big brands'</strong>, without the big-agency price tag, the slow handoffs or the account manager who's never seen the code.</p>
+    <p>I'm a web designer and developer, and I founded Code Bunny with a simple belief: <strong>small businesses deserve websites as good as the big brands'</strong>, without the big-agency price tag, the slow handoffs or the account manager who's never seen the code.</p>
     <p>Code Bunny is part studio, part product lab. Alongside client work we build and run our own products: <strong>CustomBotify</strong>, a no-code AI chatbot builder, and live sites like <strong>Thrill Lands</strong> and <strong>LaunchMint</strong>. Building our own products keeps us honest: we know what it takes to make a site that actually earns money.</p>
     <p>Today we've shipped {SITE['projects_delivered']}+ projects for coaches, wedding photographers and filmmakers, solar installers, clinics, schools and startups in {', '.join(SITE['countries'][:-1])} and {SITE['countries'][-1]}.</p>
     <p>And because we're confident in our work, we'll <a href="/free-website-preview/">design your homepage for free</a> before you commit.</p>
@@ -995,8 +995,8 @@ def build_about():
 </div></section>
 {quotes_block()}
 {cta_block()}"""
-    person = {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Founder & Lead Developer", "worksFor": {"@id": ORG_ID}, "image": BASE + "/assets/img/brand/bhavansh.webp", "url": BASE + "/about/", "knowsAbout": ["Web development", "React", "Next.js", "Node.js", "SEO", "AI chatbots"]}
-    page("/about/", body, title="About Code Bunny & Founder Bhavansh Arora", desc=f"Meet Code Bunny, a founder-led web design and development studio. {SITE['years']} years and {SITE['projects_delivered']}+ projects shipped for small businesses worldwide.",
+    person = {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Web Designer & Founder", "worksFor": {"@id": ORG_ID}, "image": BASE + "/assets/img/brand/bhavansh.webp", "url": BASE + "/about/", "knowsAbout": ["Web development", "React", "Next.js", "Node.js", "SEO", "AI chatbots"]}
+    page("/about/", body, title="About Bhavansh Arora, Web Designer & Founder of Code Bunny", desc=f"Meet Code Bunny, a founder-led web design company run by web designer Bhavansh Arora. {SITE['years']} years and {SITE['projects_delivered']}+ projects shipped for small businesses worldwide.",
          schema=[crumbs_schema([("Home", "/"), ("About", "/about/")]), person], active="/about/")
 
 
@@ -1211,7 +1211,7 @@ def build_blog():
         art_schema = {
             "@type": "BlogPosting", "@id": BASE + path + "#article", "headline": a["title"], "description": a["desc"],
             "image": [f"{BASE}/assets/img/og/blog/{a['slug']}.jpg" if has_og(a) else f"{BASE}/assets/img/og/og-default.jpg"], "datePublished": a["date"], "dateModified": a["updated"],
-            "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/", "jobTitle": "Founder & Lead Developer", "image": BASE + "/assets/img/brand/bhavansh.webp", "worksFor": {"@id": ORG_ID}},
+            "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/", "jobTitle": "Web Designer & Founder", "image": BASE + "/assets/img/brand/bhavansh.webp", "worksFor": {"@id": ORG_ID}},
             "publisher": {"@id": ORG_ID}, "mainEntityOfPage": {"@id": BASE + path + "#webpage"}, "articleSection": c["name"],
             "keywords": a["kw"], "wordCount": a["words"], "inLanguage": "en", "isAccessibleForFree": True,
             "about": [{"@type": "Thing", "name": k} for k in a["kw"][:3]],
@@ -1261,7 +1261,7 @@ def build_blog():
                    "blogPost": [{"@type": "BlogPosting", "@id": f"{BASE}/blog/{a['slug']}/#article", "headline": a["title"], "url": f"{BASE}/blog/{a['slug']}/",
                                 "image": f"{BASE}/assets/img/og/blog/{a['slug']}.jpg" if has_og(a) else f"{BASE}/assets/img/og/og-default.jpg",
                                 "datePublished": a["date"], "dateModified": a["updated"],
-                                "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/", "jobTitle": "Founder & Lead Developer", "image": BASE + "/assets/img/brand/bhavansh.webp", "worksFor": {"@id": ORG_ID}}} for a in ARTICLES]}
+                                "author": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "url": BASE + "/about/", "jobTitle": "Web Designer & Founder", "image": BASE + "/assets/img/brand/bhavansh.webp", "worksFor": {"@id": ORG_ID}}} for a in ARTICLES]}
     page("/blog/", body, title="Blog: Website, SEO & Lead Generation Guides", desc=f"{len(ARTICLES)} free, practical guides on small business websites, SEO, AI search, web design and lead generation from the Code Bunny studio.", schema=[crumbs_schema([("Home", "/"), ("Blog", "/blog/")]), blog_schema], active="/blog/")
 
     # RSS
@@ -1471,7 +1471,7 @@ def build_meta_files():
              "- Notable work: Dan Reynolds Photography (danreynoldsphotography.com), Mark Arista Films, Eco Horizon, High Fifteen, CustomBotify, Thrill Lands",
              "- Client feedback: \"I think the site looks great. I got a lot of compliments on it.\" and later \"I'm getting much better results from the site.\" (Daniel Reynolds, Dan Reynolds Photography)"]
     lines = ["# Code Bunny", "", f"> {about}", ""] + facts + ["",
-             "## Key pages", f"- [Free website preview]({BASE}/free-website-preview/)", f"- [Portfolio]({BASE}/work/)", f"- [Services]({BASE}/services/)", f"- [Blog]({BASE}/blog/)", f"- [Ready-made sites for sale]({BASE}/templates/)", f"- [About]({BASE}/about/)", f"- [Contact]({BASE}/contact/)", "", "## Services"]
+             "## Key pages", f"- [Free website preview]({BASE}/free-website-preview/)", f"- [Pricing]({BASE}/pricing/)", f"- [Showit & Squarespace alternative]({BASE}/showit-squarespace-alternative/)", f"- [Portfolio]({BASE}/work/)", f"- [Services]({BASE}/services/)", f"- [Blog]({BASE}/blog/)", f"- [Ready-made sites for sale]({BASE}/templates/)", f"- [About]({BASE}/about/)", f"- [Contact]({BASE}/contact/)", "", "## Services"]
     lines += [f"- [{s['name']}]({BASE}/services/{s['slug']}/): {s['card']}" for s in SERVICES]
     lines += ["", "## Industries"] + [f"- [{i['title']}]({BASE}/industries/{i['slug']}/): {i['card']}" for i in INDUSTRIES]
     lines += ["", "## Selected live work"] + [f"- [{p['name']}]({p['url']}) ({p['location']}): {p['blurb']}" for p in CLIENT_SITES]
@@ -1505,9 +1505,102 @@ def build_meta_files():
         open(os.path.join(OUT, "blog", a["slug"], "index.md"), "w").write("\n".join(md) + "\n")
 
 
+
+def _guide_links(slugs, title, eyebrow="Guides"):
+    by = {a["slug"]: a for a in ARTICLES}
+    items = "".join(f'<li><a href="/blog/{s}/">{esc(by[s]["title"])}</a></li>' for s in slugs if s in by)
+    return f"""<section class="section-tight"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">{eyebrow}</span><h2 class="h2">{title}</h2></div></div>
+  <ul class="guide-list rv">{items}</ul>
+</div></section>"""
+
+
+def build_pricing():
+    path = "/pricing/"
+    trail = [("Home", "/"), ("Pricing", path)]
+    faqs = [HOME_FAQ[1], HOME_FAQ[0], HOME_FAQ[2], HOME_FAQ[4],
+            ("Do you charge by the hour?", "No. You get a fixed, written price before any work starts, so you know the full cost up front.")]
+    drivers = [("layout", "How many pages", "A focused small business site with a handful of pages sits near the starting price. Larger multi-page sites take longer to design, write and build."),
+               ("zap", "Booking, payments and stores", "Online booking, deposits, payments or a full e-commerce store add work, so they're quoted on scope."),
+               ("spark", "Custom dashboards and software", "Client portals, dashboards, CRMs and AI chatbots are custom software. We quote them after a short call.")]
+    cards = "".join(f'<div class="card rv rv-d{i}"><span class="ic">{icon(a)}</span><h3>{b}</h3><p>{c}</p></div>' for i, (a, b, c) in enumerate(drivers))
+    body = phero(trail, KW("Website design pricing"), "Clear prices. <em>No surprises.</em>",
+                 f"Websites start from {SITE['price_from']}, and every project gets a fixed, written quote before any work starts. You can see your new homepage for free before you spend anything.",
+                 f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>') + f"""
+<section class="section light"><div class="wrap split">
+  <div class="rv"><span class="eyebrow">Starting price</span><h2 class="h2" style="margin-top:22px">Websites from <em>{SITE['price_from']}.</em></h2>
+  <p class="lead" style="margin-top:18px">That includes:</p></div>
+  <div class="rv rv-d1">{checklist(SITE['price_includes'])}</div>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">What changes the price</span><h2 class="h2">Quoted on scope, <em>in writing.</em></h2></div><p class="lead rv rv-d1">A focused small business site costs far less than a multi-page site with booking, payments or a custom dashboard.</p></div>
+  <div class="cards-3">{cards}</div>
+</div></section>
+<section class="section light"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">How it works</span><h2 class="h2">See it, get a price, <em>then decide.</em></h2></div></div>
+  <div class="cards-3">
+    <div class="card rv"><span class="kicker-num">01</span><h3 class="h3">Free homepage preview</h3><p>We design your homepage on a live link, {SITE['preview_turnaround']}. No card, no contract.</p></div>
+    <div class="card rv rv-d1"><span class="kicker-num">02</span><h3 class="h3">Fixed, written quote</h3><p>You get one price for the full site before any work starts.</p></div>
+    <div class="card rv rv-d2"><span class="kicker-num">03</span><h3 class="h3">Build and launch</h3><p>Most landing pages and small business sites go live in 1–2 weeks. You own the code.</p></div>
+  </div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap"><p class="lead rv">Looking for a specific kind of site? See <a href="/services/website-design/">custom website design</a>, <a href="/services/website-redesign/">website redesign</a>, <a href="/services/ecommerce/">e-commerce and booking sites</a> and <a href="/services/software-development/">custom software</a>, or browse <a href="/industries/">website design by industry</a>.</p></div></section>
+{_guide_links(["how-much-does-a-website-cost-small-business", "coaching-website-cost", "photography-website-cost", "solar-company-website-cost", "website-redesign-cost", "website-maintenance-guide", "react-native-app-cost"], "What websites cost: <em>our guides.</em>", "Cost guides")}
+{faq_block(faqs, light=True)}
+{cta_block()}"""
+    svc = {"@type": "Service", "@id": BASE + path + "#service", "name": "Website design", "serviceType": "Website design", "provider": {"@id": ORG_ID}, "url": BASE + path,
+           "areaServed": [{"@type": "Country", "name": c} for c in SITE["countries"]],
+           "offers": {"@type": "Offer", "url": BASE + path, "priceSpecification": {"@type": "PriceSpecification", "minPrice": int(SITE["price_from"].strip("$")), "priceCurrency": "USD"},
+                      "description": "Starting price for a website, including " + ", ".join(x.lower() for x in SITE["price_includes"]) + "."}}
+    page(path, body, title=f"Website Design Pricing: Websites from {SITE['price_from']}", desc=f"Code Bunny website design pricing: websites from {SITE['price_from']} with a year of hosting and maintenance, on-page SEO and a fixed, written quote. Free preview first.",
+         schema=[crumbs_schema(trail), svc, faq_schema(faqs)])
+
+
+def build_alternative():
+    path = "/showit-squarespace-alternative/"
+    trail = [("Home", "/"), ("Showit & Squarespace alternative", path)]
+    rows = [("Design", "A template you customise", "Designed for your business, never a recycled theme"),
+            ("Who builds it", "You, in a drag-and-drop editor", "We design and build it, you approve every page"),
+            ("Ownership", "Your site lives on the builder's platform", "You own the full source code and can host it anywhere"),
+            ("Cost", "A monthly subscription", f"From {SITE['price_from']} with a fixed, written quote, including a year of hosting"),
+            ("SEO", "Built-in settings you fill in", "On-page SEO, schema and a sitemap built in"),
+            ("Editing", "Drag and drop everything", "A site editor so you can change text and photos")]
+    table = "".join(f"<tr><th scope=\"row\">{a}</th><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
+    reasons = [("zap", "Faster pages", "Builder sites load the code for every feature the platform offers. A hand-coded site loads only what your pages use, so it stays quick on phones."),
+               ("search", "Pages built for search", "We give each service and location its own page, written in the words your clients search for, with schema and clean titles from day one."),
+               ("shield", "No lock-in", "You get the full source code and accounts. Host with us or anywhere you like, and take it with you if you ever leave.")]
+    cards = "".join(f'<div class="card rv rv-d{i}"><span class="ic">{icon(a)}</span><h3>{b}</h3><p>{c}</p></div>' for i, (a, b, c) in enumerate(reasons))
+    faqs = [("Can I still edit my site myself?", "Yes. Every site comes with a site editor so you can change text and photos without a developer."),
+            ("Will I lose my Google rankings if I move?", "Not if it's done right. We preserve URLs where possible and set up 301 redirects for everything else."),
+            ("Can I see the new design before I leave Showit or Squarespace?", "Yes. We'll design your new homepage on a live link for free, so you can compare before you decide."),
+            ("When should I stay on Showit or Squarespace?", "If you're just starting out, testing an offer or enjoy building the site yourself, a builder is a sensible, low-cost way to begin. A custom site pays off once your website is a main source of clients."),
+            ("How much does it cost to switch?", f"Websites start from {SITE['price_from']}, including one year of hosting and maintenance. You get a fixed, written price before any work starts. See <a href=\"/pricing/\">our pricing</a>.")]
+    examples = [P[s] for s in ["dan-reynolds-photography", "highfifteen", "aristafilms"] if s in P]
+    body = phero(trail, KW("A custom alternative to Showit &amp; Squarespace"), "Outgrown your <em>template?</em>",
+                 "Showit and Squarespace are a good way to start. When you want a faster site, pages built to rank and a design nobody else has, we design and hand-code a custom website, and you own all of it.",
+                 f'<a class="btn" href="/free-website-preview/">See my free preview {ARROW}</a><a class="btn btn-ghost" href="/pricing/">See pricing</a>') + f"""
+<section class="section light"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Side by side</span><h2 class="h2">A website builder vs <em>a custom site.</em></h2></div></div>
+  <div class="table-wrap rv"><table><thead><tr><th scope="col"></th><th scope="col">Showit or Squarespace</th><th scope="col">Custom site by Code Bunny</th></tr></thead><tbody>{table}</tbody></table></div>
+</div></section>
+<section class="section"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Why businesses switch</span><h2 class="h2">Built for your clients, <em>not a template.</em></h2></div></div>
+  <div class="cards-3">{cards}</div>
+</div></section>
+<section class="section" style="padding-top:0"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Moving across</span><h2 class="h2">Switching without <em>starting over.</em></h2></div><p class="lead rv rv-d1">We move sites off page builders as part of our <a href="/services/website-redesign/">website redesign service</a>: your content comes across, old URLs are redirected so your rankings carry over, and you see the new homepage before you commit.</p></div>
+  <div class="grid-work">{''.join(wcard(p, sizes='(max-width: 640px) 100vw, 33vw') for p in examples)}</div>
+  <p class="lead rv" style="margin-top:32px">Popular with <a href="/industries/photographers/">wedding photographers and videographers</a>, <a href="/industries/coaches/">coaches</a> and <a href="/industries/interior-design/">interior designers</a>. <a class="link-arrow" href="/work/">See all our work</a></p>
+</div></section>
+{_guide_links(["custom-website-vs-wix-squarespace", "best-website-builder-for-photographers", "best-website-builder-for-coaches", "best-website-builder-for-interior-designers", "wordpress-vs-custom-website", "seo-migration-redesign"], "Compare your options <em>in detail.</em>", "Guides")}
+{faq_block(faqs, light=True)}
+{cta_block()}"""
+    page(path, body, title="Custom Website Design: A Showit & Squarespace Alternative", desc="A custom alternative to Showit and Squarespace: a hand-coded website designed for your business, built to rank, and fully yours. Websites from " + SITE["price_from"] + ".",
+         schema=[crumbs_schema(trail), faq_schema(faqs)])
+
 if __name__ == "__main__":
     build_home(); build_work(); build_services(); build_industries(); build_templates()
-    build_about(); build_contact(); build_preview(); build_privacy(); build_404()
+    build_about(); build_contact(); build_preview(); build_privacy(); build_pricing(); build_alternative(); build_404()
     build_blog(); build_redirect_stubs(); build_meta_files()
     n_busted = bust_images()
     print(f"{len(ARTICLES)} articles. Built {len(SITEMAP)} indexable pages into {os.path.normpath(OUT)} ({n_busted} pages with versioned images)")

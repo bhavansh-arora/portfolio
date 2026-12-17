@@ -16,6 +16,8 @@ A coaching website isn't a brochure. It has one main job: turning a curious visi
 
 This guide covers how to design a coaching website that books calls, whether you use a template or go custom.
 
+If you'd rather have it done for you, see our coaching website design service (/industries/coaches/).
+
 ## Start with the one action
 
 Decide what you want most visitors to do. For nearly every coach, it's booking a free discovery call. Every page should lead there:

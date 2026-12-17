@@ -16,6 +16,8 @@ Hiring a web designer is hard because you're buying something that doesn't exist
 
 These fifteen questions cut through it. Ask them on the first call and listen carefully to the answers.
 
+We're a web design company (/about/) ourselves, so read this as a checklist you can hold us to as well. See our custom website design services (/services/website-design/) and pricing (/pricing/).
+
 ## About their work
 
 ### 1. Can I see live websites you've built, not just screenshots?

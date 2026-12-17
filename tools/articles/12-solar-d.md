@@ -12,6 +12,8 @@ Most solar installers ask about website cost the same way they'd ask about a van
 
 We [design websites for solar companies](/industries/solar/), and this guide gives you real ranges, explains what moves the price, and shows how to work out what a site is worth to your business.
 
+For our own prices and what's included, see our [website design pricing](/pricing/).
+
 ## The short answer
 
 | Who builds it | Typical upfront cost | What you usually get |
@@ -272,6 +274,8 @@ updated: 2026-12-15
 Every solar installer who's outgrown a one-page site asks the same thing: what should we build the new one on? The platform matters less than people think, and more than sales pages admit.
 
 We [build websites for solar companies](/industries/solar/) and have moved installers off all three big builders. Here's what actually differs, judged on the things that win quotes.
+
+If you're on Squarespace now and want a custom site, see our [Squarespace alternative](/showit-squarespace-alternative/).
 
 ## What to judge a platform on
 

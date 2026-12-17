@@ -14,6 +14,8 @@ Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Websites for Coaches · 3
 
 Most coaches ask the same question when they set up online: Kajabi, Squarespace or something else? The right answer depends on what you sell. A course business and a one-to-one coaching practice need very different things from a website.
 
+If you'd rather have it built for you, see our coaching website design (/industries/coaches/) service, or how a custom site compares as a Showit and Squarespace alternative (/showit-squarespace-alternative/).
+
 ## What is the best website builder for coaches?
 
 If you sell **courses, memberships or group programmes**, Kajabi is built for that: courses, email and payments in one place. If you mainly sell **one-to-one coaching and discovery calls**, Squarespace is simpler and cheaper to run. If you want to **rank on Google and stand out**, a custom website built for your niche usually does better than either.

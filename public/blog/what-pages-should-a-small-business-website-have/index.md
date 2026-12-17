@@ -16,6 +16,8 @@ You can build a successful business website with five pages. You can also build 
 
 Here's what to include, in priority order.
 
+For page plans by type of business, see website design by industry (/industries/).
+
 ## The five essentials
 
 ### 1. Home

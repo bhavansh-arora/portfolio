@@ -9,6 +9,8 @@ A new website starts with no history, no links and no trust. Google doesn't know
 
 Here's a realistic plan.
 
+If you're still planning the site, our [custom website design services](/services/website-design/) include on-page SEO, schema and a sitemap from day one.
+
 ## Week 1: foundations
 
 - **Set up Google Search Console** and verify your domain

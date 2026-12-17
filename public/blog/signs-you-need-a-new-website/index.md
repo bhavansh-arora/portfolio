@@ -16,6 +16,8 @@ Websites rarely fail loudly. They just quietly stop pulling their weight: fewer 
 
 Here are twelve signs it's time for a change, roughly in order of how much they cost you.
 
+If several of these sound familiar, see our website redesign services (/services/website-redesign/).
+
 ## 1. It doesn't bring in enquiries
 
 The clearest sign of all. If people visit and leave without calling, booking or filling in a form, the site isn't doing its job. Check your analytics: if you get 500 visitors a month and two enquiries, the problem isn't traffic.
