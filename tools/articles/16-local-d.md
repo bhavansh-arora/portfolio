@@ -1,6 +1,6 @@
 === interior-designer-website
 title: Interior Designer Website Guide: Portfolio, Process and Enquiries
-seo: Interior Design Website Guide: Ideas, Examples and What to Include
+seo: Interior Design Website: Ideas, Examples, Must-Haves
 desc: How to build an interior design website that attracts the right clients: curated project pages, a clear process, pricing signals and a qualifying enquiry form.
 cat: local
 kw: interior design website, interior design website ideas, interior design website examples, interior design website templates, interior designer website, interior design portfolio website

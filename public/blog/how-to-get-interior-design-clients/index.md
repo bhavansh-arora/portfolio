@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/how-to-get-interior-design-clients/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Local Business · 3 min read
 
-> How to get interior design clients: landing your first project, building a steady flow from referrals and Google, and attracting high-end clients with the right portfolio.
+> How to get interior design clients: landing your first project, a steady flow from referrals and Google, and winning high-end work with the right portfolio.
 
 ## Key takeaways
 - Your first clients usually come from people who already know you, so show finished work and ask for introductions

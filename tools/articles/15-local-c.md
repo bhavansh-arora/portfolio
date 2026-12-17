@@ -345,6 +345,7 @@ A simple link button adds no weight. Avoid heavy third-party chat widgets if a p
 
 === barbershop-website
 title: Barbershop Website Guide: Fill Your Chairs with Online Bookings
+seo: Barbershop Website Guide: Fill Chairs with Bookings
 desc: How to build a barbershop website with the right attitude: online booking, a clear price list, barber profiles, a gallery of cuts and local search visibility.
 cat: local
 kw: barbershop website, barber website design, barber shop online booking, barbershop marketing

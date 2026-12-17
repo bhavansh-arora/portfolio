@@ -383,6 +383,7 @@ Stay close to what you sell. Relevance builds authority in your niche.
 
 === internal-linking-guide
 title: Internal Linking: The Simple SEO Tactic Most Small Sites Ignore
+seo: Internal Linking: The Easy SEO Win Small Sites Miss
 desc: What internal links are, why they matter for SEO and conversions, and a practical method for adding them across a small business website.
 cat: seo
 kw: internal linking, internal links seo, website linking strategy, anchor text

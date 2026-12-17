@@ -284,7 +284,7 @@ Clear services, clinician profiles, easy appointment booking, practical informat
 
 === mortgage-broker-website
 title: Mortgage Broker Website: Turning Rate Shoppers into Clients
-seo: Mortgage Broker Website Design: What Turns Visitors Into Clients
+seo: Mortgage Broker Website Design That Wins Clients
 desc: What a mortgage broker website needs to generate enquiries: trust signals, calculators, service pages for each borrower type, reviews and compliant content.
 cat: local
 kw: mortgage broker website design, mortgage broker website, mortgage broker website template, mortgage adviser website design, mortgage broker lead generation
@@ -422,7 +422,7 @@ Reviews and credentials near the top, calculators, a page for each borrower type
 
 === restaurant-website-guide
 title: Restaurant Website Must-Haves: Menus, Bookings and Local Search
-seo: Restaurant Website Design: Must-Haves for Menus, Bookings and Orders
+seo: Restaurant Website Design: Menus, Bookings, Orders
 desc: What every restaurant website needs: a readable menu, online reservations and ordering, great photos, hours, location and the local SEO to be found.
 cat: local
 kw: restaurant website design, restaurant website, restaurant website examples, restaurant website template, restaurant menu online, cafe website

@@ -210,6 +210,7 @@ Sometimes. If you've optimised images and the site is still slow, the template o
 
 === wedding-inquiry-form
 title: The Perfect Wedding Inquiry Form: Questions That Qualify Couples
+seo: Wedding Inquiry Form: Questions That Qualify Couples
 desc: What to ask on a wedding photography or videography inquiry form to get more, better enquiries, with a ready-to-use field list and follow-up tips.
 cat: photographers
 kw: wedding inquiry form, photography contact form, wedding photographer enquiry form, contact form questions photographers
@@ -310,6 +311,7 @@ Offer both. Forms capture structured information; some couples simply prefer to 
 
 === wedding-photographer-website-examples
 title: Wedding Photographer Website Examples (and What Makes Them Work)
+seo: Wedding Photographer Website Examples That Work
 desc: Six wedding photography and videography websites we built, from Chicago to Christchurch, with a breakdown of what each one does well.
 cat: photographers
 kw: wedding photographer website examples, best wedding photography websites, wedding videographer website examples, photography website inspiration

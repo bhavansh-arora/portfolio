@@ -1,6 +1,6 @@
 === video-production-company-website
 title: Video Production Company Website: How to Turn Your Reel into Enquiries
-seo: Video Production Company Website Design: Turn Your Reel into Enquiries
+seo: Video Production Company Website Design That Sells
 desc: How to build a video production or media company website that loads fast, shows the right films to the right buyers and brings in enquiries you can quote.
 cat: photographers
 kw: video production company website, video production website design, media company website, videographer website
@@ -203,8 +203,8 @@ Short enough to read in a minute: the client's situation, what you did, and one 
 
 === coaching-website-cost
 title: How Much Does a Coaching Website Cost in 2026?
-seo: Coaching Website Cost in 2026: DIY, Kajabi, Freelancer or Custom?
-desc: What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked discovery calls.
+seo: Coaching Website Cost in 2026: DIY, Kajabi or Custom?
+desc: What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked calls.
 cat: coaches
 kw: coaching website cost, life coach website cost, how much does a coaching website cost, coach website price
 takeaways: A coaching website can cost nothing but your time or several thousand dollars, depending on who builds it | Kajabi and similar platforms bundle courses and email, but you pay every month and the site can feel templated | What matters is how many discovery calls the site books, not the number of pages | Code Bunny coaching websites start from $699, including a year of hosting and maintenance
@@ -311,7 +311,7 @@ Not at the start. A blog helps when you can publish useful posts regularly. Unti
 
 === custom-software-vs-off-the-shelf
 title: Custom Software vs Off-the-Shelf Tools: When Should a Small Business Build Its Own?
-seo: Custom Software vs Off-the-Shelf for Small Business: When to Build Your Own
+seo: Custom Software vs Off-the-Shelf for Small Business
 desc: When off-the-shelf tools are enough, when custom software or automation pays for itself, and how to scope a small first build without overspending.
 cat: tech
 kw: custom software for small business, custom software vs off the shelf, business automation development, small business software development

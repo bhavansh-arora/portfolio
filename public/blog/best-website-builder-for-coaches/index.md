@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/best-website-builder-for-coaches/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Websites for Coaches · 3 min read
 
-> The best website builder for coaches depends on whether you sell courses or one-to-one coaching. Kajabi vs Squarespace vs WordPress vs custom, compared honestly.
+> The best website builder for coaches depends on whether you sell courses or one-to-one coaching. Kajabi, Squarespace, WordPress and custom, compared.
 
 ## Key takeaways
 - Kajabi suits coaches selling courses, memberships and programmes; Squarespace suits coaches who mainly book calls

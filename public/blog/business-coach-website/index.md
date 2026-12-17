@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/business-coach-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Websites for Coaches · 3 min read
 
-> How to build a business coach website that wins business owners and leaders: a clear offer, proof of results, programme pages and booking that suits busy clients.
+> How to build a business coach website that wins owners and leaders: a clear offer, proof of results, programme pages and booking that suits busy clients.
 
 ## Key takeaways
 - Business owners hire coaches for results, so lead with the problem you solve and the outcome

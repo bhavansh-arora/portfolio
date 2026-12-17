@@ -363,7 +363,7 @@
   if (fx) {
     // split-line heading reveals
     if (Split) {
-      $$(".h2, .phero .h1, .cta .h1, .chat-quote").forEach(function (el) {
+      $$(".h2, .phero .h1:not(.h1-kw), .phero .h1-kw .h1-t, .cta .h1, .chat-quote").forEach(function (el) {
         Split.create(el, {
           type: "lines", mask: "lines", linesClass: "ln", autoSplit: true,
           onSplit: function (self) {

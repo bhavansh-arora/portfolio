@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/best-website-builder-for-photographers/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Photographers & Filmmakers · 5 min read
 
-> The best website builder for photographers depends on what you shoot and how you book. An honest look at Showit, Pixieset, Squarespace, Wix, WordPress and custom.
+> The best website builder for photographers depends on what you shoot and how you book. Showit, Pixieset, Squarespace, Wix, WordPress and custom, compared.
 
 ## Key takeaways
 - There's no single best builder; the right one depends on whether you need galleries, design freedom or search traffic

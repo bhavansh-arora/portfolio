@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/interior-design-marketing/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
 
-> Interior design marketing ideas that bring in the right clients: your portfolio website, local SEO, Instagram and Pinterest, referrals, partnerships, press and a simple plan to put them in order.
+> Interior design marketing ideas that bring the right clients: your portfolio site, local SEO, Instagram and Pinterest, referrals, partners and press.
 
 ## Key takeaways
 - Interior design is sold on taste, so your portfolio is your strongest marketing

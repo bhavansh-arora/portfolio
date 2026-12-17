@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/mortgage-marketing-ideas/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
 
-> Practical mortgage marketing ideas for brokers and loan officers: your website, local SEO, reviews, referral partners, content, email and ads, with a simple plan to put them in order.
+> Mortgage marketing ideas for brokers and loan officers: your website, local SEO, reviews, referral partners, content, email and ads, with a simple plan.
 
 ## Key takeaways
 - Most mortgage business still comes from trust: reviews, referrals and past clients

@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/solar-lead-generation/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Solar & Energy · 6 min read
 
-> Fifteen proven ways for solar installers to get leads online, free and paid, without door knocking or buying shared leads, plus how to win commercial solar leads.
+> Fifteen proven ways for solar installers to get leads online, free and paid, without door knocking or buying shared leads, including commercial leads.
 
 ## Key takeaways
 - Leads you generate yourself convert far better than bought, shared leads

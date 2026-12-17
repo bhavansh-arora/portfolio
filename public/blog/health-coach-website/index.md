@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/health-coach-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Websites for Coaches · 3 min read
 
-> What a health coach website needs: a clear niche, programmes explained, credentials and careful wording, booking and intake, and pages that help health and nutrition coaches rank.
+> What a health coach website needs: a clear niche, programmes explained, credentials, careful wording, booking and pages that help nutrition coaches rank.
 
 ## Key takeaways
 - Say exactly who you help and with what, such as energy, gut health or weight after 40

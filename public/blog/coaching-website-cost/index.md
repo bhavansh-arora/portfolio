@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/coaching-website-cost/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Websites for Coaches · 4 min read
 
-> What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked discovery calls.
+> What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked calls.
 
 ## Key takeaways
 - A coaching website can cost nothing but your time or several thousand dollars, depending on who builds it

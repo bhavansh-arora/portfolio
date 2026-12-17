@@ -1,6 +1,6 @@
 === solar-company-website-cost
 title: How Much Does a Solar Company Website Cost in 2026?
-seo: Solar Company Website Cost in 2026: Real Prices and What You Get
+seo: Solar Company Website Cost in 2026: Real Prices
 desc: What a solar installer website costs in 2026, from templates to agencies, what drives the price, and how to judge it against what you pay for leads.
 cat: solar
 kw: solar company website cost, solar website design cost, solar installer website price, how much does a solar website cost
@@ -261,7 +261,7 @@ It depends on your average job value and margin, so work it out backwards. Decid
 
 === best-website-platform-solar-installers
 title: Best Website Platform for Solar Installers: WordPress, Wix, Squarespace or Custom?
-seo: Best Website Builder for Solar Companies: WordPress vs Wix vs Squarespace vs Custom
+seo: Best Website Builder for Solar Companies (2026)
 desc: Which platform should a solar installer build on? We compare WordPress, Wix, Squarespace and custom code on quote forms, calculators, local SEO, speed and cost.
 cat: solar
 kw: best website builder for solar companies, solar website platform, wordpress for solar companies, wix vs wordpress solar

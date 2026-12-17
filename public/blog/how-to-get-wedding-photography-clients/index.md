@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/how-to-get-wedding-photography-clients/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Photographers & Filmmakers · 4 min read
 
-> How to get more wedding photography clients and bookings: rank on Google, work with venues and planners, follow up faster and turn your website into an enquiry machine.
+> How to get more wedding photography clients: rank on Google, work with venues and planners, follow up faster and turn your website into an enquiry machine.
 
 ## Key takeaways
 - Most couples find photographers through search, venues, planners and referrals, not only Instagram

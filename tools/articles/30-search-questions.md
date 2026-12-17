@@ -114,7 +114,7 @@ Not by itself. Most builders can be indexed fine once the settings are right. A 
 
 === photography-website-cost
 title: How Much Does a Photography Website Cost in 2026?
-seo: Photography Website Cost in 2026: DIY, Pixieset, Showit or Custom?
+seo: Photography Website Cost in 2026: DIY, Showit or Custom?
 desc: What a photography website costs in 2026, from DIY builders and photographer platforms to freelancers and custom studios, and what's worth paying for.
 cat: photographers
 kw: how much does a photography website cost, photography website cost, wedding photography website cost, photographer website price, cost of a photography website

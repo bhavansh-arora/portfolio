@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/solar-crm-software/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Solar & Energy · 3 min read
 
-> What a solar installer needs from a CRM: lead sources, follow-up, surveys, proposals, installs and aftercare. When an off-the-shelf solar CRM fits and when a custom one pays off.
+> What a solar installer needs from a CRM, from lead sources and follow-up to proposals and installs, and when an off-the-shelf or custom CRM pays off.
 
 ## Key takeaways
 - A solar CRM should follow a job from first enquiry to switch-on and aftercare, not just store contacts

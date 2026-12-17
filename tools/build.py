@@ -88,10 +88,10 @@ def org_graph():
             "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png", "width": 512, "height": 512},
             "image": BASE + "/assets/img/og/og-default.jpg",
             "email": SITE["email"],
-            "sameAs": [SITE["linkedin"], SITE["instagram"], SITE["youtube"]],
+            "sameAs": [SITE["linkedin"], SITE["instagram"], SITE["youtube"], SITE["x"]],
             "description": "Code Bunny is a web design and development studio building fast, SEO-ready websites, mobile apps and custom software for small businesses worldwide.",
             "slogan": "Websites that win you clients.",
-            "founder": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Founder & Lead Developer"},
+            "founder": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Founder & Lead Developer", "sameAs": [SITE["x"]]},
             "areaServed": [{"@type": "Country", "name": c} for c in SITE["countries"]],
             "knowsAbout": ["Web design", "Web development", "Search engine optimization", "Mobile app development", "E-commerce", "AI chatbots", "React", "Next.js", "Node.js"],
             "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": SITE["email"], "telephone": "+" + SITE["whatsapp"], "availableLanguage": ["English", "Hindi"]}],
@@ -130,7 +130,7 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
                 'var m=document.querySelector(\'meta[name="theme-color"]\');if(m)m.content=L?"#ffffff":"#14100d"}catch(e){}})(document.documentElement)</script>')
     boot = ('<script>(function(h){h.className=h.className.replace("no-js","js");try{var rm=matchMedia("(prefers-reduced-motion: reduce)").matches,ss=sessionStorage,pt=ss.getItem("cbpt");'
             'if(pt!==null){ss.removeItem("cbpt");if(!rm){h.classList.add("pt-in");h.setAttribute("data-pt",pt);h.style.setProperty("--ptl",\'"\'+pt.replace(/["\\\\]/g,"")+\'"\')}}'
-            'else{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(!rm&&!(n&&n.type==="back_forward")&&(' + home + '||!ss.getItem("cbv")))h.classList.add("is-loading","ld")}'
+            'else{var n=performance.getEntriesByType&&performance.getEntriesByType("navigation")[0];if(!rm&&!(n&&n.type==="back_forward")&&(' + home + '||!ss.getItem("cbv"))&&matchMedia("(min-width: 768px)").matches)h.classList.add("is-loading","ld")}'
             '}catch(e){}})(document.documentElement)</script>')
     return f"""<!doctype html>
 <html lang="en" class="no-js" data-theme="{SITE.get('theme', 'heritage')}" style="background:#0b0a09">
@@ -139,13 +139,16 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <meta name="theme-color" content="{THEME_COLOR}">
 {theme_js}
 {boot}
-<!-- Google tag (gtag.js) -->
-<script async src="https://www.googletagmanager.com/gtag/js?id={GA_ID}"></script>
+<!-- Google tag (gtag.js), fetched after the page has loaded so it doesn't slow the first paint.
+     Events sent before then wait in dataLayer and are delivered when it arrives. -->
 <script>
   window.dataLayer = window.dataLayer || [];
   function gtag(){{dataLayer.push(arguments);}}
   gtag('js', new Date());
   gtag('config', '{GA_ID}');
+  (function(w,d){{function go(){{var s=d.createElement("script");s.async=true;s.src="https://www.googletagmanager.com/gtag/js?id={GA_ID}";d.head.appendChild(s)}}
+  function later(){{setTimeout(function(){{w.requestIdleCallback?requestIdleCallback(go,{{timeout:2500}}):go()}},800)}}
+  if(d.readyState==="complete")later();else w.addEventListener("load",later)}})(window,document);
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>{esc(full_title)}</title>
@@ -182,7 +185,6 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <link rel="preload" href="/assets/fonts/instrument-serif-italic.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="/assets/fonts/geist-latin.woff2" as="font" type="font/woff2" crossorigin>
 {pre}
-<link rel="preload" href="/assets/js/vendor/gsap.min.js" as="script">
 <link rel="stylesheet" href="/assets/css/site.css?v={VERSION}">
 <link rel="alternate" type="application/rss+xml" title="Code Bunny Blog" href="{BASE}/blog/feed.xml">
 {extra_meta}
@@ -246,6 +248,7 @@ def footer():
         <li><a href="{SITE['linkedin']}" target="_blank" rel="noopener me">LinkedIn</a></li>
         <li><a href="{SITE['instagram']}" target="_blank" rel="noopener me">Instagram</a></li>
         <li><a href="{SITE['youtube']}" target="_blank" rel="noopener me">YouTube</a></li>
+        <li><a href="{SITE['x']}" target="_blank" rel="noopener me">X (Twitter)</a></li>
       </ul></div>
     </div>
     <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join(f"<i>{c}</i>" for c in "CodeBunny")}</span></div>
@@ -353,11 +356,22 @@ def cta_block(title="Want to see your new website <em>before you pay?</em>", lea
 </section>"""
 
 
-def phero(trail, eyebrow, h1, lead, actions="", art=""):
+class KW(str):
+    """An eyebrow written as a keyword phrase; phero() puts it inside the H1."""
+
+
+SVC_KW = {"website-design": "Website design &amp; development services", "seo": "SEO services for small businesses",
+          "website-redesign": "Website redesign services", "ecommerce": "E-commerce &amp; booking website development",
+          "mobile-app-development": "Mobile app development services", "software-development": "Custom software &amp; AI automation services"}
+
+
+def phero(trail, eyebrow, h1, lead, actions="", art="", kw=False):
+    """kw=True puts the eyebrow (written as a keyword phrase) inside the H1, so the H1 says what the
+    page is about while the big slogan looks exactly as before."""
+    kw = kw or isinstance(eyebrow, KW)
     cr = "".join(f'<li><a href="{u}">{esc(n)}</a></li>' if i < len(trail) - 1 else f'<li aria-current="page">{esc(n)}</li>' for i, (n, u) in enumerate(trail))
     copy = f"""<nav aria-label="Breadcrumb"><ol class="crumbs">{cr}</ol></nav>
-    <span class="eyebrow fade-up">{eyebrow}</span>
-    <h1 class="h1" style="margin-top:24px">{h1}</h1>
+    {f'<h1 class="h1 h1-kw"><span class="eyebrow fade-up">{eyebrow}</span><span class="h1-t">{h1}</span></h1>' if kw else f'<span class="eyebrow fade-up">{eyebrow}</span>{chr(10)}    <h1 class="h1" style="margin-top:24px">{h1}</h1>'}
     <p class="lead fade-up d2">{lead}</p>
     {f'<div class="hero-actions fade-up d3">{actions}</div>' if actions else ''}"""
     if art:
@@ -385,7 +399,7 @@ def ph_deck(frames, chips, live=True):
         alt = fr_[2] if len(fr_) > 2 else f"Screenshot of {dom}"
         badge = '<span class="ph-live"><i></i>Live</span>' if live and i == len(frames[:3]) - 1 else ""
         fr += (f'<figure class="ph-f ph-f{i + 1}"><div class="ph-bar"><i></i><i></i><i></i><span>{esc(dom)}</span></div>'
-               f'<img src="{src}" width="640" height="400" alt="{esc(alt)}" loading="{"eager" if i == 2 else "lazy"}" decoding="async">{badge}</figure>')
+               f'<img src="{src}" width="640" height="400" alt="{esc(alt)}" {'fetchpriority="high"' if i == 0 else 'loading="eager" decoding="async"' if i == 2 else 'loading="lazy" decoding="async"'}>{badge}</figure>')
     ch = "".join(f'<div class="ph-chip ph-c{i + 1}"><span class="ic">{icon(a)}</span><span><b>{b}</b>{t}</span></div>' for i, (a, b, t) in enumerate(chips[:3]))
     return f"""<div class="ph-art" aria-hidden="true">
       <svg class="ph-rings" viewBox="0 0 600 600"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="210"/><circle cx="300" cy="300" r="130"/><circle class="ph-orbit" cx="300" cy="300" r="290"/></svg>
@@ -667,8 +681,7 @@ def build_home():
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap hero-copy">
-    <span class="eyebrow fade-up">Code Bunny · Web design &amp; development studio</span>
-    <h1 class="h1" id="hero-h"><span class="line"><span>Websites that</span></span><span class="line"><span>win you <em>clients.</em></span></span></h1>
+    <h1 class="h1 h1-kw" id="hero-h"><span class="eyebrow fade-up">Web design for coaches, photographers &amp; solar companies</span><span class="line"><span>Websites that</span></span><span class="line"><span>win you <em>clients.</em></span></span></h1>
     <p class="hero-aside fade-up" aria-hidden="true"><svg viewBox="0 0 64 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="--len:90"><path d="M2 4c14 2 30 10 40 20M42 24l-2-10M42 24l-10-1"/></svg><span>and a lot of compliments</span><svg class="scribble" viewBox="0 0 200 14" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="--len:240"><path d="M2 9c40-6 80-7 120-4 25 2 50 3 76-1"/></svg></p>
     <div class="hero-visual" aria-hidden="true">
       <svg class="hv-rings" viewBox="0 0 600 600"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="230"/><circle cx="300" cy="300" r="170"/><circle cx="300" cy="300" r="110" class="d"/></svg>
@@ -766,7 +779,7 @@ def build_home():
 {faq_block(HOME_FAQ)}
 {cta_block(btn="Get my free homepage preview")}
 """
-    page("/", body, title="Code Bunny | Web Design Studio for Coaches, Photographers & Solar",
+    page("/", body, title="Code Bunny | Web Design for Coaches, Photographers & Solar",
          desc=f"Code Bunny designs fast, SEO-ready websites for coaches, photographers, solar and local businesses. {len(CLIENT_SITES)} live sites in {len(SITE['countries'])} countries. Free preview.",
          schema=[faq_schema(HOME_FAQ)], active="/", preload_img=None)
 
@@ -780,10 +793,10 @@ def build_work():
     # CreativeWork, not Product: these sell by enquiry with no listed price, and Google rejects a Product
     # without offers/review/aggregateRating ("Product snippets" error in Search Console).
     items = [{"@type": "ListItem", "position": i + 1, "item": {"@type": "CreativeWork", "name": p["name"], "url": p["url"], "description": p["blurb"], "image": f"{BASE}/assets/img/work/{p['slug']}-1200.webp", "creator": {"@id": ORG_ID}, "genre": CATS[p["cat"]]}} for i, p in enumerate(order)]
-    body = phero([("Home", "/"), ("Work", "/work/")], "Portfolio", f"{len(PROJECTS)} websites. <em>All live.</em>",
+    body = phero([("Home", "/"), ("Work", "/work/")], "Web design portfolio", f"{len(PROJECTS)} websites. <em>All live.</em>",
                  "Coaching brands, wedding filmmakers, solar installers, clinics, schools and SaaS products in the US, Canada, the UK, Ireland, Australia, New Zealand and India. Filter by industry and click through to explore each one.",
                  art=deck_work([P["aristafilms"], P["ecohorizon"], P["dan-reynolds-photography"]],
-                               [("globe", f"{len(SITE['countries'])} countries", "clients worldwide"), ("check", f"{len(PROJECTS)} live sites", "click any to explore"), ("spark", "Hand-built", "no page builders")])) + f"""
+                               [("globe", f"{len(SITE['countries'])} countries", "clients worldwide"), ("check", f"{len(PROJECTS)} live sites", "click any to explore"), ("spark", "Hand-built", "no page builders")]), kw=True) + f"""
 <section class="section" style="padding-top:0">
   <div class="wrap">
     <div class="filters" role="group" aria-label="Filter projects by industry">{chips}</div>
@@ -798,7 +811,7 @@ def build_work():
 
 def build_services():
     cards = "".join(f'<a class="card rv rv-d{i%3}" href="/services/{s["slug"]}/"><span class="ic">{icon(s["icon"])}</span><h3>{s["name"]}</h3><p>{s["card"]}</p><span class="link-arrow" style="margin-top:auto;align-self:flex-start">Learn more</span></a>' for i, s in enumerate(SERVICES))
-    body = phero([("Home", "/"), ("Services", "/services/")], "Services", "Design, build, rank. <em>Repeat.</em>",
+    body = phero([("Home", "/"), ("Services", "/services/")], KW("Web design, SEO &amp; app development services"), "Design, build, rank. <em>Repeat.</em>",
                  "Six things we do exceptionally well, all aimed at the same goal: a website that brings you more customers.",
                  f'<a class="btn" href="/free-website-preview/">Get my free homepage preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>',
                  art=deck_work([P["custombotify"], P["highfifteen"], P["thrill-lands"]],
@@ -819,7 +832,7 @@ def build_services():
         others = "".join(f'<a class="svc rv" href="/services/{o["slug"]}/"><span class="num">→</span><h3>{o["name"]}</h3><p>{o["card"]}</p><span class="go">{icon("arrow")}</span></a>' for o in SERVICES if o is not s)
         pool = [p for p in PROJECTS if p["cat"] in s["cats"]]
         deck = sorted(pool, key=lambda p: not p["featured"])[:3]
-        body = phero(trail, s["name"], s["h1"], s["intro"], f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>',
+        body = phero(trail, KW(SVC_KW.get(s["slug"], s["name"])), s["h1"], s["intro"], f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Request a quote</a>',
                      art=deck_work(deck, [(s["icon"], esc(s["short"]), "built to bring in customers"), ("check", f"{len(pool)} live examples", "in the portfolio"), ("shield", "You own it", "full source code")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What's included</span><h2 class="h2" style="margin-top:22px">Everything you need. <em>Nothing you don't.</em></h2></div>
@@ -849,7 +862,7 @@ def build_industries():
   <div class="sec-head"><div class="rv"><span class="eyebrow">More industries</span><h2 class="h2">We also design for <em>these businesses.</em></h2></div></div>
   <ul class="guide-list rv">{more}</ul>
 </div></section>""" if more else ""
-    body = phero([("Home", "/"), ("Industries", "/industries/")], "Industries", "Specialists, <em>not generalists.</em>",
+    body = phero([("Home", "/"), ("Industries", "/industries/")], KW("Website design by industry"), "Specialists, <em>not generalists.</em>",
                  "We've built dozens of sites in a few industries, so we already know what your customers need to see before they book.",
                  art=deck_work([P["ecohorizon"], P["aristafilms"], next(p for p in PROJECTS if p["cat"] == "coaching")],
                                [("chat", "Coaches", "consultants and experts"), ("spark", "Photographers", "and wedding filmmakers"), ("zap", "Solar & local", "service businesses")])) + f"""
@@ -889,7 +902,7 @@ def build_industries():
   <div class="sec-head"><div class="rv"><span class="eyebrow">Our work</span><h2 class="h2">Sites from <em>related industries.</em></h2></div><p class="lead rv rv-d1">{esc(ind.get('near_lead') or '')}</p></div>
   <div class="grid-work">{near_cards}</div>
 </div></section>""" if near else ""
-        body = phero(trail, f"Website design for {ind['name'].lower()}", ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
+        body = phero(trail, KW(f"Website design for {ind['name'].lower()}"), ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
                      art=deck_work(deck, [chip1, ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What your site needs</span><h2 class="h2" style="margin-top:22px">Built around how <em>your customers</em> decide.</h2>
@@ -926,7 +939,7 @@ def build_templates():
     faqs = [("What's included when I buy a site?", "Every sale includes the full source code, design assets and the domain or subdomain where noted, plus a walkthrough of the codebase and an agreed handoff window for questions."),
             ("Can I customise a site after I buy it?", "Absolutely. You get the full source code, so you can re-brand, extend or restyle it however you like. We're happy to do the customisation for you too."),
             ("Can more than one person buy the same template?", "No. Each listed site is a unique asset and sells to one buyer only. The first serious offer wins.")]
-    body = phero([("Home", "/"), ("Templates", "/templates/")], "Marketplace", "Skip the build. <em>Own it today.</em>",
+    body = phero([("Home", "/"), ("Templates", "/templates/")], KW("Ready-made website templates for sale"), "Skip the build. <em>Own it today.</em>",
                  f"{len(TEMPLATES)} niche-ready websites designed and built by Code Bunny. Source code, design assets and domain transfer with every sale, and each one sells to a single owner.",
                  f'<a class="btn" href="#listings">Browse listings {ARROW}</a><a class="btn btn-ghost" href="/contact/?interest=build">Want one custom?</a>',
                  art=deck_work([P[t["slug"]] for t in TEMPLATES[:3]], [("shield", "One owner", "each site sells once"), ("check", "Source code", "and design assets"), ("zap", f"{len(TEMPLATES)} sites", "ready to launch")])) + f"""
@@ -954,7 +967,7 @@ def build_about():
               ("globe", "Any time zone", "Clients from Hawaii to New Zealand. We work around your day.")]
     vals = "".join(f'<div class="card rv rv-d{i%3}"><span class="ic">{icon(a)}</span><h3>{b}</h3><p>{c}</p></div>' for i, (a, b, c) in enumerate(values))
     stack = ["HTML / CSS / JavaScript", "React", "Next.js", "React Native", "Node.js", "Python", "Tailwind CSS", "OpenAI API", "Stripe", "PostgreSQL", "MongoDB", "Vercel", "Caddy / Nginx", "Google Search Console", "GA4", "Figma"]
-    body = phero([("Home", "/"), ("About", "/about/")], "About Code Bunny", "A small studio with a <em>big-agency</em> standard.",
+    body = phero([("Home", "/"), ("About", "/about/")], KW("About Code Bunny, a web design studio"), "A small studio with a <em>big-agency</em> standard.",
                  f"Code Bunny is a founder-led web design and development studio. For {SITE['years']} years we've designed, built and shipped websites, apps and software for founders and small businesses around the world.",
                  art=deck_work([P["launchmint"], P["thrill-lands"], P["custombotify"]], [("zap", f"{SITE['years']} years", "designing and shipping"), ("check", f"{SITE['projects_delivered']}+ projects", "delivered"), ("globe", f"{len(SITE['countries'])} countries", "and every time zone")])) + f"""
 <section class="section" style="padding-top:0"><div class="wrap founder">
@@ -991,7 +1004,7 @@ def build_contact():
     faqs = [("What happens after I send the form?", "We read every message personally and reply, usually within one business day. For free previews, we may ask a couple of quick questions, then get designing."),
             ("Do I need to have content and photos ready?", "No. Send what you have. We can work from your current site, social profiles or a short call, and suggest imagery where needed."),
             ("Can I buy one of your ready-made sites?", "Yes. Choose “Start a project” and mention which template, or browse the <a href=\"/templates/\">templates page</a>.")]
-    body = phero([("Home", "/"), ("Contact", "/contact/")], "Contact", "Let's build something <em>worth showing off.</em>",
+    body = phero([("Home", "/"), ("Contact", "/contact/")], KW("Contact Code Bunny web design"), "Let's build something <em>worth showing off.</em>",
                  "Request your free website preview, ask for a quote, or just say hello. You'll hear back from the founder himself.",
                  art=contact_art()) + f"""
 <section class="section" style="padding-top:0"><div class="wrap form-shell">{preview_form()}{preview_aside()}</div></section>
@@ -1013,8 +1026,7 @@ def build_preview():
   <div class="wrap preview-grid">
     <div>
       <nav aria-label="Breadcrumb"><ol class="crumbs"><li><a href="/">Home</a></li><li aria-current="page">Free website preview</li></ol></nav>
-      <span class="eyebrow fade-up">Free website preview</span>
-      <h1 class="h1" id="pv-h1" style="margin-top:24px;font-size:clamp(2.8rem,6.4vw,6rem)">See your new website <em>before you pay.</em></h1>
+      <h1 class="h1 h1-kw" id="pv-h1" style="font-size:clamp(2.8rem,6.4vw,6rem)"><span class="eyebrow fade-up">Free website design preview</span><span class="h1-t">See your new website <em>before you pay.</em></span></h1>
       <p class="lead fade-up d2" style="margin-top:28px">We'll design a custom homepage for your business and put it on a live link, free, {SITE['preview_turnaround']}. Love it, and we'll build the rest. Don't, and you walk away. No card, no contract.</p>
       <div class="hero-actions fade-up d3"><a class="btn" href="#form">Claim my free preview {ARROW}</a><a class="btn btn-ghost" href="/work/">See examples</a></div>
     </div>

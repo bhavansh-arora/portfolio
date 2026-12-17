@@ -1,7 +1,7 @@
 === best-website-builder-for-photographers
 title: Best Website Builder for Photographers: Showit, Pixieset, Squarespace, Wix or Custom?
-seo: Best Website Builder for Photographers in 2026 (Honest Comparison)
-desc: The best website builder for photographers depends on what you shoot and how you book. An honest look at Showit, Pixieset, Squarespace, Wix, WordPress and custom.
+seo: Best Website Builder for Photographers in 2026
+desc: The best website builder for photographers depends on what you shoot and how you book. Showit, Pixieset, Squarespace, Wix, WordPress and custom, compared.
 cat: photographers
 kw: best website builder for photographers, website builder for photographers, best website builders for photographers, what is the best website builder for photographers, best free website builder for photographers, photography website builder, squarespace for photographers, showit vs custom website, squarespace vs custom website for photographers, custom website for photographers
 takeaways: There's no single best builder; the right one depends on whether you need galleries, design freedom or search traffic | Pixieset suits photographers who want site and client galleries in one place | Showit gives the most design freedom without code; Squarespace is the easiest all-rounder | A custom site makes sense once speed, local SEO and standing out start costing you bookings
@@ -108,8 +108,8 @@ Yes, if the move is planned: keep your best pages, match the web addresses where
 
 === how-to-get-wedding-photography-clients
 title: How to Get More Wedding Photography Clients (Without Living on Instagram)
-seo: How to Get More Wedding Photography Clients: 12 Ways That Work
-desc: How to get more wedding photography clients and bookings: rank on Google, work with venues and planners, follow up faster and turn your website into an enquiry machine.
+seo: How to Get More Wedding Photography Clients: 12 Ways
+desc: How to get more wedding photography clients: rank on Google, work with venues and planners, follow up faster and turn your website into an enquiry machine.
 cat: photographers
 kw: how to get more wedding photography clients, how to get wedding photography clients, how to get more wedding photography bookings, how to book more weddings, wedding photography marketing, how to get clients for wedding photography
 takeaways: Most couples find photographers through search, venues, planners and referrals, not only Instagram | Pages for your city and the venues you shoot at bring in couples who are already planning | Replying fast with a clear next step books more weddings than a perfect portfolio | Your website should make the enquiry form the easiest thing on the page
@@ -193,8 +193,8 @@ Not always. Start by fixing speed, the enquiry form and your city page. If your 
 
 === best-website-builder-for-coaches
 title: Best Website Builder for Coaches: Kajabi vs Squarespace vs Custom
-seo: Best Website Builder for Life Coaches: Kajabi vs Squarespace vs Custom (2026)
-desc: The best website builder for coaches depends on whether you sell courses or one-to-one coaching. Kajabi vs Squarespace vs WordPress vs custom, compared honestly.
+seo: Best Website Builder for Coaches (2026 Comparison)
+desc: The best website builder for coaches depends on whether you sell courses or one-to-one coaching. Kajabi, Squarespace, WordPress and custom, compared.
 cat: coaches
 kw: best website builder for coaches, best website builder for life coaches, best website builder for coaching business, kajabi vs squarespace, squarespace vs kajabi, website builder for coaches, best website platform for coaches
 takeaways: Kajabi suits coaches selling courses, memberships and programmes; Squarespace suits coaches who mainly book calls | WordPress gives control but asks for upkeep | A custom site makes sense when you want to rank on Google and look different from other coaches | You can mix: a custom site for marketing, Kajabi for the course
@@ -266,8 +266,8 @@ Yes. With planned redirects you keep what you've built in Google. See [redesigni
 
 === business-coach-website
 title: Business Coach Website: What to Include to Win Business Clients
-seo: Business Coach Website Design: Pages, Examples and What Wins Clients
-desc: How to build a business coach website that wins business owners and leaders: a clear offer, proof of results, programme pages and booking that suits busy clients.
+seo: Business Coach Website Design: Pages That Win Clients
+desc: How to build a business coach website that wins owners and leaders: a clear offer, proof of results, programme pages and booking that suits busy clients.
 cat: coaches
 kw: business coach website, business coaching website, business coaching website design, coaching business website builder, business coach website design, small business coach website
 takeaways: Business owners hire coaches for results, so lead with the problem you solve and the outcome | Case studies and named methods beat long lists of credentials | Packages or programme pages help clients understand what they're buying | Make booking easy for busy people, with a short call and a clear agenda
@@ -329,8 +329,8 @@ Not on day one. A few useful articles that answer the questions your clients ask
 
 === health-coach-website
 title: Health Coach Website Guide: What Health and Nutrition Coaches Need
-seo: Health Coach Website: Design, Pages and Examples for Health & Nutrition Coaches
-desc: What a health coach website needs: a clear niche, programmes explained, credentials and careful wording, booking and intake, and pages that help health and nutrition coaches rank.
+seo: Health Coach Website: Design, Pages and Examples
+desc: What a health coach website needs: a clear niche, programmes explained, credentials, careful wording, booking and pages that help nutrition coaches rank.
 cat: coaches
 kw: health coach website, health coach websites, health coaching website, nutrition coach website, nutrition coach websites, health coach website design, best health coach websites, health coach website designer
 takeaways: Say exactly who you help and with what, such as energy, gut health or weight after 40 | Explain your programme and what a client does each week | Show your training and keep claims within what you're qualified to say | Make the first step a short call or intake form, not a long questionnaire
@@ -398,8 +398,8 @@ See our guide to [coaching website costs](/blog/coaching-website-cost/). With Co
 
 === how-to-get-interior-design-clients
 title: How to Get Interior Design Clients (Including Your First and High-End Ones)
-seo: How to Get Clients as an Interior Designer: First Clients to High-End Projects
-desc: How to get interior design clients: landing your first project, building a steady flow from referrals and Google, and attracting high-end clients with the right portfolio.
+seo: How to Get Clients as an Interior Designer
+desc: How to get interior design clients: landing your first project, a steady flow from referrals and Google, and winning high-end work with the right portfolio.
 cat: local
 kw: how to get clients as an interior designer, how to get interior design clients, how to get your first interior design client, how to get high end interior design clients, how to get more interior design clients, how to get more business in interior design
 takeaways: Your first clients usually come from people who already know you, so show finished work and ask for introductions | A website with project pages and a qualifying form turns interest into the right enquiries | High-end clients look for a clear process, considered presentation and proof from similar projects | Builders, architects and estate agents are steady sources of referrals
@@ -459,8 +459,8 @@ Many show a starting fee, a minimum project size or how they charge. It helps th
 
 === best-website-builder-for-interior-designers
 title: Best Website Builder for Interior Designers: Squarespace, Showit, Wix, WordPress or Custom?
-seo: Best Website Builder for Interior Designers (2026 Comparison)
-desc: The best website builder for interior designers depends on your portfolio and how you win clients. Squarespace, Showit, Wix, WordPress and custom, compared honestly.
+seo: Best Website Builder for Interior Designers (2026)
+desc: The best website builder for interior designers depends on your portfolio and how you win clients. Squarespace, Showit, Wix, WordPress and custom, compared.
 cat: local
 kw: best website builder for interior designers, best website builder for interior design, website builder for interior designers, website for interior designers, website for interior design, is wordpress good for interior designers
 takeaways: Squarespace is the easiest way for an interior designer to get a clean portfolio online | Showit gives more design freedom; WordPress gives full control and strong blogging | A custom site makes sense when you want to rank locally and look as considered as your work | Whatever you use, project pages and an enquiry form that filters matter more than the platform
@@ -515,7 +515,7 @@ With project pages that show their thinking, local pages for their area and a fo
 
 === why-is-my-website-not-getting-traffic
 title: Why Is My Website Not Getting Traffic? 10 Reasons and Fixes
-seo: Why Is My Website Not Getting Traffic? 10 Common Reasons (and How to Fix Them)
+seo: Why Is My Website Not Getting Traffic? 10 Fixes
 desc: Why your website isn't getting traffic, from indexing problems and no target keywords to slow pages and no links, and the practical fixes for each one.
 cat: seo
 kw: why is my website not getting traffic, website not getting traffic, why is my website getting zero traffic, why is my website getting no traffic, how to get traffic to my website, website traffic dropped

@@ -182,6 +182,7 @@ Everywhere they're relevant: the homepage, each service page and near every call
 
 === how-to-choose-a-web-designer
 title: How to Choose a Web Designer: 15 Questions to Ask Before You Hire
+seo: How to Choose a Web Designer: 15 Questions to Ask
 desc: Fifteen questions to ask any web designer or agency before hiring, with the answers you want to hear and the red flags to walk away from.
 cat: strategy
 kw: how to choose a web designer, hire a web designer, web design agency questions, web designer red flags

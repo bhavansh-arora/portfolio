@@ -115,7 +115,7 @@ Usually three to five weeks, including the calculator and CRM integration.
 
 === solar-lead-generation
 title: Solar Lead Generation: 15 Ways to Get More Quote Requests
-desc: Fifteen proven ways for solar installers to get leads online, free and paid, without door knocking or buying shared leads, plus how to win commercial solar leads.
+desc: Fifteen proven ways for solar installers to get leads online, free and paid, without door knocking or buying shared leads, including commercial leads.
 cat: solar
 kw: solar lead generation, solar leads, how to get solar leads, how to get solar leads online, how to get solar leads without door knocking, how to get solar leads for free, commercial solar leads
 takeaways: Leads you generate yourself convert far better than bought, shared leads | Your website, Google Business Profile and reviews form the foundation | Calculators and incentive guides capture people still researching | Speed of follow-up often matters more than lead volume

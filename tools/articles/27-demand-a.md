@@ -91,8 +91,8 @@ Not always. Many installers handle referrals, partnerships and community marketi
 
 === coaching-website-design
 title: Coaching Website Design: Layouts, Templates and Examples That Book Calls
-seo: Coaching Website Design: Layout, Templates and Tips That Book Discovery Calls
-desc: How to design a coaching website that books discovery calls: the page layout, colours and fonts, photos, booking flow, and when a template is enough versus a custom design.
+seo: Coaching Website Design That Books Discovery Calls
+desc: How to design a coaching website that books discovery calls: page layout, colours and fonts, photos, booking flow, and when a template is enough.
 cat: coaches
 kw: coaching website design, life coaching website design, coaching website template, business coaching website design, coach website design
 takeaways: Good coaching website design leads visitors to one action: booking a discovery call | Put who you help and the result they want in the first screen, with your photo and a booking button | Templates are fine to start, but most coaches outgrow them when they need clear packages, SEO and their own booking flow | Design for phones first, because most visitors will see your site on one
@@ -186,8 +186,8 @@ Most start with five: home, about, work with me (packages), testimonials or resu
 
 === how-to-make-a-photography-website
 title: How to Make a Photography Website That Books Clients (Step by Step)
-seo: How to Make a Photography Website: Step-by-Step Guide for Photographers
-desc: How to make a photography website that books clients, for portrait, family, product and wedding photographers: platform, portfolio, pages, pricing, speed and SEO.
+seo: How to Make a Photography Website: Step by Step
+desc: How to make a photography website that books clients, for portrait, family, product and wedding photographers: platform, portfolio, pages, pricing and SEO.
 cat: photographers
 kw: how to make a photography website, how to create a photography website, make a photography website, photography website design, portrait photography website, family photography website, product photography website
 takeaways: Decide who you want to book before you design anything, because the portfolio follows from it | Show fewer, stronger photos, grouped by the type of work clients hire you for | Every page needs a clear way to enquire, and an enquiry form that asks the right questions | Fast loading and basic SEO decide whether anyone finds your work at all

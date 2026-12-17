@@ -1,6 +1,6 @@
 === wordpress-vs-custom-website
 title: WordPress vs a Custom Website: Which Is Right for Your Business?
-seo: WordPress vs Custom Website: An Honest Comparison for Small Businesses
+seo: WordPress vs Custom Website: An Honest Comparison
 desc: WordPress or a custom-built website? An honest comparison of cost, speed, security, editing and SEO, and how to decide which fits your business.
 cat: strategy
 kw: wordpress vs custom website, is wordpress good for small business, custom website development, wordpress alternatives
@@ -195,8 +195,8 @@ Yes. Every site we build ships with llms.txt, structured data and a sitemap, and
 
 === website-redesign-cost
 title: How Much Does a Website Redesign Cost in 2026?
-seo: Website Redesign Cost in 2026: Price Ranges and What Drives Them
-desc: What a website redesign really costs in 2026, what pushes the price up or down, and how to redesign without paying for things you don't need or losing your Google rankings.
+seo: Website Redesign Cost in 2026: Prices and What Drives Them
+desc: What a website redesign costs in 2026, what pushes the price up or down, and how to redesign without overpaying or losing your Google rankings.
 cat: strategy
 kw: website redesign cost, how much does a website redesign cost, redesign website price, website refresh cost
 date: 2026-12-22
@@ -280,8 +280,8 @@ Every three to five years is typical, sooner if your business, branding or techn
 
 === website-analytics-for-small-business
 title: Website Analytics for Small Businesses: What to Track (and What to Ignore)
-seo: Website Analytics for Small Business: The 7 Numbers That Matter
-desc: A plain-English guide to website analytics for small businesses: the handful of numbers worth tracking, how to measure enquiries, and which vanity metrics to ignore.
+seo: Website Analytics for Small Business: 7 Numbers to Track
+desc: A plain-English guide to website analytics for small businesses: the few numbers worth tracking, how to measure enquiries and which metrics to ignore.
 cat: seo
 kw: website analytics small business, what to track on website, google analytics 4 basics, website metrics, conversion tracking
 date: 2026-12-29
@@ -369,7 +369,7 @@ Yes. Every Code Bunny site launches with analytics and conversion tracking for f
 
 === how-to-respond-to-google-reviews
 title: How to Respond to Google Reviews (With Examples for Good and Bad Ones)
-seo: How to Respond to Google Reviews: Templates for Positive and Negative Reviews
+seo: How to Respond to Google Reviews (With Templates)
 desc: How to reply to Google reviews in a way that wins future customers, with examples for five-star, mixed and negative reviews, and what to do about fake ones.
 cat: local
 kw: how to respond to google reviews, reply to negative reviews, google review response examples, google business profile reviews
@@ -459,7 +459,7 @@ It can help with a first draft, but always personalise it. Readers can spot gene
 
 === case-study-page
 title: How to Write a Case Study Page That Wins Clients
-seo: How to Write a Website Case Study That Wins Clients (Template + Structure)
+seo: How to Write a Website Case Study That Wins Clients
 desc: A simple structure for case study pages that turn browsers into enquiries: the problem, the approach, the result, the proof, and how to get client permission.
 cat: design
 kw: case study page, how to write a case study, website case study template, portfolio case study, client success story
@@ -652,7 +652,7 @@ We build static sites with no database or admin login exposed, serve them over H
 
 === real-estate-agent-website
 title: Real Estate Agent Website Guide: Win Sellers, Not Just Browsers
-seo: Real Estate Agent Website: Pages, Features and SEO That Win Listings
+seo: Real Estate Agent Website: Pages and SEO That Win Listings
 desc: How to build a real estate agent website that wins seller appointments: valuation funnels, neighbourhood pages, listings, reviews and local SEO.
 cat: local
 kw: real estate agent website, realtor website, estate agent website design, real estate website features, realtor seo

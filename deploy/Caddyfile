@@ -7,6 +7,11 @@
 #
 # Deploy / update:  ./deploy/server-deploy.sh   (run on the server, see README)
 
+# Plain http:// on every address goes straight to https://web.codebunny.net (one hop, 301)
+http://web.codebunny.net, http://codebunny.net, http://www.codebunny.net, http://portfolio.codebunny.net {
+	redir https://web.codebunny.net{uri} permanent
+}
+
 # Every other address forwards to the one main address (better for SEO than duplicate copies)
 codebunny.net, www.codebunny.net, portfolio.codebunny.net {
 	redir https://web.codebunny.net{uri} permanent
@@ -41,6 +46,8 @@ web.codebunny.net {
 	header @md Cache-Control "public, max-age=3600"
 	@mdtype path *.md
 	header @mdtype Content-Type "text/markdown; charset=utf-8"
+	# Markdown copies of pages are for AI tools, not search results (the HTML page is the one to rank)
+	header @mdtype X-Robots-Tag "noindex"
 
 	header {
 		X-Content-Type-Options nosniff

@@ -514,6 +514,7 @@ Yes, especially for B2B. Mobile-first doesn't mean desktop-last; it means starti
 
 === website-accessibility-basics
 title: Web Accessibility Basics: Make Your Website Usable for Everyone
+seo: Web Accessibility Basics for Small Business Websites
 desc: A practical introduction to web accessibility for small businesses: why it matters, the most important fixes and how to test your site.
 cat: design
 kw: web accessibility basics, website accessibility checklist, wcag small business, accessible website design

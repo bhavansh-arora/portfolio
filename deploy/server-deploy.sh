@@ -90,6 +90,11 @@ else
   docker logs --tail 15 cb-leads 2>&1 | sed 's/^/   log: /'
 fi
 
+# Plain http:// check (read only): should answer 301 to https://web.codebunny.net/
+HTTP_RES=$(curl -s -o /dev/null -m 5 -w '%{http_code} %{redirect_url}' --resolve web.codebunny.net:80:127.0.0.1 http://web.codebunny.net/ 2>&1 || true)
+echo "http:// check on the server: ${HTTP_RES:-no answer}"
+echo "Caddy published ports: $(docker port "$CONTAINER" 2>/dev/null | tr '\n' ' ')"
+
 # Tell IndexNow engines (Bing, Yandex, Seznam, Naver) about every URL so new and changed pages get crawled fast.
 # Bing's index also feeds ChatGPT search, Copilot and DuckDuckGo. A failed ping never fails the deploy.
 KEY=$(cd "$SITE/tools" && python3 -c "from content import SITE;print(SITE['indexnow_key'])")

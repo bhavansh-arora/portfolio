@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/google-ads-for-solar-companies/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Solar & Energy · 4 min read
 
-> How solar installers can run Google Ads that bring real quote requests: which keywords to bid on, which to block, how to structure campaigns by town and what the landing page needs.
+> How solar installers can run Google Ads that bring real quote requests: keywords to bid on and block, campaigns by town and what the landing page needs.
 
 ## Key takeaways
 - Bid on buying searches like "solar installers near me", not research searches like "how do solar panels work"

@@ -1,7 +1,7 @@
 === google-ads-for-solar-companies
 title: Google Ads for Solar Companies: A Setup That Brings Real Quote Requests
-seo: Google Ads for Solar Companies: Campaign Setup, Keywords and Landing Pages
-desc: How solar installers can run Google Ads that bring real quote requests: which keywords to bid on, which to block, how to structure campaigns by town and what the landing page needs.
+seo: Google Ads for Solar Companies: Setup and Keywords
+desc: How solar installers can run Google Ads that bring real quote requests: keywords to bid on and block, campaigns by town and what the landing page needs.
 cat: solar
 kw: google ads for solar companies, solar google ads, solar leads google ads, ppc for solar installers, solar ppc
 takeaways: Bid on buying searches like "solar installers near me", not research searches like "how do solar panels work" | Block jobs, DIY and free-panel searches from day one with negative keywords | Send every ad to a page built for that ad, not your homepage | Judge campaigns on signed jobs per source, not on clicks or cost per lead
@@ -94,7 +94,7 @@ You'll see clicks on day one, but give it three to four weeks of weekly changes 
 
 === facebook-ads-for-solar-companies
 title: Facebook Ads for Solar Companies: How to Get Leads That Actually Pick Up the Phone
-seo: Facebook Ads for Solar Companies: Lead Generation That Converts
+seo: Facebook Ads for Solar Companies That Bring Leads
 desc: How solar installers can use Facebook and Instagram ads to get homeowners who answer the phone: offers, targeting, lead forms vs landing pages and follow-up.
 cat: solar
 kw: facebook ads for solar companies, solar facebook ads, solar lead generation facebook ads, instagram ads for solar
@@ -181,7 +181,7 @@ Google captures people who are ready now. Facebook creates new demand. Most inst
 
 === solar-landing-page
 title: Solar Landing Pages That Turn Ad Clicks Into Quote Requests
-seo: Solar Landing Page Design: Layout, Copy and Examples That Convert
+seo: Solar Landing Page Design: Layout, Copy, Examples
 desc: What a solar landing page needs to turn ad traffic into quote requests: the layout, headline, form, proof and speed, with a section-by-section template.
 cat: solar
 kw: solar landing page, solar landing page design, solar panel landing page, solar energy landing page, solar landing page template
@@ -264,8 +264,8 @@ One per main ad theme and area to start with: usually your main town, batteries 
 
 === solar-crm-software
 title: Solar CRM Software: What Installers Actually Need (and When to Build Your Own)
-seo: Solar CRM Software: Features Installers Need and Custom vs Off-the-Shelf
-desc: What a solar installer needs from a CRM: lead sources, follow-up, surveys, proposals, installs and aftercare. When an off-the-shelf solar CRM fits and when a custom one pays off.
+seo: Solar CRM Software: What Installers Need
+desc: What a solar installer needs from a CRM, from lead sources and follow-up to proposals and installs, and when an off-the-shelf or custom CRM pays off.
 cat: solar
 kw: solar crm, solar crm software, crm for solar installers, solar sales software, solar project management software
 takeaways: A solar CRM should follow a job from first enquiry to switch-on and aftercare, not just store contacts | The features that matter most are source tracking, fast follow-up, survey booking and pipeline stages | Off-the-shelf tools suit most installers; connect them to your website before buying more software | Custom software makes sense when your process is your advantage and no tool fits it
@@ -355,8 +355,8 @@ When no tool fits a process that sets you apart, or when you're paying for sever
 
 === solar-referral-program
 title: Solar Referral Programs: How to Turn Happy Customers Into Your Best Lead Source
-seo: Solar Referral Program Ideas: Rewards, Timing and Wording That Work
-desc: How to run a solar referral program: when to ask, what reward to offer, how to make sharing easy, and how to track referrals so past customers keep sending new ones.
+seo: Solar Referral Program Ideas: Rewards and Wording
+desc: How to run a solar referral program: when to ask, what reward to offer, how to make sharing easy and how to track referrals so customers keep sending more.
 cat: solar
 kw: solar referral program, solar referral program ideas, solar customer referral, solar referral rewards
 takeaways: Referred homeowners usually trust you before the first call, which makes them easier to close | Ask at the moments customers feel good: switch-on day and the first low bill | Make sharing a one-tap job with a personal link and a ready-made message | Check local rules on referral rewards, and track every referral to its source

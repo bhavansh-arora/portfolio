@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/how-to-make-a-restaurant-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Local Business · 5 min read
 
-> A step-by-step guide to making a restaurant website: what to plan, which pages to build, how to put your menu, bookings and orders online, and how to get found on Google.
+> A step-by-step guide to making a restaurant website: what to plan, the pages to build, putting your menu, bookings and orders online, and getting found.
 
 ## Key takeaways
 - Decide what the site must do first: bookings, orders, events or all three

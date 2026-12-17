@@ -127,6 +127,7 @@ Choose providers with clear data policies, avoid collecting sensitive informatio
 
 === business-automation-ideas
 title: 15 Automation Ideas That Save Small Businesses Hours Every Week
+seo: 15 Small Business Automation Ideas That Save Hours
 desc: Fifteen practical automations for small businesses, from lead follow-up and booking to invoicing and reviews, with tools and tips for getting started.
 cat: tech
 kw: small business automation, business automation ideas, automate lead follow up, workflow automation

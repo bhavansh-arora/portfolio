@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/solar-referral-program/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Solar & Energy · 3 min read
 
-> How to run a solar referral program: when to ask, what reward to offer, how to make sharing easy, and how to track referrals so past customers keep sending new ones.
+> How to run a solar referral program: when to ask, what reward to offer, how to make sharing easy and how to track referrals so customers keep sending more.
 
 ## Key takeaways
 - Referred homeowners usually trust you before the first call, which makes them easier to close

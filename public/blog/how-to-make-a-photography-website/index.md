@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/how-to-make-a-photography-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Photographers & Filmmakers · 4 min read
 
-> How to make a photography website that books clients, for portrait, family, product and wedding photographers: platform, portfolio, pages, pricing, speed and SEO.
+> How to make a photography website that books clients, for portrait, family, product and wedding photographers: platform, portfolio, pages, pricing and SEO.
 
 ## Key takeaways
 - Decide who you want to book before you design anything, because the portfolio follows from it

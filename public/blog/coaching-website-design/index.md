@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/coaching-website-design/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Websites for Coaches · 4 min read
 
-> How to design a coaching website that books discovery calls: the page layout, colours and fonts, photos, booking flow, and when a template is enough versus a custom design.
+> How to design a coaching website that books discovery calls: page layout, colours and fonts, photos, booking flow, and when a template is enough.
 
 ## Key takeaways
 - Good coaching website design leads visitors to one action: booking a discovery call

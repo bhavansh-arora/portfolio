@@ -1,7 +1,7 @@
 === how-to-make-a-restaurant-website
 title: How to Make a Restaurant Website That Fills Tables
 seo: How to Make a Restaurant Website: A Step-by-Step Guide (2026)
-desc: A step-by-step guide to making a restaurant website: what to plan, which pages to build, how to put your menu, bookings and orders online, and how to get found on Google.
+desc: A step-by-step guide to making a restaurant website: what to plan, the pages to build, putting your menu, bookings and orders online, and getting found.
 cat: local
 kw: how to make a restaurant website, how to create a restaurant website, restaurant website, restaurant website builder, restaurant website template, restaurant website design
 takeaways: Decide what the site must do first: bookings, orders, events or all three | Every restaurant site needs a menu as real text, hours, location and a clear button to book or order | Photos of your own food and room sell better than any template image | Your Google Business Profile and your website work together, so keep them in step
@@ -101,8 +101,8 @@ Yes. A website builder with a restaurant template can get you online quickly. A 
 
 === mortgage-marketing-ideas
 title: 17 Mortgage Marketing Ideas That Bring In Borrowers
-seo: 17 Mortgage Marketing Ideas for Brokers and Loan Officers (2026)
-desc: Practical mortgage marketing ideas for brokers and loan officers: your website, local SEO, reviews, referral partners, content, email and ads, with a simple plan to put them in order.
+seo: 17 Mortgage Marketing Ideas for Brokers (2026)
+desc: Mortgage marketing ideas for brokers and loan officers: your website, local SEO, reviews, referral partners, content, email and ads, with a simple plan.
 cat: local
 kw: mortgage marketing ideas, mortgage marketing, mortgage marketing strategies, mortgage broker marketing, loan officer marketing ideas, mortgage lead generation
 takeaways: Most mortgage business still comes from trust: reviews, referrals and past clients | Your website is where every other idea ends up, so make it easy to book a call | Content that answers real borrower questions brings in people who are ready to talk | Check every ad, post and page against your regulator's rules before it goes out
@@ -184,8 +184,8 @@ Paid ads and referrals can bring enquiries within weeks. SEO and content usually
 
 === interior-design-marketing
 title: Interior Design Marketing: 16 Ways to Win More Clients
-seo: Interior Design Marketing: Ideas and Strategies to Win Clients (2026)
-desc: Interior design marketing ideas that bring in the right clients: your portfolio website, local SEO, Instagram and Pinterest, referrals, partnerships, press and a simple plan to put them in order.
+seo: Interior Design Marketing: Ideas to Win Clients (2026)
+desc: Interior design marketing ideas that bring the right clients: your portfolio site, local SEO, Instagram and Pinterest, referrals, partners and press.
 cat: local
 kw: interior design marketing, interior design marketing ideas, interior design marketing strategies, marketing for interior designers, interior designer marketing plan, how to get interior design clients
 takeaways: Interior design is sold on taste, so your portfolio is your strongest marketing | A website that qualifies enquiries saves hours on calls with the wrong clients | Instagram and Pinterest build interest, but your website is where people decide | Referrals from architects, builders and past clients bring the best projects

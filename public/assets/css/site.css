@@ -1952,3 +1952,15 @@ body.nl-open .sticky-cta,body.nl-open .wa{visibility:hidden}
   .nl-form .btn{width:100%}
 }
 @media (prefers-reduced-motion:reduce){.nl-scrim,.nl-card{transition:none}}
+
+
+/* ---------- keyword H1s: the eyebrow sits inside the H1 (says what the page is about), the slogan looks as before ---------- */
+.h1-kw > .eyebrow{display:flex;width:max-content;max-width:min(100%,calc(100vw - 2 * var(--gutter,20px)));font-family:var(--sans);font-style:normal;line-height:1.45;margin:0 0 24px}
+.hero .h1-kw > .eyebrow{margin-bottom:28px;max-width:calc(100vw - 2 * var(--gutter,20px))}
+.h1-kw > .h1-t{display:block}
+.h1-kw > .eyebrow::before{flex:none}
+/* showcase card address chips: readable contrast (was 2.98:1) */
+.show-frame .chrome em,.ind-shot .chrome em{color:var(--text-dim)}
+/* homepage glow: sized from the screen, not from the hero's height, so it doesn't jump while the hero
+   settles (was most of the desktop layout shift, CLS 0.162) */
+.hero > .hero-glow{top:-20vh;height:90vh}
