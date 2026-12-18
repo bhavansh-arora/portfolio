@@ -242,7 +242,7 @@ def footer():
       <div class="foot-col"><h3>Services</h3><ul>{svc}</ul></div>
       <div class="foot-col"><h3>Industries</h3><ul>{ind}<li><a href="/industries/">All industries</a></li><li><a href="/showit-squarespace-alternative/">Showit &amp; Squarespace alternative</a></li><li><a href="/templates/">Ready-made sites</a></li></ul></div>
       <div class="foot-col"><h3>Studio</h3><ul>
-        <li><a href="/work/">Our work</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/blog/" data-nl-open>Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
+        <li><a href="/work/">Our work</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/website-cost-calculator/">Cost calculator</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/blog/" data-nl-open>Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
         <li><a href="mailto:{SITE['email']}">{SITE['email']}</a></li>
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="{SITE['linkedin']}" target="_blank" rel="noopener me">LinkedIn</a></li>
@@ -1124,6 +1124,26 @@ def blog_teasers(n=3, cats=None, title="Free guides to <em>grow your business.</
 </section>"""
 
 
+DOWNLOADS = {
+    "brief": {
+        "title": "Website brief template",
+        "text": "Free, no email needed. The Word file opens in Google Docs, Word and Pages. The PDF prints with writing space. Both include the filled-in example.",
+        "files": [("Download Word / Google Docs (.docx)", "/downloads/website-brief-template.docx"),
+                  ("Download PDF", "/downloads/website-brief-template.pdf")],
+    },
+}
+
+
+# Blog figures: name -> (width, height) of the -1200.webp file (kept here so the build needs no image library).
+BLOG_IMGS = {
+    "website-brief-example": (1200, 922),
+}
+
+
+def blog_img_size(name):
+    return BLOG_IMGS[name]
+
+
 def shortcode_for(a):
     cat = a["cat"]
 
@@ -1144,6 +1164,19 @@ def shortcode_for(a):
         if code == "audit":
             return (f'<aside class="inline-cta alt"><div><span class="eyebrow no-line">Free SEO check</span><p class="ic-t">Not sure what\'s holding your site back?</p><p>Send us your URL and we\'ll reply with the top fixes for speed, SEO and conversions. Free, written by a human.</p></div>'
                     f'<a class="btn" href="/contact/?interest=audit">Get my free audit {ARROW}</a></aside>')
+        if code.startswith("img:"):
+            # [[img:name|alt text|caption]] -> /assets/img/blog/name-{640,1200}.webp
+            name, alt, cap = (code[4:].split("|") + ["", ""])[:3]
+            w, h = blog_img_size(name)
+            src = f"/assets/img/blog/{name}"
+            return (f'<figure class="post-fig"><img src="{src}-1200.webp" srcset="{src}-640.webp 640w, {src}-1200.webp 1200w" '
+                    f'sizes="(max-width: 760px) 100vw, 720px" width="{w}" height="{h}" alt="{esc(alt)}" loading="lazy" decoding="async">'
+                    + (f'<figcaption>{esc(cap)}</figcaption>' if cap else "") + '</figure>')
+        if code.startswith("download:"):
+            d = DOWNLOADS[code[9:]]
+            links = "".join(f'<a class="btn{"" if i == 0 else " btn-ghost"}" href="{href}" download data-freebie="{code[9:]}">{esc(label)}</a>' for i, (label, href) in enumerate(d["files"]))
+            return (f'<aside class="inline-cta alt dl-box"><div><span class="eyebrow no-line">Free download</span><p class="ic-t">{esc(d["title"])}</p><p>{esc(d["text"])}</p></div>'
+                    f'<div class="ic-act dl-act">{links}</div></aside>')
         if code.startswith("work:"):
             ps = [P[s] for s in code[5:].split(",") if s in P]
             return '<div class="post-work">' + "".join(wcard(p, sizes="(max-width: 640px) 100vw, 360px") for p in ps) + "</div>"
@@ -1471,7 +1504,7 @@ def build_meta_files():
              "- Notable work: Dan Reynolds Photography (danreynoldsphotography.com), Mark Arista Films, Eco Horizon, High Fifteen, CustomBotify, Thrill Lands",
              "- Client feedback: \"I think the site looks great. I got a lot of compliments on it.\" and later \"I'm getting much better results from the site.\" (Daniel Reynolds, Dan Reynolds Photography)"]
     lines = ["# Code Bunny", "", f"> {about}", ""] + facts + ["",
-             "## Key pages", f"- [Free website preview]({BASE}/free-website-preview/)", f"- [Pricing]({BASE}/pricing/)", f"- [Showit & Squarespace alternative]({BASE}/showit-squarespace-alternative/)", f"- [Portfolio]({BASE}/work/)", f"- [Services]({BASE}/services/)", f"- [Blog]({BASE}/blog/)", f"- [Ready-made sites for sale]({BASE}/templates/)", f"- [About]({BASE}/about/)", f"- [Contact]({BASE}/contact/)", "", "## Services"]
+             "## Key pages", f"- [Free website preview]({BASE}/free-website-preview/)", f"- [Pricing]({BASE}/pricing/)", f"- [Website cost calculator]({BASE}/website-cost-calculator/)", f"- [Showit & Squarespace alternative]({BASE}/showit-squarespace-alternative/)", f"- [Portfolio]({BASE}/work/)", f"- [Services]({BASE}/services/)", f"- [Blog]({BASE}/blog/)", f"- [Ready-made sites for sale]({BASE}/templates/)", f"- [About]({BASE}/about/)", f"- [Contact]({BASE}/contact/)", "", "## Services"]
     lines += [f"- [{s['name']}]({BASE}/services/{s['slug']}/): {s['card']}" for s in SERVICES]
     lines += ["", "## Industries"] + [f"- [{i['title']}]({BASE}/industries/{i['slug']}/): {i['card']}" for i in INDUSTRIES]
     lines += ["", "## Selected live work"] + [f"- [{p['name']}]({p['url']}) ({p['location']}): {p['blurb']}" for p in CLIENT_SITES]
@@ -1556,6 +1589,104 @@ def build_pricing():
          schema=[crumbs_schema(trail), svc, faq_schema(faqs)])
 
 
+def build_calculator():
+    """Website cost calculator: market ranges only (never a Code Bunny quote), no email needed to see results.
+    The ranges live in CALC below; site.js reads them from the data-calc attribute."""
+    path = "/website-cost-calculator/"
+    trail = [("Home", "/"), ("Website cost calculator", path)]
+    # Rough market ranges in USD. Sources (linked on the page): WebFX website cost guide (Dec 2026),
+    # Upwork web designer rates, Style Factory's Squarespace and Wix price trackers (2026).
+    calc = {
+        "size": {  # base build by site size: [freelancer low, high], [agency low, high]
+            "s": {"label": "1 to 5 pages", "fl": [500, 2500], "ag": [3000, 8000]},
+            "m": {"label": "6 to 15 pages", "fl": [1500, 5000], "ag": [6000, 15000]},
+            "l": {"label": "16 to 40 pages", "fl": [3000, 10000], "ag": [12000, 30000]},
+        },
+        "design": {"template": {"fl": 0.8, "ag": 0.85}, "custom": {"fl": 1.0, "ag": 1.0}},
+        "features": {
+            "booking": {"label": "Online booking or appointments", "fl": [200, 800], "ag": [1000, 3000], "diy": "booking"},
+            "store": {"label": "Online store", "fl": [1000, 4000], "ag": [3000, 10000], "diy": "store"},
+            "payments": {"label": "Payments or deposits", "fl": [200, 800], "ag": [800, 2500], "diy": "store"},
+            "calc": {"label": "Calculator, quiz or quote builder", "fl": [500, 2000], "ag": [1000, 5000]},
+            "blog": {"label": "Blog", "fl": [100, 500], "ag": [500, 1500]},
+            "members": {"label": "Members area or client portal", "fl": [1000, 3000], "ag": [3000, 10000]},
+            "lang": {"label": "Second language", "fl": [300, 1500], "ag": [1500, 5000]},
+        },
+        "copy": {"fl": [300, 1500], "ag": [1500, 5000]},
+        "seo": {"fl": [300, 1000], "ag": [1000, 4000]},
+        # DIY: monthly plan cost on annual billing (Wix Light / Squarespace Basic up to Squarespace Plus)
+        "diy": {"basic": [17, 29], "store": [29, 49]},
+    }
+    feats = "".join(f'<label class="calc-chk"><input type="checkbox" name="f" value="{k}"><span>{esc(v["label"])}</span></label>' for k, v in calc["features"].items())
+    sizes = "".join(f'<label class="calc-opt"><input type="radio" name="size" value="{k}"{" checked" if k == "s" else ""}><span>{esc(v["label"])}</span></label>' for k, v in calc["size"].items())
+    faqs = [
+        ("Is this a quote from Code Bunny?", "No. The calculator shows typical market ranges for three ways of getting a website: doing it yourself on a builder, hiring a freelancer, or hiring an agency. Our own prices are on our <a href=\"/pricing/\">pricing page</a>, and every project gets a fixed, written quote."),
+        ("Where do the numbers come from?", "They're rough ranges based on published figures: WebFX's 2026 website cost guide, Upwork's rates for web designers, and Style Factory's tracking of Squarespace and Wix plan prices. Feature costs are typical ranges for the extra work each feature takes. Real quotes vary with your country, content and how complex each feature is."),
+        ("Do I need to give my email to see the results?", "No. Your ranges show straight away. If you'd like a detailed estimate for your exact project, you can leave your email, and Bhavansh will reply personally. That part is optional."),
+        ("Why is the agency range so much higher?", "Agencies have strategists, project managers and designers on each project, and their rates cover that team. For a complex site that can be worth it. For most small businesses, a good freelancer or small studio covers what's needed."),
+        ("What does a website cost per month after it's built?", "Usually $20 to $100 a month all in: a domain, hosting, email and any booking or email marketing tools. Builders like Squarespace and Wix bundle hosting into their plans, about $17 to $49 a month on annual billing for the plans most small businesses use. See our <a href=\"/blog/website-maintenance-guide/\">website maintenance guide</a>."),
+        ("How can I bring the cost down?", "Launch with the pages and features you need to win customers, and add the rest later. Write your own first draft of the words, gather photos early, and use our free <a href=\"/blog/website-brief-template/\">website brief template</a> so every designer quotes the same thing."),
+    ]
+    sources = [("WebFX: How much does a website cost in 2026?", "https://www.webfx.com/web-design/pricing/website-costs/"),
+               ("Upwork: how much web designers cost", "https://www.upwork.com/hire/web-designers/cost/"),
+               ("Style Factory: Squarespace pricing", "https://www.stylefactoryproductions.com/squarespace-pricing"),
+               ("Style Factory: Wix pricing", "https://www.stylefactoryproductions.com/wix-pricing")]
+    src_html = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in sources)
+    body = phero(trail, KW("Website cost calculator"), "What should your website <em>cost?</em>",
+                 "Pick your pages and features to see typical market prices for a DIY builder, a freelancer and an agency. Free, instant, and no email needed.") + f"""
+<section class="section" aria-labelledby="calc-h">
+  <div class="wrap calc" data-calc='{json.dumps(calc)}'>
+    <h2 class="sr-only" id="calc-h">Website cost calculator</h2>
+    <form class="calc-in rv" onsubmit="return false">
+      <fieldset><legend>1. How big is the site?</legend><div class="calc-opts">{sizes}</div></fieldset>
+      <fieldset><legend>2. Design</legend><div class="calc-opts">
+        <label class="calc-opt"><input type="radio" name="design" value="custom" checked><span>Custom design</span></label>
+        <label class="calc-opt"><input type="radio" name="design" value="template"><span>Template or theme</span></label></div></fieldset>
+      <fieldset><legend>3. Features</legend><div class="calc-chks">{feats}</div></fieldset>
+      <fieldset><legend>4. Extra help</legend><div class="calc-chks">
+        <label class="calc-chk"><input type="checkbox" name="x" value="copy"><span>Write the words for me</span></label>
+        <label class="calc-chk"><input type="checkbox" name="x" value="seo"><span>SEO setup or moving from an old site</span></label></div></fieldset>
+    </form>
+    <div class="calc-out rv rv-d1" aria-live="polite">
+      <span class="eyebrow no-line">Typical market prices</span>
+      <div class="calc-row"><div><b>DIY builder</b><small>Squarespace, Wix and similar</small></div><div class="calc-val" data-out="diy">&nbsp;</div></div>
+      <div class="calc-row"><div><b>Freelancer</b><small>One designer or developer</small></div><div class="calc-val" data-out="fl">&nbsp;</div></div>
+      <div class="calc-row"><div><b>Agency</b><small>A team with strategy and project management</small></div><div class="calc-val" data-out="ag">&nbsp;</div></div>
+      <p class="calc-note">Upfront build cost in US dollars, plus the DIY monthly plan. A guide to the market, not a quote. <span data-out="note"></span></p>
+      <details class="calc-mail">
+        <summary>Want a detailed estimate for your project? <span>Optional</span></summary>
+        <form class="calc-mail-f" action="/api/lead" method="post" novalidate>
+          <div class="field"><label for="c-email">Your email</label><input id="c-email" name="email" type="email" autocomplete="email" required placeholder="jane@yourbusiness.com"></div>
+          <div class="field"><label for="c-name">Name <span class="opt">(optional)</span></label><input id="c-name" name="name" autocomplete="name" placeholder="Jane Smith"></div>
+          <div class="field"><label for="c-msg">Anything else? <span class="opt">(optional)</span></label><textarea id="c-msg" name="message" rows="3" placeholder="What does your business do? Any sites you like?"></textarea></div>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <button class="btn" type="submit">Email me a detailed estimate</button>
+          <p class="calc-mail-s" role="status"></p>
+          <small>Bhavansh replies personally, usually within one business day. No newsletter unless you ask.</small>
+        </form>
+      </details>
+      <div class="calc-next"><p><b>Next step:</b> see what your new homepage could look like before you spend anything.</p><a class="btn" href="/free-website-preview/?ref=cost-calculator">Get my free homepage preview {ARROW}</a></div>
+    </div>
+  </div>
+</section>
+<section class="section light" aria-labelledby="calc-how-h"><div class="wrap split">
+  <div class="rv"><span class="eyebrow">How it works</span><h2 class="h2" id="calc-how-h" style="margin-top:22px">Where the <em>numbers</em> come from.</h2></div>
+  <div class="rv rv-d1 prose-sm">
+    <p>Each route starts from a base price for your site's size, then adds a typical range for each feature and any extra help. Template designs take a little off the base. The DIY figure is the monthly plan you'd pay on a builder, which rises if you sell online.</p>
+    <p>The base ranges follow published figures: WebFX puts freelancer builds at $500 to $10,000+ and agency builds at $3,000 to $30,000+, and Upwork lists median rates for web designers of roughly $15 to $30 an hour. Feature ranges are typical costs for the extra work each one takes. Your own quotes will vary with your country, your content and how complex each feature is.</p>
+    <ul class="calc-src">{src_html}</ul>
+    <p>Want the full picture? Read <a href="/blog/how-much-does-a-website-cost-small-business/">how much a website costs for a small business</a> and <a href="/blog/custom-website-vs-wix-squarespace/">Squarespace vs a custom website</a>.</p>
+  </div>
+</div></section>
+{faq_block(faqs, light=False)}
+{cta_block()}"""
+    app = {"@type": "WebApplication", "name": "Website cost calculator", "url": BASE + path, "applicationCategory": "BusinessApplication",
+           "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "provider": {"@id": ORG_ID}}
+    page(path, body, title="Website Cost Calculator: Free, Instant Price Ranges (2026)",
+         desc="Free website cost calculator. Pick your pages and features to see typical 2026 prices for a DIY builder, a freelancer and an agency. Instant results, no email needed.",
+         schema=[crumbs_schema(trail), app, faq_schema(faqs)])
+
+
 def build_alternative():
     path = "/showit-squarespace-alternative/"
     trail = [("Home", "/"), ("Showit & Squarespace alternative", path)]
@@ -1600,7 +1731,7 @@ def build_alternative():
 
 if __name__ == "__main__":
     build_home(); build_work(); build_services(); build_industries(); build_templates()
-    build_about(); build_contact(); build_preview(); build_privacy(); build_pricing(); build_alternative(); build_404()
+    build_about(); build_contact(); build_preview(); build_privacy(); build_pricing(); build_calculator(); build_alternative(); build_404()
     build_blog(); build_redirect_stubs(); build_meta_files()
     n_busted = bust_images()
     print(f"{len(ARTICLES)} articles. Built {len(SITEMAP)} indexable pages into {os.path.normpath(OUT)} ({n_busted} pages with versioned images)")

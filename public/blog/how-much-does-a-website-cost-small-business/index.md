@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/how-much-does-a-website-cost-small-business/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Website Strategy & Costs · 5 min read
+Published: 2026-11-16 · Updated: 2026-12-19 · Topic: Website Strategy & Costs · 9 min read
 
 > Real price ranges for small business websites in 2026, what drives the cost up or down, and how to avoid paying for things you don't need.
 
@@ -30,6 +30,47 @@ Here are the typical ranges we see across the market in 2026 for a small busines
 | Agency build with strategy and content | $10,000 to $50,000+ | Larger companies with complex needs |
 
 Most established small businesses (a coaching practice, a salon, a solar installer (/industries/solar/), a wedding photographer) land in the third row. That's the range where you get custom design, proper SEO foundations and someone thinking about conversion, without paying for a room full of account managers.
+
+Want a range for your own project? Our free website cost calculator (/website-cost-calculator/) shows typical market prices for a builder, a freelancer and an agency based on your pages and features. No email needed.
+
+### How these ranges compare with other published figures
+
+Other sources land in similar places, though every source draws the lines a little differently:
+
+- **WebFX**, a US agency, puts a professionally built small business website at **$500 to $5,000+**, freelancer design at **$500 to $10,000+** and agency design at **$3,000 to $30,000+** (WebFX website cost guide (https://www.webfx.com/web-design/pricing/website-costs/), updated December 2026).
+- **Upwork**, the freelance marketplace, lists a median rate of roughly **$15 to $30 an hour** for web designers on its platform, rising to about $45 to $75 an hour for full custom design (Upwork web designer costs (https://www.upwork.com/hire/web-designers/cost/)). Multiply by the hours a project takes and you get most of the freelancer row.
+- **Squarespace and Wix plans** cost about **$17 to $39 a month** on annual billing for the plans most small businesses use, per Style Factory's tracking of Squarespace pricing (https://www.stylefactoryproductions.com/squarespace-pricing) and Wix pricing (https://www.stylefactoryproductions.com/wix-pricing). That's the running cost of the DIY row.
+
+## Website cost by component
+
+This is roughly where the money goes on a typical small business build. The parts that cost most are the parts that take the most thinking.
+
+| Component | What it covers | Effect on price |
+| --- | --- | --- |
+| Design | Layout, look and feel, mobile versions | Template: low. Custom: the biggest single cost on most projects |
+| Build | Turning the design into a fast, working site | Grows with page templates and features, not with pages of the same type |
+| Copywriting | Headlines, service pages, calls to action | Free if you write it; a real line item if your designer does |
+| Photos and graphics | Stock, a shoot or custom illustration | Stock is cheap; a photoshoot is often the best money you'll spend |
+| Features | Booking, payments, quote forms, calculators | Each is a small software project. WebFX puts interactive tools like calculators at $1,000 to $20,000 |
+| Online store | Products, checkout, shipping and tax | WebFX's range for smaller stores is $3,000 to $10,000 |
+| SEO setup | Titles, structure, schema, redirects from an old site | Basics should be included; migrations and location pages add time |
+| Domain, hosting, email | The running costs | Yearly and monthly fees, covered below |
+
+## Website cost by business type
+
+What you need depends more on how customers buy from you than on your industry, but some patterns hold. These are the usual scopes, and which row of the table above they tend to fall in.
+
+| Business type | Typical scope | Usually lands in |
+| --- | --- | --- |
+| Tradesperson or local service | 5 to 10 pages, service area pages, quote form, reviews | Freelancer to small studio |
+| Coach or consultant | 5 to 8 pages, booking calendar, lead magnet, blog | Freelancer to small studio |
+| Photographer or creative | Portfolio galleries, packages, enquiry form | Freelancer to small studio |
+| Restaurant or salon | Menu or services, online booking, maps, opening hours | Builder to freelancer |
+| Solar or home improvement | Service and location pages, savings calculator, quote form | Small studio |
+| Clinic or dental practice | Treatments, team, online booking, finance options | Small studio |
+| Online store | Products, checkout, shipping, stock | Small studio to agency |
+
+A business that wins most of its customers from Google, or that sells high-value jobs, usually earns back a custom build fastest. A business that mostly runs on referrals can often start simpler.
 
 ## What actually drives the cost
 
@@ -68,7 +109,7 @@ A freelancer has low overheads. An agency has project managers, strategists and 
 The build is a one-off. These are not:
 
 - **Domain name:** $10 to $20 a year for most `.com` names.
-- **Hosting:** $5 to $50 a month for a typical small business site. Builders like Wix and Squarespace bundle this into a $16 to $40 monthly plan.
+- **Hosting:** $5 to $50 a month for a typical small business site. Builders like Wix and Squarespace bundle this into their monthly plans, about $17 to $39 a month on annual billing for the plans most small businesses use.
 - **Maintenance:** $0 to $150 a month depending on the platform. WordPress sites need regular plugin and security updates. Hand-coded static sites need very little.
 - **Email:** around $6 to $12 per user per month for Google Workspace or Microsoft 365.
 - **Tools:** booking software, email marketing and CRM subscriptions, if you use them.
@@ -99,6 +140,21 @@ Because the scope behind them differs. One quote may be a template with your log
 
 ### Should I pay monthly or upfront?
 Upfront builds usually cost less over three years and leave you owning the site. "Website as a service" monthly plans lower the barrier but often mean you're renting, and lose the site if you stop paying. Check the contract.
+
+### How much does a 5-page website cost?
+For a simple five-page brochure site, expect the freelancer range of roughly $500 to $2,500, or a small studio's range if you want custom design and copywriting. Page count is a weaker guide than features: five pages with online booking cost more than ten pages without.
+
+### How long does it take to build a small business website?
+A simple site can launch in one to three weeks. A custom site with booking, a store or lots of content usually takes four to eight weeks. The most common delay is waiting on words and photos, so gather those early. Our website brief template (/blog/website-brief-template/) helps.
+
+### How much does it cost to redesign an existing website?
+About the same as a new build of the same scope, sometimes a little more if there's an old site to move without losing Google rankings. See our website redesign service (/services/website-redesign/) for what that involves.
+
+### What's included in a website quote?
+A good quote lists the pages, features, number of design revisions, who writes the copy, SEO setup, what you'll own at the end, and the running costs after launch. If any of those is missing, ask before you compare prices.
+
+### Is there a website cost calculator I can use?
+Yes. Our free website cost calculator (/website-cost-calculator/) shows typical market ranges for a DIY builder, a freelancer and an agency based on your pages and features. It doesn't ask for your email.
 
 ---
 

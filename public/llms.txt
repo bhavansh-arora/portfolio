@@ -15,6 +15,7 @@
 ## Key pages
 - [Free website preview](https://web.codebunny.net/free-website-preview/)
 - [Pricing](https://web.codebunny.net/pricing/)
+- [Website cost calculator](https://web.codebunny.net/website-cost-calculator/)
 - [Showit & Squarespace alternative](https://web.codebunny.net/showit-squarespace-alternative/)
 - [Portfolio](https://web.codebunny.net/work/)
 - [Services](https://web.codebunny.net/services/)
@@ -96,7 +97,7 @@
 - [What Pages Should a Small Business Website Have?](https://web.codebunny.net/blog/what-pages-should-a-small-business-website-have/): The essential pages every small business website needs, what each one should contain, and which extra pages are worth adding for SEO and conversions.
 - [How to Choose a Web Designer: 15 Questions to Ask Before You Hire](https://web.codebunny.net/blog/how-to-choose-a-web-designer/): Fifteen questions to ask any web designer or agency before hiring, with the answers you want to hear and the red flags to walk away from.
 - [Do You Really Own Your Website? Domains, Hosting and Code Explained](https://web.codebunny.net/blog/website-ownership-explained/): Many business owners discover too late that they don't control their own website. Here's what ownership really means and how to check yours in ten minutes.
-- [How to Write a Website Brief (With a Free Template)](https://web.codebunny.net/blog/website-brief-template/): A simple website brief template you can copy, plus guidance on what to include so designers can quote accurately and build the right site first time.
+- [Website Brief Template (Free Download) and How to Write One](https://web.codebunny.net/blog/website-brief-template/): A free website brief template to download in Word, Google Docs or PDF, no email needed, plus a filled-in example and a step-by-step guide to writing a brief designers can quote from.
 - [How to Choose a Domain Name for Your Business](https://web.codebunny.net/blog/domain-name-tips/): Practical rules for choosing a business domain name: length, extensions, keywords, what to avoid, and how to protect it once you've bought it.
 - [Website Maintenance: What It Is, What It Costs and What You Can Skip](https://web.codebunny.net/blog/website-maintenance-guide/): What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
 - [Why You Should See a Website Preview Before You Pay](https://web.codebunny.net/blog/free-website-mockup-before-paying/): Paying a deposit for a website you've never seen is a leap of faith. Here's why a free preview is a better way to hire a designer, and how ours works.

@@ -2,7 +2,8 @@
 title: How Much Does a Website Cost for a Small Business in 2026?
 desc: Real price ranges for small business websites in 2026, what drives the cost up or down, and how to avoid paying for things you don't need.
 cat: strategy
-kw: website cost, small business website cost, how much does a website cost, web design pricing
+kw: website cost, small business website cost, how much does a website cost, web design pricing, website cost breakdown
+updated: 2026-12-19
 takeaways: What you pay depends on scope, features and who builds it, not on page count alone | Page count matters less than features like booking, payments and custom design | Plan for the running costs too: domain, hosting, email and maintenance | A fixed quote and a preview before you pay removes most of the risk
 ---
 "How much does a website cost?" is the first question almost every business owner asks us, and the honest answer is a range. A website is closer to a renovation than a product on a shelf: the price depends on what you're building, who builds it and how much of the thinking is done for you.
@@ -23,6 +24,47 @@ Here are the typical ranges we see across the market in 2026 for a small busines
 | Agency build with strategy and content | $10,000 to $50,000+ | Larger companies with complex needs |
 
 Most established small businesses (a coaching practice, a salon, a [solar installer](/industries/solar/), a wedding photographer) land in the third row. That's the range where you get custom design, proper SEO foundations and someone thinking about conversion, without paying for a room full of account managers.
+
+Want a range for your own project? Our free [website cost calculator](/website-cost-calculator/) shows typical market prices for a builder, a freelancer and an agency based on your pages and features. No email needed.
+
+### How these ranges compare with other published figures
+
+Other sources land in similar places, though every source draws the lines a little differently:
+
+- **WebFX**, a US agency, puts a professionally built small business website at **$500 to $5,000+**, freelancer design at **$500 to $10,000+** and agency design at **$3,000 to $30,000+** ([WebFX website cost guide](https://www.webfx.com/web-design/pricing/website-costs/), updated December 2026).
+- **Upwork**, the freelance marketplace, lists a median rate of roughly **$15 to $30 an hour** for web designers on its platform, rising to about $45 to $75 an hour for full custom design ([Upwork web designer costs](https://www.upwork.com/hire/web-designers/cost/)). Multiply by the hours a project takes and you get most of the freelancer row.
+- **Squarespace and Wix plans** cost about **$17 to $39 a month** on annual billing for the plans most small businesses use, per Style Factory's tracking of [Squarespace pricing](https://www.stylefactoryproductions.com/squarespace-pricing) and [Wix pricing](https://www.stylefactoryproductions.com/wix-pricing). That's the running cost of the DIY row.
+
+## Website cost by component
+
+This is roughly where the money goes on a typical small business build. The parts that cost most are the parts that take the most thinking.
+
+| Component | What it covers | Effect on price |
+| --- | --- | --- |
+| Design | Layout, look and feel, mobile versions | Template: low. Custom: the biggest single cost on most projects |
+| Build | Turning the design into a fast, working site | Grows with page templates and features, not with pages of the same type |
+| Copywriting | Headlines, service pages, calls to action | Free if you write it; a real line item if your designer does |
+| Photos and graphics | Stock, a shoot or custom illustration | Stock is cheap; a photoshoot is often the best money you'll spend |
+| Features | Booking, payments, quote forms, calculators | Each is a small software project. WebFX puts interactive tools like calculators at $1,000 to $20,000 |
+| Online store | Products, checkout, shipping and tax | WebFX's range for smaller stores is $3,000 to $10,000 |
+| SEO setup | Titles, structure, schema, redirects from an old site | Basics should be included; migrations and location pages add time |
+| Domain, hosting, email | The running costs | Yearly and monthly fees, covered below |
+
+## Website cost by business type
+
+What you need depends more on how customers buy from you than on your industry, but some patterns hold. These are the usual scopes, and which row of the table above they tend to fall in.
+
+| Business type | Typical scope | Usually lands in |
+| --- | --- | --- |
+| Tradesperson or local service | 5 to 10 pages, service area pages, quote form, reviews | Freelancer to small studio |
+| Coach or consultant | 5 to 8 pages, booking calendar, lead magnet, blog | Freelancer to small studio |
+| Photographer or creative | Portfolio galleries, packages, enquiry form | Freelancer to small studio |
+| Restaurant or salon | Menu or services, online booking, maps, opening hours | Builder to freelancer |
+| Solar or home improvement | Service and location pages, savings calculator, quote form | Small studio |
+| Clinic or dental practice | Treatments, team, online booking, finance options | Small studio |
+| Online store | Products, checkout, shipping, stock | Small studio to agency |
+
+A business that wins most of its customers from Google, or that sells high-value jobs, usually earns back a custom build fastest. A business that mostly runs on referrals can often start simpler.
 
 ## What actually drives the cost
 
@@ -61,7 +103,7 @@ A freelancer has low overheads. An agency has project managers, strategists and 
 The build is a one-off. These are not:
 
 - **Domain name:** $10 to $20 a year for most `.com` names.
-- **Hosting:** $5 to $50 a month for a typical small business site. Builders like Wix and Squarespace bundle this into a $16 to $40 monthly plan.
+- **Hosting:** $5 to $50 a month for a typical small business site. Builders like Wix and Squarespace bundle this into their monthly plans, about $17 to $39 a month on annual billing for the plans most small businesses use.
 - **Maintenance:** $0 to $150 a month depending on the platform. WordPress sites need regular plugin and security updates. Hand-coded static sites need very little.
 - **Email:** around $6 to $12 per user per month for Google Workspace or Microsoft 365.
 - **Tools:** booking software, email marketing and CRM subscriptions, if you use them.
@@ -95,12 +137,28 @@ Because the scope behind them differs. One quote may be a template with your log
 ### Should I pay monthly or upfront?
 Upfront builds usually cost less over three years and leave you owning the site. "Website as a service" monthly plans lower the barrier but often mean you're renting, and lose the site if you stop paying. Check the contract.
 
+### How much does a 5-page website cost?
+For a simple five-page brochure site, expect the freelancer range of roughly $500 to $2,500, or a small studio's range if you want custom design and copywriting. Page count is a weaker guide than features: five pages with online booking cost more than ten pages without.
+
+### How long does it take to build a small business website?
+A simple site can launch in one to three weeks. A custom site with booking, a store or lots of content usually takes four to eight weeks. The most common delay is waiting on words and photos, so gather those early. Our [website brief template](/blog/website-brief-template/) helps.
+
+### How much does it cost to redesign an existing website?
+About the same as a new build of the same scope, sometimes a little more if there's an old site to move without losing Google rankings. See our [website redesign service](/services/website-redesign/) for what that involves.
+
+### What's included in a website quote?
+A good quote lists the pages, features, number of design revisions, who writes the copy, SEO setup, what you'll own at the end, and the running costs after launch. If any of those is missing, ask before you compare prices.
+
+### Is there a website cost calculator I can use?
+Yes. Our free [website cost calculator](/website-cost-calculator/) shows typical market ranges for a DIY builder, a freelancer and an agency based on your pages and features. It doesn't ask for your email.
+
 === custom-website-vs-wix-squarespace
 title: Custom Website vs Wix vs Squarespace: Which Should You Choose?
 seo: Squarespace vs Custom Website (and Wix): Which Is Worth It?
 desc: Squarespace, Wix or a custom website? Compare cost, speed, SEO and flexibility, and see which one fits your business now and as it grows.
 cat: strategy
-kw: custom website vs wix, squarespace vs custom website, website builder vs web designer
+kw: custom website vs wix, squarespace vs custom website, website builder vs web designer, moving from squarespace to custom website, squarespace seo limitations
+updated: 2026-12-19
 takeaways: Builders are the right choice when you're just starting out and speed matters more than polish | Custom sites win on speed, flexibility, SEO control and standing out from competitors | The real cost of DIY is your time and the leads a generic site doesn't convert | Many businesses start on a builder and move to custom once the website becomes a sales channel
 ---
 Website builders have made it possible for anyone to get online in a weekend. So why do businesses still pay for custom websites? Because "online" and "winning customers online" are different goals.
@@ -114,13 +172,30 @@ If you're already on a builder and thinking of moving, see our [custom alternati
 | | Wix / Squarespace | Custom website |
 | --- | --- | --- |
 | Upfront cost | $0 to $500 | $2,500 to $10,000+ |
-| Monthly cost | $16 to $40 | $5 to $50 hosting |
+| Monthly cost | About $17 to $39 (annual billing) | $5 to $50 hosting |
 | Time to launch | Days (of your time) | 1 to 4 weeks |
 | Design | Templates, limited tweaks | Built around your brand |
 | Page speed | Average | Fast when built well |
 | SEO control | Good basics, limited depth | Full control |
 | Custom features | Whatever the platform allows | Anything you can describe |
 | Ownership | You rent the platform | You own the code |
+
+Builder prices are from Style Factory's trackers of [Squarespace pricing](https://www.stylefactoryproductions.com/squarespace-pricing) and [Wix pricing](https://www.stylefactoryproductions.com/wix-pricing), checked in December 2026.
+
+## What Squarespace and Wix actually cost
+
+The monthly fee is only part of it. Here are the Squarespace plans in US dollars, as Style Factory lists them:
+
+| Squarespace plan | Billed yearly | Billed monthly |
+| --- | --- | --- |
+| Basic | $19 a month | $25 a month |
+| Core | $29 a month | $39 a month |
+| Plus | $49 a month | $65 a month |
+| Advanced | $99 a month | $139 a month |
+
+On the Basic plan, Squarespace also takes a transaction fee on sales: 2% on physical products and 7% on digital products and memberships, according to Style Factory. Wix's plans run from about $17 a month (Light) to $159 a month (Business Elite).
+
+Over three years, a Core plan billed yearly comes to just over $1,000 before any paid add-ons. That's worth knowing when you compare it with a one-off custom build and cheap hosting.
 
 ## When a builder is the right choice
 
@@ -154,6 +229,32 @@ Modern builders handle the basics well. Where they fall short is fine control: c
 ### You're renting
 
 On a builder, your site lives on their platform under their terms. If they raise prices or retire a feature, you adapt. You can't take a Wix site and host it elsewhere. A custom site is a set of files you own outright.
+
+## What Squarespace can't do for your SEO
+
+Squarespace covers the basics well: page titles, descriptions, a sitemap and mobile layouts. The limits show up when you want finer control. A detailed review by Website Builder Expert ([Squarespace SEO review](https://websitebuilderexpert.com/website-builders/squarespace-seo-review), updated July 2024) lists several:
+
+- **Structured data is only partly automatic.** Squarespace adds some schema itself. Anything more, like detailed local business or FAQ markup, means adding your own code.
+- **You can't edit canonical tags** from the editor. Squarespace sets them for you.
+- **Images aren't compressed for you.** You need to shrink photos before uploading, or pages get slow.
+- **Fewer plugins** than Wix or Shopify, so extra SEO tools are harder to add.
+- **No SEO prompts while you build,** so it's easy to miss a title or description.
+
+None of these stops a Squarespace site from ranking. They matter most when you're competing for local searches against businesses with faster, more finely tuned sites.
+
+## How to move from Squarespace to a custom website without losing rankings
+
+Switching platforms is safe if you plan it. Google's own guidance on [moving a site with URL changes](https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) and Squarespace's help page on [exporting your content](https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content) cover the details. In short:
+
+1. **List every page on your current site.** Your sitemap (yoursite.com/sitemap.xml) is a good start. Note which pages bring in traffic in Search Console.
+2. **Know what Squarespace will and won't export.** The export is a WordPress-format file. It includes regular pages, one blog and basic text, image and gallery blocks. It leaves out store and product pages, portfolio, album and index pages, more than one blog, drafts, style settings and custom CSS. Plan to rebuild or copy those by hand.
+3. **Map each old URL to its closest new page.** Keep the same URLs where you can. Where they change, point each old address at the most similar new page, not your homepage.
+4. **Set up permanent (301) redirects on the new site** for every changed URL. Google recommends keeping them for at least a year.
+5. **Keep your domain.** If the domain stays the same, there's no Change of Address step. Just switch where it points.
+6. **Submit the new sitemap** in Google Search Console, then check the Pages report over the following weeks.
+7. **Expect a short wobble.** Google says rankings can move around for a while after a move. A medium-sized site usually settles within a few weeks.
+
+We handle this as part of every [website redesign](/services/website-redesign/), and our guide to [redesigning without losing SEO](/blog/seo-migration-redesign/) goes deeper.
 
 ## The hidden cost of DIY: your time
 
@@ -205,6 +306,18 @@ Yes. Your content can be migrated and your URLs redirected so you keep your rank
 
 ### Is WordPress a builder or custom?
 Both, depending on how it's used. A WordPress site with a bought theme and 30 plugins behaves like a builder. A custom-coded WordPress theme is closer to a custom site, with more maintenance than a static build.
+
+### Will I lose my Google rankings if I leave Squarespace?
+Not if you keep your domain, redirect every old URL to its closest new page and submit the new sitemap. Expect some movement for a few weeks while Google recrawls, as Google itself warns. Skipping redirects is what causes lasting losses.
+
+### Can I export my Squarespace site?
+Partly. Squarespace exports regular pages, one blog and basic content blocks as a WordPress-format file. Store, portfolio and index pages, extra blogs, drafts and your styling don't export, so those need rebuilding.
+
+### Is Squarespace cheaper than a custom website?
+In the first year, almost always. Over three to five years the gap narrows: a Core plan is about $350 a year on annual billing, plus any add-ons, while custom hosting can cost much less once the build is paid for. Our [website cost calculator](/website-cost-calculator/) shows typical ranges for each route.
+
+### Should I start on Squarespace and switch later?
+That's a sensible plan for a new business. Register your domain yourself, keep your own copies of your text and photos, and the move later is straightforward.
 
 === how-long-does-it-take-to-build-a-website
 title: How Long Does It Take to Build a Website? Realistic Timelines

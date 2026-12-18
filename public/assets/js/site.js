@@ -636,6 +636,77 @@
     });
   });
 
+  /* ---------------------------------------------------------------- website cost calculator
+     Market ranges only (never a Code Bunny quote). Results show with no email; the email step is optional. */
+  $$(".calc[data-calc]").forEach(function (box) {
+    var C; try { C = JSON.parse(box.getAttribute("data-calc")); } catch (e) { return; }
+    var inF = $(".calc-in", box), used = false;
+    function money(n) { n = Math.round(n / 50) * 50; return "$" + n.toLocaleString("en-US"); }
+    function vals(name) { return $$('input[name="' + name + '"]:checked', inF).map(function (i) { return i.value; }); }
+    function calc() {
+      var size = (vals("size")[0] || "s"), design = (vals("design")[0] || "custom"), feats = vals("f"), extra = vals("x");
+      var out = { fl: C.size[size].fl.slice(), ag: C.size[size].ag.slice() };
+      ["fl", "ag"].forEach(function (k) {
+        out[k][0] *= C.design[design][k]; out[k][1] *= C.design[design][k];
+        feats.forEach(function (f) { out[k][0] += C.features[f][k][0]; out[k][1] += C.features[f][k][1]; });
+        extra.forEach(function (x) { out[k][0] += C[x][k][0]; out[k][1] += C[x][k][1]; });
+      });
+      var sells = feats.some(function (f) { return C.features[f].diy === "store"; }), diy = C.diy[sells ? "store" : "basic"];
+      var diyTxt = feats.indexOf("members") > -1 || feats.indexOf("calc") > -1 ? "Limited" : money(diy[0]) + "–" + money(diy[1]) + "/mo";
+      $('[data-out="diy"]', box).textContent = diyTxt;
+      $('[data-out="fl"]', box).textContent = money(out.fl[0]) + "–" + money(out.fl[1]);
+      $('[data-out="ag"]', box).textContent = money(out.ag[0]) + "–" + money(out.ag[1]) + (out.ag[1] >= 30000 ? "+" : "");
+      $('[data-out="note"]', box).textContent = diyTxt === "Limited" ? "Builders can't easily do a members area or a custom calculator without paid add-ons." : "";
+      box._summary = { size: C.size[size].label, design: design, features: feats.map(function (f) { return C.features[f].label; }).join(", ") || "none",
+        extra: extra.join(", ") || "none", diy: diyTxt, freelancer: $('[data-out="fl"]', box).textContent, agency: $('[data-out="ag"]', box).textContent };
+    }
+    inF.addEventListener("change", function () {
+      calc();
+      if (!used) { used = true; if (w.gtag) w.gtag("event", "calculator_use", { page: location.pathname }); }
+    });
+    calc();
+    var mf = $(".calc-mail-f", box);
+    if (mf) mf.addEventListener("submit", function (e) {
+      e.preventDefault();
+      var st = $(".calc-mail-s", mf), em = $('[name="email"]', mf), btn = $('button[type="submit"]', mf);
+      if (!em.value.trim() || !em.checkValidity()) { st.className = "calc-mail-s err"; st.textContent = "Please enter a valid email address."; em.focus(); return; }
+      if ($('[name="_honey"]', mf).value) return;
+      var s = box._summary || {}, data = Object.fromEntries(new FormData(mf));
+      data.request = "Cost calculator: detailed estimate";
+      data.message = (data.message ? data.message + "\n\n" : "") + "Calculator choices: " + s.size + ", " + s.design + " design. Features: " + s.features + ". Extra help: " + s.extra +
+        ". Shown: DIY " + s.diy + ", freelancer " + s.freelancer + ", agency " + s.agency + ".";
+      data.source = location.pathname; data.page = location.href;
+      btn.disabled = true; st.className = "calc-mail-s"; st.textContent = "Sending…";
+      fetch(mf.getAttribute("action"), { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) })
+        .then(function (r) { return r.ok ? r.json() : Promise.reject(r); })
+        .then(function (j) { if (!j || !j.ok) throw new Error("not ok"); })
+        .then(function () {
+          st.className = "calc-mail-s ok"; st.textContent = "Thanks! Bhavansh will email your detailed estimate, usually within one business day.";
+          mf.reset();
+          if (w.gtag) w.gtag("event", "generate_lead", { form: "cost-calculator", page: location.pathname });
+        })
+        .catch(function () { st.className = "calc-mail-s err"; st.textContent = "Sorry, that didn't go through. Please try again, or email bhavansh@codebunny.net."; })
+        .finally(function () { btn.disabled = false; });
+    });
+  });
+
+  /* ---------------------------------------------------------------- analytics: form starts and free downloads
+     form_start: first time someone types in a lead form on this page (GA4's automatic version misses these
+     fetch-based forms). freebie_download: any click on a free download (/downloads/...). */
+  $$("form[data-form]").forEach(function (form) {
+    var started = false;
+    form.addEventListener("input", function () {
+      if (started) return; started = true;
+      if (w.gtag) w.gtag("event", "form_start", { form: form.getAttribute("data-mode"), page: location.pathname });
+    });
+  });
+  d.addEventListener("click", function (e) {
+    var a = e.target.closest && e.target.closest('a[href*="/downloads/"]');
+    if (!a || !w.gtag) return;
+    var file = (a.getAttribute("href") || "").split("/").pop();
+    w.gtag("event", "freebie_download", { file: file, freebie: a.getAttribute("data-freebie") || file, page: location.pathname });
+  });
+
   /* ---------------------------------------------------------------- newsletter popup
      Opens at most once per visit, only after real reading (half the page scrolled, about to leave on
      desktop, or 45s on the page), never on the enquiry pages. Closing it keeps it away for 14 days;

@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/custom-website-vs-wix-squarespace/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Website Strategy & Costs · 5 min read
+Published: 2026-11-16 · Updated: 2026-12-19 · Topic: Website Strategy & Costs · 8 min read
 
 > Squarespace, Wix or a custom website? Compare cost, speed, SEO and flexibility, and see which one fits your business now and as it grows.
 
@@ -23,13 +23,30 @@ If you're already on a builder and thinking of moving, see our custom alternativ
 | | Wix / Squarespace | Custom website |
 | --- | --- | --- |
 | Upfront cost | $0 to $500 | $2,500 to $10,000+ |
-| Monthly cost | $16 to $40 | $5 to $50 hosting |
+| Monthly cost | About $17 to $39 (annual billing) | $5 to $50 hosting |
 | Time to launch | Days (of your time) | 1 to 4 weeks |
 | Design | Templates, limited tweaks | Built around your brand |
 | Page speed | Average | Fast when built well |
 | SEO control | Good basics, limited depth | Full control |
 | Custom features | Whatever the platform allows | Anything you can describe |
 | Ownership | You rent the platform | You own the code |
+
+Builder prices are from Style Factory's trackers of Squarespace pricing (https://www.stylefactoryproductions.com/squarespace-pricing) and Wix pricing (https://www.stylefactoryproductions.com/wix-pricing), checked in December 2026.
+
+## What Squarespace and Wix actually cost
+
+The monthly fee is only part of it. Here are the Squarespace plans in US dollars, as Style Factory lists them:
+
+| Squarespace plan | Billed yearly | Billed monthly |
+| --- | --- | --- |
+| Basic | $19 a month | $25 a month |
+| Core | $29 a month | $39 a month |
+| Plus | $49 a month | $65 a month |
+| Advanced | $99 a month | $139 a month |
+
+On the Basic plan, Squarespace also takes a transaction fee on sales: 2% on physical products and 7% on digital products and memberships, according to Style Factory. Wix's plans run from about $17 a month (Light) to $159 a month (Business Elite).
+
+Over three years, a Core plan billed yearly comes to just over $1,000 before any paid add-ons. That's worth knowing when you compare it with a one-off custom build and cheap hosting.
 
 ## When a builder is the right choice
 
@@ -63,6 +80,32 @@ Modern builders handle the basics well. Where they fall short is fine control: c
 ### You're renting
 
 On a builder, your site lives on their platform under their terms. If they raise prices or retire a feature, you adapt. You can't take a Wix site and host it elsewhere. A custom site is a set of files you own outright.
+
+## What Squarespace can't do for your SEO
+
+Squarespace covers the basics well: page titles, descriptions, a sitemap and mobile layouts. The limits show up when you want finer control. A detailed review by Website Builder Expert (Squarespace SEO review (https://websitebuilderexpert.com/website-builders/squarespace-seo-review), updated July 2024) lists several:
+
+- **Structured data is only partly automatic.** Squarespace adds some schema itself. Anything more, like detailed local business or FAQ markup, means adding your own code.
+- **You can't edit canonical tags** from the editor. Squarespace sets them for you.
+- **Images aren't compressed for you.** You need to shrink photos before uploading, or pages get slow.
+- **Fewer plugins** than Wix or Shopify, so extra SEO tools are harder to add.
+- **No SEO prompts while you build,** so it's easy to miss a title or description.
+
+None of these stops a Squarespace site from ranking. They matter most when you're competing for local searches against businesses with faster, more finely tuned sites.
+
+## How to move from Squarespace to a custom website without losing rankings
+
+Switching platforms is safe if you plan it. Google's own guidance on moving a site with URL changes (https://developers.google.com/search/docs/crawling-indexing/site-move-with-url-changes) and Squarespace's help page on exporting your content (https://support.squarespace.com/hc/en-us/articles/206566687-Export-your-site-content) cover the details. In short:
+
+1. **List every page on your current site.** Your sitemap (yoursite.com/sitemap.xml) is a good start. Note which pages bring in traffic in Search Console.
+2. **Know what Squarespace will and won't export.** The export is a WordPress-format file. It includes regular pages, one blog and basic text, image and gallery blocks. It leaves out store and product pages, portfolio, album and index pages, more than one blog, drafts, style settings and custom CSS. Plan to rebuild or copy those by hand.
+3. **Map each old URL to its closest new page.** Keep the same URLs where you can. Where they change, point each old address at the most similar new page, not your homepage.
+4. **Set up permanent (301) redirects on the new site** for every changed URL. Google recommends keeping them for at least a year.
+5. **Keep your domain.** If the domain stays the same, there's no Change of Address step. Just switch where it points.
+6. **Submit the new sitemap** in Google Search Console, then check the Pages report over the following weeks.
+7. **Expect a short wobble.** Google says rankings can move around for a while after a move. A medium-sized site usually settles within a few weeks.
+
+We handle this as part of every website redesign (/services/website-redesign/), and our guide to redesigning without losing SEO (/blog/seo-migration-redesign/) goes deeper.
 
 ## The hidden cost of DIY: your time
 
@@ -110,6 +153,18 @@ Yes. Your content can be migrated and your URLs redirected so you keep your rank
 
 ### Is WordPress a builder or custom?
 Both, depending on how it's used. A WordPress site with a bought theme and 30 plugins behaves like a builder. A custom-coded WordPress theme is closer to a custom site, with more maintenance than a static build.
+
+### Will I lose my Google rankings if I leave Squarespace?
+Not if you keep your domain, redirect every old URL to its closest new page and submit the new sitemap. Expect some movement for a few weeks while Google recrawls, as Google itself warns. Skipping redirects is what causes lasting losses.
+
+### Can I export my Squarespace site?
+Partly. Squarespace exports regular pages, one blog and basic content blocks as a WordPress-format file. Store, portfolio and index pages, extra blogs, drafts and your styling don't export, so those need rebuilding.
+
+### Is Squarespace cheaper than a custom website?
+In the first year, almost always. Over three to five years the gap narrows: a Core plan is about $350 a year on annual billing, plus any add-ons, while custom hosting can cost much less once the build is paid for. Our website cost calculator (/website-cost-calculator/) shows typical ranges for each route.
+
+### Should I start on Squarespace and switch later?
+That's a sensible plan for a new business. Register your domain yourself, keep your own copies of your text and photos, and the move later is straightforward.
 
 ---
 
