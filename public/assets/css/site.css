@@ -1991,6 +1991,9 @@ body.nl-open .sticky-cta,body.nl-open .wa{visibility:hidden}
 .calc-row{display:flex;justify-content:space-between;align-items:center;gap:16px;padding:16px 0;border-bottom:1px solid var(--line-ink)}
 .calc-row b{display:block;font-size:1.05rem}.calc-row small{color:var(--text-ink-dim);font-size:.82rem}
 .calc-val{font-family:var(--serif);font-size:1.6rem;white-space:nowrap;color:var(--text-ink)}
+.calc-us{background:rgba(var(--brand-rgb),.1);border:1px solid var(--brand);border-radius:12px;padding:16px;margin-top:12px}
+.calc-us .calc-val{color:var(--brand)}
+.calc-tag{display:inline-block;font-size:.7rem;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--brand);margin-bottom:4px}
 .calc-note{font-size:.82rem;color:var(--text-ink-dim);margin:14px 0 18px}
 .calc-mail{border:1px solid var(--line-ink);border-radius:12px;padding:14px 16px;margin-bottom:18px}
 .calc-mail summary{cursor:pointer;font-weight:500;font-size:.95rem}

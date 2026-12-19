@@ -1620,7 +1620,7 @@ def build_calculator():
     feats = "".join(f'<label class="calc-chk"><input type="checkbox" name="f" value="{k}"><span>{esc(v["label"])}</span></label>' for k, v in calc["features"].items())
     sizes = "".join(f'<label class="calc-opt"><input type="radio" name="size" value="{k}"{" checked" if k == "s" else ""}><span>{esc(v["label"])}</span></label>' for k, v in calc["size"].items())
     faqs = [
-        ("Is this a quote from Code Bunny?", "No. The calculator shows typical market ranges for three ways of getting a website: doing it yourself on a builder, hiring a freelancer, or hiring an agency. Our own prices are on our <a href=\"/pricing/\">pricing page</a>, and every project gets a fixed, written quote."),
+        ("Is this a quote from Code Bunny?", f"Not for your exact project. The first three rows show typical market ranges for doing it yourself on a builder, hiring a freelancer, or hiring an agency. The Code Bunny row shows where our prices start: websites from {SITE['price_from']}, including a year of hosting and maintenance, on-page SEO and a site editor. Our full prices are on our <a href=\"/pricing/\">pricing page</a>, and every project gets a fixed, written quote."),
         ("Where do the numbers come from?", "They're rough ranges based on published figures: WebFX's 2026 website cost guide, Upwork's rates for web designers, and Style Factory's tracking of Squarespace and Wix plan prices. Feature costs are typical ranges for the extra work each feature takes. Real quotes vary with your country, content and how complex each feature is."),
         ("Do I need to give my email to see the results?", "No. Your ranges show straight away. If you'd like a detailed estimate for your exact project, you can leave your email, and Bhavansh will reply personally. That part is optional."),
         ("Why is the agency range so much higher?", "Agencies have strategists, project managers and designers on each project, and their rates cover that team. For a complex site that can be worth it. For most small businesses, a good freelancer or small studio covers what's needed."),
@@ -1633,7 +1633,7 @@ def build_calculator():
                ("Style Factory: Wix pricing", "https://www.stylefactoryproductions.com/wix-pricing")]
     src_html = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in sources)
     body = phero(trail, KW("Website cost calculator"), "What should your website <em>cost?</em>",
-                 "Pick your pages and features to see typical market prices for a DIY builder, a freelancer and an agency. Free, instant, and no email needed.") + f"""
+                 f"Pick your pages and features to see typical market prices for a DIY builder, a freelancer and an agency, next to Code Bunny's price from {SITE['price_from']}. Free, instant, and no email needed.") + f"""
 <section class="section" aria-labelledby="calc-h">
   <div class="wrap calc" data-calc='{json.dumps(calc)}'>
     <h2 class="sr-only" id="calc-h">Website cost calculator</h2>
@@ -1652,7 +1652,8 @@ def build_calculator():
       <div class="calc-row"><div><b>DIY builder</b><small>Squarespace, Wix and similar</small></div><div class="calc-val" data-out="diy">&nbsp;</div></div>
       <div class="calc-row"><div><b>Freelancer</b><small>One designer or developer</small></div><div class="calc-val" data-out="fl">&nbsp;</div></div>
       <div class="calc-row"><div><b>Agency</b><small>A team with strategy and project management</small></div><div class="calc-val" data-out="ag">&nbsp;</div></div>
-      <p class="calc-note">Upfront build cost in US dollars, plus the DIY monthly plan. A guide to the market, not a quote. <span data-out="note"></span></p>
+      <div class="calc-row calc-us"><div><span class="calc-tag">Budget-friendly</span><b>Code Bunny</b><small>Custom design, a year of hosting and maintenance, on-page SEO, and a site editor</small></div><div class="calc-val">From {SITE['price_from']}</div></div>
+      <p class="calc-note">Upfront build cost in US dollars, plus the DIY monthly plan. The market rows are a guide, not a quote. Every Code Bunny project gets a fixed, written quote. <span data-out="note"></span></p>
       <details class="calc-mail">
         <summary>Want a detailed estimate for your project? <span>Optional</span></summary>
         <form class="calc-mail-f" action="/api/lead" method="post" novalidate>

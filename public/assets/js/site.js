@@ -652,7 +652,7 @@
         extra.forEach(function (x) { out[k][0] += C[x][k][0]; out[k][1] += C[x][k][1]; });
       });
       var sells = feats.some(function (f) { return C.features[f].diy === "store"; }), diy = C.diy[sells ? "store" : "basic"];
-      var diyTxt = feats.indexOf("members") > -1 || feats.indexOf("calc") > -1 ? "Limited" : money(diy[0]) + "–" + money(diy[1]) + "/mo";
+      var diyTxt = feats.indexOf("members") > -1 || feats.indexOf("calc") > -1 ? "Limited" : "$" + diy[0] + "–$" + diy[1] + "/mo";
       $('[data-out="diy"]', box).textContent = diyTxt;
       $('[data-out="fl"]', box).textContent = money(out.fl[0]) + "–" + money(out.fl[1]);
       $('[data-out="ag"]', box).textContent = money(out.ag[0]) + "–" + money(out.ag[1]) + (out.ag[1] >= 30000 ? "+" : "");
