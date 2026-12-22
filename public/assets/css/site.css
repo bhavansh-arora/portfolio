@@ -1596,6 +1596,9 @@ html.foot-reveal .footer{position:sticky;bottom:0;z-index:1}
 .fb-word i{padding:.06em .1em .22em;margin:-.06em -.1em -.22em}
 .fb-word{overflow:visible;clip-path:inset(-1em -1em 0 -1em)}
 .fb-word i:last-child{padding-right:.3em;margin-right:-.3em}
+/* "Code Bunny" wordmark: two words, so a word gap and a slightly smaller size keep it the same width as before */
+.fb-word i.fb-sp{width:.24em;padding:0;margin:0}
+.foot-big{font-size:clamp(4.6rem,19.6vw,17.8rem)}
 
 /* ---------- page transition v3: one ink curtain with a glowing ember edge (no full-screen orange flash) ---------- */
 .pt-o{display:none!important}

@@ -251,7 +251,7 @@ def footer():
         <li><a href="{SITE['x']}" target="_blank" rel="noopener me">X (Twitter)</a></li>
       </ul></div>
     </div>
-    <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join(f"<i>{c}</i>" for c in "CodeBunny")}</span></div>
+    <div class="foot-big" aria-hidden="true"><span class="fb-word">{"".join("<i class=\"fb-sp\">&nbsp;</i>" if c == " " else f"<i>{c}</i>" for c in "Code Bunny")}</span></div>
     <div class="foot-bottom">
       <span>© <span data-year>{datetime.date.today().year}</span> Code Bunny, a web design company founded by {SITE['founder']}.</span>
       <span><a href="/privacy/">Privacy</a> · <a href="/sitemap.xml">Sitemap</a></span>
