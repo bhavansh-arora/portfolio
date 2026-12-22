@@ -195,7 +195,7 @@ Not always. Start by fixing speed, the enquiry form and your city page. If your 
 
 === best-website-builder-for-coaches
 title: Best Website Builder for Coaches: Kajabi vs Squarespace vs Custom
-seo: Best Website Builder for Coaches (2026 Comparison)
+seo: Best Website Builder for Coaches: Kajabi vs Squarespace
 desc: The best website builder for coaches depends on whether you sell courses or one-to-one coaching. Kajabi, Squarespace, WordPress and custom, compared.
 cat: coaches
 kw: best website builder for coaches, best website builder for life coaches, best website builder for coaching business, kajabi vs squarespace, squarespace vs kajabi, website builder for coaches, best website platform for coaches
