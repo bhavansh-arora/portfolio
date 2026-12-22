@@ -327,7 +327,7 @@ Owners search for things like "business coach for contractors" or "leadership co
 ## Frequently asked questions
 
 ### How much does a business coach website cost?
-It depends on the number of pages and features. Our guide to [coaching website costs](/blog/coaching-website-cost/) gives typical ranges, and our own prices start at $699 for a business coaching site.
+It depends on the number of pages and features. Our guide to [coaching website costs](/blog/coaching-website-cost/) gives typical ranges. Code Bunny quotes every business coaching site on scope, with a fixed written price.
 
 ### Should a business coach show prices on the website?
 Showing a starting price or programme length helps people decide whether to book a call. Many coaches show packages without exact prices and discuss the price on the call.
@@ -404,7 +404,7 @@ The structure is the same. The difference is in the wording: show your specific 
 You can. Many health coaches sell a starter programme online and keep longer coaching for after a call. Stripe or your course platform can handle payment.
 
 ### How much does a health coach website cost?
-See our guide to [coaching website costs](/blog/coaching-website-cost/). With Code Bunny, a health coaching site starts at $699.
+See our guide to [coaching website costs](/blog/coaching-website-cost/). With Code Bunny, you get a fixed written quote and a free homepage preview first.
 
 === how-to-get-interior-design-clients
 title: How to Get Interior Design Clients (Including Your First and High-End Ones)

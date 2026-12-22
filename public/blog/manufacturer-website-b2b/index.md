@@ -115,7 +115,7 @@ Many manufacturers run on a site built ten years ago. You don't have to replace 
 4. **Certifications and factory photos** on the homepage
 5. **The rest of the catalogue** in batches
 
-Each step gives buyers more reasons to send you a quote request instead of a competitor. Code Bunny manufacturing sites start from $699, and catalogue integrations with your ERP or inventory are scoped separately. See manufacturing and B2B websites (/industries/manufacturing/).
+Each step gives buyers more reasons to send you a quote request instead of a competitor. Code Bunny manufacturing sites come with a fixed, written quote, and catalogue integrations with your ERP or inventory are scoped separately. See manufacturing and B2B websites (/industries/manufacturing/).
 
 ## Frequently asked questions
 

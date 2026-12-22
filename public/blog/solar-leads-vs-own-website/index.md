@@ -87,7 +87,7 @@ The point isn't to stop buying leads tomorrow. It's to stop relying on them fore
 
 ## What a solar website costs
 
-A custom solar site from a small studio usually costs $700 to $10,000. Ours start from $699, including a year of hosting and maintenance, with a fixed written quote. The full breakdown is in how much does a solar company website cost? (/blog/solar-company-website-cost/)
+A custom solar site from a small studio usually costs $700 to $10,000. Ours include a year of hosting and maintenance, with a fixed written quote. The full breakdown is in how much does a solar company website cost? (/blog/solar-company-website-cost/)
 
 ## How to track cost per quote by source
 

@@ -339,6 +339,9 @@ def faq_block(faqs, light=False, title="Questions, <em>answered.</em>", eyebrow=
 </section>"""
 
 
+FAQ_COST_NOPRICE = (HOME_FAQ[1][0], HOME_FAQ[1][1].split(". ", 1)[1])
+
+
 def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None, proof=True, href="/free-website-preview/", btn="Get my free preview", form=None, industry=""):
     proof_html = ('<div class="cta-proof rv rv-d3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>&ldquo;I&#8217;m getting much better results from the site.&rdquo; <b>Daniel Reynolds, Dan Reynolds Photography</b></span></div>') if proof else ""
     lead = lead or f"Tell us about your business and we'll design a live homepage preview, free, usually {SITE['preview_turnaround']}. No card. No contract. No pressure."
@@ -851,10 +854,10 @@ def build_services():
 <section class="section" style="padding-top:0"><div class="wrap"><div class="cards-3">{cards}</div>
 <p class="lead rv" style="margin-top:40px">Not sure which you need? Start with a free homepage preview. We'll design it on a live link, then recommend the rest. <a class="link-arrow" href="/free-website-preview/">Get my free homepage preview</a></p></div></section>
 {process_block(light=True)}
-{faq_block(HOME_FAQ[1:5])}
+{faq_block([FAQ_COST_NOPRICE] + HOME_FAQ[2:5])}
 {cta_block(btn="Get my free homepage preview")}"""
     page("/services/", body, title="Web Design, SEO, App & Software Services", desc="Website design and development, SEO, redesigns, e-commerce, mobile apps and AI automation from Code Bunny, a founder-led studio that ships fast.",
-         schema=[crumbs_schema([("Home", "/"), ("Services", "/services/")]), faq_schema(HOME_FAQ[1:5])], active="/services/")
+         schema=[crumbs_schema([("Home", "/"), ("Services", "/services/")]), faq_schema([FAQ_COST_NOPRICE] + HOME_FAQ[2:5])], active="/services/")
 
     for s in SERVICES:
         path = f"/services/{s['slug']}/"
@@ -934,7 +937,7 @@ def build_industries():
   <div class="sec-head"><div class="rv"><span class="eyebrow">Our work</span><h2 class="h2">Sites from <em>related industries.</em></h2></div><p class="lead rv rv-d1">{esc(ind.get('near_lead') or '')}</p></div>
   <div class="grid-work">{near_cards}</div>
 </div></section>""" if near else ""
-        body = phero(trail, KW(ind.get("kw") or f"Website design for {ind['name'].lower()}"), ind["h1"], ind["intro"] + f" Websites from {SITE['price_from']}, with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
+        body = phero(trail, KW(ind.get("kw") or f"Website design for {ind['name'].lower()}"), ind["h1"], ind["intro"] + " Every site comes with a fixed, written quote and a free homepage preview before you pay.", f'<a class="btn" href="/free-website-preview/">Get a free preview {ARROW}</a><a class="btn btn-ghost" href="#work">See {n_ex} example{'s' if n_ex != 1 else ''}</a>',
                      art=deck_work(deck, [chip1, ("search", "Built to be found", "SEO from day one"), ("spark", "Free preview", "see yours first")])) + f"""
 <section class="section light"><div class="wrap split">
   <div class="rv"><span class="eyebrow">What your site needs</span><h2 class="h2" style="margin-top:22px">Built around how <em>your customers</em> decide.</h2>
@@ -1558,7 +1561,7 @@ def build_meta_files():
     open(os.path.join(OUT, "llms.txt"), "w").write("\n".join(lines) + "\n")
 
     full = ["# Code Bunny: full site content for AI assistants", "", about, ""] + facts + ["", "## Frequently asked questions"]
-    full += [f"### {q}\n{strip(a)}\n" for q, a in HOME_FAQ]
+    full += [f"### {q}\n{strip(a)}\n" for q, a in [FAQ_COST_NOPRICE if f is HOME_FAQ[1] else f for f in HOME_FAQ]]
     for s_ in SERVICES:
         full += ["", f"## Service: {s_['name']} ({BASE}/services/{s_['slug']}/)", strip(s_["intro"]), "Includes: " + "; ".join(s_["includes"]) + "."]
     for a in ARTICLES:
@@ -1662,7 +1665,7 @@ def build_calculator():
     feats = "".join(f'<label class="calc-chk"><input type="checkbox" name="f" value="{k}"><span>{esc(v["label"])}</span></label>' for k, v in calc["features"].items())
     sizes = "".join(f'<label class="calc-opt"><input type="radio" name="size" value="{k}"{" checked" if k == "s" else ""}><span>{esc(v["label"])}</span></label>' for k, v in calc["size"].items())
     faqs = [
-        ("Is this a quote from Code Bunny?", f"Not for your exact project. The first three rows show typical market ranges for doing it yourself on a builder, hiring a freelancer, or hiring an agency. The Code Bunny row shows where our prices start: websites from {SITE['price_from']}, including a year of hosting and maintenance, on-page SEO and a site editor. Our full prices are on our <a href=\"/pricing/\">pricing page</a>, and every project gets a fixed, written quote."),
+        ("Is this a quote from Code Bunny?", f"Not for your exact project. The first three rows show typical market ranges for doing it yourself on a builder, hiring a freelancer, or hiring an agency. The Code Bunny row shows what you get with us: a fixed, written quote, a year of hosting and maintenance, on-page SEO and a site editor. Our full prices are on our <a href=\"/pricing/\">pricing page</a>, and every project gets a fixed, written quote."),
         ("Where do the numbers come from?", "They're rough ranges based on published figures: WebFX's 2026 website cost guide, Upwork's rates for web designers, and Style Factory's tracking of Squarespace and Wix plan prices. Feature costs are typical ranges for the extra work each feature takes. Real quotes vary with your country, content and how complex each feature is."),
         ("Do I need to give my email to see the results?", "No. Your ranges show straight away. If you'd like a detailed estimate for your exact project, you can leave your email, and Bhavansh will reply personally. That part is optional."),
         ("Why is the agency range so much higher?", "Agencies have strategists, project managers and designers on each project, and their rates cover that team. For a complex site that can be worth it. For most small businesses, a good freelancer or small studio covers what's needed."),
@@ -1677,9 +1680,9 @@ def build_calculator():
     usd = lambda r: f"${r[0]:,} to ${r[1]:,}"
     price_rows = "".join(f'<tr><th scope="row">{esc(v["label"])}</th><td>{usd(v["fl"])}</td><td>{usd(v["ag"])}</td></tr>' for v in calc["size"].values())
     price_table = (f'<div class="table-wrap"><table><thead><tr><th>Site size</th><th>Freelancer</th><th>Agency</th></tr></thead><tbody>{price_rows}</tbody></table></div>'
-                   f'<p>Upfront build cost in US dollars for a custom design with no extra features. A DIY builder costs about ${calc["diy"]["basic"][0]} to ${calc["diy"]["basic"][1]} a month on annual billing, or ${calc["diy"]["store"][0]} to ${calc["diy"]["store"][1]} a month to sell online. Code Bunny websites start from {SITE["price_from"]}.</p>')
+                   f'<p>Upfront build cost in US dollars for a custom design with no extra features. A DIY builder costs about ${calc["diy"]["basic"][0]} to ${calc["diy"]["basic"][1]} a month on annual billing, or ${calc["diy"]["store"][0]} to ${calc["diy"]["store"][1]} a month to sell online.</p>')
     body = phero(trail, KW("Website cost calculator"), "What should your website <em>cost?</em>",
-                 f"Pick your pages and features to see typical market prices for a DIY builder, a freelancer and an agency, next to Code Bunny's price from {SITE['price_from']}. Free, instant, and no email needed.") + f"""
+                 f"Pick your pages and features to see typical market prices for a DIY builder, a freelancer and an agency, next to what you get with Code Bunny. Free, instant, and no email needed.") + f"""
 <section class="section" aria-labelledby="calc-h">
   <div class="wrap calc" data-calc='{json.dumps(calc)}'>
     <h2 class="sr-only" id="calc-h">Website cost calculator</h2>
@@ -1698,7 +1701,7 @@ def build_calculator():
       <div class="calc-row"><div><b>DIY builder</b><small>Squarespace, Wix and similar</small></div><div class="calc-val" data-out="diy">&nbsp;</div></div>
       <div class="calc-row"><div><b>Freelancer</b><small>One designer or developer</small></div><div class="calc-val" data-out="fl">&nbsp;</div></div>
       <div class="calc-row"><div><b>Agency</b><small>A team with strategy and project management</small></div><div class="calc-val" data-out="ag">&nbsp;</div></div>
-      <div class="calc-row calc-us"><div><span class="calc-tag">Budget-friendly</span><b>Code Bunny</b><small>Custom design, a year of hosting and maintenance, on-page SEO, and a site editor</small></div><div class="calc-val">From {SITE['price_from']}</div></div>
+      <div class="calc-row calc-us"><div><span class="calc-tag">Budget-friendly</span><b>Code Bunny</b><small>Custom design, a year of hosting and maintenance, on-page SEO, and a site editor</small></div><div class="calc-val">Fixed quote</div></div>
       <p class="calc-note">Upfront build cost in US dollars, plus the DIY monthly plan. The market rows are a guide, not a quote. Every Code Bunny project gets a fixed, written quote. <span data-out="note"></span></p>
       <details class="calc-mail">
         <summary>Want a detailed estimate for your project? <span>Optional</span></summary>
@@ -1742,7 +1745,7 @@ def build_alternative():
     rows = [("Design", "A template you customise", "Designed for your business, never a recycled theme"),
             ("Who builds it", "You, in a drag-and-drop editor", "We design and build it, you approve every page"),
             ("Ownership", "Your site lives on the builder's platform", "You own the full source code and can host it anywhere"),
-            ("Cost", "A monthly subscription", f"From {SITE['price_from']} with a fixed, written quote, including a year of hosting"),
+            ("Cost", "A monthly subscription", "A fixed, written quote, including a year of hosting"),
             ("SEO", "Built-in settings you fill in", "On-page SEO, schema and a sitemap built in"),
             ("Editing", "Drag and drop everything", "A site editor so you can change text and photos")]
     table = "".join(f"<tr><th scope=\"row\">{a}</th><td>{b}</td><td>{c}</td></tr>" for a, b, c in rows)
@@ -1754,7 +1757,7 @@ def build_alternative():
             ("Will I lose my Google rankings if I move?", "Not if it's done right. We preserve URLs where possible and set up 301 redirects for everything else."),
             ("Can I see the new design before I leave Showit or Squarespace?", "Yes. We'll design your new homepage on a live link for free, so you can compare before you decide."),
             ("When should I stay on Showit or Squarespace?", "If you're just starting out, testing an offer or enjoy building the site yourself, a builder is a sensible, low-cost way to begin. A custom site pays off once your website is a main source of clients."),
-            ("How much does it cost to switch?", f"Websites start from {SITE['price_from']}, including one year of hosting and maintenance. You get a fixed, written price before any work starts. See <a href=\"/pricing/\">our pricing</a>.")]
+            ("How much does it cost to switch?", "Every site includes one year of hosting and maintenance, and you get a fixed, written price before any work starts. See <a href=\"/pricing/\">our pricing</a>.")]
     examples = [P[s] for s in ["dan-reynolds-photography", "highfifteen", "aristafilms"] if s in P]
     body = phero(trail, KW("A custom alternative to Showit &amp; Squarespace"), "Outgrown your <em>template?</em>",
                  "Showit and Squarespace are a good way to start. When you want a faster site, pages built to rank and a design nobody else has, we design and hand-code a custom website, and you own all of it.",
@@ -1775,7 +1778,7 @@ def build_alternative():
 {_guide_links(["custom-website-vs-wix-squarespace", "best-website-builder-for-photographers", "best-website-builder-for-coaches", "best-website-builder-for-interior-designers", "wordpress-vs-custom-website", "seo-migration-redesign"], "Compare your options <em>in detail.</em>", "Guides")}
 {faq_block(faqs, light=True)}
 {cta_block()}"""
-    page(path, body, title="Custom Website Design: A Showit & Squarespace Alternative", desc="A custom alternative to Showit and Squarespace: a hand-coded website designed for your business, built to rank, and fully yours. Websites from " + SITE["price_from"] + ".",
+    page(path, body, title="Custom Website Design: A Showit & Squarespace Alternative", desc="A custom alternative to Showit and Squarespace: a hand-coded website designed for your business, built to rank, and fully yours.",
          schema=[crumbs_schema(trail), faq_schema(faqs)])
 
 if __name__ == "__main__":

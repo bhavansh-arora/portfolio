@@ -16,7 +16,7 @@ Published: 2026-11-16 · Updated: 2026-12-19 · Topic: Website Strategy & Costs 
 
 This guide gives you real numbers, explains what actually moves the price, and shows you how to budget without getting burned.
 
-If you want our own numbers, see Code Bunny's website pricing (/pricing/): sites start from $699, and our custom website design services for small businesses (/services/website-design/) come with a fixed, written quote.
+If you want our own numbers, see Code Bunny's website pricing (/pricing/). Our custom website design services for small businesses (/services/website-design/) come with a fixed, written quote.
 
 ## The short answer
 

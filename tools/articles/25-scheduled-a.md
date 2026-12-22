@@ -81,7 +81,7 @@ No. It's a capable platform. The problem is usually the setup: heavy themes, too
 
 ### Is a custom website more expensive?
 
-Not necessarily. A custom static site often costs about the same as a WordPress site with a custom theme, and it's usually cheaper to run. Code Bunny websites start from $699, including a year of hosting and maintenance.
+Not necessarily. A custom static site often costs about the same as a WordPress site with a custom theme, and it's usually cheaper to run. Code Bunny websites include a year of hosting and maintenance.
 
 ### Can I edit a custom website myself?
 
@@ -216,7 +216,7 @@ For our own prices, see our [website pricing](/pricing/) and how our [website re
 | Freelancer or small studio | $700 to $10,000 | Most small businesses |
 | Agency | $10,000 to $50,000+ | Large sites, complex integrations |
 
-Code Bunny redesigns start from **$699**, including a year of hosting and maintenance, on-page SEO and a site editor. Bigger sites are quoted on scope, with a fixed written price before any work starts.
+Code Bunny redesigns include a year of hosting and maintenance, on-page SEO and a site editor. Bigger sites are quoted on scope, with a fixed written price before any work starts.
 
 ## What drives the cost
 
@@ -740,7 +740,7 @@ Usually, yes. Many listing systems offer a feed we can connect so listings appea
 
 ### How much does a real estate agent website cost?
 
-It depends on listings integration and the number of area pages. Code Bunny websites start from $699, including a year of hosting and maintenance. See [website costs](/blog/how-much-does-a-website-cost-small-business/).
+It depends on listings integration and the number of area pages. Code Bunny websites include a year of hosting and maintenance. See [website costs](/blog/how-much-does-a-website-cost-small-business/).
 
 ### What's the best lead magnet for an agent's website?
 

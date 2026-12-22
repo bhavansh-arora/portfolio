@@ -82,7 +82,7 @@ Instagram shows the work. The website turns interest into bookings and shows up 
 
 A DIY builder costs little upfront but takes your evenings, and most templates look the same as the shop down the road. A small studio will usually charge from a few hundred to a couple of thousand dollars for a custom site with booking connected.
 
-Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast (/blog/core-web-vitals-explained/) on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
+Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast (/blog/core-web-vitals-explained/) on a phone over mobile data. Code Bunny sites include a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
 
 ## Frequently asked questions
 

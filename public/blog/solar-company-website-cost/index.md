@@ -10,7 +10,7 @@ Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Solar & Energy · 5 min r
 - A solar website costs anywhere from a few hundred dollars to $50,000+, depending on who builds it and what it has to do
 - The quote journey, a calculator, grant pages and service area pages move the price more than page count
 - Judge the price against your cost per lead, not against a Wix subscription
-- At Code Bunny, solar websites start from $699 with a fixed written quote and a free homepage preview before you pay
+- At Code Bunny, every solar website comes with a fixed written quote and a free homepage preview before you pay
 
 Most solar installers ask about website cost the same way they'd ask about a van: what's the number, and what do I get? The honest answer is that the range is huge, because "a website" can mean a three-page brochure or a lead machine with a calculator, grant journeys and a page for every town you serve.
 
@@ -69,9 +69,9 @@ For most installers, a site that brings in a handful of exclusive quote requests
 
 Not always. A cheap site with a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks. Cheap goes wrong when it means a template built for restaurants, no local SEO and a form that emails a shared inbox nobody checks. The questions below sort one from the other.
 
-## What a solar website from Code Bunny costs
+## What a solar website from Code Bunny includes
 
-Our solar websites start from **$699**, with a fixed written quote before any work starts. That includes:
+Every solar website we build comes with a fixed written quote before any work starts, and includes:
 
 - One year of hosting and maintenance
 - On-page SEO for your services and the towns you cover
@@ -108,7 +108,7 @@ Vague answers to questions 1, 2 and 7 are the ones that get expensive later.
 ## Frequently asked questions
 
 ### How much does a solar company website cost?
-Between a few hundred dollars for a do-it-yourself template and $50,000+ for an agency build. A custom site from a small studio usually costs $700 to $10,000; Code Bunny solar sites start from $699.
+Between a few hundred dollars for a do-it-yourself template and $50,000+ for an agency build. A custom site from a small studio usually costs $700 to $10,000. Code Bunny quotes every solar site on scope, with a fixed written price.
 
 ### How long does a solar website take to build?
 About two weeks from the first call to launch for a standard site, longer with a calculator or many service area pages.

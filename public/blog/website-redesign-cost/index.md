@@ -26,7 +26,7 @@ For our own prices, see our website pricing (/pricing/) and how our website rede
 | Freelancer or small studio | $700 to $10,000 | Most small businesses |
 | Agency | $10,000 to $50,000+ | Large sites, complex integrations |
 
-Code Bunny redesigns start from **$699**, including a year of hosting and maintenance, on-page SEO and a site editor. Bigger sites are quoted on scope, with a fixed written price before any work starts.
+Code Bunny redesigns include a year of hosting and maintenance, on-page SEO and a site editor. Bigger sites are quoted on scope, with a fixed written price before any work starts.
 
 ## What drives the cost
 

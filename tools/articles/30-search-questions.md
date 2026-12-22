@@ -118,7 +118,7 @@ seo: Photography Website Cost in 2026: DIY, Showit or Custom?
 desc: What a photography website costs in 2026, from DIY builders and photographer platforms to freelancers and custom studios, and what's worth paying for.
 cat: photographers
 kw: how much does a photography website cost, photography website cost, wedding photography website cost, photographer website price, cost of a photography website
-takeaways: A photography website can cost nothing but your time and a monthly plan, or several thousand dollars for a custom design | Photographer platforms make galleries easy, but the site can look like everyone else's and you pay every month | Speed, local SEO and a qualifying enquiry form matter more than the number of pages | Code Bunny photography websites start from $699, including a year of hosting and maintenance
+takeaways: A photography website can cost nothing but your time and a monthly plan, or several thousand dollars for a custom design | Photographer platforms make galleries easy, but the site can look like everyone else's and you pay every month | Speed, local SEO and a qualifying enquiry form matter more than the number of pages | Code Bunny photography websites include a year of hosting and maintenance
 date: 2026-12-15
 updated: 2026-12-15
 ---
@@ -183,7 +183,7 @@ If one wedding or shoot is worth more than the site costs, a site that brings in
 
 ## What's included with Code Bunny
 
-Code Bunny photography websites start from $699, and that includes:
+Every Code Bunny photography website includes:
 
 - One year of hosting and maintenance
 - On-page SEO, so Google understands what you shoot and where
@@ -198,7 +198,7 @@ Bigger builds, like many venue pages or a custom booking flow, are quoted on top
 ## Frequently asked questions
 
 ### How much does a wedding photography website cost?
-From nothing upfront on a DIY builder or photographer platform, with a monthly plan, to several thousand dollars for a [custom design](/services/website-design/). Code Bunny photography sites start from $699.
+From nothing upfront on a DIY builder or photographer platform, with a monthly plan, to several thousand dollars for a [custom design](/services/website-design/). Code Bunny quotes every photography site on scope, with a fixed written price.
 
 ### Is Pixieset enough as a photography website?
 It works well for client galleries and a simple portfolio. Many photographers use a custom site for their brand and SEO, and keep Pixieset for delivering galleries.

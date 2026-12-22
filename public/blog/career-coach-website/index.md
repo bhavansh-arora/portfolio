@@ -94,7 +94,7 @@ If you work with employers, add a separate page for organisations with case stud
 
 A career coach can start with a simple, clear site: a homepage that names who you help, a page per service, an about page that matches your LinkedIn, and a booking link. That's enough to start converting the people who find you through LinkedIn and referrals.
 
-Expect to pay from a few hundred dollars for a template to a few thousand for a custom personal brand. Code Bunny coaching sites start from $699, including a year of hosting and maintenance. See how much a coaching website costs (/blog/coaching-website-cost/) for the full comparison, and if you also sell to companies, our consultant website guide (/blog/consultant-website/) covers B2B buyers.
+Expect to pay from a few hundred dollars for a template to a few thousand for a custom personal brand. Code Bunny coaching sites include a year of hosting and maintenance, with a fixed, written quote. See how much a coaching website costs (/blog/coaching-website-cost/) for the full comparison, and if you also sell to companies, our consultant website guide (/blog/consultant-website/) covers B2B buyers.
 
 ## Frequently asked questions
 

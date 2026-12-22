@@ -246,7 +246,7 @@ Larger providers may need student logins, learning management or credentialing. 
 
 A small learning centre can start with a clear site: programmes, fees, teachers, an enrolment form and a calendar. Online payments, waitlists and parent portals can come later.
 
-Budget for three things: the build, a year of hosting and updates, and someone keeping term dates and fees current. Out-of-date dates are the fastest way to lose a parent's trust. Code Bunny education sites start from $699 with a site editor so you can update dates and fees yourself; enrolment portals and dashboards are quoted separately. See our [education websites](/industries/education/), including Dance Cart's online enrolment.
+Budget for three things: the build, a year of hosting and updates, and someone keeping term dates and fees current. Out-of-date dates are the fastest way to lose a parent's trust. Code Bunny education sites come with a site editor so you can update dates and fees yourself; enrolment portals and dashboards are quoted separately. See our [education websites](/industries/education/), including Dance Cart's online enrolment.
 
 ## Frequently asked questions
 
@@ -375,7 +375,7 @@ Many manufacturers run on a site built ten years ago. You don't have to replace 
 4. **Certifications and factory photos** on the homepage
 5. **The rest of the catalogue** in batches
 
-Each step gives buyers more reasons to send you a quote request instead of a competitor. Code Bunny manufacturing sites start from $699, and catalogue integrations with your ERP or inventory are scoped separately. See [manufacturing and B2B websites](/industries/manufacturing/).
+Each step gives buyers more reasons to send you a quote request instead of a competitor. Code Bunny manufacturing sites come with a fixed, written quote, and catalogue integrations with your ERP or inventory are scoped separately. See [manufacturing and B2B websites](/industries/manufacturing/).
 
 ## Frequently asked questions
 

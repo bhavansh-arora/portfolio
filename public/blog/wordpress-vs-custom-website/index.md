@@ -84,7 +84,7 @@ No. It's a capable platform. The problem is usually the setup: heavy themes, too
 
 ### Is a custom website more expensive?
 
-Not necessarily. A custom static site often costs about the same as a WordPress site with a custom theme, and it's usually cheaper to run. Code Bunny websites start from $699, including a year of hosting and maintenance.
+Not necessarily. A custom static site often costs about the same as a WordPress site with a custom theme, and it's usually cheaper to run. Code Bunny websites include a year of hosting and maintenance.
 
 ### Can I edit a custom website myself?
 

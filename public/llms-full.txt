@@ -17,7 +17,7 @@ Code Bunny (https://web.codebunny.net) is a founder-led web design and developme
 Yes. Tell us about your business and we'll design a live homepage preview on a private link like yourbrand.codebunny.net. There's no payment, no card and no contract. If you love it, we quote the full build. If not, you walk away and owe nothing.
 
 ### How much does a website cost?
-Websites start from $699, including one year of hosting and maintenance, on-page SEO, customisation to your brand and a site editor. Every project is quoted on scope: a focused small business site costs far less than a multi-page site with booking, payments or a custom dashboard. You get a fixed, written price before any work starts, and the free preview lets you see the quality before you spend anything.
+Every project is quoted on scope: a focused small business site costs far less than a multi-page site with booking, payments or a custom dashboard. You get a fixed, written price before any work starts, and the free preview lets you see the quality before you spend anything.
 
 ### How long does it take to build a website?
 Most landing pages and small business sites go live in 1–2 weeks. Larger multi-page builds, e-commerce stores and web apps are scoped individually, and you'll get a clear timeline with your quote.
@@ -33,7 +33,7 @@ We're a remote-first studio and have shipped sites for clients in the United Sta
 
 
 ## Service: Website Design & Development (https://web.codebunny.net/services/website-design/)
-Code Bunny is a small, founder-led web design company. We design and build custom websites for small businesses, service businesses, creatives and startups: every pixel considered, every page engineered to load fast, rank and convert. Websites start from $699, with a fixed, written quote. See our pricing.
+Code Bunny is a small, founder-led web design company. We design and build custom websites for small businesses, service businesses, creatives and startups: every pixel considered, every page engineered to load fast, rank and convert. Every project comes with a fixed, written quote. See our pricing.
 Includes: Custom design, never a recycled theme; Mobile-first, responsive on every screen; Hand-coded for speed and 90+ Lighthouse scores; On-page SEO, schema and sitemap built in; Contact, booking and lead-capture forms; Analytics and Search Console setup; Copywriting help and content structure; Full source code and ownership.
 
 ## Service: SEO & Performance (https://web.codebunny.net/services/seo/)
@@ -74,7 +74,7 @@ Key takeaways:
 
 This guide gives you real numbers, explains what actually moves the price, and shows you how to budget without getting burned.
 
-If you want our own numbers, see Code Bunny's website pricing (/pricing/): sites start from $699, and our custom website design services for small businesses (/services/website-design/) come with a fixed, written quote.
+If you want our own numbers, see Code Bunny's website pricing (/pricing/). Our custom website design services for small businesses (/services/website-design/) come with a fixed, written quote.
 
 ## The short answer
 
@@ -2878,7 +2878,7 @@ If you work with employers, add a separate page for organisations with case stud
 
 A career coach can start with a simple, clear site: a homepage that names who you help, a page per service, an about page that matches your LinkedIn, and a booking link. That's enough to start converting the people who find you through LinkedIn and referrals.
 
-Expect to pay from a few hundred dollars for a template to a few thousand for a custom personal brand. Code Bunny coaching sites start from $699, including a year of hosting and maintenance. See how much a coaching website costs (/blog/coaching-website-cost/) for the full comparison, and if you also sell to companies, our consultant website guide (/blog/consultant-website/) covers B2B buyers.
+Expect to pay from a few hundred dollars for a template to a few thousand for a custom personal brand. Code Bunny coaching sites include a year of hosting and maintenance, with a fixed, written quote. See how much a coaching website costs (/blog/coaching-website-cost/) for the full comparison, and if you also sell to companies, our consultant website guide (/blog/consultant-website/) covers B2B buyers.
 
 ## Frequently asked questions
 
@@ -6026,7 +6026,7 @@ Key takeaways:
 - A solar website costs anywhere from a few hundred dollars to $50,000+, depending on who builds it and what it has to do
 - The quote journey, a calculator, grant pages and service area pages move the price more than page count
 - Judge the price against your cost per lead, not against a Wix subscription
-- At Code Bunny, solar websites start from $699 with a fixed written quote and a free homepage preview before you pay
+- At Code Bunny, every solar website comes with a fixed written quote and a free homepage preview before you pay
 
 Most solar installers ask about website cost the same way they'd ask about a van: what's the number, and what do I get? The honest answer is that the range is huge, because "a website" can mean a three-page brochure or a lead machine with a calculator, grant journeys and a page for every town you serve.
 
@@ -6085,9 +6085,9 @@ For most installers, a site that brings in a handful of exclusive quote requests
 
 Not always. A cheap site with a clear headline, a short quote form, your certifications and real reviews will beat an expensive site that hides the form behind three clicks. Cheap goes wrong when it means a template built for restaurants, no local SEO and a form that emails a shared inbox nobody checks. The questions below sort one from the other.
 
-## What a solar website from Code Bunny costs
+## What a solar website from Code Bunny includes
 
-Our solar websites start from **$699**, with a fixed written quote before any work starts. That includes:
+Every solar website we build comes with a fixed written quote before any work starts, and includes:
 
 - One year of hosting and maintenance
 - On-page SEO for your services and the towns you cover
@@ -6124,7 +6124,7 @@ Vague answers to questions 1, 2 and 7 are the ones that get expensive later.
 ## Frequently asked questions
 
 ### How much does a solar company website cost?
-Between a few hundred dollars for a do-it-yourself template and $50,000+ for an agency build. A custom site from a small studio usually costs $700 to $10,000; Code Bunny solar sites start from $699.
+Between a few hundred dollars for a do-it-yourself template and $50,000+ for an agency build. A custom site from a small studio usually costs $700 to $10,000. Code Bunny quotes every solar site on scope, with a fixed written price.
 
 ### How long does a solar website take to build?
 About two weeks from the first call to launch for a standard site, longer with a calculator or many service area pages.
@@ -6224,7 +6224,7 @@ The point isn't to stop buying leads tomorrow. It's to stop relying on them fore
 
 ## What a solar website costs
 
-A custom solar site from a small studio usually costs $700 to $10,000. Ours start from $699, including a year of hosting and maintenance, with a fixed written quote. The full breakdown is in how much does a solar company website cost? (/blog/solar-company-website-cost/)
+A custom solar site from a small studio usually costs $700 to $10,000. Ours include a year of hosting and maintenance, with a fixed written quote. The full breakdown is in how much does a solar company website cost? (/blog/solar-company-website-cost/)
 
 ## How to track cost per quote by source
 
@@ -7965,7 +7965,7 @@ Instagram shows the work. The website turns interest into bookings and shows up 
 
 A DIY builder costs little upfront but takes your evenings, and most templates look the same as the shop down the road. A small studio will usually charge from a few hundred to a couple of thousand dollars for a custom site with booking connected.
 
-Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast (/blog/core-web-vitals-explained/) on a phone over mobile data. Code Bunny sites start from $699, including a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
+Before you pay anyone, check three things: that booking links straight to your existing system, that your prices and barbers are easy to update yourself, and that the site loads fast (/blog/core-web-vitals-explained/) on a phone over mobile data. Code Bunny sites include a year of hosting and maintenance and a site editor. See our salon and barbershop websites (/industries/salons-spas/) for real and sample designs.
 
 ## Frequently asked questions
 
@@ -8227,7 +8227,7 @@ Larger providers may need student logins, learning management or credentialing. 
 
 A small learning centre can start with a clear site: programmes, fees, teachers, an enrolment form and a calendar. Online payments, waitlists and parent portals can come later.
 
-Budget for three things: the build, a year of hosting and updates, and someone keeping term dates and fees current. Out-of-date dates are the fastest way to lose a parent's trust. Code Bunny education sites start from $699 with a site editor so you can update dates and fees yourself; enrolment portals and dashboards are quoted separately. See our education websites (/industries/education/), including Dance Cart's online enrolment.
+Budget for three things: the build, a year of hosting and updates, and someone keeping term dates and fees current. Out-of-date dates are the fastest way to lose a parent's trust. Code Bunny education sites come with a site editor so you can update dates and fees yourself; enrolment portals and dashboards are quoted separately. See our education websites (/industries/education/), including Dance Cart's online enrolment.
 
 ## Frequently asked questions
 
@@ -8357,7 +8357,7 @@ Many manufacturers run on a site built ten years ago. You don't have to replace 
 4. **Certifications and factory photos** on the homepage
 5. **The rest of the catalogue** in batches
 
-Each step gives buyers more reasons to send you a quote request instead of a competitor. Code Bunny manufacturing sites start from $699, and catalogue integrations with your ERP or inventory are scoped separately. See manufacturing and B2B websites (/industries/manufacturing/).
+Each step gives buyers more reasons to send you a quote request instead of a competitor. Code Bunny manufacturing sites come with a fixed, written quote, and catalogue integrations with your ERP or inventory are scoped separately. See manufacturing and B2B websites (/industries/manufacturing/).
 
 ## Frequently asked questions
 
@@ -12932,7 +12932,7 @@ Key takeaways:
 - A coaching website can cost nothing but your time or several thousand dollars, depending on who builds it
 - Kajabi and similar platforms bundle courses and email, but you pay every month and the site can feel templated
 - What matters is how many discovery calls the site books, not the number of pages
-- Code Bunny coaching websites start from $699, including a year of hosting and maintenance
+- Code Bunny coaching websites include a year of hosting and maintenance, with a fixed written quote
 
 Every coach reaches the point where the free template isn't good enough any more. Then comes the question: how much should a proper coaching website cost (/blog/how-much-does-a-website-cost-small-business/)?
 
@@ -13004,9 +13004,9 @@ Spend more on the site when:
 4. What's included after the first year, and what does it cost?
 5. Can I see live coaching sites you've built, and how they book calls?
 
-## What a coaching website from Code Bunny costs
+## What a coaching website from Code Bunny includes
 
-Our coaching websites start from **$699**, with a fixed written quote. That includes:
+Every coaching website we build comes with a fixed written quote, and includes:
 
 - One year of hosting and maintenance
 - On-page SEO
@@ -13019,7 +13019,7 @@ Courses, memberships and paid booking flows are quoted on top when you need them
 ## Frequently asked questions
 
 ### How much does a life coach website cost?
-From nothing for a DIY template to several thousand dollars for a custom design (/services/website-design/). Code Bunny coaching sites start from $699.
+From nothing for a DIY template to several thousand dollars for a custom design (/services/website-design/). Code Bunny quotes every coaching site on scope, with a fixed written price.
 
 ### Is Kajabi enough as a coaching website?
 It works well for selling courses. Many coaches use a custom site for their brand and booking, and Kajabi for the course itself.
@@ -13226,7 +13226,7 @@ No. It's a capable platform. The problem is usually the setup: heavy themes, too
 
 ### Is a custom website more expensive?
 
-Not necessarily. A custom static site often costs about the same as a WordPress site with a custom theme, and it's usually cheaper to run. Code Bunny websites start from $699, including a year of hosting and maintenance.
+Not necessarily. A custom static site often costs about the same as a WordPress site with a custom theme, and it's usually cheaper to run. Code Bunny websites include a year of hosting and maintenance.
 
 ### Can I edit a custom website myself?
 
@@ -13369,7 +13369,7 @@ For our own prices, see our website pricing (/pricing/) and how our website rede
 | Freelancer or small studio | $700 to $10,000 | Most small businesses |
 | Agency | $10,000 to $50,000+ | Large sites, complex integrations |
 
-Code Bunny redesigns start from **$699**, including a year of hosting and maintenance, on-page SEO and a site editor. Bigger sites are quoted on scope, with a fixed written price before any work starts.
+Code Bunny redesigns include a year of hosting and maintenance, on-page SEO and a site editor. Bigger sites are quoted on scope, with a fixed written price before any work starts.
 
 ## What drives the cost
 
@@ -14685,7 +14685,7 @@ Key takeaways:
 - A photography website can cost nothing but your time and a monthly plan, or several thousand dollars for a custom design
 - Photographer platforms make galleries easy, but the site can look like everyone else's and you pay every month
 - Speed, local SEO and a qualifying enquiry form matter more than the number of pages
-- Code Bunny photography websites start from $699, including a year of hosting and maintenance
+- Code Bunny photography websites include a year of hosting and maintenance
 
 Your website is often the first proof a couple or client sees of your work. So when the template starts holding you back, the question is how much a proper photography website (/industries/photographers/) costs, and what you actually get for the money.
 
@@ -14746,7 +14746,7 @@ If one wedding or shoot is worth more than the site costs, a site that brings in
 
 ## What's included with Code Bunny
 
-Code Bunny photography websites start from $699, and that includes:
+Every Code Bunny photography website includes:
 
 - One year of hosting and maintenance
 - On-page SEO, so Google understands what you shoot and where
@@ -14759,7 +14759,7 @@ Bigger builds, like many venue pages or a custom booking flow, are quoted on top
 ## Frequently asked questions
 
 ### How much does a wedding photography website cost?
-From nothing upfront on a DIY builder or photographer platform, with a monthly plan, to several thousand dollars for a custom design (/services/website-design/). Code Bunny photography sites start from $699.
+From nothing upfront on a DIY builder or photographer platform, with a monthly plan, to several thousand dollars for a custom design (/services/website-design/). Code Bunny quotes every photography site on scope, with a fixed written price.
 
 ### Is Pixieset enough as a photography website?
 It works well for client galleries and a simple portfolio. Many photographers use a custom site for their brand and SEO, and keep Pixieset for delivering galleries.
@@ -15099,7 +15099,7 @@ Owners search for things like "business coach for contractors" or "leadership co
 ## Frequently asked questions
 
 ### How much does a business coach website cost?
-It depends on the number of pages and features. Our guide to coaching website costs (/blog/coaching-website-cost/) gives typical ranges, and our own prices start at $699 for a business coaching site.
+It depends on the number of pages and features. Our guide to coaching website costs (/blog/coaching-website-cost/) gives typical ranges. Code Bunny quotes every business coaching site on scope, with a fixed written price.
 
 ### Should a business coach show prices on the website?
 Showing a starting price or programme length helps people decide whether to book a call. Many coaches show packages without exact prices and discuss the price on the call.
@@ -15176,7 +15176,7 @@ The structure is the same. The difference is in the wording: show your specific 
 You can. Many health coaches sell a starter programme online and keep longer coaching for after a call. Stripe or your course platform can handle payment.
 
 ### How much does a health coach website cost?
-See our guide to coaching website costs (/blog/coaching-website-cost/). With Code Bunny, a health coaching site starts at $699.
+See our guide to coaching website costs (/blog/coaching-website-cost/). With Code Bunny, you get a fixed written quote and a free homepage preview first.
 
 ---
 
