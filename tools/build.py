@@ -673,6 +673,12 @@ def build_home():
     svc_img = {"website-design": "dan-reynolds-photography", "seo": "ecohorizon", "website-redesign": "co-allies", "ecommerce": "tpl-furniture", "mobile-app-development": "dancecart", "software-development": "custombotify"}
     svcs = "".join(f'<a class="svc rv" href="/services/{s["slug"]}/" data-img="/assets/img/work/{svc_img[s["slug"]]}-640.webp"><span class="num">0{i+1}</span><h3>{s["name"]}</h3><p>{s["card"]}</p><span class="go">{icon("arrow")}</span></a>' for i, s in enumerate(SERVICES))
     inds = "".join(ind_card(ind, i) for i, ind in enumerate(INDUSTRIES[:4]))
+    more_inds = [i for i in INDUSTRIES[4:] if not i.get("more")]
+    short = {"consultants": "consultants", "video-production": "video production companies", "salons-spas": "salons and spas",
+             "dentists-clinics": "dentists and clinics", "education": "schools and course providers", "manufacturing": "manufacturers",
+             "startups-saas": "SaaS startups", "interior-design": "interior designers"}
+    more_links = [f'<a href="/industries/{i["slug"]}/">{esc(short.get(i["slug"], i["name"]))}</a>' for i in more_inds]
+    ind_more = ", ".join(more_links[:-1]) + " and " + more_links[-1]
     latest = blog_teasers(3) if ARTICLES else ""
 
     body = f"""
@@ -755,6 +761,7 @@ def build_home():
     <div class="sec-head"><div class="rv"><span class="eyebrow">Industries</span><h2 class="h2" id="ind-h">We know <em>your</em> customers.</h2></div>
     <p class="lead rv rv-d1">Most of our work is for a handful of industries, so we already know what makes their customers click, trust and book.</p></div>
     <div class="ind-grid">{inds}</div>
+    <p class="lead rv" style="margin-top:32px">We also design websites for {ind_more}. <a class="link-arrow" href="/industries/">See all industries</a></p>
   </div>
 </section>
 
@@ -1632,6 +1639,10 @@ def build_calculator():
                ("Style Factory: Squarespace pricing", "https://www.stylefactoryproductions.com/squarespace-pricing"),
                ("Style Factory: Wix pricing", "https://www.stylefactoryproductions.com/wix-pricing")]
     src_html = "".join(f'<li><a href="{u}" target="_blank" rel="noopener">{esc(n)}</a></li>' for n, u in sources)
+    usd = lambda r: f"${r[0]:,} to ${r[1]:,}"
+    price_rows = "".join(f'<tr><th scope="row">{esc(v["label"])}</th><td>{usd(v["fl"])}</td><td>{usd(v["ag"])}</td></tr>' for v in calc["size"].values())
+    price_table = (f'<div class="table-wrap"><table><thead><tr><th>Site size</th><th>Freelancer</th><th>Agency</th></tr></thead><tbody>{price_rows}</tbody></table></div>'
+                   f'<p>Upfront build cost in US dollars for a custom design with no extra features. A DIY builder costs about ${calc["diy"]["basic"][0]} to ${calc["diy"]["basic"][1]} a month on annual billing, or ${calc["diy"]["store"][0]} to ${calc["diy"]["store"][1]} a month to sell online. Code Bunny websites start from {SITE["price_from"]}.</p>')
     body = phero(trail, KW("Website cost calculator"), "What should your website <em>cost?</em>",
                  f"Pick your pages and features to see typical market prices for a DIY builder, a freelancer and an agency, next to Code Bunny's price from {SITE['price_from']}. Free, instant, and no email needed.") + f"""
 <section class="section" aria-labelledby="calc-h">
@@ -1675,6 +1686,8 @@ def build_calculator():
   <div class="rv rv-d1 prose-sm">
     <p>Each route starts from a base price for your site's size, then adds a typical range for each feature and any extra help. Template designs take a little off the base. The DIY figure is the monthly plan you'd pay on a builder, which rises if you sell online.</p>
     <p>The base ranges follow published figures: WebFX puts freelancer builds at $500 to $10,000+ and agency builds at $3,000 to $30,000+, and Upwork lists median rates for web designers of roughly $15 to $30 an hour. Feature ranges are typical costs for the extra work each one takes. Your own quotes will vary with your country, your content and how complex each feature is.</p>
+    <h3>Typical website prices at a glance</h3>
+    {price_table}
     <ul class="calc-src">{src_html}</ul>
     <p>Want the full picture? Read <a href="/blog/how-much-does-a-website-cost-small-business/">how much a website costs for a small business</a> and <a href="/blog/custom-website-vs-wix-squarespace/">Squarespace vs a custom website</a>.</p>
   </div>
