@@ -339,7 +339,7 @@ def faq_block(faqs, light=False, title="Questions, <em>answered.</em>", eyebrow=
 </section>"""
 
 
-def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None, proof=True, href="/free-website-preview/", btn="Get my free preview"):
+def cta_block(title="Want to see your new website <em>before you pay?</em>", lead=None, proof=True, href="/free-website-preview/", btn="Get my free preview", form=None, industry=""):
     proof_html = ('<div class="cta-proof rv rv-d3"><span class="stars" aria-hidden="true">&#9733;&#9733;&#9733;&#9733;&#9733;</span><span>&ldquo;I&#8217;m getting much better results from the site.&rdquo; <b>Daniel Reynolds, Dan Reynolds Photography</b></span></div>') if proof else ""
     lead = lead or f"Tell us about your business and we'll design a live homepage preview, free, usually {SITE['preview_turnaround']}. No card. No contract. No pressure."
     return f"""<section class="cta tone-dark" aria-labelledby="cta-h">
@@ -349,8 +349,8 @@ def cta_block(title="Want to see your new website <em>before you pay?</em>", lea
     {seal(cls="cta-seal")}
     <h2 class="h1 rv" id="cta-h">{title}</h2>
     <p class="lead rv rv-d1">{lead}</p>
-    <div class="hero-actions rv rv-d2"><a class="btn" href="{href}">{btn} {ARROW}</a><a class="btn btn-ghost" href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>
-    <ul class="cta-trust rv rv-d3"><li>{icon('check')}Websites from {SITE['price_from']}</li><li>{icon('check')}No card or contract</li><li>{icon('check')}Fixed, written quote</li><li>{icon('check')}Reply within one business day</li><li>{icon('check')}You own everything</li></ul>
+    {(f'<div class="qf-cta rv rv-d2">{quick_form(form, industry=industry)}<p class="qf-alt">Prefer to talk? <a href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></p></div>') if form else f'<div class="hero-actions rv rv-d2"><a class="btn" href="{href}">{btn} {ARROW}</a><a class="btn btn-ghost" href="{WA}" target="_blank" rel="noopener">Chat on WhatsApp</a></div>'}
+    <ul class="cta-trust rv rv-d3"><li>{icon('check')}Free homepage preview first</li><li>{icon('check')}No card or contract</li><li>{icon('check')}Fixed, written quote</li><li>{icon('check')}Reply within one business day</li><li>{icon('check')}You own everything</li></ul>
     {proof_html}
   </div>
 </section>"""
@@ -456,6 +456,32 @@ def process_block(light=False):
 </section>"""
 
 
+QF_INDUSTRY = {"coaches": "Coaching / consulting", "photographers": "Photography / videography", "solar": "Solar / energy", "local": "Local business"}
+
+
+def quick_form(uid, industry="", cls=""):
+    """The short free-preview form: name, email and phone only (Bhavansh, Dec 22). No price anywhere in or beside it."""
+    ind = f'<input type="hidden" name="industry" value="{esc(industry)}">' if industry else ""
+    return f"""<form class="qf{(' ' + cls) if cls else ''}" data-form action="/api/lead" method="POST" novalidate>
+  <input type="hidden" name="request" value="Free website preview">{ind}
+  <div class="qf-row">
+    <div class="field"><label for="{uid}-name">Your name</label><input id="{uid}-name" name="name" autocomplete="name" required placeholder="Jane Smith"></div>
+    <div class="field"><label for="{uid}-email">Email</label><input id="{uid}-email" name="email" type="email" autocomplete="email" required placeholder="jane@yourbusiness.com"></div>
+    <div class="field"><label for="{uid}-phone">Phone / WhatsApp</label><input id="{uid}-phone" name="phone" type="tel" autocomplete="tel" inputmode="tel" required pattern="([^0-9]*[0-9]){{7,}}[^0-9]*" title="Please enter a phone or WhatsApp number, including country code" placeholder="+1 555 123 4567"></div>
+  </div>
+  <input type="hidden" name="source" value="">
+  <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <div class="qf-foot"><button class="btn" type="submit">Yes, design mine {ARROW}</button><small>One email with your private link. If you don&#8217;t love it, that&#8217;s the end of it. <a href="/privacy/">Privacy</a></small></div>
+  <div class="form-status" role="status" aria-live="polite"></div>
+</form>"""
+
+
+def preview_box(title, uid, industry="", lead=None):
+    lead = lead or f"Leave your details and we&#8217;ll design a new homepage for your business on a live link, free. No call, no card. You&#8217;ll have it {SITE['preview_turnaround']}."
+    return (f'<aside class="inline-cta tone-dark qf-box"><div><span class="eyebrow no-line">Free homepage preview</span><p class="ic-t">{title}</p><p>{lead}</p></div>'
+            f'{quick_form(uid, industry=industry)}</aside>')
+
+
 def preview_form(heading=True):
     ind_opts = "".join(f"<option>{esc(v)}</option>" for v in ["Coaching / consulting", "Photography / videography", "Solar / energy", "Salon / spa / beauty", "Health / medical / dental", "Finance / mortgage / legal", "Education / training", "Restaurant / food", "Trades / home services", "E-commerce / retail", "SaaS / startup", "Other"])
     svc_opts = "".join(f"<option>{esc(v)}</option>" for v in ["New website", "Website redesign", "SEO", "E-commerce / booking site", "Mobile app", "Custom software / AI chatbot", "Free website & SEO audit", "Buy a ready-made site", "Something else"])
@@ -488,7 +514,6 @@ def preview_form(heading=True):
 def preview_aside():
     return f"""<aside>
   <div class="aside-card"><h3>What you get, <em class="serif-em">free</em></h3>{checklist(['A custom-designed homepage for your business', 'Hosted on a live, private link you can share', 'Mobile and desktop versions', 'Your logo, colours and real services', f'Delivered {SITE["preview_turnaround"]}', 'Zero obligation to continue'])}</div>
-  <div class="aside-card"><h3>Websites from {SITE['price_from']}</h3>{checklist(SITE['price_includes'])}</div>
   <div class="aside-card"><h3>Prefer to talk?</h3>
     <a class="contact-line" href="mailto:{SITE['email']}"><span class="ic">{icon('mail')}</span><span><small>Email</small>{SITE['email']}</span></a>
     <a class="contact-line" href="{WA}" target="_blank" rel="noopener"><span class="ic">{WA_SVG}</span><span><small>WhatsApp</small>+{SITE['whatsapp'][:2]} {SITE['whatsapp'][2:7]} {SITE['whatsapp'][7:]}</span></a>
@@ -723,7 +748,7 @@ def build_home():
       <h2 class="h2" id="pv-h" style="margin-top:22px">See your new website <em>before</em> you spend a thing.</h2>
       <p class="lead rv rv-d1" style="margin-top:22px">Most agencies ask you to pay for a mood board. We'd rather show you. Tell us about your business and we'll design a real, working homepage on a live link, completely free.</p>
       <ol class="preview-steps rv rv-d2">
-        <li><div><h3>Tell us about your business</h3><p>A 60-second form: who you serve, what you sell, any sites you love.</p></div></li>
+        <li><div><h3>Leave your details</h3><p>A short form: your name, email and phone. We&#8217;ll ask about your business from there.</p></div></li>
         <li><div><h3>We design your homepage</h3><p>A custom preview on <b>yourbrand.codebunny.net</b>, {SITE['preview_turnaround']}.</p></div></li>
         <li><div><h3>Love it? We build the rest.</h3><p>Get a fixed quote for the full site. Not for you? Walk away, no cost.</p></div></li>
       </ol>
@@ -784,7 +809,7 @@ def build_home():
 {latest}
 {home_guides() if ARTICLES else ''}
 {faq_block(HOME_FAQ)}
-{cta_block(btn="Get my free homepage preview")}
+{cta_block(title="Want to see your new homepage <em>before you pay?</em>", lead=f"Leave your details and we&#8217;ll design a new homepage for your business on a live link, free, {SITE['preview_turnaround']}. No call, no card.", form="qf-home")}
 """
     page("/", body, title="Code Bunny | Web Design for Coaches, Photographers & Solar",
          desc=f"Code Bunny designs fast, SEO-ready websites for coaches, photographers, solar and local businesses. {len(CLIENT_SITES)} live sites in {len(SITE['countries'])} countries. Free preview.",
@@ -916,6 +941,7 @@ def build_industries():
   <p class="lead" style="margin-top:22px">{esc(ind['needs_lead']) if ind.get('needs_lead') else f"Every {ind['one']} site we build starts from what's worked across {across}."}</p></div>
   <div class="rv rv-d1">{checklist(ind['needs'])}</div>
 </div></section>
+<section class="section qf-section"><div class="wrap wrap-mid">{preview_box(f"Want to see what your new {esc(ind['one']) + ' ' if ind.get('one') else ''}homepage could look like?", "qf-ind", industry=ind['name'])}</div></section>
 {chat_block() if ind['slug'] == 'photographers' else ''}
 {secs_block}
 {work_block}
@@ -925,7 +951,7 @@ def build_industries():
 {related_guides([ind.get('blog') or IND_BLOG[ind['slug']]], "Free guides for <em>" + esc(ind['name'].lower()) + ".</em>", first=IND_FIRST.get(ind['slug'], ()))}
 {guide_list([ind.get('blog') or IND_BLOG[ind['slug']]], "All our guides for <em>" + esc(ind['name'].lower()) + ".</em>", first=IND_FIRST.get(ind['slug'], ()))}
 {faq_block(ind['faq'])}
-{cta_block(proof=ind['slug'] in ('photographers', 'video-production'))}"""
+{cta_block(proof=ind['slug'] in ('photographers', 'video-production'), title="Want to see your new homepage <em>before you pay?</em>", lead=f"Leave your details and we&#8217;ll design a new homepage for your business on a live link, free, {SITE['preview_turnaround']}. No call, no card.", form="qf-ind-end", industry=ind['name'])}"""
         svc_schema = {"@type": "Service", "name": ind["title"], "serviceType": "Website design", "description": ind["desc"], "provider": {"@id": ORG_ID}, "audience": {"@type": "BusinessAudience", "name": ind["name"]}, "url": BASE + path}
         page(path, body, title=ind["title"], desc=ind["desc"], schema=[crumbs_schema(trail), svc_schema, faq_schema(ind["faq"])], active="/industries/")
 
@@ -1043,7 +1069,7 @@ def build_preview():
 <section class="section light"><div class="wrap">
   <div class="sec-head"><div class="rv"><span class="eyebrow">How it works</span><h2 class="h2">Three steps. <em>Zero risk.</em></h2></div></div>
   <div class="cards-3">
-    <div class="card rv"><span class="kicker-num">01</span><h3 class="h3">Tell us about you</h3><p>Fill in the 60-second form below: your business, customers and any sites you love.</p></div>
+    <div class="card rv"><span class="kicker-num">01</span><h3 class="h3">Tell us about you</h3><p>Leave your name, email and phone below. We&#8217;ll get in touch to ask a few quick questions about your business.</p></div>
     <div class="card rv rv-d1"><span class="kicker-num">02</span><h3 class="h3">We design your homepage</h3><p>A real, coded homepage with your branding and services, on a private live link.</p></div>
     <div class="card rv rv-d2"><span class="kicker-num">03</span><h3 class="h3">You decide</h3><p>Request tweaks, get a fixed quote for the full site, or walk away. Entirely your call.</p></div>
   </div>
@@ -1055,7 +1081,7 @@ def build_preview():
 </div></section>
 <section class="section" id="form" style="padding-top:0"><div class="wrap">
   <div class="sec-head"><div class="rv"><span class="eyebrow">Claim your preview</span><h2 class="h2">Let's design <em>your</em> homepage.</h2></div><p class="lead rv rv-d1">We limit free previews each week so every one gets real attention.</p></div>
-  <div class="form-shell">{preview_form(heading=False)}{preview_aside()}</div>
+  <div class="form-shell"><div class="form-card qf-card">{quick_form("qf-pv", cls="qf-stack")}</div>{preview_aside()}</div>
 </div></section>
 {faq_block(faqs, light=True)}
 {cta_block('Still on the fence? <em>Just ask.</em>', 'Message us on WhatsApp or email and we\'ll answer any question, no sales pitch.', href="#form", btn="Claim my free preview")}"""
@@ -1153,6 +1179,7 @@ def blog_img_size(name):
 
 def shortcode_for(a):
     cat = a["cat"]
+    seen = {"cta": 0}
 
     def sc(code):
         if code == "cta" and cat == "tech":
@@ -1160,14 +1187,16 @@ def shortcode_for(a):
                     f'<p>Tell us what you\'d like to automate or build, from an AI chatbot to a custom dashboard, booking system or app, and we\'ll reply with a plan and a fixed, written quote.</p></div>'
                     f'<div class="ic-act"><a class="btn" href="/contact/?interest=build&amp;ref={a["slug"]}">Talk about your project {ARROW}</a><small><a href="/services/software-development/">Custom software &amp; AI</a><a href="/services/mobile-app-development/">Mobile apps</a></small></div></aside>')
         if code == "cta":
-            lines = {
-                "coaches": ("Want a coaching site that books calls?", "We'll design your new homepage, with your offer, your story and a booking button that works, free, before you pay anything."),
-                "photographers": ("Want a portfolio site that books the date?", "We've built sites for wedding photographers and filmmakers from Hawaii to New Zealand. Let us design your new homepage, free."),
-                "solar": ("Want a solar site that brings in quotes?", "We'll design your new homepage, with calculator, incentives and quote form, free and with no obligation."),
-                "local": ("Want more calls and bookings from Google?", "We'll design a new homepage for your business on a live link, free. If you love it, we build the rest."),
-            }.get(cat, ("See your new website before you pay", "Tell us about your business and we'll design a custom homepage on a live link, free. No card, no contract."))
-            return (f'<aside class="inline-cta tone-dark"><div><span class="eyebrow no-line">Free website preview</span><p class="ic-t">{lines[0]}</p><p>{lines[1]}</p></div>'
-                    f'<div class="ic-act"><a class="btn" href="/free-website-preview/?ref={a["slug"]}">Get my free preview {ARROW}</a><small><span>Websites from {SITE["price_from"]}</span><a href="{BCATS[cat]["link"][0]}">{esc(BCATS[cat]["link"][1])}</a></small></div></aside>')
+            title = {
+                "coaches": "Want to see what your new coaching homepage could look like?",
+                "photographers": "Want to see what your new photography homepage could look like?",
+                "solar": "Want to see what your new solar homepage could look like?",
+            }.get(cat, "Want to see what your new homepage could look like?")
+            seen["cta"] += 1
+            if seen["cta"] == 1:
+                return preview_box(title, f"qf-{a['slug'][:24]}", industry=QF_INDUSTRY.get(cat, ""))
+            return (f'<aside class="inline-cta tone-dark"><div><span class="eyebrow no-line">Free homepage preview</span><p class="ic-t">{title}</p><p>We&#8217;ll design it on a live link, free. No call, no card.</p></div>'
+                    f'<div class="ic-act"><a class="btn" href="#get-started">Yes, design mine {ARROW}</a></div></aside>')
         if code == "audit":
             return (f'<aside class="inline-cta alt"><div><span class="eyebrow no-line">Free SEO check</span><p class="ic-t">Not sure what\'s holding your site back?</p><p>Send us your URL and we\'ll reply with the top fixes for speed, SEO and conversions. Free, written by a human.</p></div>'
                     f'<a class="btn" href="/contact/?interest=audit">Get my free audit {ARROW}</a></aside>')
@@ -1191,12 +1220,12 @@ def shortcode_for(a):
     return sc
 
 
-def article_form():
+def article_form(industry=""):
     return f"""<section class="section article-end" id="get-started" aria-labelledby="ae-h">
   <div class="wrap">
     <div class="sec-head"><div class="rv"><span class="eyebrow">Your turn</span><h2 class="h2" id="ae-h">Rather have us <em>do it for you?</em></h2></div>
     <p class="lead rv rv-d1">Tell us about your business and we'll design your new homepage on a live link, free, {SITE['preview_turnaround']}. No card, no contract. Need a custom tool, app or automation instead? <a class="link-arrow" href="/services/software-development/">See custom software &amp; AI</a></p></div>
-    <div class="form-shell">{preview_form(heading=False)}{preview_aside()}</div>
+    <div class="form-shell"><div class="form-card qf-card">{quick_form("qf-end", industry=industry, cls="qf-stack")}</div>{preview_aside()}</div>
   </div>
 </section>"""
 
@@ -1206,7 +1235,13 @@ def build_blog():
     for a in ARTICLES:
         c = BCATS[a["cat"]]
         path = f"/blog/{a['slug']}/"
-        body_html, toc, faqs = render_md(a["body"], shortcode_for(a))
+        md = a["body"]
+        if a["cat"] != "tech" and "[[cta]]" not in md:
+            # one free-preview box before the third section of every guide that doesn't place its own
+            hs = [i for i in range(len(md)) if md.startswith("\n## ", i)]
+            if len(hs) >= 4:
+                md = md[:hs[2]] + "\n\n[[cta]]\n" + md[hs[2]:]
+        body_html, toc, faqs = render_md(md, shortcode_for(a))
         trail = [("Home", "/"), ("Blog", "/blog/"), (c["name"], f"/blog/category/{a['cat']}/"), (a["title"], path)]
         cr = "".join(f'<li><a href="{u}">{esc(n)}</a></li>' if i < len(trail) - 1 else f'<li aria-current="page">{esc(n)}</li>' for i, (n, u) in enumerate(trail))
         toc_html = "".join(f'<li><a href="#{i}">{inline_md(t)}</a></li>' for i, t in toc)
@@ -1242,7 +1277,7 @@ def build_blog():
   </div>
 </div>
 </article>
-{article_form()}
+{article_form(QF_INDUSTRY.get(a["cat"], ""))}
 <section class="section" aria-labelledby="rel-h"><div class="wrap">
   <div class="sec-head"><div class="rv"><span class="eyebrow">Keep reading</span><h2 class="h2" id="rel-h">Related <em>guides.</em></h2></div><p class="lead rv rv-d1"><a class="link-arrow" href="/blog/category/{a['cat']}/">More in {esc(c['name'])}</a> &nbsp; <a class="link-arrow" href="{c['link'][0]}">{esc(c['link'][1])}</a></p></div>
   <div class="bgrid">{''.join(blog_card(x) for x in related)}</div>

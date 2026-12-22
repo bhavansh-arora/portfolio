@@ -593,7 +593,7 @@
   /* ---------------------------------------------------------------- forms */
   $$("form[data-form]").forEach(function (form) {
     var params = new URLSearchParams(location.search), modeInputs = $$('input[name="request"]', form);
-    function setMode() { var v = $('input[name="request"]:checked', form); form.setAttribute("data-mode", v && v.value.indexOf("preview") > -1 ? "preview" : "project"); var mf = $(".more-fields", form); if (mf && form.getAttribute("data-mode") === "project") mf.open = true; }
+    function setMode() { var v = $('input[name="request"]:checked', form) || $('input[type="hidden"][name="request"]', form); form.setAttribute("data-mode", v && v.value.indexOf("preview") > -1 ? "preview" : "project"); var mf = $(".more-fields", form); if (mf && form.getAttribute("data-mode") === "project") mf.open = true; }
     modeInputs.forEach(function (r) { r.addEventListener("change", setMode); });
     var site = params.get("site"), interest = params.get("interest"), svc = $('[name="service"]', form), msg = $('[name="message"]', form);
     if (site && modeInputs[1]) { modeInputs[1].checked = true; if (svc) svc.value = "Buy a ready-made site"; if (msg && !msg.value) msg.value = "Hi! I'm interested in buying " + site + ". "; }
