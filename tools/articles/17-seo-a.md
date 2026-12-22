@@ -142,83 +142,83 @@ If you'd rather start with these in place, technical SEO is built into our [cust
 
 ## Crawling and indexing
 
-- [ ] **Your site is indexed.** Search `site:yourdomain.com` on Google. Your main pages should appear.
-- [ ] **No accidental noindex.** Check that important pages don't carry a `noindex` tag left over from development.
-- [ ] **robots.txt isn't blocking key pages** and points to your sitemap.
-- [ ] **An XML sitemap exists** at `/sitemap.xml` and is submitted in Search Console.
-- [ ] **Canonical tags** point each page to its preferred URL.
-- [ ] **One version of the site.** `http`, `https`, `www` and non-`www` all redirect to a single version.
+- **Your site is indexed.** Search `site:yourdomain.com` on Google. Your main pages should appear.
+- **No accidental noindex.** Check that important pages don't carry a `noindex` tag left over from development.
+- **robots.txt isn't blocking key pages** and points to your sitemap.
+- **An XML sitemap exists** at `/sitemap.xml` and is submitted in Search Console.
+- **Canonical tags** point each page to its preferred URL.
+- **One version of the site.** `http`, `https`, `www` and non-`www` all redirect to a single version.
 
 ## Site structure
 
-- [ ] **Clean, readable URLs:** `/services/boiler-repair/`, not `/page?id=47`
-- [ ] **Every important page is reachable** within three clicks of the homepage
-- [ ] **Internal links** connect related pages ([guide](/blog/internal-linking-guide/))
-- [ ] **Breadcrumbs** on deeper pages
-- [ ] **No broken links** or orphan pages
+- **Clean, readable URLs:** `/services/boiler-repair/`, not `/page?id=47`
+- **Every important page is reachable** within three clicks of the homepage
+- **Internal links** connect related pages ([guide](/blog/internal-linking-guide/))
+- **Breadcrumbs** on deeper pages
+- **No broken links** or orphan pages
 
 ## On-page elements
 
-- [ ] **A unique title tag** on every page, under about 60 characters
-- [ ] **A unique meta description,** under about 155 characters
-- [ ] **One H1 per page,** with H2s and H3s in logical order
-- [ ] **Descriptive alt text** on meaningful images
+- **A unique title tag** on every page, under about 60 characters
+- **A unique meta description,** under about 155 characters
+- **One H1 per page,** with H2s and H3s in logical order
+- **Descriptive alt text** on meaningful images
 
 See [title tags and meta descriptions](/blog/title-tags-meta-descriptions/).
 
 ## Speed and Core Web Vitals
 
-- [ ] **Largest Contentful Paint** under 2.5 seconds on mobile
-- [ ] **Interaction to Next Paint** under 200 milliseconds
-- [ ] **Cumulative Layout Shift** under 0.1
-- [ ] **Images compressed** and in modern formats
-- [ ] **Lazy loading** for off-screen images
-- [ ] **Minimal third-party scripts**
+- **Largest Contentful Paint** under 2.5 seconds on mobile
+- **Interaction to Next Paint** under 200 milliseconds
+- **Cumulative Layout Shift** under 0.1
+- **Images compressed** and in modern formats
+- **Lazy loading** for off-screen images
+- **Minimal third-party scripts**
 
 Explained in [Core Web Vitals for business owners](/blog/core-web-vitals-explained/).
 
 ## Mobile
 
-- [ ] **Responsive design** that works on all screen sizes
-- [ ] **Readable text** without zooming
-- [ ] **Tap targets** large enough for thumbs
-- [ ] **No horizontal scrolling**
-- [ ] **Same content on mobile and desktop** (Google indexes the mobile version)
+- **Responsive design** that works on all screen sizes
+- **Readable text** without zooming
+- **Tap targets** large enough for thumbs
+- **No horizontal scrolling**
+- **Same content on mobile and desktop** (Google indexes the mobile version)
 
 ## Security
 
-- [ ] **HTTPS everywhere** with a valid certificate
-- [ ] **No mixed content** warnings
-- [ ] **Software up to date** if you use a CMS
+- **HTTPS everywhere** with a valid certificate
+- **No mixed content** warnings
+- **Software up to date** if you use a CMS
 
 ## Structured data
 
-- [ ] **Organization or LocalBusiness** schema on the homepage
-- [ ] **Service, Product, Article, FAQ** schema where relevant
-- [ ] **Breadcrumb** schema
-- [ ] **Validated** with Google's Rich Results Test
+- **Organization or LocalBusiness** schema on the homepage
+- **Service, Product, Article, FAQ** schema where relevant
+- **Breadcrumb** schema
+- **Validated** with Google's Rich Results Test
 
 See the [schema markup guide](/blog/schema-markup-guide/).
 
 ## Redirects and errors
 
-- [ ] **301 redirects** for any changed or removed URLs
-- [ ] **A helpful 404 page**
-- [ ] **No redirect chains** (A to B to C)
-- [ ] **No server errors** in Search Console
+- **301 redirects** for any changed or removed URLs
+- **A helpful 404 page**
+- **No redirect chains** (A to B to C)
+- **No server errors** in Search Console
 
 [[audit]]
 
 ## International and language
 
-- [ ] **Correct `lang` attribute** on the HTML
-- [ ] **hreflang tags** if you have multiple language or country versions
+- **Correct `lang` attribute** on the HTML
+- **hreflang tags** if you have multiple language or country versions
 
 ## AI and modern search
 
-- [ ] **Key content is in the HTML,** not only rendered by JavaScript
-- [ ] **AI crawlers allowed** in robots.txt, if you want to appear in AI answers
-- [ ] **llms.txt** summary file
+- **Key content is in the HTML,** not only rendered by JavaScript
+- **AI crawlers allowed** in robots.txt, if you want to appear in AI answers
+- **llms.txt** summary file
 
 See [how to get mentioned in AI search](/blog/ai-search-optimization/).
 

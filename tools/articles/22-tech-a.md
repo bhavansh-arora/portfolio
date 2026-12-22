@@ -359,12 +359,12 @@ If you do need a real app, frameworks like React Native let one codebase run on 
 
 ## A decision checklist
 
-- [ ] Will customers use it weekly or more?
-- [ ] Do we need device features a website can't access?
-- [ ] Do we need offline use?
-- [ ] Would notifications genuinely help customers?
-- [ ] Do we have budget for build **and** ongoing maintenance?
-- [ ] Do we have a plan to get people to install it?
+- Will customers use it weekly or more?
+- Do we need device features a website can't access?
+- Do we need offline use?
+- Would notifications genuinely help customers?
+- Do we have budget for build **and** ongoing maintenance?
+- Do we have a plan to get people to install it?
 
 Mostly yes: consider an app. Mostly no: invest in a better website.
 

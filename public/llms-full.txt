@@ -6569,86 +6569,86 @@ Your Google Business Profile is often the first thing a customer sees: before yo
 
 ## Setup
 
-- [ ] **Claim or create** your profile at google.com/business
-- [ ] **Verify** it (video, phone or postcard)
-- [ ] **Add a second owner** so you're never locked out
+- **Claim or create** your profile at google.com/business
+- **Verify** it (video, phone or postcard)
+- **Add a second owner** so you're never locked out
 
 ## Core information
 
-- [ ] **Business name:** exactly as on your signage. No added keywords or locations.
-- [ ] **Primary category:** the most specific match ("Hair salon", not "Beauty")
-- [ ] **Secondary categories:** up to nine, only if they truly apply
-- [ ] **Address or service area:** hide your address if customers don't visit
-- [ ] **Phone number:** a local number that's answered
-- [ ] **Website:** your homepage (/blog/homepage-design-best-practices/), or the most relevant page for that location
-- [ ] **Hours:** including holidays and special hours
-- [ ] **Appointment or booking link**
+- **Business name:** exactly as on your signage. No added keywords or locations.
+- **Primary category:** the most specific match ("Hair salon", not "Beauty")
+- **Secondary categories:** up to nine, only if they truly apply
+- **Address or service area:** hide your address if customers don't visit
+- **Phone number:** a local number that's answered
+- **Website:** your homepage (/blog/homepage-design-best-practices/), or the most relevant page for that location
+- **Hours:** including holidays and special hours
+- **Appointment or booking link**
 
 ## Description
 
-- [ ] 750 characters; put the essentials in the first 250
-- [ ] What you do, who for and where
-- [ ] What makes you different
-- [ ] Natural language; no keyword lists
+- 750 characters; put the essentials in the first 250
+- What you do, who for and where
+- What makes you different
+- Natural language; no keyword lists
 
 ## Services and products
 
-- [ ] Every service listed with a short description
-- [ ] Prices or "from" prices where possible
-- [ ] Products with photos if you sell them
-- [ ] Menu link for restaurants
+- Every service listed with a short description
+- Prices or "from" prices where possible
+- Products with photos if you sell them
+- Menu link for restaurants
 
 ## Attributes
 
-- [ ] Accessibility (/blog/website-accessibility-basics/), payment options, ownership attributes, amenities
-- [ ] Anything customers filter by: "wheelchair accessible", "online appointments"
+- Accessibility (/blog/website-accessibility-basics/), payment options, ownership attributes, amenities
+- Anything customers filter by: "wheelchair accessible", "online appointments"
 
 ## Photos and video
 
-- [ ] Logo and cover photo
-- [ ] Exterior shots so people can find you
-- [ ] Interior shots
-- [ ] Team photos
-- [ ] Work examples: before and afters, finished jobs, dishes
-- [ ] Short videos
-- [ ] **New photos added at least monthly**
+- Logo and cover photo
+- Exterior shots so people can find you
+- Interior shots
+- Team photos
+- Work examples: before and afters, finished jobs, dishes
+- Short videos
+- **New photos added at least monthly**
 
 Businesses with plenty of recent, real photos get more clicks, calls and direction requests.
 
 ## Reviews
 
-- [ ] Create your short review link
-- [ ] Ask every satisfied customer
-- [ ] Reply to every review, good or bad
-- [ ] Never offer rewards for reviews
-- [ ] Report fake reviews through the profile
+- Create your short review link
+- Ask every satisfied customer
+- Reply to every review, good or bad
+- Never offer rewards for reviews
+- Report fake reviews through the profile
 
 ## Posts
 
-- [ ] One post every week or two: offers, news, events, new work
-- [ ] A photo and a call-to-action button on each
+- One post every week or two: offers, news, events, new work
+- A photo and a call-to-action button on each
 
 ## Questions and answers
 
-- [ ] Add your own common questions and answer them
-- [ ] Monitor for new questions
+- Add your own common questions and answer them
+- Monitor for new questions
 
 ## Messaging
 
-- [ ] Turn on only if you can reply quickly
-- [ ] Set a welcome message
+- Turn on only if you can reply quickly
+- Set a welcome message
 
 ## Connect it to your website
 
-- [ ] Name, address and phone on your site match the profile exactly
-- [ ] Local business (/industries/local-business/) schema on your site (how (/blog/schema-markup-guide/))
-- [ ] Embed the Google map on your contact page
-- [ ] Link to your profile from your site and ask for reviews there
+- Name, address and phone on your site match the profile exactly
+- Local business (/industries/local-business/) schema on your site (how (/blog/schema-markup-guide/))
+- Embed the Google map on your contact page
+- Link to your profile from your site and ask for reviews there
 
 ## Track performance
 
-- [ ] Check the Performance tab monthly: searches, views, calls, direction requests
-- [ ] Add tracking parameters to your website link so visits show in analytics
+- Check the Performance tab monthly: searches, views, calls, direction requests
+- Add tracking parameters to your website link so visits show in analytics
 
 ## What to avoid
 
@@ -8627,81 +8627,81 @@ If you'd rather start with these in place, technical SEO is built into our custo
 
 ## Crawling and indexing
 
-- [ ] **Your site is indexed.** Search `site:yourdomain.com` on Google. Your main pages should appear.
-- [ ] **No accidental noindex.** Check that important pages don't carry a `noindex` tag left over from development.
-- [ ] **robots.txt isn't blocking key pages** and points to your sitemap.
-- [ ] **An XML sitemap exists** at `/sitemap.xml` and is submitted in Search Console.
-- [ ] **Canonical tags** point each page to its preferred URL.
-- [ ] **One version of the site.** `http`, `https`, `www` and non-`www` all redirect to a single version.
+- **Your site is indexed.** Search `site:yourdomain.com` on Google. Your main pages should appear.
+- **No accidental noindex.** Check that important pages don't carry a `noindex` tag left over from development.
+- **robots.txt isn't blocking key pages** and points to your sitemap.
+- **An XML sitemap exists** at `/sitemap.xml` and is submitted in Search Console.
+- **Canonical tags** point each page to its preferred URL.
+- **One version of the site.** `http`, `https`, `www` and non-`www` all redirect to a single version.
 
 ## Site structure
 
-- [ ] **Clean, readable URLs:** `/services/boiler-repair/`, not `/page?id=47`
-- [ ] **Every important page is reachable** within three clicks of the homepage
-- [ ] **Internal links** connect related pages (guide (/blog/internal-linking-guide/))
-- [ ] **Breadcrumbs** on deeper pages
-- [ ] **No broken links** or orphan pages
+- **Clean, readable URLs:** `/services/boiler-repair/`, not `/page?id=47`
+- **Every important page is reachable** within three clicks of the homepage
+- **Internal links** connect related pages (guide (/blog/internal-linking-guide/))
+- **Breadcrumbs** on deeper pages
+- **No broken links** or orphan pages
 
 ## On-page elements
 
-- [ ] **A unique title tag** on every page, under about 60 characters
-- [ ] **A unique meta description,** under about 155 characters
-- [ ] **One H1 per page,** with H2s and H3s in logical order
-- [ ] **Descriptive alt text** on meaningful images
+- **A unique title tag** on every page, under about 60 characters
+- **A unique meta description,** under about 155 characters
+- **One H1 per page,** with H2s and H3s in logical order
+- **Descriptive alt text** on meaningful images
 
 See title tags and meta descriptions (/blog/title-tags-meta-descriptions/).
 
 ## Speed and Core Web Vitals
 
-- [ ] **Largest Contentful Paint** under 2.5 seconds on mobile
-- [ ] **Interaction to Next Paint** under 200 milliseconds
-- [ ] **Cumulative Layout Shift** under 0.1
-- [ ] **Images compressed** and in modern formats
-- [ ] **Lazy loading** for off-screen images
-- [ ] **Minimal third-party scripts**
+- **Largest Contentful Paint** under 2.5 seconds on mobile
+- **Interaction to Next Paint** under 200 milliseconds
+- **Cumulative Layout Shift** under 0.1
+- **Images compressed** and in modern formats
+- **Lazy loading** for off-screen images
+- **Minimal third-party scripts**
 
 Explained in Core Web Vitals for business owners (/blog/core-web-vitals-explained/).
 
 ## Mobile
 
-- [ ] **Responsive design** that works on all screen sizes
-- [ ] **Readable text** without zooming
-- [ ] **Tap targets** large enough for thumbs
-- [ ] **No horizontal scrolling**
-- [ ] **Same content on mobile and desktop** (Google indexes the mobile version)
+- **Responsive design** that works on all screen sizes
+- **Readable text** without zooming
+- **Tap targets** large enough for thumbs
+- **No horizontal scrolling**
+- **Same content on mobile and desktop** (Google indexes the mobile version)
 
 ## Security
 
-- [ ] **HTTPS everywhere** with a valid certificate
-- [ ] **No mixed content** warnings
-- [ ] **Software up to date** if you use a CMS
+- **HTTPS everywhere** with a valid certificate
+- **No mixed content** warnings
+- **Software up to date** if you use a CMS
 
 ## Structured data
 
-- [ ] **Organization or LocalBusiness** schema on the homepage
-- [ ] **Service, Product, Article, FAQ** schema where relevant
-- [ ] **Breadcrumb** schema
-- [ ] **Validated** with Google's Rich Results Test
+- **Organization or LocalBusiness** schema on the homepage
+- **Service, Product, Article, FAQ** schema where relevant
+- **Breadcrumb** schema
+- **Validated** with Google's Rich Results Test
 
 See the schema markup guide (/blog/schema-markup-guide/).
 
 ## Redirects and errors
 
-- [ ] **301 redirects** for any changed or removed URLs
-- [ ] **A helpful 404 page**
-- [ ] **No redirect chains** (A to B to C)
-- [ ] **No server errors** in Search Console
+- **301 redirects** for any changed or removed URLs
+- **A helpful 404 page**
+- **No redirect chains** (A to B to C)
+- **No server errors** in Search Console
 
 ## International and language
 
-- [ ] **Correct `lang` attribute** on the HTML
-- [ ] **hreflang tags** if you have multiple language or country versions
+- **Correct `lang` attribute** on the HTML
+- **hreflang tags** if you have multiple language or country versions
 
 ## AI and modern search
 
-- [ ] **Key content is in the HTML,** not only rendered by JavaScript
-- [ ] **AI crawlers allowed** in robots.txt, if you want to appear in AI answers
-- [ ] **llms.txt** summary file
+- **Key content is in the HTML,** not only rendered by JavaScript
+- **AI crawlers allowed** in robots.txt, if you want to appear in AI answers
+- **llms.txt** summary file
 
 See how to get mentioned in AI search (/blog/ai-search-optimization/).
 
@@ -11027,13 +11027,13 @@ Let customers do the talking. A short testimonial beside a claim makes it believ
 
 ## Editing checklist
 
-- [ ] Is the main point clear in five seconds?
-- [ ] Are there more "you"s than "we"s?
-- [ ] Is every claim specific or backed up?
-- [ ] Are paragraphs short?
-- [ ] Is there one clear next step?
-- [ ] Have I read it aloud?
-- [ ] Is it free of typos?
+- Is the main point clear in five seconds?
+- Are there more "you"s than "we"s?
+- Is every claim specific or backed up?
+- Are paragraphs short?
+- Is there one clear next step?
+- Have I read it aloud?
+- Is it free of typos?
 
 ## Using AI as a helper
 
@@ -11971,12 +11971,12 @@ If you do need a real app, frameworks like React Native let one codebase run on 
 
 ## A decision checklist
 
-- [ ] Will customers use it weekly or more?
-- [ ] Do we need device features a website can't access?
-- [ ] Do we need offline use?
-- [ ] Would notifications genuinely help customers?
-- [ ] Do we have budget for build **and** ongoing maintenance?
-- [ ] Do we have a plan to get people to install it?
+- Will customers use it weekly or more?
+- Do we need device features a website can't access?
+- Do we need offline use?
+- Would notifications genuinely help customers?
+- Do we have budget for build **and** ongoing maintenance?
+- Do we have a plan to get people to install it?
 
 Mostly yes: consider an app. Mostly no: invest in a better website.
 
@@ -13320,6 +13320,96 @@ That's a business decision. If you want AI assistants to recommend you, they nee
 ### Do Code Bunny websites include llms.txt?
 
 Yes. Every site we build ships with llms.txt, structured data and a sitemap, and we keep them in sync as the site grows.
+
+---
+
+# How Much Does a Website Redesign Cost in 2026?
+URL: https://web.codebunny.net/blog/website-redesign-cost/
+Author: Bhavansh Arora · Updated 2026-12-22
+
+What a website redesign costs in 2026, what pushes the price up or down, and how to redesign without overpaying or losing your Google rankings.
+
+Key takeaways:
+- A redesign usually costs about the same as a new build, because the design, copy and code are redone
+- The biggest cost drivers are page count, content rewriting, new features and SEO migration
+- A visual refresh can be cheaper but rarely fixes the real problems
+- Protecting your rankings with redirects is non-negotiable and should be in the quote
+
+Your website still works, but it looks dated, loads slowly or just doesn't bring in enquiries any more. So how much should a redesign cost?
+
+The short answer: **about the same as a new website**, because in most cases that's what a good redesign is. Here's how the numbers break down.
+
+For our own prices, see our website pricing (/pricing/) and how our website redesign services (/services/website-redesign/) work.
+
+## Typical price ranges
+
+| Option | Typical range | Good for |
+| --- | --- | --- |
+| DIY on a builder | Your time plus subscription | Very small budgets, simple sites |
+| Freelancer or small studio | $700 to $10,000 | Most small businesses |
+| Agency | $10,000 to $50,000+ | Large sites, complex integrations |
+
+Code Bunny redesigns start from **$699**, including a year of hosting and maintenance, on-page SEO and a site editor. Bigger sites are quoted on scope, with a fixed written price before any work starts.
+
+## What drives the cost
+
+### 1. Number of unique page layouts
+
+Ten service pages that share a layout cost far less than ten pages that each need their own design. Count templates, not pages.
+
+### 2. Content
+
+Reusing your existing text is cheapest. Rewriting it for clarity and SEO adds cost but often has the biggest effect on leads. If your copy was written years ago, budget for it. See our copywriting guide (/blog/website-copywriting-guide/).
+
+### 3. New features
+
+Online booking, payments, calculators, client portals and multilingual pages each add work. Decide which ones will actually earn their keep.
+
+### 4. SEO migration
+
+If your current site ranks for anything, the redesign must keep those rankings: matching URLs or 301 redirects, preserved titles, updated sitemaps. Any quote that doesn't mention this is a red flag. Our SEO migration guide (/blog/seo-migration-redesign/) explains what's involved.
+
+### 5. Photography and branding
+
+New photos or a logo refresh are separate costs, but often worth it. Real photos beat stock images every time.
+
+## Refresh vs full redesign
+
+A **refresh** changes colours, fonts and images on the existing structure. It's cheaper, but it rarely fixes slow loading, confusing navigation or weak copy, which are usually why the site isn't working.
+
+A **full redesign** rebuilds the structure, content and code around what customers need. If you're seeing these signs (/blog/signs-you-need-a-new-website/), a refresh won't be enough.
+
+## Hidden costs to ask about
+
+- **Hosting and domain renewals** after the first year
+- **Plugin or app subscriptions** your new site depends on
+- **Maintenance:** who updates it, and what does a change cost? (maintenance guide (/blog/website-maintenance-guide/))
+- **Ownership:** do you get the code and files if you leave? (ownership guide (/blog/website-ownership-explained/))
+
+## How to keep the cost down
+
+1. **Bring a clear brief.** Know your goals, services and must-have pages. Our brief template (/blog/website-brief-template/) helps.
+2. **Cut pages nobody visits.** Check your analytics; many sites have pages with no traffic.
+3. **Prioritise features.** Launch with what makes money; add extras later.
+4. **See a preview first.** A free homepage preview (/blog/free-website-mockup-before-paying/) shows you the quality before you commit.
+
+## Frequently asked questions
+
+### Is a redesign cheaper than building a new website?
+
+Usually not by much. A real redesign replaces design, structure and code. The saving comes from reusing content, photos and knowing what works.
+
+### How long does a redesign take?
+
+Most small business redesigns take two to six weeks, depending on content and feedback. See website timelines (/blog/how-long-does-it-take-to-build-a-website/).
+
+### Will I lose my Google rankings?
+
+Not if the migration is done properly. Keep URLs where possible, redirect the rest and monitor Search Console after launch.
+
+### How often should a website be redesigned?
+
+Every three to five years is typical, sooner if your business, branding or technology has changed. Regular small improvements reduce the need for big redesigns.
 
 ---
 

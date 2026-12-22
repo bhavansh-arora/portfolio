@@ -139,88 +139,88 @@ Your Google Business Profile is often the first thing a customer sees: before yo
 
 ## Setup
 
-- [ ] **Claim or create** your profile at google.com/business
-- [ ] **Verify** it (video, phone or postcard)
-- [ ] **Add a second owner** so you're never locked out
+- **Claim or create** your profile at google.com/business
+- **Verify** it (video, phone or postcard)
+- **Add a second owner** so you're never locked out
 
 ## Core information
 
-- [ ] **Business name:** exactly as on your signage. No added keywords or locations.
-- [ ] **Primary category:** the most specific match ("Hair salon", not "Beauty")
-- [ ] **Secondary categories:** up to nine, only if they truly apply
-- [ ] **Address or service area:** hide your address if customers don't visit
-- [ ] **Phone number:** a local number that's answered
-- [ ] **Website:** [your homepage](/blog/homepage-design-best-practices/), or the most relevant page for that location
-- [ ] **Hours:** including holidays and special hours
-- [ ] **Appointment or booking link**
+- **Business name:** exactly as on your signage. No added keywords or locations.
+- **Primary category:** the most specific match ("Hair salon", not "Beauty")
+- **Secondary categories:** up to nine, only if they truly apply
+- **Address or service area:** hide your address if customers don't visit
+- **Phone number:** a local number that's answered
+- **Website:** [your homepage](/blog/homepage-design-best-practices/), or the most relevant page for that location
+- **Hours:** including holidays and special hours
+- **Appointment or booking link**
 
 ## Description
 
-- [ ] 750 characters; put the essentials in the first 250
-- [ ] What you do, who for and where
-- [ ] What makes you different
-- [ ] Natural language; no keyword lists
+- 750 characters; put the essentials in the first 250
+- What you do, who for and where
+- What makes you different
+- Natural language; no keyword lists
 
 ## Services and products
 
-- [ ] Every service listed with a short description
-- [ ] Prices or "from" prices where possible
-- [ ] Products with photos if you sell them
-- [ ] Menu link for restaurants
+- Every service listed with a short description
+- Prices or "from" prices where possible
+- Products with photos if you sell them
+- Menu link for restaurants
 
 ## Attributes
 
-- [ ] [Accessibility](/blog/website-accessibility-basics/), payment options, ownership attributes, amenities
-- [ ] Anything customers filter by: "wheelchair accessible", "online appointments"
+- [Accessibility](/blog/website-accessibility-basics/), payment options, ownership attributes, amenities
+- Anything customers filter by: "wheelchair accessible", "online appointments"
 
 ## Photos and video
 
-- [ ] Logo and cover photo
-- [ ] Exterior shots so people can find you
-- [ ] Interior shots
-- [ ] Team photos
-- [ ] Work examples: before and afters, finished jobs, dishes
-- [ ] Short videos
-- [ ] **New photos added at least monthly**
+- Logo and cover photo
+- Exterior shots so people can find you
+- Interior shots
+- Team photos
+- Work examples: before and afters, finished jobs, dishes
+- Short videos
+- **New photos added at least monthly**
 
 Businesses with plenty of recent, real photos get more clicks, calls and direction requests.
 
 ## Reviews
 
-- [ ] Create your short review link
-- [ ] Ask every satisfied customer
-- [ ] Reply to every review, good or bad
-- [ ] Never offer rewards for reviews
-- [ ] Report fake reviews through the profile
+- Create your short review link
+- Ask every satisfied customer
+- Reply to every review, good or bad
+- Never offer rewards for reviews
+- Report fake reviews through the profile
 
 [[audit]]
 
 ## Posts
 
-- [ ] One post every week or two: offers, news, events, new work
-- [ ] A photo and a call-to-action button on each
+- One post every week or two: offers, news, events, new work
+- A photo and a call-to-action button on each
 
 ## Questions and answers
 
-- [ ] Add your own common questions and answer them
-- [ ] Monitor for new questions
+- Add your own common questions and answer them
+- Monitor for new questions
 
 ## Messaging
 
-- [ ] Turn on only if you can reply quickly
-- [ ] Set a welcome message
+- Turn on only if you can reply quickly
+- Set a welcome message
 
 ## Connect it to your website
 
-- [ ] Name, address and phone on your site match the profile exactly
-- [ ] [Local business](/industries/local-business/) schema on your site ([how](/blog/schema-markup-guide/))
-- [ ] Embed the Google map on your contact page
-- [ ] Link to your profile from your site and ask for reviews there
+- Name, address and phone on your site match the profile exactly
+- [Local business](/industries/local-business/) schema on your site ([how](/blog/schema-markup-guide/))
+- Embed the Google map on your contact page
+- Link to your profile from your site and ask for reviews there
 
 ## Track performance
 
-- [ ] Check the Performance tab monthly: searches, views, calls, direction requests
-- [ ] Add tracking parameters to your website link so visits show in analytics
+- Check the Performance tab monthly: searches, views, calls, direction requests
+- Add tracking parameters to your website link so visits show in analytics
 
 ## What to avoid
 

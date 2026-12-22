@@ -122,13 +122,13 @@ Let customers do the talking. A short testimonial beside a claim makes it believ
 
 ## Editing checklist
 
-- [ ] Is the main point clear in five seconds?
-- [ ] Are there more "you"s than "we"s?
-- [ ] Is every claim specific or backed up?
-- [ ] Are paragraphs short?
-- [ ] Is there one clear next step?
-- [ ] Have I read it aloud?
-- [ ] Is it free of typos?
+- Is the main point clear in five seconds?
+- Are there more "you"s than "we"s?
+- Is every claim specific or backed up?
+- Are paragraphs short?
+- Is there one clear next step?
+- Have I read it aloud?
+- Is it free of typos?
 
 ## Using AI as a helper
 
