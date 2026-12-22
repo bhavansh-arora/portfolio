@@ -1251,7 +1251,7 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 
 # Website Maintenance: What It Is, What It Costs and What You Can Skip
 URL: https://web.codebunny.net/blog/website-maintenance-guide/
-Author: Bhavansh Arora · Updated 2026-12-15
+Author: Bhavansh Arora · Updated 2026-12-22
 
 What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
 
@@ -1262,6 +1262,10 @@ Key takeaways:
 - A 30-minute monthly check catches most problems early
 
 A website isn't finished at launch. Like a shop, it needs someone to sweep the floor, change the window display and make sure the lock works. The good news: for most small business sites, that's not much work, and you shouldn't be paying a fortune for it.
+
+## What is website maintenance?
+
+Website maintenance is the ongoing work that keeps a website secure, working, fast and accurate after it launches. It includes updating software, taking backups, checking that the site is online and that forms and links work, and keeping details such as prices, hours and services up to date. How much it involves depends mostly on how the site was built.
 
 ## What maintenance actually covers
 
@@ -1323,6 +1327,15 @@ If your "maintenance" fee is really just hosting with a markup, ask for the list
 7. **Check your domain's renewal date.**
 
 Put it in your calendar for the first Monday of each month.
+
+### How often should each maintenance task be done?
+
+| How often | Tasks |
+| --- | --- |
+| Every month | Open the site on your phone, submit your own contact form, check Search Console for new errors, run PageSpeed Insights, read the homepage for out-of-date details, confirm a recent backup exists, check the domain's renewal date |
+| After every change or update | Test your forms, and update one thing at a time so you know what caused any problem |
+| At least twice a year | Review all content, and add fresh work, reviews or articles |
+| Before they expire | Renew the domain and SSL certificate |
 
 ## Signs your site is being neglected
 
@@ -2364,7 +2377,7 @@ Start with one strong one. Add more later for different audiences or blog topics
 
 # SEO for Coaches: How to Get Coaching Clients from Google
 URL: https://web.codebunny.net/blog/seo-for-coaches/
-Author: Bhavansh Arora · Updated 2026-12-16
+Author: Bhavansh Arora · Updated 2026-12-22
 
 A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
 
@@ -2561,6 +2574,9 @@ It's making your coaching website easy for Google to understand and worth showin
 
 ### How do I find the searches my coaching site already shows up for?
 Use Google Search Console. The Performance report lists every search your pages appeared for, with impressions, clicks and average position, so you can see which pages are close to page one.
+
+### What is coach SEO?
+Coach SEO, or coaching SEO, is another name for SEO for coaches: making your coaching website easy for Google to understand and worth showing, so people searching for a coach in your niche or area find you. It covers a page for each service, articles that answer client questions, a Google Business Profile, reviews and links from podcasts and directories.
 
 ---
 
@@ -4471,7 +4487,7 @@ Key takeaways:
 
 Solar is one of the biggest purchases a homeowner makes after the house itself. They don't decide in an afternoon. They research, compare installers, read reviews and run numbers, often over several weeks. The installer whose website answers their questions best is usually the one who gets the call.
 
-We've built solar websites for installers in Ireland, Canada, the United States and New Zealand. This is the structure that works.
+We've built solar websites for installers in Ireland, Canada, the United States and New Zealand. This is the structure that works. If you'd rather have the site built for you, see our solar website design for installers (/industries/solar/).
 
 ## What a solar website has to do
 
@@ -4587,7 +4603,7 @@ Key takeaways:
 - Calculators and incentive guides capture people still researching
 - Speed of follow-up often matters more than lead volume
 
-Buying leads from aggregators feels easy until you notice the same homeowner was sold to four other installers. Exclusive leads from your own marketing cost less over time and close at much higher rates, because the customer chose *you*.
+Buying leads from aggregators feels easy until you notice the same homeowner was sold to four other installers. Exclusive leads from your own marketing cost less over time and close at much higher rates, because the customer chose *you*. That starts with a site built to turn visitors into quote requests: see our solar website design for installers (/industries/solar/).
 
 Here are fifteen ways to generate them.
 
@@ -4881,7 +4897,7 @@ Plenty of installers handle the basics themselves: the Google Business Profile, 
 - Writes real local content rather than copying the same page for every town
 - Leaves you owning your website, content and accounts
 
-Be wary of guaranteed rankings, very cheap link packages and long contracts with no reporting.
+Be wary of guaranteed rankings, very cheap link packages and long contracts with no reporting. If the website itself needs work before SEO can pay off, see our solar website design for installers (/industries/solar/).
 
 ## What affects the cost of solar SEO
 
@@ -12948,7 +12964,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 ## Kajabi, Squarespace or custom?
 
-All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO. To see what custom-built coaching sites look like, browse these coaching website examples (/blog/coaching-website-examples/).
+All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO. To see what custom-built coaching sites look like, browse these coaching website examples (/blog/coaching-website-examples/). For a side-by-side of the platforms, see Kajabi vs Squarespace for coaches (/blog/best-website-builder-for-coaches/), and for how to get found on Google, see our guide to SEO for coaches (/blog/seo-for-coaches/).
 
 A custom site gives you a personal brand that feels like you, loads fast (/blog/core-web-vitals-explained/) and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to Squarespace vs custom (/blog/custom-website-vs-wix-squarespace/) compares them in detail.
 
@@ -14028,7 +14044,7 @@ Many coaching clients find you on Instagram, LinkedIn or a podcast and open your
 | SEO | Basic | Built in from the start |
 | Booking and packages | Often bolted on | Designed into the flow |
 
-A template is a sensible start while you test your niche. Most coaches move to custom when they need clearer packages, better SEO for their niche or a site that doesn't look like their competitor's. See how much a coaching website costs (/blog/coaching-website-cost/) to compare.
+A template is a sensible start while you test your niche. Most coaches move to custom when they need clearer packages, better SEO for their niche or a site that doesn't look like their competitor's. See how much a coaching website costs (/blog/coaching-website-cost/) to compare, and our guide to SEO for coaches (/blog/seo-for-coaches/) for the steps.
 
 ## Common design mistakes
 
@@ -14936,7 +14952,7 @@ Not always. Start by fixing speed, the enquiry form and your city page. If your 
 
 # Best Website Builder for Coaches: Kajabi vs Squarespace vs Custom
 URL: https://web.codebunny.net/blog/best-website-builder-for-coaches/
-Author: Bhavansh Arora · Updated 2026-12-15
+Author: Bhavansh Arora · Updated 2026-12-22
 
 The best website builder for coaches depends on whether you sell courses or one-to-one coaching. Kajabi, Squarespace, WordPress and custom, compared.
 
@@ -14963,7 +14979,9 @@ If you sell **courses, memberships or group programmes**, Kajabi is built for th
 | Email marketing | Built in | Available as an add-on |
 | Booking calls | Built-in coaching tools, or a scheduling link | Scheduling built in through Acuity, or a scheduling link |
 | Design freedom | Limited themes | More templates, easier to style |
-| Monthly cost | Higher | Lower |
+| Monthly cost | Basic $179, Growth $249, Pro $499, billed monthly | Basic $25, Core $39, Plus $65, billed monthly |
+
+Prices checked on 22 Dec 2026 on the Kajabi and Squarespace pricing pages. Kajabi is $143, $199 or $399 a month and Squarespace $19, $29 or $49 a month when billed annually.
 
 Kajabi is more of a course platform with a website attached. Squarespace is a website builder that can sell a few things. Neither is wrong. Pick the one that matches how you earn.
 
@@ -14977,7 +14995,7 @@ Choose Squarespace if you mainly coach one to one or in small groups and want a 
 
 ## What about WordPress and Wix?
 
-WordPress gives you full control and the best blogging tools, which helps with SEO. The catch is maintenance: updates and security checks are yours to handle. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. See WordPress vs custom (/blog/wordpress-vs-custom-website/) and custom vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
+WordPress gives you full control and the best blogging tools, which helps with SEO. The catch is maintenance: updates and security checks are yours to handle. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. Kajabi and Wix suit different jobs: Kajabi is built around selling courses, memberships and programmes, while Wix is a general website builder for a site with pages and booking. See WordPress vs custom (/blog/wordpress-vs-custom-website/) and custom vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
 
 ## When a custom coaching website is worth it
 

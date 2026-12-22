@@ -12,7 +12,7 @@ Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Solar & Energy · 6 min r
 - Calculators and incentive guides capture people still researching
 - Speed of follow-up often matters more than lead volume
 
-Buying leads from aggregators feels easy until you notice the same homeowner was sold to four other installers. Exclusive leads from your own marketing cost less over time and close at much higher rates, because the customer chose *you*.
+Buying leads from aggregators feels easy until you notice the same homeowner was sold to four other installers. Exclusive leads from your own marketing cost less over time and close at much higher rates, because the customer chose *you*. That starts with a site built to turn visitors into quote requests: see our solar website design for installers (/industries/solar/).
 
 Here are fifteen ways to generate them.
 

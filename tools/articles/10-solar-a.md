@@ -7,7 +7,7 @@ takeaways: Solar buyers research for weeks, so your site must educate as well as
 ---
 Solar is one of the biggest purchases a homeowner makes after the house itself. They don't decide in an afternoon. They research, compare installers, read reviews and run numbers, often over several weeks. The installer whose website answers their questions best is usually the one who gets the call.
 
-We've built solar websites for installers in Ireland, Canada, the United States and New Zealand. This is the structure that works.
+We've built solar websites for installers in Ireland, Canada, the United States and New Zealand. This is the structure that works. If you'd rather have the site built for you, see our [solar website design for installers](/industries/solar/).
 
 ## What a solar website has to do
 
@@ -121,7 +121,7 @@ kw: solar lead generation, solar leads, how to get solar leads, how to get solar
 takeaways: Leads you generate yourself convert far better than bought, shared leads | Your website, Google Business Profile and reviews form the foundation | Calculators and incentive guides capture people still researching | Speed of follow-up often matters more than lead volume
 updated: 2026-12-15
 ---
-Buying leads from aggregators feels easy until you notice the same homeowner was sold to four other installers. Exclusive leads from your own marketing cost less over time and close at much higher rates, because the customer chose *you*.
+Buying leads from aggregators feels easy until you notice the same homeowner was sold to four other installers. Exclusive leads from your own marketing cost less over time and close at much higher rates, because the customer chose *you*. That starts with a site built to turn visitors into quote requests: see our [solar website design for installers](/industries/solar/).
 
 Here are fifteen ways to generate them.
 
@@ -416,7 +416,7 @@ Plenty of installers handle the basics themselves: the Google Business Profile, 
 - Writes real local content rather than copying the same page for every town
 - Leaves you owning your website, content and accounts
 
-Be wary of guaranteed rankings, very cheap link packages and long contracts with no reporting.
+Be wary of guaranteed rankings, very cheap link packages and long contracts with no reporting. If the website itself needs work before SEO can pay off, see our [solar website design for installers](/industries/solar/).
 
 ## What affects the cost of solar SEO
 

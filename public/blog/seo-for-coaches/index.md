@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/seo-for-coaches/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-12-16 · Topic: Websites for Coaches · 8 min read
+Published: 2026-11-16 · Updated: 2026-12-22 · Topic: Websites for Coaches · 9 min read
 
 > A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
 
@@ -199,6 +199,9 @@ It's making your coaching website easy for Google to understand and worth showin
 
 ### How do I find the searches my coaching site already shows up for?
 Use Google Search Console. The Performance report lists every search your pages appeared for, with impressions, clicks and average position, so you can see which pages are close to page one.
+
+### What is coach SEO?
+Coach SEO, or coaching SEO, is another name for SEO for coaches: making your coaching website easy for Google to understand and worth showing, so people searching for a coach in your niche or area find you. It covers a page for each service, articles that answer client questions, a Google Business Profile, reviews and links from podcasts and directories.
 
 ---
 

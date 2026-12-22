@@ -201,7 +201,7 @@ cat: coaches
 kw: best website builder for coaches, best website builder for life coaches, best website builder for coaching business, kajabi vs squarespace, squarespace vs kajabi, website builder for coaches, best website platform for coaches
 takeaways: Kajabi suits coaches selling courses, memberships and programmes; Squarespace suits coaches who mainly book calls | WordPress gives control but asks for upkeep | A custom site makes sense when you want to rank on Google and look different from other coaches | You can mix: a custom site for marketing, Kajabi for the course
 date: 2026-12-15
-updated: 2026-12-15
+updated: 2026-12-22
 ---
 Most coaches ask the same question when they set up online: Kajabi, Squarespace or something else? The right answer depends on what you sell. A course business and a one-to-one coaching practice need very different things from a website.
 
@@ -220,7 +220,9 @@ If you sell **courses, memberships or group programmes**, Kajabi is built for th
 | Email marketing | Built in | Available as an add-on |
 | Booking calls | Built-in coaching tools, or a scheduling link | Scheduling built in through Acuity, or a scheduling link |
 | Design freedom | Limited themes | More templates, easier to style |
-| Monthly cost | Higher | Lower |
+| Monthly cost | Basic $179, Growth $249, Pro $499, billed monthly | Basic $25, Core $39, Plus $65, billed monthly |
+
+Prices checked on 22 Dec 2026 on the Kajabi and Squarespace pricing pages. Kajabi is $143, $199 or $399 a month and Squarespace $19, $29 or $49 a month when billed annually.
 
 Kajabi is more of a course platform with a website attached. Squarespace is a website builder that can sell a few things. Neither is wrong. Pick the one that matches how you earn.
 
@@ -234,7 +236,7 @@ Choose Squarespace if you mainly coach one to one or in small groups and want a 
 
 ## What about WordPress and Wix?
 
-WordPress gives you full control and the best blogging tools, which helps with SEO. The catch is maintenance: updates and security checks are yours to handle. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. See [WordPress vs custom](/blog/wordpress-vs-custom-website/) and [custom vs Wix vs Squarespace](/blog/custom-website-vs-wix-squarespace/).
+WordPress gives you full control and the best blogging tools, which helps with SEO. The catch is maintenance: updates and security checks are yours to handle. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. Kajabi and Wix suit different jobs: Kajabi is built around selling courses, memberships and programmes, while Wix is a general website builder for a site with pages and booking. See [WordPress vs custom](/blog/wordpress-vs-custom-website/) and [custom vs Wix vs Squarespace](/blog/custom-website-vs-wix-squarespace/).
 
 [[cta]]
 

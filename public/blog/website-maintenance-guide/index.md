@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/website-maintenance-guide/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Website Strategy & Costs · 4 min read
+Published: 2026-11-16 · Updated: 2026-12-22 · Topic: Website Strategy & Costs · 5 min read
 
 > What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
 
@@ -13,6 +13,10 @@ Published: 2026-11-16 · Updated: 2026-12-15 · Topic: Website Strategy & Costs 
 - A 30-minute monthly check catches most problems early
 
 A website isn't finished at launch. Like a shop, it needs someone to sweep the floor, change the window display and make sure the lock works. The good news: for most small business sites, that's not much work, and you shouldn't be paying a fortune for it.
+
+## What is website maintenance?
+
+Website maintenance is the ongoing work that keeps a website secure, working, fast and accurate after it launches. It includes updating software, taking backups, checking that the site is online and that forms and links work, and keeping details such as prices, hours and services up to date. How much it involves depends mostly on how the site was built.
 
 ## What maintenance actually covers
 
@@ -74,6 +78,15 @@ If your "maintenance" fee is really just hosting with a markup, ask for the list
 7. **Check your domain's renewal date.**
 
 Put it in your calendar for the first Monday of each month.
+
+### How often should each maintenance task be done?
+
+| How often | Tasks |
+| --- | --- |
+| Every month | Open the site on your phone, submit your own contact form, check Search Console for new errors, run PageSpeed Insights, read the homepage for out-of-date details, confirm a recent backup exists, check the domain's renewal date |
+| After every change or update | Test your forms, and update one thing at a time so you know what caused any problem |
+| At least twice a year | Review all content, and add fresh work, reviews or articles |
+| Before they expire | Renew the domain and SSL certificate |
 
 ## Signs your site is being neglected
 

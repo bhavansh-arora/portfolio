@@ -14,7 +14,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Solar & Energy · 3 min r
 
 Solar is one of the biggest purchases a homeowner makes after the house itself. They don't decide in an afternoon. They research, compare installers, read reviews and run numbers, often over several weeks. The installer whose website answers their questions best is usually the one who gets the call.
 
-We've built solar websites for installers in Ireland, Canada, the United States and New Zealand. This is the structure that works.
+We've built solar websites for installers in Ireland, Canada, the United States and New Zealand. This is the structure that works. If you'd rather have the site built for you, see our solar website design for installers (/industries/solar/).
 
 ## What a solar website has to do
 

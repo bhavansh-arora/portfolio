@@ -141,7 +141,7 @@ Plenty of installers handle the basics themselves: the Google Business Profile, 
 - Writes real local content rather than copying the same page for every town
 - Leaves you owning your website, content and accounts
 
-Be wary of guaranteed rankings, very cheap link packages and long contracts with no reporting.
+Be wary of guaranteed rankings, very cheap link packages and long contracts with no reporting. If the website itself needs work before SEO can pay off, see our solar website design for installers (/industries/solar/).
 
 ## What affects the cost of solar SEO
 

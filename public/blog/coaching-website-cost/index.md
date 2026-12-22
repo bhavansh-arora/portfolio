@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/coaching-website-cost/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Websites for Coaches · 4 min read
+Published: 2026-12-12 · Updated: 2026-12-15 · Topic: Websites for Coaches · 5 min read
 
 > What a coaching website costs in 2026, from DIY builders and Kajabi to freelancers and custom studios, and how to judge the price against booked calls.
 
@@ -46,7 +46,7 @@ These are typical ranges, not quotes. Always check what's included in the first 
 
 ## Kajabi, Squarespace or custom?
 
-All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO. To see what custom-built coaching sites look like, browse these coaching website examples (/blog/coaching-website-examples/).
+All-in-one platforms are convenient: website, courses, email and payments in one login. The trade-offs are the monthly bill, templated designs that look like other coaches' sites, and less control over speed and SEO. To see what custom-built coaching sites look like, browse these coaching website examples (/blog/coaching-website-examples/). For a side-by-side of the platforms, see Kajabi vs Squarespace for coaches (/blog/best-website-builder-for-coaches/), and for how to get found on Google, see our guide to SEO for coaches (/blog/seo-for-coaches/).
 
 A custom site gives you a personal brand that feels like you, loads fast (/blog/core-web-vitals-explained/) and can still connect to the tools you already use: Calendly, Stripe, Kajabi for your course, your email platform. Our guide to Squarespace vs custom (/blog/custom-website-vs-wix-squarespace/) compares them in detail.
 

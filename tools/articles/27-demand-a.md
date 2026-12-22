@@ -156,7 +156,7 @@ Many coaching clients find you on Instagram, LinkedIn or a podcast and open your
 | SEO | Basic | Built in from the start |
 | Booking and packages | Often bolted on | Designed into the flow |
 
-A template is a sensible start while you test your niche. Most coaches move to custom when they need clearer packages, better SEO for their niche or a site that doesn't look like their competitor's. See [how much a coaching website costs](/blog/coaching-website-cost/) to compare.
+A template is a sensible start while you test your niche. Most coaches move to custom when they need clearer packages, better SEO for their niche or a site that doesn't look like their competitor's. See [how much a coaching website costs](/blog/coaching-website-cost/) to compare, and our guide to [SEO for coaches](/blog/seo-for-coaches/) for the steps.
 
 ## Common design mistakes
 

@@ -304,7 +304,7 @@ desc: A practical SEO guide for coaches: the keywords clients actually search, t
 cat: coaches
 kw: seo for coaches, coaching seo, seo coaches, coach seo, seo for coaching business, life coach seo, seo for online coaches, get coaching clients from google
 takeaways: Clients search by niche and location, like "career coach Toronto", so build a page for each service | A Google Business Profile helps even if you coach online | Helpful articles answering client questions bring steady traffic | Clear, well-structured pages also help you appear in ChatGPT and Google AI answers | Search Console shows which searches you're close to winning, so you know what to improve next
-updated: 2026-12-16
+updated: 2026-12-22
 ---
 Most [coaches](/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
@@ -494,6 +494,9 @@ It's making your coaching website easy for Google to understand and worth showin
 
 ### How do I find the searches my coaching site already shows up for?
 Use Google Search Console. The Performance report lists every search your pages appeared for, with impressions, clicks and average position, so you can see which pages are close to page one.
+
+### What is coach SEO?
+Coach SEO, or coaching SEO, is another name for SEO for coaches: making your coaching website easy for Google to understand and worth showing, so people searching for a coach in your niche or area find you. It covers a page for each service, articles that answer client questions, a Google Business Profile, reviews and links from podcasts and directories.
 
 === coaching-testimonials
 title: How to Use Testimonials on a Coaching Website
