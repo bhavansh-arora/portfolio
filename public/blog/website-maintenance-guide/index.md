@@ -4,7 +4,7 @@ Source: https://web.codebunny.net/blog/website-maintenance-guide/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
 Published: 2026-11-16 · Updated: 2026-12-22 · Topic: Website Strategy & Costs · 5 min read
 
-> What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
+> What a website maintenance package should include, what small businesses typically pay each month, and a checklist you can run yourself in 30 minutes.
 
 ## Key takeaways
 - Maintenance covers security, backups, updates, performance and content
@@ -54,9 +54,9 @@ It depends heavily on how the site was built.
 
 This is one reason we build many client sites as fast static sites: there's no database to hack and no plugins to update, so upkeep is close to zero.
 
-## What a care plan should include
+## What a website maintenance package should include
 
-If you pay someone monthly, you should be getting:
+Whether it's called a maintenance package, a care plan or hosting and maintenance, if you pay someone monthly you should be getting:
 
 - Software, theme and plugin updates, tested after each one
 - Daily or weekly off-site backups

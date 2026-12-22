@@ -216,7 +216,7 @@ Yes. Our free website cost calculator (/website-cost-calculator/) shows typical 
 
 ---
 
-# Custom Website vs Wix vs Squarespace: Which Should You Choose?
+# Squarespace vs Custom Website (and Wix): Which Should You Choose?
 URL: https://web.codebunny.net/blog/custom-website-vs-wix-squarespace/
 Author: Bhavansh Arora · Updated 2026-12-19
 
@@ -1253,7 +1253,7 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 URL: https://web.codebunny.net/blog/website-maintenance-guide/
 Author: Bhavansh Arora · Updated 2026-12-22
 
-What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
+What a website maintenance package should include, what small businesses typically pay each month, and a checklist you can run yourself in 30 minutes.
 
 Key takeaways:
 - Maintenance covers security, backups, updates, performance and content
@@ -1303,9 +1303,9 @@ It depends heavily on how the site was built.
 
 This is one reason we build many client sites as fast static sites: there's no database to hack and no plugins to update, so upkeep is close to zero.
 
-## What a care plan should include
+## What a website maintenance package should include
 
-If you pay someone monthly, you should be getting:
+Whether it's called a maintenance package, a care plan or hosting and maintenance, if you pay someone monthly you should be getting:
 
 - Software, theme and plugin updates, tested after each one
 - Daily or weekly off-site backups
@@ -3270,6 +3270,8 @@ For each wedding you blog:
 
 We go deeper in venue pages for wedding photographers (/blog/venue-pages-for-photographers/).
 
+Run a venue yourself, or work closely with one? Our SEO for wedding venues (/blog/seo-for-wedding-venues/) guide covers the venue's side of the same searches.
+
 ## Step 4: image SEO
 
 Your images are your content, so make them readable to Google:
@@ -3591,6 +3593,8 @@ Aim for 600 to 1,200 words of genuinely useful advice. This is what separates a 
 - Fast loading despite many images (photography website speed (/blog/photography-website-speed/))
 
 ## Getting links and referrals from the page
+
+Venues want the same couples you do. Sharing our guide to SEO for wedding venues (/blog/seo-for-wedding-venues/) with a venue's marketing team is an easy way to start that conversation.
 
 When you publish:
 
@@ -14435,7 +14439,7 @@ You don't need exact prices, but explaining how you charge and the typical size 
 
 # SEO for Wedding Venues: How to Get Found by Couples on Google
 URL: https://web.codebunny.net/blog/seo-for-wedding-venues/
-Author: Bhavansh Arora · Updated 2026-12-15
+Author: Bhavansh Arora · Updated 2026-12-22
 
 Wedding venue SEO in plain steps: the searches couples make, the pages your venue site needs, your Google profile, reviews and a 90-day plan.
 
@@ -14447,6 +14451,8 @@ Key takeaways:
 
 Couples often find their venue on Google long before they visit a wedding fair or open a directory. They search by area, by style and by size, then shortlist the venues whose websites answer their questions. SEO for wedding venues is about showing up for those searches and making the shortlist. Here's how to do it.
 
+The stakes per booking are high. In The Knot's 2026 Real Weddings Study (https://www.theknot.com/content/average-wedding-cost) of 10,474 US couples married in 2025, the average wedding cost $34,200 and the average guest count was 117. The average reception venue cost $12,900 (https://www.theknot.com/content/average-cost-reception-venue), and 76% of couples said price was the most important factor when choosing a venue. One extra booking from Google can pay for a year of SEO work.
+
 ## What couples search for
 
 Couples rarely search for your venue's name until they've heard of it. Before that, they search for what they want:
@@ -14456,6 +14462,17 @@ Couples rarely search for your venue's name until they've heard of it. Before th
 - **By size:** "small wedding venues", "intimate wedding venue for 30 guests", "large wedding venues"
 - **By feature:** "exclusive use wedding venue", "wedding venue with accommodation", "dog friendly wedding venue"
 - **By budget:** "affordable wedding venues", "wedding venue packages"
+
+Turn each search into a page or a section, for example:
+
+| What couples search | Page or section to build |
+| --- | --- |
+| "barn wedding venue [county]" | Barn weddings page, with the county in the title and heading |
+| "small wedding venues near [town]" | Small and intimate weddings page, with capacities |
+| "wedding venue with accommodation" | Accommodation page: rooms, sleeps, nearby hotels |
+| "exclusive use wedding venue" | Exclusive use section on your weddings page |
+| "wedding venue packages" | Packages and pricing guide |
+| "winter wedding venue [area]" | Real-wedding posts tagged by season |
 
 Write down the searches that truly describe you. Those become the pages and headings on your website. Keyword research for small businesses (/blog/keyword-research-small-business/) shows how to check which ones have real demand.
 

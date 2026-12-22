@@ -237,10 +237,10 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 
 === website-maintenance-guide
 title: Website Maintenance: What It Is, What It Costs and What You Can Skip
-seo: Website Maintenance: Checklist, Tips and Costs for Small Businesses
-desc: What website maintenance actually involves, what it should cost for a small business, and which tasks you can do yourself in 30 minutes a month.
+seo: Website Maintenance Checklist and Packages for Small Businesses
+desc: What a website maintenance package should include, what small businesses typically pay each month, and a checklist you can run yourself in 30 minutes.
 cat: strategy
-kw: website maintenance, website maintenance tips, website maintenance checklist, website maintenance cost, website upkeep, hosting and website maintenance, website care plan
+kw: website maintenance, website maintenance packages, web platform maintenance, website maintenance tips, website maintenance checklist, website maintenance cost, website upkeep, hosting and website maintenance, website care plan
 takeaways: Maintenance covers security, backups, updates, performance and content | Static sites need very little upkeep; complex CMS and e-commerce sites need regular care | WordPress needs the most upkeep because of plugins | A 30-minute monthly check catches most problems early
 updated: 2026-12-22
 ---
@@ -286,9 +286,9 @@ It depends heavily on how the site was built.
 
 This is one reason we build many client sites as fast static sites: there's no database to hack and no plugins to update, so upkeep is close to zero.
 
-## What a care plan should include
+## What a website maintenance package should include
 
-If you pay someone monthly, you should be getting:
+Whether it's called a maintenance package, a care plan or hosting and maintenance, if you pay someone monthly you should be getting:
 
 - Software, theme and plugin updates, tested after each one
 - Daily or weekly off-site backups

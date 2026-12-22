@@ -50,6 +50,8 @@ For each wedding you blog:
 
 We go deeper in venue pages for wedding photographers (/blog/venue-pages-for-photographers/).
 
+Run a venue yourself, or work closely with one? Our SEO for wedding venues (/blog/seo-for-wedding-venues/) guide covers the venue's side of the same searches.
+
 ## Step 4: image SEO
 
 Your images are your content, so make them readable to Google:

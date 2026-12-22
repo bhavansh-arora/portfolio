@@ -153,7 +153,7 @@ A good quote lists the pages, features, number of design revisions, who writes t
 Yes. Our free [website cost calculator](/website-cost-calculator/) shows typical market ranges for a DIY builder, a freelancer and an agency based on your pages and features. It doesn't ask for your email.
 
 === custom-website-vs-wix-squarespace
-title: Custom Website vs Wix vs Squarespace: Which Should You Choose?
+title: Squarespace vs Custom Website (and Wix): Which Should You Choose?
 seo: Squarespace vs Custom Website (and Wix): Which Is Worth It?
 desc: Squarespace, Wix or a custom website? Compare cost, speed, SEO and flexibility, and see which one fits your business now and as it grows.
 cat: strategy

@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/seo-for-wedding-venues/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
+Published: 2026-12-15 · Updated: 2026-12-22 · Topic: Local Business · 5 min read
 
 > Wedding venue SEO in plain steps: the searches couples make, the pages your venue site needs, your Google profile, reviews and a 90-day plan.
 
@@ -14,6 +14,8 @@ Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Local Business · 4 min r
 
 Couples often find their venue on Google long before they visit a wedding fair or open a directory. They search by area, by style and by size, then shortlist the venues whose websites answer their questions. SEO for wedding venues is about showing up for those searches and making the shortlist. Here's how to do it.
 
+The stakes per booking are high. In The Knot's 2026 Real Weddings Study (https://www.theknot.com/content/average-wedding-cost) of 10,474 US couples married in 2025, the average wedding cost $34,200 and the average guest count was 117. The average reception venue cost $12,900 (https://www.theknot.com/content/average-cost-reception-venue), and 76% of couples said price was the most important factor when choosing a venue. One extra booking from Google can pay for a year of SEO work.
+
 ## What couples search for
 
 Couples rarely search for your venue's name until they've heard of it. Before that, they search for what they want:
@@ -23,6 +25,17 @@ Couples rarely search for your venue's name until they've heard of it. Before th
 - **By size:** "small wedding venues", "intimate wedding venue for 30 guests", "large wedding venues"
 - **By feature:** "exclusive use wedding venue", "wedding venue with accommodation", "dog friendly wedding venue"
 - **By budget:** "affordable wedding venues", "wedding venue packages"
+
+Turn each search into a page or a section, for example:
+
+| What couples search | Page or section to build |
+| --- | --- |
+| "barn wedding venue [county]" | Barn weddings page, with the county in the title and heading |
+| "small wedding venues near [town]" | Small and intimate weddings page, with capacities |
+| "wedding venue with accommodation" | Accommodation page: rooms, sleeps, nearby hotels |
+| "exclusive use wedding venue" | Exclusive use section on your weddings page |
+| "wedding venue packages" | Packages and pricing guide |
+| "winter wedding venue [area]" | Real-wedding posts tagged by season |
 
 Write down the searches that truly describe you. Those become the pages and headings on your website. Keyword research for small businesses (/blog/keyword-research-small-business/) shows how to check which ones have real demand.
 

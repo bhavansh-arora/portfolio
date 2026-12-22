@@ -88,10 +88,10 @@ def org_graph():
             "logo": {"@type": "ImageObject", "url": BASE + "/icon-512.png", "width": 512, "height": 512},
             "image": BASE + "/assets/img/og/og-default.jpg",
             "email": SITE["email"],
-            "sameAs": [SITE["linkedin"], SITE["instagram"], SITE["youtube"], SITE["x"]],
+            "sameAs": [SITE["linkedin"], SITE["instagram"], SITE["youtube"], SITE["x"], "https://dev.to/bhavansharora", "https://codebunny.hashnode.dev/", "https://www.designrush.com/agency/profile/codebunny", "https://www.sortlist.com/agency/codebunny"],
             "description": "Code Bunny is a web design and development studio building fast, SEO-ready websites, mobile apps and custom software for small businesses worldwide.",
             "slogan": "Websites that win you clients.",
-            "founder": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Web Designer & Founder", "sameAs": [SITE["x"]]},
+            "founder": {"@type": "Person", "@id": BASE + "/about/#founder", "name": SITE["founder"], "jobTitle": "Web Designer & Founder", "sameAs": [SITE["x"], "https://dev.to/bhavansharora", "https://hashnode.com/@bhavansharora"]},
             "areaServed": [{"@type": "Country", "name": c} for c in SITE["countries"]],
             "knowsAbout": ["Web design", "Web development", "Search engine optimization", "Mobile app development", "E-commerce", "AI chatbots", "React", "Next.js", "Node.js"],
             "contactPoint": [{"@type": "ContactPoint", "contactType": "sales", "email": SITE["email"], "telephone": "+" + SITE["whatsapp"], "availableLanguage": ["English", "Hindi"]}],
@@ -1134,7 +1134,7 @@ def blog_teasers(n=3, cats=None, title="Free guides to <em>grow your business.</
 DOWNLOADS = {
     "brief": {
         "title": "Website brief template",
-        "text": "Free, no email needed. The Word file opens in Google Docs, Word and Pages. The PDF prints with writing space. Both include the filled-in example.",
+        "text": "Free, no email needed. The Word file opens in Word, Pages and Google Docs (in Google Drive, choose New, then File upload, and open it as a Google Doc). The PDF prints with writing space. Both include the filled-in example.",
         "files": [("Download Word / Google Docs (.docx)", "/downloads/website-brief-template.docx"),
                   ("Download PDF", "/downloads/website-brief-template.pdf")],
     },

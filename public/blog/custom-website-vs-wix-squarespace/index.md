@@ -1,4 +1,4 @@
-# Custom Website vs Wix vs Squarespace: Which Should You Choose?
+# Squarespace vs Custom Website (and Wix): Which Should You Choose?
 
 Source: https://web.codebunny.net/blog/custom-website-vs-wix-squarespace/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)

@@ -143,6 +143,8 @@ For each wedding you blog:
 
 We go deeper in [venue pages for wedding photographers](/blog/venue-pages-for-photographers/).
 
+Run a venue yourself, or work closely with one? Our [SEO for wedding venues](/blog/seo-for-wedding-venues/) guide covers the venue's side of the same searches.
+
 ## Step 4: image SEO
 
 Your images are your content, so make them readable to Google:
@@ -457,6 +459,9 @@ Aim for 600 to 1,200 words of genuinely useful advice. This is what separates a 
 [[cta]]
 
 ## Getting links and referrals from the page
+
+Venues want the same couples you do. Sharing our guide to [SEO for wedding venues](/blog/seo-for-wedding-venues/) with a venue's marketing team is an easy way to start that conversation.
+
 
 When you publish:
 
