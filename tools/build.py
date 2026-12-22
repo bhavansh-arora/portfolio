@@ -1683,7 +1683,7 @@ def build_calculator():
 </section>
 <section class="section light" aria-labelledby="calc-how-h"><div class="wrap split">
   <div class="rv"><span class="eyebrow">How it works</span><h2 class="h2" id="calc-how-h" style="margin-top:22px">Where the <em>numbers</em> come from.</h2></div>
-  <div class="rv rv-d1 prose-sm">
+  <div class="rv rv-d1 prose-sm" style="min-width:0">
     <p>Each route starts from a base price for your site's size, then adds a typical range for each feature and any extra help. Template designs take a little off the base. The DIY figure is the monthly plan you'd pay on a builder, which rises if you sell online.</p>
     <p>The base ranges follow published figures: WebFX puts freelancer builds at $500 to $10,000+ and agency builds at $3,000 to $30,000+, and Upwork lists median rates for web designers of roughly $15 to $30 an hour. Feature ranges are typical costs for the extra work each one takes. Your own quotes will vary with your country, your content and how complex each feature is.</p>
     <h3>Typical website prices at a glance</h3>
