@@ -810,7 +810,6 @@ def build_home():
 
 {quotes_block()}
 {latest}
-{home_guides() if ARTICLES else ''}
 {faq_block(HOME_FAQ)}
 {cta_block(title="Want to see your new homepage <em>before you pay?</em>", lead=f"Leave your details and we&#8217;ll design a new homepage for your business on a live link, free, {SITE['preview_turnaround']}. No call, no card.", form="qf-home")}
 """
@@ -1334,6 +1333,7 @@ def build_blog():
   <p class="sr-only" aria-live="polite" id="bsearch-live"></p>
   <div class="bgrid" data-blog-grid>{''.join(blog_card(a) for a in ARTICLES[1:])}</div>
 </div></section>
+{home_guides(all_link=False)}
 {cta_block()}"""
     blog_schema = {"@type": "Blog", "@id": BASE + "/blog/#blog", "name": "Code Bunny Blog", "url": BASE + "/blog/", "publisher": {"@id": ORG_ID}, "inLanguage": "en",
                    "blogPost": [{"@type": "BlogPosting", "@id": f"{BASE}/blog/{a['slug']}/#article", "headline": a["title"], "url": f"{BASE}/blog/{a['slug']}/",
@@ -1406,7 +1406,7 @@ def guide_list(cats, title, first=(), exclude=()):
 </div></section>"""
 
 
-# Homepage: the main guides for each audience, grouped.
+# Blog page (moved off the homepage Dec 23): the main guides for each audience, grouped.
 HOME_GUIDES = [
     ("Solar & energy", "/industries/solar/", ["solar-company-website-cost", "solar-leads-vs-own-website", "solar-website-losing-quotes", "best-website-platform-solar-installers", "solar-lead-generation", "solar-quote-form"]),
     ("Coaches & consultants", "/industries/coaches/", ["coaching-website-cost", "consultant-website", "website-for-life-coaches", "executive-coach-website", "coach-about-page", "coaching-niche-positioning"]),
@@ -1416,15 +1416,16 @@ HOME_GUIDES = [
 ]
 
 
-def home_guides():
+def home_guides(all_link=True):
     by = {a["slug"]: a for a in ARTICLES}
     cols = ""
     for name, href, slugs in HOME_GUIDES:
         links = "".join(f'<li><a href="/blog/{s}/">{esc(by[s]["title"])}</a></li>' for s in slugs if s in by)
         if links:
             cols += f'<div class="rv"><h3 class="h3"><a href="{href}">{esc(name)}</a></h3><ul class="guide-list guide-col">{links}</ul></div>'
+    all_link_html = f'<p class="lead rv rv-d1"><a class="link-arrow" href="/blog/">All {len(ARTICLES)} articles</a></p>' if all_link else ''
     return f"""<section class="section-tight" aria-labelledby="hg-h"><div class="wrap">
-  <div class="sec-head"><div class="rv"><span class="eyebrow">Guides by industry</span><h2 class="h2" id="hg-h">Start with the guide <em>for your business.</em></h2></div><p class="lead rv rv-d1"><a class="link-arrow" href="/blog/">All {len(ARTICLES)} articles</a></p></div>
+  <div class="sec-head"><div class="rv"><span class="eyebrow">Guides by industry</span><h2 class="h2" id="hg-h">Start with the guide <em>for your business.</em></h2></div>{all_link_html}</div>
   <div class="guide-cols">{cols}</div>
 </div></section>"""
 

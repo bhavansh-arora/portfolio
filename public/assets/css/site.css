@@ -1406,7 +1406,7 @@ html[data-theme="dark"] .hero h1{max-width:13ch}
 
 /* images fade in when they arrive */
 .js img.lazy-fade{opacity:0;filter:blur(8px)}
-.js img.lazy-fade.is-in{opacity:1;filter:none;transition:opacity .7s var(--ease),filter .9s var(--ease)}
+.js img.lazy-fade.is-in{opacity:1;filter:none;transition:opacity .7s var(--ease),filter .9s var(--ease),transform 1.2s var(--ease-out),object-position 4.5s var(--ease)}
 
 /* ---------- loader v2: wordmark rise, big counter, ember curtain ---------- */
 .is-loading .loader{background:transparent;clip-path:none}
