@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/ai-search-optimization/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: SEO & AI Search · 4 min read
+Published: 2026-11-16 · Updated: 2026-11-16 · Topic: SEO & AI Search · 5 min read
 
 > A practical guide to AI search optimisation (GEO) for small businesses: how AI assistants choose sources and what to change on your website to get cited.
 
@@ -119,6 +119,8 @@ Name the author, show their credentials, date your content and keep it updated. 
 ## Does traditional SEO still matter?
 
 Yes. AI assistants lean on search indexes to find pages, so ranking well remains the foundation. Think of AI visibility as SEO plus clarity.
+
+One small file can help AI tools read your site: see what llms.txt is and whether you need one (/blog/what-is-llms-txt/).
 
 ## Frequently asked questions
 

@@ -12,9 +12,11 @@ Published: 2026-12-24 · Updated: 2026-12-24 · Topic: Apps, AI & E-commerce · 
 - Most photographers should start with an established tool and connect it to their website
 - A custom setup makes sense when you run several shooters, brands or a studio with its own process
 
-Couples often enquire with three or four photographers at once and book the one who replies first with something clear and personal. The rest of the year is admin: contracts, payment plans, timelines, questionnaires, gallery delivery and album orders.
+**The photographer who replies first, clearly and personally, often gets the booking.** Couples often enquire with three or four photographers at once and book the one who replies first with something clear and personal. The rest of the year is admin: contracts, payment plans, timelines, questionnaires, gallery delivery and album orders.
 
 A CRM (client relationship management system) is where all of that should live. This guide covers what a CRM for wedding photographers needs to do, how the options compare and when a custom setup is worth it.
+
+At around $3,000 a booking, one enquiry that slips through the cracks costs more than a year of most CRMs. And because couples want recent reviews, a CRM that asks for a review a week or two after delivery keeps your profile fresh.
 
 ## The wedding photography workflow
 
@@ -51,6 +53,13 @@ Any tool you choose should cover at least steps 1 to 7 without you copying detai
 **All-in-one platforms.** Pixieset now includes studio management alongside galleries and websites. Convenient if you already deliver there.
 
 **A custom setup.** Your own system, or custom automations joining the tools you already use. More below.
+
+| Option | Best for | Watch out for |
+|---|---|---|
+| Studio Ninja, VSCO Workspace, Sprout Studio | Photographers who want a tool built for weddings | Learning curve while you set up workflows |
+| HoneyBook or Dubsado | Beautiful proposals and automations | Gallery delivery happens elsewhere |
+| Pixieset | Photographers already delivering galleries there | Fewer CRM features than dedicated tools |
+| Custom setup | Multi-shooter studios or photo and video brands | Build in stages |
 
 Before you commit, check that your website enquiry form can send leads straight in with the wedding date, venue and guest count, and that you can export your data if you move.
 

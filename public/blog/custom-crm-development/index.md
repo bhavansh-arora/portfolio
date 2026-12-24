@@ -12,7 +12,7 @@ Published: 2026-12-24 · Updated: 2026-12-24 · Topic: Apps, AI & E-commerce · 
 - Build the one part that costs you the most time first, then extend it
 - You should own the code and data, with no lock-in
 
-"Should we just build our own CRM?" comes up in almost every growing business. The sales team has outgrown the spreadsheet, the big CRMs feel like they were made for someone else, and every new seat costs more.
+**Building your own CRM is either the best software decision you make or an expensive detour. The difference is scope.** "Should we just build our own CRM?" comes up in almost every growing business. The sales team has outgrown the spreadsheet, the big CRMs feel like they were made for someone else, and every new seat costs more.
 
 Sometimes building is the right call. Often it isn't. This guide covers when a custom CRM pays off, what building one involves, what drives the cost and how to start without betting the business on it.
 
@@ -30,6 +30,17 @@ A custom CRM starts to make sense when:
 - **You want AI built into the workflow,** not bolted on: lead scoring, call summaries or drafted follow-ups from your own data.
 
 If none of these apply, a well set up off-the-shelf CRM will serve you better. Our custom software vs off-the-shelf (/blog/custom-software-vs-off-the-shelf/) guide goes deeper.
+
+## Off-the-shelf, no-code or custom?
+
+| | Off-the-shelf (HubSpot, Pipedrive, Zoho) | No-code (Airtable, Softr, Glide) | Custom-built |
+|---|---|---|---|
+| Time to start | Days | Days to weeks | Weeks for a first version |
+| Fits your process | Close, with workarounds | Fairly well | Exactly |
+| Cost as you grow | Rises per seat | Rises with records and users | Mostly hosting and support |
+| Client portal | Limited or paid add-on | Basic | Built to your needs |
+| AI on your own data | Generic features | Possible, with effort | Built in |
+| Who owns it | The vendor | The platform | You |
 
 ## Can I build my own CRM with no-code tools?
 
@@ -77,7 +88,7 @@ Keep a person in the loop for anything that commits you to a price or a promise.
 
 - **Real estate and property management:** properties, owners, tenants, viewings and maintenance requests in one place, with a portal for owners.
 - **Interior designers:** enquiries, proposals, client approvals and sourcing per project. See our CRM for interior designers (/blog/crm-for-interior-designers/) guide.
-- **Trades and contractors:** estimates, jobs, crews and photos from site. See CRM for contractors (/blog/crm-for-contractors/).
+- **Trades and contractors:** estimates, jobs, crews and photos from site. See CRM for contractors.
 - **Solar installers:** surveys, proposals, approvals and installs. See solar CRM software (/blog/solar-crm-software/).
 
 ## How we build custom CRMs

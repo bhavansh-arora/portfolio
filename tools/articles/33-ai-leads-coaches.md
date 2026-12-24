@@ -5,8 +5,8 @@ desc: What a CRM for coaches should do, from discovery calls and payments to ses
 cat: tech
 kw: crm for coaches, crm for life coaches, coaching crm, best crm for coaches, client management software for coaches, crm for business coaches
 takeaways: A coaching CRM should cover the whole client journey: enquiry, discovery call, payment, sessions and renewal | Fast follow-up after a discovery call wins more clients than any other feature | Most coaches do well with a coaching platform or a simple CRM connected to their website | Custom makes sense for coaching businesses with several coaches, programmes or a membership
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-27
+updated: 2026-12-27
 ---
 Most coaches start with a calendar link, a payment link and a notes app. That works for the first handful of clients. Then discovery calls get missed in the follow-up, renewals come round without warning and session notes are spread across three places.
 
@@ -82,12 +82,14 @@ desc: How an AI receptionist helps a dental office answer calls and messages, bo
 cat: tech
 kw: ai receptionist for dental office, dental ai receptionist, ai receptionist for dentists, dental office chatbot, ai phone answering for dental office, virtual receptionist for dental office
 takeaways: An AI receptionist handles routine calls and messages: new patient bookings, moving appointments, opening hours and insurance questions | Clinical questions and dental emergencies must reach a person quickly | Connecting it to your practice management software is what saves the real time | Start with after-hours and overflow calls, then expand
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-27
+updated: 2026-12-27
 ---
 A dental front desk handles the phone, patients at the counter, insurance questions and the schedule at the same time. Calls go to voicemail at the busiest moments, and many new patients won't leave a message. They call the next practice.
 
 An AI receptionist answers those calls and messages, handles the routine ones and passes the rest to your team. This guide covers what it can do, where to be careful and how to set one up.
+
+[[stats:161,400|dentist jobs in the US in 2025, up 6% by 2035|US Bureau of Labor Statistics|https://www.bls.gov/ooh/healthcare/dentists.htm; 97%|of consumers read online reviews for local businesses|BrightLocal, 2026|https://www.brightlocal.com/research/local-consumer-review-survey/; 74%|look for reviews written in the last three months|BrightLocal, 2026|https://www.brightlocal.com/research/local-consumer-review-survey/]]
 
 ## What an AI receptionist handles
 
@@ -153,12 +155,14 @@ desc: How plumbers, HVAC companies and electricians use an AI receptionist to an
 cat: tech
 kw: ai receptionist for plumbers, ai receptionist for hvac, ai answering service for plumbers, ai receptionist for contractors, ai receptionist for home services, virtual receptionist for plumbers
 takeaways: Most trade jobs go to whoever answers first, so missed calls are lost jobs | An AI receptionist answers every call, books the visit and flags emergencies for the on-call tech | Connecting it to Jobber, Housecall Pro or ServiceTitan is what saves the typing | Keep pricing promises and diagnoses with a person
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-27
+updated: 2026-12-27
 ---
 When a pipe bursts or the heating stops, people call the first company they find. If you're under a sink and miss the call, they call the next one. For most trade businesses, missed calls are the biggest leak in the business.
 
 An AI receptionist answers every call, books the job and makes sure emergencies reach the on-call tech. This guide covers what it does, where to be careful and how to set it up.
+
+[[stats:97%|of consumers read online reviews for local businesses|BrightLocal, 2026|https://www.brightlocal.com/research/local-consumer-review-survey/; 54%|visit a business's website after reading positive reviews|BrightLocal, 2026|https://www.brightlocal.com/research/local-consumer-review-survey/; 53%|of mobile visits are likely to be abandoned if a page takes longer than 3 seconds to load|Google|https://blog.google/products/admanager/the-need-for-mobile-speed/]]
 
 ## What an AI receptionist does for a trade business
 
@@ -217,8 +221,8 @@ desc: How to build a lead follow-up system that replies in minutes, follows up f
 cat: tech
 kw: lead follow up system, lead follow up automation, ai lead follow up automation, automated lead follow up, real estate lead follow up automation, n8n automation for lead generation, n8n automation for real estate
 takeaways: The business that replies first usually wins the lead, so the first reply should be instant | Follow up several times over two to three weeks, then stop politely | AI can write personal first replies and sort hot leads from cold ones, with a person taking over for anything important | Every lead, reply and outcome should live in one place
-date: 2026-12-24
-updated: 2026-12-24
+date: 2026-12-26
+updated: 2026-12-26
 ---
 Most small businesses don't have a lead problem. They have a follow-up problem. Enquiries come in while the owner is busy, the reply goes out the next day, and the person has already booked someone else. The ones who don't reply to the first email are never contacted again.
 

@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/crm-for-interior-designers/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-24 · Updated: 2026-12-24 · Topic: Apps, AI & E-commerce · 5 min read
+Published: 2026-12-24 · Updated: 2026-12-24 · Topic: Apps, AI & E-commerce · 6 min read
 
 > What a CRM for interior designers should do, from enquiries and proposals to sourcing and installs, how to choose one, and when a custom CRM pays off.
 
@@ -12,7 +12,7 @@ Published: 2026-12-24 · Updated: 2026-12-24 · Topic: Apps, AI & E-commerce · 
 - Start with an off-the-shelf tool and connect it to your website before buying more software
 - A custom CRM pays off when your process is your advantage, or you pay for several tools that don't talk to each other
 
-Most interior design studios run on a mix of tools: enquiries in the inbox, mood boards in one app, product lists in a spreadsheet, invoices somewhere else and client decisions buried in WhatsApp. It works until the studio gets busy. Then a good enquiry waits three days for a reply, a client asks which tile they approved, and nobody is sure.
+**An interior design studio rarely loses a client because of taste. It loses them in the admin.** Most studios run on a mix of tools: enquiries in the inbox, mood boards in one app, product lists in a spreadsheet, invoices somewhere else and client decisions buried in WhatsApp. It works until the studio gets busy. Then a good enquiry waits three days for a reply, a client asks which tile they approved, and nobody is sure.
 
 A CRM (customer relationship management system) is meant to fix that. This guide covers what a CRM for interior designers needs to do, how to choose one, and when it's worth having one built around your studio.
 
@@ -53,6 +53,15 @@ Nice to have, depending on your size: time tracking for hourly fees, a client po
 **A spreadsheet or Airtable base.** Flexible and cheap. Fine for a solo designer, hard to keep tidy once there are two or three people and a dozen live projects.
 
 **A custom CRM.** Built around your exact process, connected to the tools you already use. More on when that makes sense below.
+
+## The options side by side
+
+| Option | Best for | Watch out for |
+|---|---|---|
+| Studio software (Houzz Pro, Studio Designer) | Studios that want one system for clients, proposals and sourcing | You work the way the tool works |
+| HoneyBook or Dubsado | Solo designers focused on proposals, contracts and payments | Sourcing and product lists live elsewhere |
+| Airtable or a spreadsheet | Solo designers on a tight budget | Hard to keep tidy with a team |
+| Custom CRM | Studios whose process is their advantage | Higher upfront cost; build in stages |
 
 Before you choose, check five things:
 

@@ -72,6 +72,8 @@ If you'd like help with any of the 30 steps, see our [website redesign services]
 
 All three are avoidable with the checklist above. We go deeper in [how to redesign without losing SEO](/blog/seo-migration-redesign/).
 
+For budgets and what drives the price, see [how much a website redesign costs](/blog/website-redesign-cost/).
+
 ## Frequently asked questions
 
 ### How long does a redesign take?
@@ -286,6 +288,8 @@ Walk away if you hear any of these:
 **Agencies** bring teams and process, with prices and timelines to match.
 
 **Small studios** sit in between: senior people doing the work directly, with enough experience to cover strategy, design, build and SEO. For most small businesses this is the best balance. It's how we work at Code Bunny: you talk to the founder, who is also the person building your site.
+
+Weighing a WordPress site against a custom build? Our [WordPress vs custom website](/blog/wordpress-vs-custom-website/) comparison sets out the trade-offs.
 
 ## Frequently asked questions
 

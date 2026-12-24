@@ -293,6 +293,8 @@ updated: 2026-12-24
 ---
 People looking for a mortgage are anxious about the biggest financial commitment of their lives. They compare several brokers and choose the one who seems most trustworthy and easiest to deal with. Your website's job is to be that broker before they've spoken to you.
 
+[[stats:97%|of consumers read online reviews for local businesses|BrightLocal, 2026|https://www.brightlocal.com/research/local-consumer-review-survey/; 54%|visit a business's website after reading positive reviews|BrightLocal, 2026|https://www.brightlocal.com/research/local-consumer-review-survey/; 74%|look for reviews written in the last three months|BrightLocal, 2026|https://www.brightlocal.com/research/local-consumer-review-survey/]]
+
 ## Lead with trust
 
 - **Review rating and count** near the top: "5.0 on Google from 186 reviews"
@@ -417,6 +419,8 @@ Mortgage enquiries are time-sensitive, especially when someone has found a prope
 ## Measure what works
 
 Track enquiries by page, so you know which borrower pages and calculators bring clients. In Google Search Console, check which searches bring visitors, and write new guides around the questions borrowers ask most.
+
+Once the site is in place, our [mortgage marketing ideas](/blog/mortgage-marketing-ideas/) cover referrals, local SEO and content that bring borrowers to it.
 
 ## Frequently asked questions
 

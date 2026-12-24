@@ -2031,3 +2031,12 @@ body.nl-open .sticky-cta,body.nl-open .wa{visibility:hidden}
 .qf-section{padding-block:clamp(24px,4vw,48px)}
 .qf-section .inline-cta{margin-block:0!important}
 @media (max-width:760px){.qf-row{grid-template-columns:1fr}.qf-foot .btn{width:100%;justify-content:center}}
+/* Sourced figures inside guides and industry pages: [[stats:...]] */
+.stat-box{display:grid;grid-template-columns:repeat(auto-fit,minmax(180px,1fr));gap:0;margin:28px 0;border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.stat-box div{padding:22px 20px 20px 0;display:grid;align-content:start;gap:6px}
+.stat-box div+div{border-left:1px solid var(--line);padding-left:20px}
+.stat-box b{font-family:var(--serif);font-weight:400;font-size:clamp(2rem,4vw,2.8rem);line-height:1;color:var(--brand)}
+.stat-box span{font-size:.95rem;line-height:1.45}
+.stat-box small{font-size:.78rem;color:var(--text-dim)}
+.stat-box small a{color:inherit;text-decoration:underline}
+@media (max-width:640px){.stat-box div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}}

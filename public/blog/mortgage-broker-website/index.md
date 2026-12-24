@@ -133,6 +133,8 @@ Mortgage enquiries are time-sensitive, especially when someone has found a prope
 
 Track enquiries by page, so you know which borrower pages and calculators bring clients. In Google Search Console, check which searches bring visitors, and write new guides around the questions borrowers ask most.
 
+Once the site is in place, our mortgage marketing ideas (/blog/mortgage-marketing-ideas/) cover referrals, local SEO and content that bring borrowers to it.
+
 ## Frequently asked questions
 
 ### Do calculators need to be exact?

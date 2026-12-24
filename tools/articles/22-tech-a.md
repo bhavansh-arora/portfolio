@@ -94,6 +94,8 @@ Launch, watch real conversations for two weeks, improve, then expand.
 
 Mind the placement: don't cover your call-to-action buttons or WhatsApp link on mobile.
 
+[[stats:53%|of mobile visits are likely to be abandoned if a page takes longer than 3 seconds to load|Google|https://blog.google/products/admanager/the-need-for-mobile-speed/]]
+
 ### Adding an AI chatbot to WordPress
 
 On WordPress you have two routes. A chatbot plugin is quickest, but many load heavy scripts on every page and slow the site down. A hosted chatbot added with a single script tag, loaded after the page, keeps WordPress fast and lets you change the bot without touching the site. Either way, train it on your own pages and FAQs rather than general knowledge, and test it on a phone before launch. If you'd rather have it built, see our [custom software and AI chatbot development](/services/software-development/).

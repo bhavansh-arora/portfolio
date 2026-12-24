@@ -222,6 +222,8 @@ People hire an interior designer because they love their work and trust them wit
 
 **10. Write about the questions clients ask.** How long a renovation takes, how to choose a sofa, how to brief a designer. Helpful articles bring people to your site when they're planning. [How to write a blog post that ranks](/blog/how-to-write-a-blog-post-that-ranks/) shows how.
 
+[[stats:26%|of interior designers are self-employed, so marketing is often a one-person job|US Bureau of Labor Statistics|https://www.bls.gov/ooh/arts-and-design/interior-designers.htm; 54%|visit a business's website after reading positive reviews|BrightLocal, 2026|https://www.brightlocal.com/research/local-consumer-review-survey/]]
+
 ## Social media marketing for interior designers
 
 **11. Post on Instagram regularly.** Share finished rooms, details, progress shots and moments from the studio. Link to the full project on your website.

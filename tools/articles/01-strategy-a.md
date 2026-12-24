@@ -515,6 +515,8 @@ You don't have to commit to a full project to find out what's possible. Two low-
 1. **Get a second opinion.** Send us your URL and we'll tell you honestly whether it needs a repair, a redesign or a rebuild.
 2. **See the alternative.** With our [free website preview](/free-website-preview/), we design a new homepage for your business on a live link. Put it next to your current site and the decision usually makes itself.
 
+If you decide it is time, here is [what a website redesign costs](/blog/website-redesign-cost/) and why.
+
 ## Frequently asked questions
 
 ### How often should a business redesign its website?

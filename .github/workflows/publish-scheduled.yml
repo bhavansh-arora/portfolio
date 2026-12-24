@@ -1,6 +1,6 @@
 name: Publish scheduled articles
 
-# Articles in tools/articles/*.md with a future `date:` are left out of the site until that day (UTC).
+# Articles in tools/articles/*.md (and industry pages in tools/content.py) with a future `date:` are left out of the site until that day (UTC).
 # Every morning this checks whether one has come due. If so it rebuilds public/, commits it and
 # deploys to the VPS. On days with nothing due it does nothing, so there are no empty commits.
 
@@ -36,6 +36,9 @@ jobs:
           today = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
           due = [a["slug"] for a in load_articles()
                  if a["date"] <= today and not os.path.exists(f"../public/blog/{a['slug']}/index.html")]
+          from content import INDUSTRIES
+          due += [i["slug"] for i in INDUSTRIES
+                  if i.get("date", "0000") <= today and not os.path.exists(f"../public/industries/{i['slug']}/index.html")]
           print("slugs=" + " ".join(due))
           print("any=" + ("true" if due else "false"))
           PY

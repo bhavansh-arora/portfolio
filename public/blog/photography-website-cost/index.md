@@ -81,6 +81,8 @@ Every Code Bunny photography website includes:
 
 Bigger builds, like many venue pages or a custom booking flow, are quoted on top when you need them.
 
+If you plan to build it yourself, see how to make a photography website (/blog/how-to-make-a-photography-website/) step by step.
+
 ## Frequently asked questions
 
 ### How much does a wedding photography website cost?

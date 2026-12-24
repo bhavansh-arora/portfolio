@@ -123,6 +123,8 @@ A template can be a good start if you're new and need a portfolio online quickly
 
 Add each new project as soon as it's photographed, and retire older work that no longer shows your current style. Fresh projects give Google new pages to index and give returning visitors something new to see.
 
+For ways to bring in more enquiries once the site is live, see our [interior design marketing ideas](/blog/interior-design-marketing/).
+
 ## Frequently asked questions
 
 ### How many projects should I show?
@@ -242,6 +244,8 @@ Friendly and energetic for younger audiences; calm and credible for professional
 Larger providers may need student logins, learning management or credentialing. That's custom software territory; see our [software development service](/services/software-development/).
 
 [[work:steamie,vinc-lab]]
+
+[[stats:53%|of mobile visits are likely to be abandoned if a page takes longer than 3 seconds to load|Google|https://blog.google/products/admanager/the-need-for-mobile-speed/]]
 
 ## Choosing school web design services
 

@@ -87,6 +87,8 @@ Put an enquiry button in the header on every page. On mobile, make it sticky. An
 
 [Squarespace](/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same [templates](/templates/), load faster, and rank better. We compare them in [the best website builder for photographers](/blog/best-website-builder-for-photographers/).
 
+Starting from scratch? Our step-by-step guide on [how to make a photography website](/blog/how-to-make-a-photography-website/) walks through it.
+
 ## Frequently asked questions
 
 ### How many images should be on my homepage?
@@ -301,6 +303,8 @@ The principles in [SEO for wedding photographers](/blog/wedding-photographer-seo
 ## Photo and film together
 
 If you offer both, or partner with a photographer, say so prominently. Couples love booking one team. Dan Reynolds Photography presents photo and film side by side for exactly this reason.
+
+If you also shoot commercial work, see our guide to a [video production company website](/blog/video-production-company-website/).
 
 ## Frequently asked questions
 

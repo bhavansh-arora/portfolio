@@ -76,6 +76,8 @@ If you'd like help with any of the 30 steps, see our website redesign services (
 
 All three are avoidable with the checklist above. We go deeper in how to redesign without losing SEO (/blog/seo-migration-redesign/).
 
+For budgets and what drives the price, see how much a website redesign costs (/blog/website-redesign-cost/).
+
 ## Frequently asked questions
 
 ### How long does a redesign take?

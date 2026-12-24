@@ -55,10 +55,6 @@
 - [Cleaning Business Website Design for Cleaning Companies](https://web.codebunny.net/industries/cleaning/): Home, office and specialist cleaning companies.
 - [Event Planner Website Design for Event & Wedding Planners](https://web.codebunny.net/industries/event-planners/): Wedding planners, event planners and corporate event teams.
 - [Wedding Venue Website Design: Websites That Book Tours](https://web.codebunny.net/industries/wedding-venues/): Wedding and event venues that want more tour bookings.
-- [Website Design for Architects & Architecture Firms](https://web.codebunny.net/industries/architects/): Architects and small practices who want better-fit project enquiries.
-- [Website Design for Insurance Agents & Brokers](https://web.codebunny.net/industries/insurance-agents/): Independent agents and brokers who want more quote requests from search.
-- [Website Design for Massage Therapists & Wellness Studios](https://web.codebunny.net/industries/massage-therapists/): Massage therapists, bodywork studios and wellness practices.
-- [Website Design for Authors & Speakers](https://web.codebunny.net/industries/authors/): Authors, speakers and personal brands who want more readers and bookings.
 
 ## Selected live work
 - [Dan Reynolds Photography](https://www.danreynoldsphotography.com/) (Chicago & Peoria, Illinois, USA): A cinematic, editorial site for a top-10 Illinois wedding photography and film duo, built to turn browsing couples into booked dates.
@@ -242,15 +238,6 @@
 - [CRM for Interior Designers: What Your Studio Actually Needs (and When to Build Your Own)](https://web.codebunny.net/blog/crm-for-interior-designers/): What a CRM for interior designers should do, from enquiries and proposals to sourcing and installs, how to choose one, and when a custom CRM pays off.
 - [CRM for Wedding Photographers: From Enquiry to Gallery Without the Admin](https://web.codebunny.net/blog/crm-for-wedding-photographers/): What a CRM for wedding photographers should do, from enquiry and booking to timelines and gallery delivery, how the main options compare and when to go custom.
 - [Custom CRM Development: When to Build Your Own CRM and What It Costs](https://web.codebunny.net/blog/custom-crm-development/): When a custom CRM beats HubSpot or a no-code tool, what building one involves, what drives the cost and how to start small. A guide for small businesses.
-- [CRM for Contractors: What Painting, Roofing and Trade Businesses Need](https://web.codebunny.net/blog/crm-for-contractors/): What a CRM for painting, roofing and other contractors should do, from estimates and follow-up to jobs, crews and reviews, and when a custom CRM is worth it.
-- [AI Receptionist for Med Spas: Answer Every Enquiry and Fill the Calendar](https://web.codebunny.net/blog/ai-receptionist-for-med-spas/): How an AI receptionist helps a med spa answer calls and messages after hours, explain treatments, book consultations and hand over safely to your team.
-- [AI Receptionist for Property Management: Answer Tenants and Owners Around the Clock](https://web.codebunny.net/blog/ai-receptionist-for-property-management/): How property managers use an AI receptionist to answer tenant and owner calls, log maintenance requests, book viewings and escalate emergencies, and how to set one up.
-- [Hiring an n8n or Zapier Consultant: What They Do and How to Choose One](https://web.codebunny.net/blog/n8n-zapier-consultant/): What an n8n or Zapier consultant does, when hiring one pays off, n8n vs Zapier vs Make, what good automation work looks like and the questions to ask before you hire.
-- [Client Onboarding Automation: A Simple Workflow for Small Businesses](https://web.codebunny.net/blog/client-onboarding-automation/): How to automate client onboarding for a small business: contract, payment, welcome email, intake form, folders and kickoff call, triggered by one signature.
-- [CRM for Coaches: Keep Every Discovery Call, Client and Payment in One Place](https://web.codebunny.net/blog/crm-for-coaches/): What a CRM for coaches should do, from discovery calls and payments to session notes and renewals, how the main options compare and when to go custom.
-- [AI Receptionist for Dental Offices: Answer Calls, Book Patients, Free Up the Front Desk](https://web.codebunny.net/blog/ai-receptionist-for-dental-offices/): How an AI receptionist helps a dental office answer calls and messages, book and move appointments, handle after-hours enquiries and hand clinical questions to the team.
-- [AI Receptionist for Plumbers, HVAC and Trades: Stop Losing Jobs to Missed Calls](https://web.codebunny.net/blog/ai-receptionist-for-plumbers/): How plumbers, HVAC companies and electricians use an AI receptionist to answer every call, book jobs, sort emergencies and send leads straight to their job software.
-- [Lead Follow-Up Automation: A Simple System That Replies First and Never Forgets](https://web.codebunny.net/blog/lead-follow-up-automation/): How to build a lead follow-up system that replies in minutes, follows up for weeks and hands hot leads to a person, with AI, n8n, Zapier or your CRM.
 
 ## Optional
 - [Full text of every guide](https://web.codebunny.net/llms-full.txt)
