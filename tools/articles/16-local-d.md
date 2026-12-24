@@ -123,6 +123,8 @@ A template can be a good start if you're new and need a portfolio online quickly
 
 Add each new project as soon as it's photographed, and retire older work that no longer shows your current style. Fresh projects give Google new pages to index and give returning visitors something new to see.
 
+For ways to bring in more enquiries once the site is live, see our [interior design marketing ideas](/blog/interior-design-marketing/).
+
 ## Frequently asked questions
 
 ### How many projects should I show?
@@ -139,11 +141,12 @@ A strong hero image, five to ten project pages with stories, a clear services an
 
 === school-education-website
 title: Website Design for Schools, Academies and Learning Centres
+seo: School Web Design Services: What Schools and Academies Need
 desc: What schools, tutoring centres and training providers need from a website: clear programmes, online enrolment, trust signals and parent-friendly design.
 cat: local
-kw: school website design, education website, learning centre website, tutoring website, training academy website
+kw: school web design services, school website design services, school web design company, school website design, education website, learning centre website, tutoring website, training academy website
 takeaways: Parents and students want programmes, outcomes, fees and how to enrol, fast | Online enrolment and payment remove friction for busy families | Show real classrooms, teachers and student work | Separate paths for different audiences keep the site easy to navigate
-updated: 2026-12-12
+updated: 2026-12-24
 ---
 An education website serves several audiences at once: parents comparing options, students checking what they'll learn, schools or employers looking for a provider, and existing families looking for dates and forms. The best ones give each group a short, obvious path.
 
@@ -241,6 +244,21 @@ Friendly and energetic for younger audiences; calm and credible for professional
 Larger providers may need student logins, learning management or credentialing. That's custom software territory; see our [software development service](/services/software-development/).
 
 [[work:steamie,vinc-lab]]
+
+[[stats:53%|of mobile visits are likely to be abandoned if a page takes longer than 3 seconds to load|Google|https://blog.google/products/admanager/the-need-for-mobile-speed/]]
+
+## Choosing school web design services
+
+When you compare school web design services, ask each provider:
+
+1. **Have you built for education before?** Look at live sites, not mock-ups.
+2. **Will parents be able to enrol and pay online?** Ask to see a working enrolment flow.
+3. **Can our staff update term dates, fees and news ourselves** without paying for every change?
+4. **Is the site accessible** and quick on an older phone?
+5. **Who owns the site, the domain and the content?**
+6. **What does a year of hosting, updates and support cost?**
+
+We build education websites for learning centres, school programmes and EdTech. Dance Cart, for example, lets Australian primary schools browse dance programmes, enrol and pay online. See our [education website design](/industries/education/).
 
 ## What it costs, and what to build first
 

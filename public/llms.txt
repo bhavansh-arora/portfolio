@@ -44,9 +44,9 @@
 - [Website Design for Schools, Training Providers & EdTech](https://web.codebunny.net/industries/education/): Learning centres, school programmes, course providers and EdTech.
 - [Website Design for Manufacturers & B2B Suppliers](https://web.codebunny.net/industries/manufacturing/): Fabricators, equipment makers and industrial suppliers.
 - [Website, App & Software Development for Startups and SaaS](https://web.codebunny.net/industries/startups-saas/): Founders who need a product site, an MVP, or automation built.
-- [Website Design for Interior Designers & Studios](https://web.codebunny.net/industries/interior-design/): Interior designers, decorators and design studios who want better-fit enquiries.
+- [Interior Design Website Designer: Websites for Interior Designers](https://web.codebunny.net/industries/interior-design/): Interior designers, decorators and design studios who want better-fit enquiries.
 - [Law Firm Website Design for Small Firms & Attorneys](https://web.codebunny.net/industries/law-firms/): Small law firms and solo attorneys who want more consultation requests.
-- [Med Spa Website Design for Aesthetic Clinics](https://web.codebunny.net/industries/med-spas/): Med spas, aesthetic clinics and injectors who want more booked consultations.
+- [Med Spa Website Design with Online Booking and an AI Receptionist](https://web.codebunny.net/industries/med-spas/): Med spas, aesthetic clinics and injectors who want more booked consultations.
 - [Website Design for Therapists & Counsellors](https://web.codebunny.net/industries/therapists/): Private-practice therapists, counsellors and group practices.
 - [Chiropractor Website Design for Clinics](https://web.codebunny.net/industries/chiropractors/): Chiropractors, physiotherapists and sports injury clinics.
 - [Roofing Website Design for Roofing Contractors](https://web.codebunny.net/industries/roofing/): Roofers and exterior contractors who want more quote requests from Google.
@@ -54,7 +54,7 @@
 - [Landscaping Website Design for Landscapers](https://web.codebunny.net/industries/landscaping/): Landscapers, garden designers and lawn care companies.
 - [Cleaning Business Website Design for Cleaning Companies](https://web.codebunny.net/industries/cleaning/): Home, office and specialist cleaning companies.
 - [Event Planner Website Design for Event & Wedding Planners](https://web.codebunny.net/industries/event-planners/): Wedding planners, event planners and corporate event teams.
-- [Wedding Venue Website Design for Venues](https://web.codebunny.net/industries/wedding-venues/): Wedding and event venues that want more tour bookings.
+- [Wedding Venue Website Design: Websites That Book Tours](https://web.codebunny.net/industries/wedding-venues/): Wedding and event venues that want more tour bookings.
 
 ## Selected live work
 - [Dan Reynolds Photography](https://www.danreynoldsphotography.com/) (Chicago & Peoria, Illinois, USA): A cinematic, editorial site for a top-10 Illinois wedding photography and film duo, built to turn browsing couples into booked dates.
@@ -235,6 +235,9 @@
 - [Buying a Ready-Made Website vs Building From Scratch](https://web.codebunny.net/blog/buy-existing-website/): The pros and cons of buying a ready-made or pre-built website compared with a custom build, what to check before buying and who each option suits.
 - [Does Your Business Need a Blog? An Honest Answer](https://web.codebunny.net/blog/website-blog-for-business/): When a business blog is worth the effort, when it isn't, what to write about, how often to publish and how to turn readers into leads.
 - [Custom Software vs Off-the-Shelf Tools: When Should a Small Business Build Its Own?](https://web.codebunny.net/blog/custom-software-vs-off-the-shelf/): When off-the-shelf tools are enough, when custom software or automation pays for itself, and how to scope a small first build without overspending.
+- [CRM for Interior Designers: What Your Studio Actually Needs (and When to Build Your Own)](https://web.codebunny.net/blog/crm-for-interior-designers/): What a CRM for interior designers should do, from enquiries and proposals to sourcing and installs, how to choose one, and when a custom CRM pays off.
+- [CRM for Wedding Photographers: From Enquiry to Gallery Without the Admin](https://web.codebunny.net/blog/crm-for-wedding-photographers/): What a CRM for wedding photographers should do, from enquiry and booking to timelines and gallery delivery, how the main options compare and when to go custom.
+- [Custom CRM Development: When to Build Your Own CRM and What It Costs](https://web.codebunny.net/blog/custom-crm-development/): When a custom CRM beats HubSpot or a no-code tool, what building one involves, what drives the cost and how to start small. A guide for small businesses.
 
 ## Optional
 - [Full text of every guide](https://web.codebunny.net/llms-full.txt)

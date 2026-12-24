@@ -185,6 +185,8 @@ Expect brand searches (your name) to work within weeks, niche and local terms wi
 | 2 | Three helpful articles, ask five clients for reviews |
 | 3 | Two more articles, one guest appearance, review Search Console data |
 
+If your site itself needs work first, our coaching website design guide (/blog/coaching-website-design/) covers the pages, booking and proof that turn visits into discovery calls.
+
 ## Frequently asked questions
 
 ### Can I rank if I only coach online?

@@ -95,6 +95,8 @@ Once you rank, each click is free and the traffic continues. Businesses that inv
 
 Follow our first 90 days SEO plan (/blog/seo-for-new-websites/) to build the right foundations.
 
+If months have passed and traffic is still flat, work through why your website is not getting traffic (/blog/why-is-my-website-not-getting-traffic/).
+
 ## Frequently asked questions
 
 ### Can SEO work in a month?

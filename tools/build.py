@@ -36,7 +36,14 @@ IND_BLOG = {"coaches": "coaches", "photographers": "photographers", "solar": "so
 # Articles dated in the future stay out of every page, feed and sitemap until that day (UTC).
 # .github/workflows/publish-scheduled.yml rebuilds and deploys each morning when one comes due.
 ALL_ARTICLES = load_articles()
-ARTICLES = [a for a in ALL_ARTICLES if a["date"] <= datetime.datetime.now(datetime.timezone.utc).date().isoformat()]
+TODAY_UTC = datetime.datetime.now(datetime.timezone.utc).date().isoformat()
+ARTICLES = [a for a in ALL_ARTICLES if a["date"] <= TODAY_UTC]
+# Industry pages with a future `date` stay out of the site until that day (UTC), like articles.
+INDUSTRIES = [i for i in INDUSTRIES if i.get("date", "0000") <= TODAY_UTC]
+# Links to pages that aren't published yet are turned into plain text, so no live page points at a 404.
+UNPUBLISHED = {f"/blog/{a['slug']}/" for a in ALL_ARTICLES if a["date"] > TODAY_UTC}
+from content import INDUSTRIES as _ALL_INDUSTRIES
+UNPUBLISHED |= {f"/industries/{i['slug']}/" for i in _ALL_INDUSTRIES if i.get("date", "0000") > TODAY_UTC}
 
 esc = html.escape
 
@@ -299,6 +306,8 @@ def newsletter_dialog():
 def page(path, body, **kw):
     active = kw.pop("active", None)
     doc = head(path=path, **kw) + nav(active) + '<main id="main">' + body + "</main>" + footer()
+    if UNPUBLISHED:
+        doc = re.sub(r'<a [^>]*href="(/(?:blog|industries)/[a-z0-9-]+/)"[^>]*>(.*?)</a>', lambda m: m.group(2) if m.group(1) in UNPUBLISHED else m.group(0), doc, flags=re.S)
     target = os.path.join(OUT, path.strip("/"), "index.html") if path.endswith("/") else os.path.join(OUT, path.lstrip("/"))
     os.makedirs(os.path.dirname(target), exist_ok=True)
     with open(target, "w") as f:
@@ -322,6 +331,21 @@ def wcard(p, cls="", sizes="(max-width: 860px) 100vw, 50vw", phone=False, eager=
   <div class="media">{img_srcset(p['slug'], sizes, eager, alt)}{ph}<span class="visit">{esc(p['domain'])} {icon('ext')}</span></div>
   <div class="meta"><div><h3>{esc(p['name'])}</h3><p>{esc(p['blurb'])}</p><div class="tagrow">{tags}</div></div><span class="loc">{esc(p['location'])}</span></div>
 </a>"""
+
+
+def strip_unpublished_md(text):
+    """Drop '(/blog/slug/)' references to pages that aren't published yet from markdown copies."""
+    return re.sub(r" ?\((/(?:blog|industries)/[a-z0-9-]+/)\)", lambda m: "" if m.group(1) in UNPUBLISHED else m.group(0), text)
+
+
+def stat_box(spec):
+    """[[stats:FIGURE|what it means|source name|source url; ...]] -> a row of sourced figures."""
+    cells = []
+    for part in spec.split(";"):
+        fig, label, src, url = [x.strip() for x in (part.split("|") + ["", "", ""])[:4]]
+        link = f'<a href="{esc(url)}" target="_blank" rel="noopener">{esc(src)}</a>' if url else esc(src)
+        cells.append(f'<div><b>{esc(fig)}</b><span>{inline_md(label)}</span><small>Source: {link}</small></div>')
+    return f'<aside class="stat-box">{"".join(cells)}</aside>'
 
 
 def faq_block(faqs, light=False, title="Questions, <em>answered.</em>", eyebrow="FAQ"):
@@ -943,6 +967,7 @@ def build_industries():
   <p class="lead" style="margin-top:22px">{esc(ind['needs_lead']) if ind.get('needs_lead') else f"Every {ind['one']} site we build starts from what's worked across {across}."}</p></div>
   <div class="rv rv-d1">{checklist(ind['needs'])}</div>
 </div></section>
+{('<section class="section"><div class="wrap wrap-mid">' + stat_box(ind['stats']) + '</div></section>') if ind.get('stats') else ''}
 <section class="section qf-section"><div class="wrap wrap-mid">{preview_box(f"Want to see what your new {esc(ind['one']) + ' ' if ind.get('one') else ''}homepage could look like?", "qf-ind", industry=ind['name'])}</div></section>
 {chat_block() if ind['slug'] == 'photographers' else ''}
 {secs_block}
@@ -1143,7 +1168,7 @@ def blog_card(a, cls=""):
 
 
 def blog_teasers(n=3, cats=None, title="Free guides to <em>grow your business.</em>", exclude=None, first=()):
-    pool = [a for a in ARTICLES if (not cats or a["cat"] in cats) and a["slug"] != exclude]
+    pool = [a for a in ARTICLES if (not cats or a["cat"] in cats or a["slug"] in first) and a["slug"] != exclude]
     if first:
         order = {s: i for i, s in enumerate(first)}
         pool.sort(key=lambda a: order.get(a["slug"], len(order)))
@@ -1202,6 +1227,8 @@ def shortcode_for(a):
         if code == "audit":
             return (f'<aside class="inline-cta alt"><div><span class="eyebrow no-line">Free SEO check</span><p class="ic-t">Not sure what\'s holding your site back?</p><p>Send us your URL and we\'ll reply with the top fixes for speed, SEO and conversions. Free, written by a human.</p></div>'
                     f'<a class="btn" href="/contact/?interest=audit">Get my free audit {ARROW}</a></aside>')
+        if code.startswith("stats:"):
+            return stat_box(code[6:])
         if code.startswith("img:"):
             # [[img:name|alt text|caption]] -> /assets/img/blog/name-{640,1200}.webp
             name, alt, cap = (code[4:].split("|") + ["", ""])[:3]
@@ -1371,21 +1398,24 @@ def related_guides(cats, title, first=()):
 IND_FIRST = {
     "coaches": ["seo-for-coaches", "coaching-website-examples", "coaching-website-cost"],
     "solar": ["solar-seo", "solar-website-losing-quotes", "solar-company-website-cost"],
-    "interior-design": ["interior-designer-website", "interior-design-marketing", "how-to-get-interior-design-clients", "best-website-builder-for-interior-designers"],
+    "interior-design": ["interior-designer-website", "crm-for-interior-designers", "interior-design-marketing", "how-to-get-interior-design-clients", "best-website-builder-for-interior-designers"],
     "law-firms": ["local-seo-guide", "google-business-profile-optimization"],
     "therapists": ["local-seo-guide", "online-booking-for-small-business"],
     "chiropractors": ["medical-clinic-website", "local-seo-guide"],
-    "med-spas": ["salon-website-guide", "online-booking-for-small-business"],
-    "roofing": ["tradesperson-website", "local-seo-guide"],
-    "hvac": ["tradesperson-website", "local-seo-guide"],
+    "med-spas": ["ai-receptionist-for-med-spas", "salon-website-guide", "online-booking-for-small-business"],
+    "roofing": ["tradesperson-website", "crm-for-contractors", "local-seo-guide"],
+    "hvac": ["tradesperson-website", "ai-receptionist-for-plumbers", "local-seo-guide"],
     "landscaping": ["tradesperson-website", "local-seo-guide"],
     "cleaning": ["tradesperson-website", "online-booking-for-small-business"],
     "event-planners": ["seo-for-wedding-venues", "local-seo-guide"],
+    "architects": ["interior-designer-website", "local-seo-guide"],
+    "insurance-agents": ["mortgage-broker-website", "lead-follow-up-automation", "local-seo-guide"],
+    "massage-therapists": ["salon-website-guide", "online-booking-for-small-business"],
     "wedding-venues": ["seo-for-wedding-venues", "local-seo-guide"],
     "consultants": ["consultant-website", "executive-coach-website", "coaching-website-cost"],
     "video-production": ["video-production-company-website", "wedding-videographer-website"],
     "salons-spas": ["salon-website-guide", "barbershop-website", "online-booking-for-small-business"],
-    "dentists-clinics": ["dental-website-guide", "medical-clinic-website"],
+    "dentists-clinics": ["dental-website-guide", "ai-receptionist-for-dental-offices", "medical-clinic-website"],
     "education": ["school-website"],
     "manufacturing": ["manufacturer-website-b2b"],
     "local-business": ["local-seo-guide", "google-business-profile-optimization"],
@@ -1394,7 +1424,7 @@ IND_FIRST = {
 
 def guide_list(cats, title, first=(), exclude=()):
     """Plain text links to every guide in the given categories, so each one is one click from a strong page."""
-    pool = [a for a in ARTICLES if a["cat"] in cats and a["slug"] not in exclude]
+    pool = [a for a in ARTICLES if (a["cat"] in cats or a["slug"] in first) and a["slug"] not in exclude]
     order = {s: i for i, s in enumerate(first)}
     pool.sort(key=lambda a: order.get(a["slug"], len(order)))
     if len(pool) < 2:
@@ -1570,7 +1600,7 @@ def build_meta_files():
         if a["takeaways"]:
             full += ["Key takeaways:"] + [f"- {t}" for t in a["takeaways"]] + [""]
         full.append(plain_md(a["body"]))
-    open(os.path.join(OUT, "llms-full.txt"), "w").write("\n".join(full) + "\n")
+    open(os.path.join(OUT, "llms-full.txt"), "w").write(strip_unpublished_md("\n".join(full) + "\n"))
 
     for a in ARTICLES:
         c = BCATS[a["cat"]]
@@ -1581,7 +1611,7 @@ def build_meta_files():
             md += ["## Key takeaways"] + [f"- {t}" for t in a["takeaways"]] + [""]
         md += [plain_md(a["body"]), "", "---", "",
                f"Code Bunny is a founder-led web design and development studio. Get a free website preview: {BASE}/free-website-preview/"]
-        open(os.path.join(OUT, "blog", a["slug"], "index.md"), "w").write("\n".join(md) + "\n")
+        open(os.path.join(OUT, "blog", a["slug"], "index.md"), "w").write(strip_unpublished_md("\n".join(md) + "\n"))
 
 
 
@@ -1786,5 +1816,9 @@ if __name__ == "__main__":
     build_home(); build_work(); build_services(); build_industries(); build_templates()
     build_about(); build_contact(); build_preview(); build_privacy(); build_pricing(); build_calculator(); build_alternative(); build_404()
     build_blog(); build_redirect_stubs(); build_meta_files()
+    for _path in UNPUBLISHED:  # remove any copy built before its publish date
+        _d = os.path.join(OUT, _path.strip("/"))
+        if os.path.isdir(_d):
+            shutil.rmtree(_d)
     n_busted = bust_images()
     print(f"{len(ARTICLES)} articles. Built {len(SITEMAP)} indexable pages into {os.path.normpath(OUT)} ({n_busted} pages with versioned images)")

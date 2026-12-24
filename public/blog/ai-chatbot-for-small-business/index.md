@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/ai-chatbot-for-small-business/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 3 min read
+Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 4 min read
 
 > A practical guide to AI chatbots for small businesses: real use cases, costs, how they're trained on your content, pitfalls and how to add one to your website.
 
@@ -100,6 +100,10 @@ Launch, watch real conversations for two weeks, improve, then expand.
 - A clear route to a human
 
 Mind the placement: don't cover your call-to-action buttons or WhatsApp link on mobile.
+
+### Adding an AI chatbot to WordPress
+
+On WordPress you have two routes. A chatbot plugin is quickest, but many load heavy scripts on every page and slow the site down. A hosted chatbot added with a single script tag, loaded after the page, keeps WordPress fast and lets you change the bot without touching the site. Either way, train it on your own pages and FAQs rather than general knowledge, and test it on a phone before launch. If you'd rather have it built, see our custom software and AI chatbot development (/services/software-development/).
 
 ## Measuring success
 

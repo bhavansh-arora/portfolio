@@ -116,6 +116,8 @@ Name the author, show their credentials, date your content and keep it updated. 
 
 Yes. AI assistants lean on search indexes to find pages, so ranking well remains the foundation. Think of AI visibility as SEO plus clarity.
 
+One small file can help AI tools read your site: see [what llms.txt is and whether you need one](/blog/what-is-llms-txt/).
+
 ## Frequently asked questions
 
 ### Can I pay to appear in ChatGPT answers?

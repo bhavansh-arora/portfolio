@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/interior-design-marketing/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-15 · Updated: 2026-12-15 · Topic: Local Business · 4 min read
+Published: 2026-12-15 · Updated: 2026-12-24 · Topic: Local Business · 4 min read
 
 > Interior design marketing ideas that bring the right clients: your portfolio site, local SEO, Instagram and Pinterest, referrals, partners and press.
 
@@ -40,11 +40,13 @@ People hire an interior designer because they love their work and trust them wit
 
 **10. Write about the questions clients ask.** How long a renovation takes, how to choose a sofa, how to brief a designer. Helpful articles bring people to your site when they're planning. How to write a blog post that ranks (/blog/how-to-write-a-blog-post-that-ranks/) shows how.
 
-## Use visual platforms
+## Social media marketing for interior designers
 
 **11. Post on Instagram regularly.** Share finished rooms, details, progress shots and moments from the studio. Link to the full project on your website.
 
 **12. Pin every project on Pinterest.** People use Pinterest to plan homes, and pins can keep sending visitors for a long time. Pin each image from your project page so it links back to your site.
+
+A simple rhythm works better than posting every day: two or three posts a week on Instagram, every finished project pinned, and one short video of a reveal or a before and after each month. Always point people to the full project page on your website, where your enquiry form can ask about their project, timeline and budget. If enquiries start piling up, a CRM for interior designers (/blog/crm-for-interior-designers/) keeps follow-up from slipping.
 
 ## Grow through relationships
 

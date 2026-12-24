@@ -586,6 +586,8 @@ You don't have to commit to a full project to find out what's possible. Two low-
 1. **Get a second opinion.** Send us your URL and we'll tell you honestly whether it needs a repair, a redesign or a rebuild.
 2. **See the alternative.** With our free website preview (/free-website-preview/), we design a new homepage for your business on a live link. Put it next to your current site and the decision usually makes itself.
 
+If you decide it is time, here is what a website redesign costs (/blog/website-redesign-cost/) and why.
+
 ## Frequently asked questions
 
 ### How often should a business redesign its website?
@@ -674,6 +676,8 @@ If you'd like help with any of the 30 steps, see our website redesign services (
 **Launching with noindex still on.** The whole site disappears from search until someone notices.
 
 All three are avoidable with the checklist above. We go deeper in how to redesign without losing SEO (/blog/seo-migration-redesign/).
+
+For budgets and what drives the price, see how much a website redesign costs (/blog/website-redesign-cost/).
 
 ## Frequently asked questions
 
@@ -898,6 +902,8 @@ Walk away if you hear any of these:
 **Agencies** bring teams and process, with prices and timelines to match.
 
 **Small studios** sit in between: senior people doing the work directly, with enough experience to cover strategy, design, build and SEO. For most small businesses this is the best balance. It's how we work at Code Bunny: you talk to the founder, who is also the person building your site.
+
+Weighing a WordPress site against a custom build? Our WordPress vs custom website (/blog/wordpress-vs-custom-website/) comparison sets out the trade-offs.
 
 ## Frequently asked questions
 
@@ -2571,6 +2577,8 @@ Expect brand searches (your name) to work within weeks, niche and local terms wi
 | 2 | Three helpful articles, ask five clients for reviews |
 | 3 | Two more articles, one guest appearance, review Search Console data |
 
+If your site itself needs work first, our coaching website design guide (/blog/coaching-website-design/) covers the pages, booking and proof that turn visits into discovery calls.
+
 ## Frequently asked questions
 
 ### Can I rank if I only coach online?
@@ -3220,6 +3228,8 @@ Put an enquiry button in the header on every page. On mobile, make it sticky. An
 
 Squarespace (/blog/custom-website-vs-wix-squarespace/), Showit and Pixieset make attractive sites and are fine when you're starting. Custom becomes worth it when you want to stand apart from the hundreds of photographers on the same templates (/templates/), load faster, and rank better. We compare them in the best website builder for photographers (/blog/best-website-builder-for-photographers/).
 
+Starting from scratch? Our step-by-step guide on how to make a photography website (/blog/how-to-make-a-photography-website/) walks through it.
+
 ## Frequently asked questions
 
 ### How many images should be on my homepage?
@@ -3441,6 +3451,8 @@ The principles in SEO for wedding photographers (/blog/wedding-photographer-seo/
 ## Photo and film together
 
 If you offer both, or partner with a photographer, say so prominently. Couples love booking one team. Dan Reynolds Photography presents photo and film side by side for exactly this reason.
+
+If you also shoot commercial work, see our guide to a video production company website (/blog/video-production-company-website/).
 
 ## Frequently asked questions
 
@@ -7267,7 +7279,7 @@ Clear services, clinician profiles, easy appointment booking, practical informat
 
 # Mortgage Broker Website: Turning Rate Shoppers into Clients
 URL: https://web.codebunny.net/blog/mortgage-broker-website/
-Author: Bhavansh Arora · Updated 2026-12-15
+Author: Bhavansh Arora · Updated 2026-12-24
 
 What a mortgage broker website needs to generate enquiries: trust signals, calculators, service pages for each borrower type, reviews and compliant content.
 
@@ -7376,6 +7388,16 @@ Borrowers compare several brokers in one sitting, so the homepage has to earn tr
 6. **The advisers,** with photos and a line about each.
 7. **Your fee and regulatory details,** in line with your regulator's rules.
 
+## Hiring a mortgage broker web designer
+
+Mortgage broker web design is mostly about trust and speed, so look for a designer who:
+
+- **Has built for advisers before** and understands borrower pages, calculators and regulatory wording. MDJ Mortgages, a UK broker we built for, puts its five-star Google reviews front and centre.
+- **Writes or edits the copy,** not just the layout, so each borrower page answers real questions.
+- **Builds for local search** in the towns you cover.
+- **Sends enquiries straight to your phone or CRM,** so you can reply the same day.
+- **Hands you ownership** of the site, domain and accounts.
+
 ## Template or custom design?
 
 Templates built for brokers can get you online quickly, but many brokers use the same few, and they can make you look like everyone else. A custom design lets you show the people behind the firm, build the calculators and borrower pages you need, and keep the site fast. Compare options in custom website vs Wix and Squarespace (/blog/custom-website-vs-wix-squarespace/).
@@ -7387,6 +7409,8 @@ Mortgage enquiries are time-sensitive, especially when someone has found a prope
 ## Measure what works
 
 Track enquiries by page, so you know which borrower pages and calculators bring clients. In Google Search Console, check which searches bring visitors, and write new guides around the questions borrowers ask most.
+
+Once the site is in place, our mortgage marketing ideas (/blog/mortgage-marketing-ideas/) cover referrals, local SEO and content that bring borrowers to it.
 
 ## Frequently asked questions
 
@@ -8117,6 +8141,8 @@ A template can be a good start if you're new and need a portfolio online quickly
 
 Add each new project as soon as it's photographed, and retire older work that no longer shows your current style. Fresh projects give Google new pages to index and give returning visitors something new to see.
 
+For ways to bring in more enquiries once the site is live, see our interior design marketing ideas (/blog/interior-design-marketing/).
+
 ## Frequently asked questions
 
 ### How many projects should I show?
@@ -8135,7 +8161,7 @@ A strong hero image, five to ten project pages with stories, a clear services an
 
 # Website Design for Schools, Academies and Learning Centres
 URL: https://web.codebunny.net/blog/school-education-website/
-Author: Bhavansh Arora · Updated 2026-12-12
+Author: Bhavansh Arora · Updated 2026-12-24
 
 What schools, tutoring centres and training providers need from a website: clear programmes, online enrolment, trust signals and parent-friendly design.
 
@@ -8235,6 +8261,19 @@ Friendly and energetic for younger audiences; calm and credible for professional
 ## Portals and platforms
 
 Larger providers may need student logins, learning management or credentialing. That's custom software territory; see our software development service (/services/software-development/).
+
+## Choosing school web design services
+
+When you compare school web design services, ask each provider:
+
+1. **Have you built for education before?** Look at live sites, not mock-ups.
+2. **Will parents be able to enrol and pay online?** Ask to see a working enrolment flow.
+3. **Can our staff update term dates, fees and news ourselves** without paying for every change?
+4. **Is the site accessible** and quick on an older phone?
+5. **Who owns the site, the domain and the content?**
+6. **What does a year of hosting, updates and support cost?**
+
+We build education websites for learning centres, school programmes and EdTech. Dance Cart, for example, lets Australian primary schools browse dance programmes, enrol and pay online. See our education website design (/industries/education/).
 
 ## What it costs, and what to build first
 
@@ -8626,6 +8665,8 @@ Name the author, show their credentials, date your content and keep it updated. 
 ## Does traditional SEO still matter?
 
 Yes. AI assistants lean on search indexes to find pages, so ranking well remains the foundation. Think of AI visibility as SEO plus clarity.
+
+One small file can help AI tools read your site: see what llms.txt is and whether you need one (/blog/what-is-llms-txt/).
 
 ## Frequently asked questions
 
@@ -10147,6 +10188,8 @@ Once you rank, each click is free and the traffic continues. Businesses that inv
 ## New site?
 
 Follow our first 90 days SEO plan (/blog/seo-for-new-websites/) to build the right foundations.
+
+If months have passed and traffic is still flat, work through why your website is not getting traffic (/blog/why-is-my-website-not-getting-traffic/).
 
 ## Frequently asked questions
 
@@ -11733,6 +11776,10 @@ Launch, watch real conversations for two weeks, improve, then expand.
 - A clear route to a human
 
 Mind the placement: don't cover your call-to-action buttons or WhatsApp link on mobile.
+
+### Adding an AI chatbot to WordPress
+
+On WordPress you have two routes. A chatbot plugin is quickest, but many load heavy scripts on every page and slow the site down. A hosted chatbot added with a single script tag, loaded after the page, keeps WordPress fast and lets you change the bot without touching the site. Either way, train it on your own pages and FAQs rather than general knowledge, and test it on a phone before launch. If you'd rather have it built, see our custom software and AI chatbot development (/services/software-development/).
 
 ## Measuring success
 
@@ -14372,7 +14419,7 @@ Paid ads and referrals can bring enquiries within weeks. SEO and content usually
 
 # Interior Design Marketing: 16 Ways to Win More Clients
 URL: https://web.codebunny.net/blog/interior-design-marketing/
-Author: Bhavansh Arora · Updated 2026-12-15
+Author: Bhavansh Arora · Updated 2026-12-24
 
 Interior design marketing ideas that bring the right clients: your portfolio site, local SEO, Instagram and Pinterest, referrals, partners and press.
 
@@ -14410,11 +14457,13 @@ People hire an interior designer because they love their work and trust them wit
 
 **10. Write about the questions clients ask.** How long a renovation takes, how to choose a sofa, how to brief a designer. Helpful articles bring people to your site when they're planning. How to write a blog post that ranks (/blog/how-to-write-a-blog-post-that-ranks/) shows how.
 
-## Use visual platforms
+## Social media marketing for interior designers
 
 **11. Post on Instagram regularly.** Share finished rooms, details, progress shots and moments from the studio. Link to the full project on your website.
 
 **12. Pin every project on Pinterest.** People use Pinterest to plan homes, and pins can keep sending visitors for a long time. Pin each image from your project page so it links back to your site.
+
+A simple rhythm works better than posting every day: two or three posts a week on Instagram, every finished project pinned, and one short video of a reveal or a before and after each month. Always point people to the full project page on your website, where your enquiry form can ask about their project, timeline and budget. If enquiries start piling up, a CRM for interior designers (/blog/crm-for-interior-designers/) keeps follow-up from slipping.
 
 ## Grow through relationships
 
@@ -14768,6 +14817,8 @@ Every Code Bunny photography website includes:
 - A free homepage preview (/free-website-preview/) on a live link before you pay anything
 
 Bigger builds, like many venue pages or a custom booking flow, are quoted on top when you need them.
+
+If you plan to build it yourself, see how to make a photography website (/blog/how-to-make-a-photography-website/) step by step.
 
 ## Frequently asked questions
 
@@ -15396,3 +15447,331 @@ Often a few months before steady search traffic, depending on your competition. 
 
 ### Will paying for ads improve my Google rankings?
 No. Google Ads bring paid visitors while you pay, but they don't change where your site ranks. See SEO vs Google Ads (/blog/seo-vs-google-ads/).
+
+---
+
+# CRM for Interior Designers: What Your Studio Actually Needs (and When to Build Your Own)
+URL: https://web.codebunny.net/blog/crm-for-interior-designers/
+Author: Bhavansh Arora · Updated 2026-12-24
+
+What a CRM for interior designers should do, from enquiries and proposals to sourcing and installs, how to choose one, and when a custom CRM pays off.
+
+Key takeaways:
+- An interior design CRM should follow a project from first enquiry to install and referral, not just store contacts
+- The features that matter most are qualified enquiries, proposals, a project timeline and one place for client decisions
+- Start with an off-the-shelf tool and connect it to your website before buying more software
+- A custom CRM pays off when your process is your advantage, or you pay for several tools that don't talk to each other
+
+**An interior design studio rarely loses a client because of taste. It loses them in the admin.** Most studios run on a mix of tools: enquiries in the inbox, mood boards in one app, product lists in a spreadsheet, invoices somewhere else and client decisions buried in WhatsApp. It works until the studio gets busy. Then a good enquiry waits three days for a reply, a client asks which tile they approved, and nobody is sure.
+
+A CRM (customer relationship management system) is meant to fix that. This guide covers what a CRM for interior designers needs to do, how to choose one, and when it's worth having one built around your studio.
+
+## An interior design project is longer than a sale
+
+Most CRMs are built for a simple sales pipeline: lead, call, deal, done. An interior design project keeps going long after the client says yes:
+
+1. Enquiry from your website, Instagram, Houzz or a referral.
+2. Discovery call and a quick check on scope, budget and timeline.
+3. Proposal, contract and design fee or retainer.
+4. Measure, brief and concept: mood boards, layouts, finishes.
+5. Client approvals on each room or item.
+6. Sourcing and ordering, with trade pricing, deposits and lead times.
+7. Contractors and deliveries scheduled.
+8. Install and styling.
+9. Photos, a review and referrals.
+
+A generic CRM stops at step 3. For a design studio, most of the stress sits in steps 5 to 8.
+
+## What a CRM for interior designers should do
+
+- **Qualify enquiries before you reply.** Your website form should ask about the type of project, the rooms, the timeline and the budget range, and send all of it into the CRM with the source. You reply to the right people first.
+- **Track every project by stage,** with how long each one has sat there, so nothing stalls quietly.
+- **Keep client decisions in one place.** Approved finishes, rejected options and change requests belong on the project record, not in a chat thread.
+- **Handle proposals and fees.** Send a proposal, collect a signature and take the design fee or retainer.
+- **Keep a product and sourcing list per project,** with supplier, price, mark-up, order status and lead time.
+- **Send the routine messages for you:** discovery call confirmations, "we're ordering your sofa this week" updates and a review request after the reveal.
+- **Work on a phone,** because half of your work happens on site.
+
+Nice to have, depending on your size: time tracking for hourly fees, a client portal, a purchase-order workflow and accounting sync.
+
+## Your options
+
+**Studio software built for designers.** Tools such as Houzz Pro, Studio Designer, Mydoma and DesignFiles combine client records with proposals, product clipping and project tracking. They suit studios that want one system and are happy to work the way the tool works.
+
+**General business tools.** HoneyBook, Dubsado and HubSpot handle enquiries, proposals, contracts and payments well. You'll usually keep sourcing and product lists elsewhere.
+
+**A spreadsheet or Airtable base.** Flexible and cheap. Fine for a solo designer, hard to keep tidy once there are two or three people and a dozen live projects.
+
+**A custom CRM.** Built around your exact process, connected to the tools you already use. More on when that makes sense below.
+
+## The options side by side
+
+| Option | Best for | Watch out for |
+|---|---|---|
+| Studio software (Houzz Pro, Studio Designer) | Studios that want one system for clients, proposals and sourcing | You work the way the tool works |
+| HoneyBook or Dubsado | Solo designers focused on proposals, contracts and payments | Sourcing and product lists live elsewhere |
+| Airtable or a spreadsheet | Solo designers on a tight budget | Hard to keep tidy with a team |
+| Custom CRM | Studios whose process is their advantage | Higher upfront cost; build in stages |
+
+Before you choose, check five things:
+
+1. Can your website enquiry form send leads straight in, with the answers and the source?
+2. Can you change the stages to match how your studio works?
+3. Will clients actually use the portal, or will they keep messaging you?
+4. Can you export everything if you leave?
+5. What will it cost once you add a second designer and an assistant?
+
+Run a trial with two real projects, not a demo account.
+
+## Connect it before you buy more
+
+Often the problem isn't the CRM, it's the gaps around it. A few connections usually fix more than a new tool:
+
+- **Website enquiry form to CRM,** with every answer attached, so you never retype a lead.
+- **Calendar booking to CRM,** so a discovery call creates the client record by itself.
+- **Signed proposal to accounting,** so the deposit invoice goes out the same day.
+- **Install date to a review request,** sent a week after the reveal.
+
+If your website form is a blank "message" box, start there. Our interior design website guide (/blog/interior-designer-website/) shows what a good enquiry form asks, and how to get interior design clients (/blog/how-to-get-interior-design-clients/) covers the marketing that feeds it.
+
+## An AI assistant for enquiries
+
+A growing number of studios add an AI chatbot to their website. Trained on your own services, process and pricing guidance, it can answer the common questions ("Do you do single rooms?", "Do you work outside the city?"), ask the same qualifying questions as your form and offer a discovery call. Every conversation lands in the CRM with a summary.
+
+It won't replace your eye, and it shouldn't pretend to. It simply makes sure an enquiry at 11 PM gets a helpful answer instead of silence. Our guide to AI chatbots for small business (/blog/ai-chatbot-for-small-business/) covers what they can and can't do.
+
+## When a custom CRM makes sense
+
+A custom CRM, or a custom layer on top of the tools you already use, pays off when:
+
+- **Your process is your advantage,** for example a fixed-fee design package or an e-design service no tool supports well.
+- **You're paying for three or four tools** that each do part of the job and don't talk to each other.
+- **Clients need a proper portal** to approve finishes, see orders and track their install.
+- **You run trade sales or a product line** alongside design work and need one view of both.
+
+Start small. Build the one part that costs you the most time, such as enquiry-to-proposal or sourcing, prove it, then extend it. That's how we approach custom software and AI work (/services/software-development/): a fixed, written quote for a focused first version, and you own the code.
+
+## Frequently asked questions
+
+### What is the best CRM for interior designers?
+The one your studio will actually use, that matches your stages and takes enquiries straight from your website with their answers. Studio tools like Houzz Pro or Studio Designer suit firms that want one system; HoneyBook or Dubsado suit smaller studios focused on proposals and payments. Trial two with real projects.
+
+### Do small interior design studios need a CRM?
+Once you're handling more than a few enquiries a week or more than three live projects, yes. A simple system set up well beats a spreadsheet, mainly because follow-up and client approvals stop slipping.
+
+### Can my website send enquiries straight into a CRM?
+Yes. Most CRMs accept leads from website forms directly or through a connector such as Zapier. Make sure the project type, budget range, timeline and source come with every lead.
+
+### Is a custom CRM expensive?
+It depends on scope. A focused first version that handles enquiries, proposals and project stages costs far less than a full studio system with sourcing, purchase orders and a client portal. We give a fixed, written quote before any work starts.
+
+### Can an AI chatbot qualify interior design leads?
+Yes, if it's trained on your own services and asks the same questions as your enquiry form. It should hand over to you for anything about taste, scope or price.
+
+---
+
+# CRM for Wedding Photographers: From Enquiry to Gallery Without the Admin
+URL: https://web.codebunny.net/blog/crm-for-wedding-photographers/
+Author: Bhavansh Arora · Updated 2026-12-24
+
+What a CRM for wedding photographers should do, from enquiry and booking to timelines and gallery delivery, how the main options compare and when to go custom.
+
+Key takeaways:
+- A wedding photography CRM should cover enquiry, booking, the wedding day plan and delivery, not just contacts
+- Reply speed decides many bookings, so instant enquiry replies matter more than any other feature
+- Most photographers should start with an established tool and connect it to their website
+- A custom setup makes sense when you run several shooters, brands or a studio with its own process
+
+**The photographer who replies first, clearly and personally, often gets the booking.** Couples often enquire with three or four photographers at once and book the one who replies first with something clear and personal. The rest of the year is admin: contracts, payment plans, timelines, questionnaires, gallery delivery and album orders.
+
+A CRM (client relationship management system) is where all of that should live. This guide covers what a CRM for wedding photographers needs to do, how the options compare and when a custom setup is worth it.
+
+At around $3,000 a booking, one enquiry that slips through the cracks costs more than a year of most CRMs. And because couples want recent reviews, a CRM that asks for a review a week or two after delivery keeps your profile fresh.
+
+## The wedding photography workflow
+
+A wedding booking runs for a year or more:
+
+1. Enquiry from your website, Instagram, a directory or a planner.
+2. A fast, personal reply with availability and your pricing guide.
+3. Call or meeting.
+4. Proposal, contract and retainer.
+5. Payment plan until the final balance.
+6. Engagement session, if you offer one.
+7. Questionnaire, timeline and family photo list.
+8. The wedding day.
+9. Sneak peeks, then the full gallery.
+10. Album design and orders, a review and referrals.
+
+Any tool you choose should cover at least steps 1 to 7 without you copying details between apps.
+
+## Features that matter most
+
+- **Instant, personal enquiry replies.** An automatic reply that names their date and venue, confirms whether you're available and links your pricing guide. This one feature wins more bookings than any other.
+- **Date availability** that checks your calendar, including second-shooter availability if you work with one.
+- **Proposals, contracts and payment plans** in one flow, with automatic payment reminders.
+- **Questionnaires and timelines** sent at the right time before the wedding.
+- **Lead source on every booking,** so you know whether the directory, Instagram or SEO pays for itself.
+- **A clean link to your gallery tool,** so delivery doesn't mean another round of copying names and emails.
+
+## Your options
+
+**Photography studio tools.** Studio Ninja, VSCO Workspace (formerly Táve), Sprout Studio and Iris Works are built for photographers, with booking, contracts, payment plans and workflows.
+
+**General creative business tools.** HoneyBook and Dubsado are popular with wedding photographers in the US, UK, Canada and Australia, especially for good-looking proposals and automations.
+
+**All-in-one platforms.** Pixieset now includes studio management alongside galleries and websites. Convenient if you already deliver there.
+
+**A custom setup.** Your own system, or custom automations joining the tools you already use. More below.
+
+| Option | Best for | Watch out for |
+|---|---|---|
+| Studio Ninja, VSCO Workspace, Sprout Studio | Photographers who want a tool built for weddings | Learning curve while you set up workflows |
+| HoneyBook or Dubsado | Beautiful proposals and automations | Gallery delivery happens elsewhere |
+| Pixieset | Photographers already delivering galleries there | Fewer CRM features than dedicated tools |
+| Custom setup | Multi-shooter studios or photo and video brands | Build in stages |
+
+Before you commit, check that your website enquiry form can send leads straight in with the wedding date, venue and guest count, and that you can export your data if you move.
+
+## Start with your enquiry form
+
+The CRM can only be as good as what arrives in it. A form that asks for the date, venue, the kind of coverage and how they found you lets the CRM send a reply that sounds like you read their message. Our wedding photographer website guide (/blog/wedding-photographer-website-guide/) covers the form and the pages around it, and our photographer website design (/industries/photographers/) page shows live sites we've built for photographers and filmmakers.
+
+## When custom makes sense
+
+Most solo photographers don't need custom software. It starts to pay off when:
+
+- **You run a multi-shooter studio** and need to assign associates, track their availability and pay them per wedding.
+- **You run photo and video, or two brands,** that need one view of the business.
+- **You're paying for several tools** that overlap and still need copy-paste between them.
+- **You want an AI assistant** on your website that answers questions about packages and travel at any hour and books calls straight into your calendar.
+
+Often the answer is a few automations rather than new software: website form to CRM, booking to calendar, signed contract to accounting, gallery delivery to a review request. Our 15 automation ideas (/blog/business-automation-ideas/) has more, and our custom software and AI (/services/software-development/) page shows what we build.
+
+## Frequently asked questions
+
+### What is the best CRM for wedding photographers?
+For most, an established photography or creative business tool such as Studio Ninja, VSCO Workspace, Sprout Studio, HoneyBook or Dubsado. Pick the one that matches how you book and deliver, and trial it with real enquiries.
+
+### Do I need a CRM if I only shoot 15 weddings a year?
+A light one, yes. Even at 15 weddings you're managing contracts, payment plans and timelines for 30 or more people across two years. A simple CRM stops dates and payments from slipping.
+
+### Can my website send enquiries straight into my CRM?
+Yes. Most photography CRMs give you a form to embed, or accept leads through a connector. Make sure the wedding date and venue come through as fields, not buried in a message.
+
+### How fast should I reply to a wedding enquiry?
+As fast as you can. Couples often contact several photographers at once, so an instant, personal reply followed by your own message within a few hours keeps you in the running.
+
+---
+
+# Custom CRM Development: When to Build Your Own CRM and What It Costs
+URL: https://web.codebunny.net/blog/custom-crm-development/
+Author: Bhavansh Arora · Updated 2026-12-24
+
+When a custom CRM beats HubSpot or a no-code tool, what building one involves, what drives the cost and how to start small. A guide for small businesses.
+
+Key takeaways:
+- Most small businesses should start with an off-the-shelf CRM; custom pays off when your process is your advantage or your tools don't connect
+- The cost depends on users, stages, integrations, a client portal and AI features, not on the word CRM
+- Build the one part that costs you the most time first, then extend it
+- You should own the code and data, with no lock-in
+
+**Building your own CRM is either the best software decision you make or an expensive detour. The difference is scope.** "Should we just build our own CRM?" comes up in almost every growing business. The sales team has outgrown the spreadsheet, the big CRMs feel like they were made for someone else, and every new seat costs more.
+
+Sometimes building is the right call. Often it isn't. This guide covers when a custom CRM pays off, what building one involves, what drives the cost and how to start without betting the business on it.
+
+## Buy first, build when it hurts
+
+Off-the-shelf CRMs such as HubSpot, Pipedrive, Zoho and GoHighLevel are good, well supported and quick to start. For most small businesses with a standard sales process, one of them, set up properly and connected to the website, is the right answer.
+
+A custom CRM starts to make sense when:
+
+- **Your process is your advantage.** You sell, quote, deliver or renew in a way no tool supports without workarounds.
+- **Your data doesn't fit.** Projects, properties, vehicles, students or shipments matter more than "deals" and "contacts".
+- **You're paying for several tools** that each do part of the job, plus a person to copy data between them.
+- **Per-seat pricing has outgrown the value,** for example a large field team that needs only a few features.
+- **Customers or partners need their own portal** to submit, track and approve things.
+- **You want AI built into the workflow,** not bolted on: lead scoring, call summaries or drafted follow-ups from your own data.
+
+If none of these apply, a well set up off-the-shelf CRM will serve you better. Our custom software vs off-the-shelf (/blog/custom-software-vs-off-the-shelf/) guide goes deeper.
+
+## Off-the-shelf, no-code or custom?
+
+| | Off-the-shelf (HubSpot, Pipedrive, Zoho) | No-code (Airtable, Softr, Glide) | Custom-built |
+|---|---|---|---|
+| Time to start | Days | Days to weeks | Weeks for a first version |
+| Fits your process | Close, with workarounds | Fairly well | Exactly |
+| Cost as you grow | Rises per seat | Rises with records and users | Mostly hosting and support |
+| Client portal | Limited or paid add-on | Basic | Built to your needs |
+| AI on your own data | Generic features | Possible, with effort | Built in |
+| Who owns it | The vendor | The platform | You |
+
+## Can I build my own CRM with no-code tools?
+
+Yes, to a point. Airtable, Softr, Glide and similar tools let you build a simple CRM in a weekend, and for a solo business or a small team that can be enough. They get harder to live with when you need complex permissions, many users, heavy automation, reliable integrations or a polished client portal. Many businesses start on no-code and move to custom once the process has proved itself.
+
+## What a custom CRM usually includes
+
+A first version is smaller than people expect:
+
+1. **Your records:** clients, leads and the things you actually manage (projects, properties, jobs).
+2. **Your pipeline:** stages that match how work moves, with who owns each step.
+3. **Lead capture:** your website forms, ads and email feeding in automatically, with the source.
+4. **Tasks and reminders,** so follow-up doesn't depend on memory.
+5. **Roles and permissions** for owners, staff and, if needed, clients.
+6. **A dashboard** with the five numbers you check every morning.
+
+Later versions add the rest: quotes and invoices, a client portal, a mobile app for the field team, WhatsApp and email messages from inside the CRM, and AI features.
+
+## What drives the cost
+
+There's no honest single price for "a CRM", because the scope varies so much. What moves the price:
+
+- **Number of record types and stages.** A lead pipeline is quick; a full project lifecycle takes longer.
+- **Integrations.** Each connection (accounting, calendar, email, WhatsApp, payments, an existing database) adds work, more so if the other system has a poor API.
+- **Users and permissions.** One team with one role is simple; several teams, regions and a client portal are not.
+- **Migration.** Moving years of messy spreadsheet data in cleanly takes time.
+- **AI features.** Summaries, lead scoring and drafting replies need careful setup and testing.
+- **Mobile.** A responsive web app is usually enough; a native app costs more.
+- **Hosting and support** after launch.
+
+The cheapest route is a tight first version that fixes your most expensive problem, then building more once it's used every day. We give a fixed, written quote for each stage, so you always know the cost before work starts.
+
+## Custom CRM with AI
+
+AI is where custom systems now pull ahead of generic tools, because it can work from your own data and process:
+
+- **Summaries** of calls, emails and WhatsApp threads on each record.
+- **Drafted follow-ups** in your tone, ready for a person to send.
+- **Lead scoring** from the answers on your enquiry form.
+- **A website or WhatsApp assistant** that answers common questions, qualifies leads and books calls straight into the CRM.
+
+Keep a person in the loop for anything that commits you to a price or a promise.
+
+## Examples by industry
+
+- **Real estate and property management:** properties, owners, tenants, viewings and maintenance requests in one place, with a portal for owners.
+- **Interior designers:** enquiries, proposals, client approvals and sourcing per project. See our CRM for interior designers (/blog/crm-for-interior-designers/) guide.
+- **Trades and contractors:** estimates, jobs, crews and photos from site. See CRM for contractors.
+- **Solar installers:** surveys, proposals, approvals and installs. See solar CRM software (/blog/solar-crm-software/).
+
+## How we build custom CRMs
+
+We build custom software and AI tools (/services/software-development/) for small businesses, and we run our own products, including CustomBotify, our AI chatbot builder with Stripe billing and a client dashboard. A typical CRM project starts with a short call to map your process, then a fixed quote for a first version focused on the part that costs you the most time. You own the code and the data, with no lock-in.
+
+## Frequently asked questions
+
+### How much does a custom CRM cost?
+It depends on the number of record types, integrations, users and features like a client portal or AI. A focused first version costs far less than a full system. We give a fixed, written quote after a short call about your process.
+
+### How long does it take to build a custom CRM?
+A focused first version usually takes weeks, not months. Larger systems are built in stages, with each stage in use before the next one starts.
+
+### Is a custom CRM better than HubSpot?
+Not for everyone. HubSpot and similar tools are better if your sales process is standard. A custom CRM is better when your process, data or portal needs don't fit those tools, or when you're paying for several tools that don't connect.
+
+### Can a custom CRM connect to our existing tools?
+Usually, yes: Google Workspace, Stripe, accounting software, WhatsApp, email, calendars and most tools with an API.
+
+### Who owns a custom CRM?
+You should. Make sure your contract gives you the full source code, the database and every account, so you can move developer or host whenever you like.

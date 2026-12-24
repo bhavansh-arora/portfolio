@@ -91,6 +91,8 @@ The principles in SEO for wedding photographers (/blog/wedding-photographer-seo/
 
 If you offer both, or partner with a photographer, say so prominently. Couples love booking one team. Dan Reynolds Photography presents photo and film side by side for exactly this reason.
 
+If you also shoot commercial work, see our guide to a video production company website (/blog/video-production-company-website/).
+
 ## Frequently asked questions
 
 ### Should my film autoplay on the homepage?

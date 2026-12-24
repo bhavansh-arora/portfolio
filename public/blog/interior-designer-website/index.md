@@ -124,6 +124,8 @@ A template can be a good start if you're new and need a portfolio online quickly
 
 Add each new project as soon as it's photographed, and retire older work that no longer shows your current style. Fresh projects give Google new pages to index and give returning visitors something new to see.
 
+For ways to bring in more enquiries once the site is live, see our interior design marketing ideas (/blog/interior-design-marketing/).
+
 ## Frequently asked questions
 
 ### How many projects should I show?

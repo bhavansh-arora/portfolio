@@ -2,7 +2,7 @@
 title: AI Chatbots for Small Business: What They Can (and Can't) Do
 desc: A practical guide to AI chatbots for small businesses: real use cases, costs, how they're trained on your content, pitfalls and how to add one to your website.
 cat: tech
-kw: ai chatbot for small business, website chatbot, ai customer service, custom chatbot
+kw: ai chatbot for small business, website chatbot, ai customer service, custom chatbot, ai chatbot for wordpress, ai chatbot developer
 takeaways: A good chatbot answers common questions instantly, captures leads and books appointments around the clock | It should be trained on your own content and hand over to a human when unsure | Start with one clear job, such as FAQs or lead capture | Always tell visitors they're talking to an AI
 ---
 Customers ask the same questions again and again: what are your prices, are you open Saturday, do you cover my area, can I book for Thursday? An AI chatbot can answer those instantly, at 2am, in several languages, and pass the serious enquiries to you with the details already collected.
@@ -93,6 +93,12 @@ Launch, watch real conversations for two weeks, improve, then expand.
 - A clear route to a human
 
 Mind the placement: don't cover your call-to-action buttons or WhatsApp link on mobile.
+
+[[stats:53%|of mobile visits are likely to be abandoned if a page takes longer than 3 seconds to load|Google|https://blog.google/products/admanager/the-need-for-mobile-speed/]]
+
+### Adding an AI chatbot to WordPress
+
+On WordPress you have two routes. A chatbot plugin is quickest, but many load heavy scripts on every page and slow the site down. A hosted chatbot added with a single script tag, loaded after the page, keeps WordPress fast and lets you change the bot without touching the site. Either way, train it on your own pages and FAQs rather than general knowledge, and test it on a phone before launch. If you'd rather have it built, see our [custom software and AI chatbot development](/services/software-development/).
 
 ## Measuring success
 
