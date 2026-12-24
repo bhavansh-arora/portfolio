@@ -3,7 +3,7 @@ title: CRM for Interior Designers: What Your Studio Actually Needs (and When to 
 seo: CRM for Interior Designers: Features, Options and Custom Builds
 desc: What a CRM for interior designers should do, from enquiries and proposals to sourcing and installs, how to choose one, and when a custom CRM pays off.
 cat: tech
-kw: crm for interior designers, interior design crm, best crm for interior designers, interior design crm software, crm for interior design business, interior design business software, ai chatbot for interior designers
+kw: crm for interior designers, interior design crm, best crm for interior designers, interior design crm software, crm for interior design business, interior design business software, best project management software for interior designers, ai chatbot for interior designers
 takeaways: An interior design CRM should follow a project from first enquiry to install and referral, not just store contacts | The features that matter most are qualified enquiries, proposals, a project timeline and one place for client decisions | Start with an off-the-shelf tool and connect it to your website before buying more software | A custom CRM pays off when your process is your advantage, or you pay for several tools that don't talk to each other
 date: 2026-12-24
 updated: 2026-12-24
