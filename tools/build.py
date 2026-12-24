@@ -1143,7 +1143,7 @@ def blog_card(a, cls=""):
 
 
 def blog_teasers(n=3, cats=None, title="Free guides to <em>grow your business.</em>", exclude=None, first=()):
-    pool = [a for a in ARTICLES if (not cats or a["cat"] in cats) and a["slug"] != exclude]
+    pool = [a for a in ARTICLES if (not cats or a["cat"] in cats or a["slug"] in first) and a["slug"] != exclude]
     if first:
         order = {s: i for i, s in enumerate(first)}
         pool.sort(key=lambda a: order.get(a["slug"], len(order)))
@@ -1371,12 +1371,12 @@ def related_guides(cats, title, first=()):
 IND_FIRST = {
     "coaches": ["seo-for-coaches", "coaching-website-examples", "coaching-website-cost"],
     "solar": ["solar-seo", "solar-website-losing-quotes", "solar-company-website-cost"],
-    "interior-design": ["interior-designer-website", "interior-design-marketing", "how-to-get-interior-design-clients", "best-website-builder-for-interior-designers"],
+    "interior-design": ["interior-designer-website", "crm-for-interior-designers", "interior-design-marketing", "how-to-get-interior-design-clients", "best-website-builder-for-interior-designers"],
     "law-firms": ["local-seo-guide", "google-business-profile-optimization"],
     "therapists": ["local-seo-guide", "online-booking-for-small-business"],
     "chiropractors": ["medical-clinic-website", "local-seo-guide"],
-    "med-spas": ["salon-website-guide", "online-booking-for-small-business"],
-    "roofing": ["tradesperson-website", "local-seo-guide"],
+    "med-spas": ["ai-receptionist-for-med-spas", "salon-website-guide", "online-booking-for-small-business"],
+    "roofing": ["tradesperson-website", "crm-for-contractors", "local-seo-guide"],
     "hvac": ["tradesperson-website", "local-seo-guide"],
     "landscaping": ["tradesperson-website", "local-seo-guide"],
     "cleaning": ["tradesperson-website", "online-booking-for-small-business"],
@@ -1394,7 +1394,7 @@ IND_FIRST = {
 
 def guide_list(cats, title, first=(), exclude=()):
     """Plain text links to every guide in the given categories, so each one is one click from a strong page."""
-    pool = [a for a in ARTICLES if a["cat"] in cats and a["slug"] not in exclude]
+    pool = [a for a in ARTICLES if (a["cat"] in cats or a["slug"] in first) and a["slug"] not in exclude]
     order = {s: i for i, s in enumerate(first)}
     pool.sort(key=lambda a: order.get(a["slug"], len(order)))
     if len(pool) < 2:

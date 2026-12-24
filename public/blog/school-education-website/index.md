@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/school-education-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-12-12 · Topic: Local Business · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-24 · Topic: Local Business · 3 min read
 
 > What schools, tutoring centres and training providers need from a website: clear programmes, online enrolment, trust signals and parent-friendly design.
 
@@ -102,6 +102,19 @@ Friendly and energetic for younger audiences; calm and credible for professional
 ## Portals and platforms
 
 Larger providers may need student logins, learning management or credentialing. That's custom software territory; see our software development service (/services/software-development/).
+
+## Choosing school web design services
+
+When you compare school web design services, ask each provider:
+
+1. **Have you built for education before?** Look at live sites, not mock-ups.
+2. **Will parents be able to enrol and pay online?** Ask to see a working enrolment flow.
+3. **Can our staff update term dates, fees and news ourselves** without paying for every change?
+4. **Is the site accessible** and quick on an older phone?
+5. **Who owns the site, the domain and the content?**
+6. **What does a year of hosting, updates and support cost?**
+
+We build education websites for learning centres, school programmes and EdTech. Dance Cart, for example, lets Australian primary schools browse dance programmes, enrol and pay online. See our education website design (/industries/education/).
 
 ## What it costs, and what to build first
 
