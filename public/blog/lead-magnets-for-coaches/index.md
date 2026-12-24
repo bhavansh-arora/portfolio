@@ -58,7 +58,7 @@ A career coach's checklist on "signs it's time to leave your job" naturally lead
 
 - **In the hero** as a secondary button under "Book a call"
 - **A dedicated section** halfway down the homepage
-- **At the end of every blog post**
+- **At the end of every blog post,** so visitors who find you on Google have a next step. Our guide to SEO for coaches (/blog/seo-for-coaches/) shows how to get those visitors.
 - **In the footer**
 - **A dedicated landing page** you can link to from social
 

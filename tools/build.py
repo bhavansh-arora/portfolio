@@ -715,7 +715,7 @@ def build_home():
   <div class="hero-glow" aria-hidden="true"></div>
   <div class="hero-grid" aria-hidden="true"></div>
   <div class="wrap hero-copy">
-    <h1 class="h1 h1-kw" id="hero-h"><span class="eyebrow fade-up">Web design for coaches, photographers &amp; solar companies</span><span class="line"><span>Websites that</span></span><span class="line"><span>win you <em>clients.</em></span></span></h1>
+    <h1 class="h1 h1-kw" id="hero-h"><span class="eyebrow fade-up">Websites, AI &amp; automation for coaches, photographers &amp; solar companies</span><span class="line"><span>Websites that</span></span><span class="line"><span>win you <em>clients.</em></span></span></h1>
     <p class="hero-aside fade-up" aria-hidden="true"><svg viewBox="0 0 64 30" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" style="--len:90"><path d="M2 4c14 2 30 10 40 20M42 24l-2-10M42 24l-10-1"/></svg><span>and a lot of compliments</span><svg class="scribble" viewBox="0 0 200 14" preserveAspectRatio="none" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" style="--len:240"><path d="M2 9c40-6 80-7 120-4 25 2 50 3 76-1"/></svg></p>
     <div class="hero-visual" aria-hidden="true">
       <svg class="hv-rings" viewBox="0 0 600 600"><circle cx="300" cy="300" r="290"/><circle cx="300" cy="300" r="230"/><circle cx="300" cy="300" r="170"/><circle cx="300" cy="300" r="110" class="d"/></svg>
@@ -728,7 +728,7 @@ def build_home():
     </div>
     <div class="hero-row">
       <div>
-        <p class="lead fade-up">Code Bunny designs and builds fast, SEO-ready websites for coaches, photographers, solar companies and local businesses. {len(CLIENT_SITES)} live sites across {len(SITE['countries'])} countries, and we'll design yours before you pay a cent.</p>
+        <p class="lead fade-up">Code Bunny designs fast, SEO-ready websites and builds AI chatbots, automations and custom software for coaches, photographers, solar companies and local businesses. {len(CLIENT_SITES)} live sites across {len(SITE['countries'])} countries, and we'll design yours before you pay a cent.</p>
         <div class="hero-actions fade-up d2"><a class="btn" href="/free-website-preview/">Get my free homepage preview {ARROW}</a><a class="btn btn-ghost" href="/work/">See our work</a></div>
         <p class="hero-note fade-up d3"><span class="dot" aria-hidden="true"></span>Now taking 3 new projects this month</p>
         {seal(cls="hero-seal")}
@@ -813,8 +813,8 @@ def build_home():
 {faq_block(HOME_FAQ)}
 {cta_block(title="Want to see your new homepage <em>before you pay?</em>", lead=f"Leave your details and we&#8217;ll design a new homepage for your business on a live link, free, {SITE['preview_turnaround']}. No call, no card.", form="qf-home")}
 """
-    page("/", body, title="Code Bunny | Web Design for Coaches, Photographers & Solar",
-         desc=f"Code Bunny designs fast, SEO-ready websites for coaches, photographers, solar and local businesses. {len(CLIENT_SITES)} live sites in {len(SITE['countries'])} countries. Free preview.",
+    page("/", body, title="Code Bunny | Web Design, AI & Automation for Small Businesses",
+         desc=f"Code Bunny builds fast, SEO-ready websites, AI chatbots and automation for coaches, photographers, solar and local businesses. {len(CLIENT_SITES)} live sites in {len(SITE['countries'])} countries. Free preview.",
          schema=[faq_schema(HOME_FAQ)], active="/", preload_img=None)
 
 

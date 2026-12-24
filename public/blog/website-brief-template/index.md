@@ -1,10 +1,10 @@
-# Website Brief Template (Free Download) and How to Write One
+# Website Brief Template (Free Download) and How to Write a Website Design Brief
 
 Source: https://web.codebunny.net/blog/website-brief-template/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-12-19 · Topic: Website Strategy & Costs · 5 min read
+Published: 2026-11-16 · Updated: 2026-12-24 · Topic: Website Strategy & Costs · 5 min read
 
-> A free website brief template to download in Word, Google Docs or PDF, no email needed, plus a filled-in example and a step-by-step guide to writing a brief designers can quote from.
+> Free website brief template in Word, Google Docs or PDF, no email needed. Includes a filled-in website brief example and 7 steps to write a design brief designers can quote from.
 
 ## Key takeaways
 - Download the template free, no email needed, as a Word file that opens in Google Docs or as a printable PDF
@@ -12,9 +12,9 @@ Published: 2026-11-16 · Updated: 2026-12-19 · Topic: Website Strategy & Costs 
 - Describe your customers and your one goal before pages and colours
 - Send the same brief to every designer so the quotes compare like for like
 
-A website brief is a short document that tells a designer what you need and why. It doesn't need to be long or technical. One clear page gets you better quotes, fewer misunderstandings and a faster launch than a dozen back-and-forth emails.
+A website brief (also called a website design brief) is a short document that tells a designer what you need and why. It doesn't need to be long or technical. One clear page gets you better quotes, fewer misunderstandings and a faster launch than a dozen back-and-forth emails.
 
-Below is the template we'd love every client to send us. Download it, answer in plain language, and you're done.
+Below is the template we'd love every client to send us. Download it, answer in plain language, and you're done. Want to see one filled in first? Jump to the website brief example (#website-brief-example-filled-in).
 
 To use it in Google Docs, upload the Word file to Google Drive and open it with Google Docs. It keeps its headings and you can share it with anyone.
 
@@ -92,7 +92,7 @@ Add a number if you can: "We get about five enquiries a month and want fifteen."
 - Who makes the final decisions
 - Who'll update the site after launch
 
-## A filled-in example
+## Website brief example (filled in)
 
 Here's the template filled in for a made-up business, so you can see the level of detail that helps. The same example is on the last page of the download.
 
@@ -123,6 +123,9 @@ A good designer will reply with questions, a proposed scope, a fixed price and a
 If you'd rather skip straight to seeing ideas, send us your brief through our free website preview (/free-website-preview/?ref=website-brief-template) form. We'll turn it into a designed homepage on a live link, free, within 3 to 5 business days. Paste your answers into the "Anything we should know?" box, or just fill in the short form and we'll ask the rest.
 
 ## Frequently asked questions
+
+### What should a website design brief include?
+Eight things: your business, your customers, the site's goal, your current site, the pages and features you need, the look you want, who supplies the words and photos, and your budget, deadline and decision-maker. The template above has a section for each.
 
 ### How long should a website brief be?
 One to two pages. Enough to be clear; short enough that people actually read it.

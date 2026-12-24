@@ -88,7 +88,7 @@ We've built live solar sites for installers in Ireland, Southern California, Ont
 Two quotes with the same price can be very different deals. Ask every builder these seven questions, and ask for the answers in writing:
 
 1. **Who owns the domain, the code and the content?** If it isn't you, the low price is a rental. See [website ownership explained](/blog/website-ownership-explained/).
-2. **What exactly is included in year one,** and what does year two cost: hosting, maintenance, backups, small edits?
+2. **What exactly is included in year one,** and what does year two cost: hosting, [website maintenance](/blog/website-maintenance-guide/), backups, small edits?
 3. **Who updates grant and rebate figures** when they change, and how quickly?
 4. **How many service area pages are included,** and will each one have its own content and projects, or just a swapped town name?
 5. **Where do quote requests go?** Your inbox, your CRM, or both, and is each one tagged with its source?

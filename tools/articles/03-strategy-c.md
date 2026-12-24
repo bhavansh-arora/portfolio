@@ -1,15 +1,15 @@
 === website-brief-template
-title: Website Brief Template (Free Download) and How to Write One
-seo: Website Brief Template: Free Download (Word, Google Docs, PDF)
-desc: A free website brief template to download in Word, Google Docs or PDF, no email needed, plus a filled-in example and a step-by-step guide to writing a brief designers can quote from.
+title: Website Brief Template (Free Download) and How to Write a Website Design Brief
+seo: Website Brief Template: Free Website Design Brief (Word, Docs, PDF)
+desc: Free website brief template in Word, Google Docs or PDF, no email needed. Includes a filled-in website brief example and 7 steps to write a design brief designers can quote from.
 cat: strategy
-kw: website brief template, web design brief template, how to write a website brief, website project brief, website brief example
-updated: 2026-12-19
+kw: website brief template, website design brief, website design brief template, web design brief template, how to write a website brief, website project brief, website brief example
+updated: 2026-12-24
 takeaways: Download the template free, no email needed, as a Word file that opens in Google Docs or as a printable PDF | A one-page brief gets you more accurate quotes and a faster project | Describe your customers and your one goal before pages and colours | Send the same brief to every designer so the quotes compare like for like
 ---
-A website brief is a short document that tells a designer what you need and why. It doesn't need to be long or technical. One clear page gets you better quotes, fewer misunderstandings and a faster launch than a dozen back-and-forth emails.
+A website brief (also called a website design brief) is a short document that tells a designer what you need and why. It doesn't need to be long or technical. One clear page gets you better quotes, fewer misunderstandings and a faster launch than a dozen back-and-forth emails.
 
-Below is the template we'd love every client to send us. Download it, answer in plain language, and you're done.
+Below is the template we'd love every client to send us. Download it, answer in plain language, and you're done. Want to see one filled in first? Jump to the [website brief example](#website-brief-example-filled-in).
 
 [[download:brief]]
 
@@ -89,7 +89,7 @@ Add a number if you can: "We get about five enquiries a month and want fifteen."
 - Who makes the final decisions
 - Who'll update the site after launch
 
-## A filled-in example
+## Website brief example (filled in)
 
 Here's the template filled in for a made-up business, so you can see the level of detail that helps. The same example is on the last page of the download.
 
@@ -124,6 +124,9 @@ A good designer will reply with questions, a proposed scope, a fixed price and a
 If you'd rather skip straight to seeing ideas, send us your brief through our [free website preview](/free-website-preview/?ref=website-brief-template) form. We'll turn it into a designed homepage on a live link, free, within 3 to 5 business days. Paste your answers into the "Anything we should know?" box, or just fill in the short form and we'll ask the rest.
 
 ## Frequently asked questions
+
+### What should a website design brief include?
+Eight things: your business, your customers, the site's goal, your current site, the pages and features you need, the look you want, who supplies the words and photos, and your budget, deadline and decision-maker. The template above has a section for each.
 
 ### How long should a website brief be?
 One to two pages. Enough to be clear; short enough that people actually read it.
@@ -236,15 +239,17 @@ Buying the main `.com` and your country extension is sensible. Buying dozens of 
 At least a year with auto-renew on. Longer terms won't boost SEO but reduce the risk of forgetting.
 
 === website-maintenance-guide
-title: Website Maintenance: What It Is, What It Costs and What You Can Skip
-seo: Website Maintenance Checklist and Packages for Small Businesses
-desc: What a website maintenance package should include, what small businesses typically pay each month, and a checklist you can run yourself in 30 minutes.
+title: Website Maintenance: What It Includes, What It Costs and a Free Checklist
+seo: Website Maintenance for Small Businesses: Checklist and Costs
+desc: What website maintenance includes, what small businesses pay each month for upkeep and updates, what a maintenance package should cover, and a 30-minute checklist you can run yourself.
 cat: strategy
-kw: website maintenance, website maintenance packages, web platform maintenance, website maintenance tips, website maintenance checklist, website maintenance cost, website upkeep, hosting and website maintenance, website care plan
+kw: website maintenance, website maintenance packages, web platform maintenance, website maintenance tips, website maintenance checklist, website maintenance cost, website upkeep, website updates and maintenance, small business website maintenance, hosting and website maintenance, website care plan
 takeaways: Maintenance covers security, backups, updates, performance and content | Static sites need very little upkeep; complex CMS and e-commerce sites need regular care | WordPress needs the most upkeep because of plugins | A 30-minute monthly check catches most problems early
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 A website isn't finished at launch. Like a shop, it needs someone to sweep the floor, change the window display and make sure the lock works. The good news: for most small business sites, that's not much work, and you shouldn't be paying a fortune for it.
+
+**In short:** website maintenance means regular updates, backups, security checks and content changes. A simple static or builder site needs about 30 minutes of upkeep a month and little or no fee. A WordPress site or online store usually needs a paid plan of $50 to $300 a month. Jump to the [monthly checklist](#the-30-minute-monthly-check-you-can-do-yourself) or to [what a maintenance package should include](#what-a-website-maintenance-package-should-include).
 
 ## What is website maintenance?
 
@@ -370,6 +375,12 @@ Whenever something changes, and review everything at least twice a year. Adding 
 
 ### What is included in website maintenance?
 Security updates, backups, uptime and speed checks, fixing broken links and forms, and keeping content such as prices, hours and team details up to date.
+
+### What should I look for when choosing a website maintenance service?
+A written list of what's included (updates, backups, monitoring and time for content changes), how fast they respond when something breaks, where backups are stored, and whether you keep your site and logins if you leave. Be wary of a monthly fee that is really just hosting with a markup.
+
+### Do Squarespace or Wix websites need maintenance?
+Less than WordPress. The platform handles software updates, security and hosting, so your part is content: keeping prices, hours and photos current, testing your forms and renewing your domain.
 
 === free-website-mockup-before-paying
 title: Why You Should See a Website Preview Before You Pay

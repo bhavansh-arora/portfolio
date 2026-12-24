@@ -2,9 +2,9 @@
 
 Source: https://web.codebunny.net/blog/seo-for-coaches/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-12-22 · Topic: Websites for Coaches · 9 min read
+Published: 2026-11-16 · Updated: 2026-12-24 · Topic: Websites for Coaches · 9 min read
 
-> A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
+> SEO for coaches in plain English: the searches clients use, one page per service, local SEO, articles, links and AI search, plus a checklist and a 90-day plan.
 
 ## Key takeaways
 - Clients search by niche and location, like "career coach Toronto", so build a page for each service
@@ -16,6 +16,8 @@ Published: 2026-11-16 · Updated: 2026-12-22 · Topic: Websites for Coaches · 9
 Most coaches (/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
 You don't need to become an SEO expert. You need to do a handful of things well.
+
+**In short:** SEO for coaches (coach SEO) means making your website show up when people search for the kind of coaching you offer, like "career coach for nurses" or "life coach Denver". It comes down to five steps: one page per service, a clear location, articles that answer client questions, solid technical basics and a few good links. Jump to the SEO checklist for coaches (#seo-checklist-for-coaches) or the 90-day plan (#a-simple-90-day-plan).
 
 ## How do I get coaching clients without social media?
 

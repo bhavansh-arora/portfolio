@@ -254,7 +254,7 @@ A career coach's checklist on "signs it's time to leave your job" naturally lead
 
 - **In the hero** as a secondary button under "Book a call"
 - **A dedicated section** halfway down the homepage
-- **At the end of every blog post**
+- **At the end of every blog post,** so visitors who find you on Google have a next step. Our guide to [SEO for coaches](/blog/seo-for-coaches/) shows how to get those visitors.
 - **In the footer**
 - **A dedicated landing page** you can link to from social
 
@@ -299,16 +299,18 @@ Start with one strong one. Add more later for different audiences or blog topics
 
 === seo-for-coaches
 title: SEO for Coaches: How to Get Coaching Clients from Google
-seo: SEO for Coaches: A Step-by-Step Guide to Getting Clients from Google
-desc: A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
+seo: SEO for Coaches: The Coach SEO Guide to Getting Clients from Google
+desc: SEO for coaches in plain English: the searches clients use, one page per service, local SEO, articles, links and AI search, plus a checklist and a 90-day plan.
 cat: coaches
 kw: seo for coaches, coaching seo, seo coaches, coach seo, seo for coaching business, life coach seo, seo for online coaches, get coaching clients from google
 takeaways: Clients search by niche and location, like "career coach Toronto", so build a page for each service | A Google Business Profile helps even if you coach online | Helpful articles answering client questions bring steady traffic | Clear, well-structured pages also help you appear in ChatGPT and Google AI answers | Search Console shows which searches you're close to winning, so you know what to improve next
-updated: 2026-12-22
+updated: 2026-12-24
 ---
 Most [coaches](/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
 You don't need to become an SEO expert. You need to do a handful of things well.
+
+**In short:** SEO for coaches (coach SEO) means making your website show up when people search for the kind of coaching you offer, like "career coach for nurses" or "life coach Denver". It comes down to five steps: one page per service, a clear location, articles that answer client questions, solid technical basics and a few good links. Jump to the [SEO checklist for coaches](#seo-checklist-for-coaches) or the [90-day plan](#a-simple-90-day-plan).
 
 ## How do I get coaching clients without social media?
 

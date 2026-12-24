@@ -70,7 +70,7 @@ The only acceptable answer: you do. The domain should be registered in your name
 
 ### 12. What are the ongoing costs?
 
-Hosting, maintenance, licences. Ask for all recurring fees in writing and what happens if you stop paying them.
+Hosting, maintenance (/blog/website-maintenance-guide/), licences. Ask for all recurring fees in writing and what happens if you stop paying them.
 
 ## About results
 

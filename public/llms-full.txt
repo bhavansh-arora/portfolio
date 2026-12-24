@@ -864,7 +864,7 @@ The only acceptable answer: you do. The domain should be registered in your name
 
 ### 12. What are the ongoing costs?
 
-Hosting, maintenance, licences. Ask for all recurring fees in writing and what happens if you stop paying them.
+Hosting, maintenance (/blog/website-maintenance-guide/), licences. Ask for all recurring fees in writing and what happens if you stop paying them.
 
 ## About results
 
@@ -1008,11 +1008,11 @@ Usually the designer, until you do. That's normal and fair. Ownership should tra
 
 ---
 
-# Website Brief Template (Free Download) and How to Write One
+# Website Brief Template (Free Download) and How to Write a Website Design Brief
 URL: https://web.codebunny.net/blog/website-brief-template/
-Author: Bhavansh Arora · Updated 2026-12-19
+Author: Bhavansh Arora · Updated 2026-12-24
 
-A free website brief template to download in Word, Google Docs or PDF, no email needed, plus a filled-in example and a step-by-step guide to writing a brief designers can quote from.
+Free website brief template in Word, Google Docs or PDF, no email needed. Includes a filled-in website brief example and 7 steps to write a design brief designers can quote from.
 
 Key takeaways:
 - Download the template free, no email needed, as a Word file that opens in Google Docs or as a printable PDF
@@ -1020,9 +1020,9 @@ Key takeaways:
 - Describe your customers and your one goal before pages and colours
 - Send the same brief to every designer so the quotes compare like for like
 
-A website brief is a short document that tells a designer what you need and why. It doesn't need to be long or technical. One clear page gets you better quotes, fewer misunderstandings and a faster launch than a dozen back-and-forth emails.
+A website brief (also called a website design brief) is a short document that tells a designer what you need and why. It doesn't need to be long or technical. One clear page gets you better quotes, fewer misunderstandings and a faster launch than a dozen back-and-forth emails.
 
-Below is the template we'd love every client to send us. Download it, answer in plain language, and you're done.
+Below is the template we'd love every client to send us. Download it, answer in plain language, and you're done. Want to see one filled in first? Jump to the website brief example (#website-brief-example-filled-in).
 
 To use it in Google Docs, upload the Word file to Google Drive and open it with Google Docs. It keeps its headings and you can share it with anyone.
 
@@ -1100,7 +1100,7 @@ Add a number if you can: "We get about five enquiries a month and want fifteen."
 - Who makes the final decisions
 - Who'll update the site after launch
 
-## A filled-in example
+## Website brief example (filled in)
 
 Here's the template filled in for a made-up business, so you can see the level of detail that helps. The same example is on the last page of the download.
 
@@ -1131,6 +1131,9 @@ A good designer will reply with questions, a proposed scope, a fixed price and a
 If you'd rather skip straight to seeing ideas, send us your brief through our free website preview (/free-website-preview/?ref=website-brief-template) form. We'll turn it into a designed homepage on a live link, free, within 3 to 5 business days. Paste your answers into the "Anything we should know?" box, or just fill in the short form and we'll ask the rest.
 
 ## Frequently asked questions
+
+### What should a website design brief include?
+Eight things: your business, your customers, the site's goal, your current site, the pages and features you need, the look you want, who supplies the words and photos, and your budget, deadline and decision-maker. The template above has a section for each.
 
 ### How long should a website brief be?
 One to two pages. Enough to be clear; short enough that people actually read it.
@@ -1249,11 +1252,11 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 
 ---
 
-# Website Maintenance: What It Is, What It Costs and What You Can Skip
+# Website Maintenance: What It Includes, What It Costs and a Free Checklist
 URL: https://web.codebunny.net/blog/website-maintenance-guide/
-Author: Bhavansh Arora · Updated 2026-12-22
+Author: Bhavansh Arora · Updated 2026-12-24
 
-What a website maintenance package should include, what small businesses typically pay each month, and a checklist you can run yourself in 30 minutes.
+What website maintenance includes, what small businesses pay each month for upkeep and updates, what a maintenance package should cover, and a 30-minute checklist you can run yourself.
 
 Key takeaways:
 - Maintenance covers security, backups, updates, performance and content
@@ -1262,6 +1265,8 @@ Key takeaways:
 - A 30-minute monthly check catches most problems early
 
 A website isn't finished at launch. Like a shop, it needs someone to sweep the floor, change the window display and make sure the lock works. The good news: for most small business sites, that's not much work, and you shouldn't be paying a fortune for it.
+
+**In short:** website maintenance means regular updates, backups, security checks and content changes. A simple static or builder site needs about 30 minutes of upkeep a month and little or no fee. A WordPress site or online store usually needs a paid plan of $50 to $300 a month. Jump to the monthly checklist (#the-30-minute-monthly-check-you-can-do-yourself) or to what a maintenance package should include (#what-a-website-maintenance-package-should-include).
 
 ## What is website maintenance?
 
@@ -1385,6 +1390,12 @@ Whenever something changes, and review everything at least twice a year. Adding 
 
 ### What is included in website maintenance?
 Security updates, backups, uptime and speed checks, fixing broken links and forms, and keeping content such as prices, hours and team details up to date.
+
+### What should I look for when choosing a website maintenance service?
+A written list of what's included (updates, backups, monitoring and time for content changes), how fast they respond when something breaks, where backups are stored, and whether you keep your site and logins if you leave. Be wary of a monthly fee that is really just hosting with a markup.
+
+### Do Squarespace or Wix websites need maintenance?
+Less than WordPress. The platform handles software updates, security and hosting, so your part is content: keeping prices, hours and photos current, testing your forms and renewing your domain.
 
 ---
 
@@ -2332,7 +2343,7 @@ A career coach's checklist on "signs it's time to leave your job" naturally lead
 
 - **In the hero** as a secondary button under "Book a call"
 - **A dedicated section** halfway down the homepage
-- **At the end of every blog post**
+- **At the end of every blog post,** so visitors who find you on Google have a next step. Our guide to SEO for coaches (/blog/seo-for-coaches/) shows how to get those visitors.
 - **In the footer**
 - **A dedicated landing page** you can link to from social
 
@@ -2377,9 +2388,9 @@ Start with one strong one. Add more later for different audiences or blog topics
 
 # SEO for Coaches: How to Get Coaching Clients from Google
 URL: https://web.codebunny.net/blog/seo-for-coaches/
-Author: Bhavansh Arora · Updated 2026-12-22
+Author: Bhavansh Arora · Updated 2026-12-24
 
-A practical SEO guide for coaches: the keywords clients actually search, the pages you need, local SEO, blogging and how to appear in AI search results.
+SEO for coaches in plain English: the searches clients use, one page per service, local SEO, articles, links and AI search, plus a checklist and a 90-day plan.
 
 Key takeaways:
 - Clients search by niche and location, like "career coach Toronto", so build a page for each service
@@ -2391,6 +2402,8 @@ Key takeaways:
 Most coaches (/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
 You don't need to become an SEO expert. You need to do a handful of things well.
+
+**In short:** SEO for coaches (coach SEO) means making your website show up when people search for the kind of coaching you offer, like "career coach for nurses" or "life coach Denver". It comes down to five steps: one page per service, a clear location, articles that answer client questions, solid technical basics and a few good links. Jump to the SEO checklist for coaches (#seo-checklist-for-coaches) or the 90-day plan (#a-simple-90-day-plan).
 
 ## How do I get coaching clients without social media?
 
@@ -6104,7 +6117,7 @@ We've built live solar sites for installers in Ireland, Southern California, Ont
 Two quotes with the same price can be very different deals. Ask every builder these seven questions, and ask for the answers in writing:
 
 1. **Who owns the domain, the code and the content?** If it isn't you, the low price is a rental. See website ownership explained (/blog/website-ownership-explained/).
-2. **What exactly is included in year one,** and what does year two cost: hosting, maintenance, backups, small edits?
+2. **What exactly is included in year one,** and what does year two cost: hosting, website maintenance (/blog/website-maintenance-guide/), backups, small edits?
 3. **Who updates grant and rebate figures** when they change, and how quickly?
 4. **How many service area pages are included,** and will each one have its own content and projects, or just a swapped town name?
 5. **Where do quote requests go?** Your inbox, your CRM, or both, and is each one tagged with its source?
@@ -15012,7 +15025,7 @@ Choose Squarespace if you mainly coach one to one or in small groups and want a 
 
 ## What about WordPress and Wix?
 
-WordPress gives you full control and the best blogging tools, which helps with SEO. The catch is maintenance: updates and security checks are yours to handle. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. Kajabi and Wix suit different jobs: Kajabi is built around selling courses, memberships and programmes, while Wix is a general website builder for a site with pages and booking. See WordPress vs custom (/blog/wordpress-vs-custom-website/) and custom vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
+WordPress gives you full control and the best blogging tools, which helps with SEO. The catch is maintenance (/blog/website-maintenance-guide/): updates and security checks are yours to handle. Wix is flexible and easy to start with, but it's easy to build something slow or cluttered. Kajabi and Wix suit different jobs: Kajabi is built around selling courses, memberships and programmes, while Wix is a general website builder for a site with pages and booking. See WordPress vs custom (/blog/wordpress-vs-custom-website/) and custom vs Wix vs Squarespace (/blog/custom-website-vs-wix-squarespace/).
 
 ## When a custom coaching website is worth it
 
