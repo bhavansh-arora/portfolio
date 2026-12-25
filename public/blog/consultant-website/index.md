@@ -18,7 +18,7 @@ We build websites for consultants and advisory firms (/industries/consultants/),
 
 ## Say what you fix, and for whom
 
-"Strategy, transformation and leadership" describes half the consultants on LinkedIn. Buyers can't tell you apart.
+"Strategy, transformation and leadership" describes half the consultants on LinkedIn. Buyers can't tell you apart. Being this specific is also what helps a consultant rank, the same way it does in SEO for coaches (/blog/seo-for-coaches/).
 
 A strong headline names the problem and the client: "I help mid-sized manufacturers (/industries/manufacturing/) cut lead times without new hires" or "Leadership programmes for engineering managers who've just been promoted." It feels narrower. It wins more work, because the right buyer recognises themselves immediately. Our guide to niche positioning (/blog/coaching-niche-positioning/) goes deeper.
 

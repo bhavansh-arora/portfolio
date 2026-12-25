@@ -20,7 +20,7 @@ Your about page is one part of a wider coaching website (/industries/coaches/), 
 
 ## The five-part structure
 
-### 1. Start with them
+### 1. Start with them A clear about page also helps Google and AI tools understand who you are, which is part of good SEO for coaches (/blog/seo-for-coaches/).
 
 Open with a line or two that shows you understand where your reader is.
 

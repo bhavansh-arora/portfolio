@@ -13,7 +13,7 @@ Your about page is one part of a wider [coaching website](/industries/coaches/),
 
 ## The five-part structure
 
-### 1. Start with them
+### 1. Start with them A clear about page also helps Google and AI tools understand who you are, which is part of good [SEO for coaches](/blog/seo-for-coaches/).
 
 Open with a line or two that shows you understand where your reader is.
 
@@ -299,18 +299,35 @@ Start with one strong one. Add more later for different audiences or blog topics
 
 === seo-for-coaches
 title: SEO for Coaches: How to Get Coaching Clients from Google
-seo: SEO for Coaches: The Coach SEO Guide to Getting Clients from Google
-desc: SEO for coaches in plain English: the searches clients use, one page per service, local SEO, articles, links and AI search, plus a checklist and a 90-day plan.
+seo: SEO for Coaches: The Coach SEO Guide, Checklist and 90-Day Plan
+desc: SEO for coaches made simple: how clients search, one page per service, local and AI search, a checklist, a 90-day plan and when an SEO coach is worth hiring.
 cat: coaches
-kw: seo for coaches, coaching seo, seo coaches, coach seo, seo for coaching business, life coach seo, seo for online coaches, get coaching clients from google
+kw: seo for coaches, coaching seo, seo coaches, coach seo, seo for coaching business, life coach seo, seo for online coaches, get coaching clients from google, seo coach, hire an seo coach, seo help for coaches
 takeaways: Clients search by niche and location, like "career coach Toronto", so build a page for each service | A Google Business Profile helps even if you coach online | Helpful articles answering client questions bring steady traffic | Clear, well-structured pages also help you appear in ChatGPT and Google AI answers | Search Console shows which searches you're close to winning, so you know what to improve next
-updated: 2026-12-24
+updated: 2026-12-25
 ---
 Most [coaches](/industries/coaches/) rely on referrals and social media. Both are valuable, and both stop when you do. Search is different: a page that ranks keeps bringing in prospects month after month while you're busy coaching.
 
 You don't need to become an SEO expert. You need to do a handful of things well.
 
 **In short:** SEO for coaches (coach SEO) means making your website show up when people search for the kind of coaching you offer, like "career coach for nurses" or "life coach Denver". It comes down to five steps: one page per service, a clear location, articles that answer client questions, solid technical basics and a few good links. Jump to the [SEO checklist for coaches](#seo-checklist-for-coaches) or the [90-day plan](#a-simple-90-day-plan).
+
+[[stats:$4.56B|global coaching revenue in 2022, up 60% on the previous study|ICF Global Coaching Study 2023|https://coachingfederation.org/blog/professional-coaching-continues-global-expansion; 100,000+|coach practitioners worldwide, up 54% from 2019 to 2022|ICF Global Coaching Study 2023|https://coachingfederation.org/blog/professional-coaching-continues-global-expansion; 53%|of mobile visits are likely to be abandoned if a page takes longer than 3 seconds to load|Google|https://blog.google/products/admanager/the-need-for-mobile-speed/]]
+
+With more coaches than ever competing for the same clients, the ones who show up on Google for their niche get the discovery calls that others never see.
+
+## Do you need an SEO coach, or can you do it yourself?
+
+Most solo coaches can do the basics themselves with the five steps below: a page per service, a clear location, helpful articles, sound technical setup and a few links. An SEO coach or consultant earns their fee when you don't have the time, when your site's platform is holding you back, or when you're stuck on page two and can't see why.
+
+If you hire help, look for someone who:
+
+- Shows you your own [Search Console](/blog/google-search-console-guide/) data and explains what changed each month
+- Writes or edits pages in your voice, using the words your clients use
+- Fixes the technical basics on your site, not only gives advice
+- Never promises a number one ranking, because nobody honest can
+
+Code Bunny builds [coaching websites](/industries/coaches/) with this SEO done from day one, and our [SEO service](/services/seo/) can audit and fix an existing coaching site.
 
 ## How do I get coaching clients without social media?
 
@@ -498,6 +515,12 @@ It's making your coaching website easy for Google to understand and worth showin
 
 ### How do I find the searches my coaching site already shows up for?
 Use Google Search Console. The Performance report lists every search your pages appeared for, with impressions, clicks and average position, so you can see which pages are close to page one.
+
+### What does an SEO coach do?
+An SEO coach teaches you, or does for you, the work that gets your website found on Google: choosing the searches to target, rewriting page titles and headings, fixing technical problems and checking Search Console to see what's working. For coaches, the best ones focus on niche and local searches your clients actually use.
+
+### Should I hire someone for SEO or do it myself?
+Start yourself if you have a few hours a month: the checklist above covers what matters most. Bring in help if your site is slow or hard to edit, or if you've done the basics for six months and still aren't reaching page one.
 
 ### What is coach SEO?
 Coach SEO, or coaching SEO, is another name for SEO for coaches: making your coaching website easy for Google to understand and worth showing, so people searching for a coach in your niche or area find you. It covers a page for each service, articles that answer client questions, a Google Business Profile, reviews and links from podcasts and directories.

@@ -48,7 +48,7 @@ Before choosing, check that your website's discovery call booking feeds straight
 
 ## Your website feeds the CRM
 
-The CRM only works if the right people book. A coaching website that explains your method, shows named testimonials and makes the discovery call easy brings in better-fit calls. Our [coaching website design](/industries/coaches/) page shows live coaching sites we've built, and [discovery call booking funnel](/blog/discovery-call-booking-funnel/) covers the booking flow itself.
+The CRM only works if the right people book. A coaching website that explains your method, shows named testimonials and makes the discovery call easy brings in better-fit calls. Our [coaching website design](/industries/coaches/) page shows live coaching sites we've built, and [discovery call booking funnel](/blog/discovery-call-booking-funnel/) covers the booking flow itself. More enquiries start with being found, so pair this with our guide to [SEO for coaches](/blog/seo-for-coaches/).
 
 ## When custom makes sense
 

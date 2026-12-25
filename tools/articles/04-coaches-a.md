@@ -496,7 +496,7 @@ For each package, lead with:
 
 ## How many packages?
 
-Two or three. Any more and people freeze. A classic structure:
+Two or three. Any more and people freeze. A classic structure: If a package is a main way you help people, give it its own page so it can rank, as our [SEO guide for coaches](/blog/seo-for-coaches/) explains.
 
 | Package | For | Typical format |
 | --- | --- | --- |
