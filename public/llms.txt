@@ -238,6 +238,9 @@
 - [CRM for Interior Designers: What Your Studio Actually Needs (and When to Build Your Own)](https://web.codebunny.net/blog/crm-for-interior-designers/): What a CRM for interior designers should do, from enquiries and proposals to sourcing and installs, how to choose one, and when a custom CRM pays off.
 - [CRM for Wedding Photographers: From Enquiry to Gallery Without the Admin](https://web.codebunny.net/blog/crm-for-wedding-photographers/): What a CRM for wedding photographers should do, from enquiry and booking to timelines and gallery delivery, how the main options compare and when to go custom.
 - [Custom CRM Development: When to Build Your Own CRM and What It Costs](https://web.codebunny.net/blog/custom-crm-development/): When a custom CRM beats HubSpot or a no-code tool, what building one involves, what drives the cost and how to start small. A guide for small businesses.
+- [CRM for Contractors: What Painting, Roofing and Trade Businesses Need](https://web.codebunny.net/blog/crm-for-contractors/): What a CRM for painting, roofing and other contractors should do, from estimates and follow-up to jobs, crews and reviews, and when a custom CRM is worth it.
+- [AI Receptionist for Med Spas: Answer Every Enquiry and Fill the Calendar](https://web.codebunny.net/blog/ai-receptionist-for-med-spas/): How an AI receptionist helps a med spa answer calls and messages after hours, explain treatments, book consultations and hand over safely to your team.
+- [AI Receptionist for Property Management: Answer Tenants and Owners Around the Clock](https://web.codebunny.net/blog/ai-receptionist-for-property-management/): How property managers use an AI receptionist to answer tenant and owner calls, log maintenance requests, book viewings and escalate emergencies, and how to set one up.
 
 ## Optional
 - [Full text of every guide](https://web.codebunny.net/llms-full.txt)

@@ -88,7 +88,7 @@ Keep a person in the loop for anything that commits you to a price or a promise.
 
 - **Real estate and property management:** properties, owners, tenants, viewings and maintenance requests in one place, with a portal for owners.
 - **Interior designers:** enquiries, proposals, client approvals and sourcing per project. See our CRM for interior designers (/blog/crm-for-interior-designers/) guide.
-- **Trades and contractors:** estimates, jobs, crews and photos from site. See CRM for contractors.
+- **Trades and contractors:** estimates, jobs, crews and photos from site. See CRM for contractors (/blog/crm-for-contractors/).
 - **Solar installers:** surveys, proposals, approvals and installs. See solar CRM software (/blog/solar-crm-software/).
 
 ## How we build custom CRMs
