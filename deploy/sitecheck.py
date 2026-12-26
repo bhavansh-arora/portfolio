@@ -169,7 +169,7 @@ CONTACT_HREF = re.compile(r"contact|quote|book|enquir|inquir|appointment|schedul
 BOOKING = re.compile(r"calendly\.com|acuityscheduling|squareup\.com/appointments|setmore|cal\.com/|tidycal|youcanbook\.me|meetings\.hubspot|"
                      r"simplybook|booksy|vagaro|fresha|mindbodyonline|opentable|resy\.com|honeybook|dubsado|jobber|housecallpro|getjobber", re.I)
 CHAT = re.compile(r"intercom|crisp\.chat|tawk\.to|driftt?\.com|tidio|livechatinc|hs-scripts\.com|zopim|zdassets|smartsupp|olark|chatra|"
-                  r"wa\.me/|api\.whatsapp\.com|elfsight.*whatsapp|getbutton\.io|podium|birdeye|chatbase|voiceflow|botpress", re.I)
+                  r"wa\.me/|wa\.link/|api\.whatsapp\.com|web\.whatsapp\.com|whatsapp[-_](button|widget|chat|float)|joinchat|elfsight.*whatsapp|getbutton\.io|podium|birdeye|chatbase|voiceflow|botpress", re.I)
 ANALYTICS = re.compile(r"googletagmanager\.com|google-analytics\.com|gtag\(|plausible\.io|usefathom|clarity\.ms|connect\.facebook\.net|fbq\(|"
                        r"hotjar|posthog|segment\.com|matomo|simpleanalytics|umami|cloudflareinsights|squarespace-analytics|wix-analytics|static\.wixstatic", re.I)
 REVIEWS = re.compile(r"testimonial|review|what (our )?(clients|customers) say|★|5 stars|five stars|trustpilot|google reviews|rated", re.I)
