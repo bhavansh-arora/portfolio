@@ -249,7 +249,7 @@ def footer():
       <div class="foot-col"><h3>Services</h3><ul>{svc}</ul></div>
       <div class="foot-col"><h3>Industries</h3><ul>{ind}<li><a href="/industries/">All industries</a></li><li><a href="/showit-squarespace-alternative/">Showit &amp; Squarespace alternative</a></li><li><a href="/templates/">Ready-made sites</a></li></ul></div>
       <div class="foot-col"><h3>Studio</h3><ul>
-        <li><a href="/work/">Our work</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/website-cost-calculator/">Cost calculator</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/blog/" data-nl-open>Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
+        <li><a href="/work/">Our work</a></li><li><a href="/pricing/">Pricing</a></li><li><a href="/website-cost-calculator/">Cost calculator</a></li><li><a href="/website-checker/">Website checker</a></li><li><a href="/blog/">Blog &amp; guides</a></li><li><a href="/blog/" data-nl-open>Newsletter</a></li><li><a href="/about/">About</a></li><li><a href="/contact/">Contact</a></li>
         <li><a href="mailto:{SITE['email']}">{SITE['email']}</a></li>
         <li><a href="{WA}" target="_blank" rel="noopener">WhatsApp</a></li>
         <li><a href="{SITE['linkedin']}" target="_blank" rel="noopener me">LinkedIn</a></li>
@@ -1580,7 +1580,7 @@ def build_meta_files():
              "- Notable work: Dan Reynolds Photography (danreynoldsphotography.com), Mark Arista Films, Eco Horizon, High Fifteen, CustomBotify, Thrill Lands",
              "- Client feedback: \"I think the site looks great. I got a lot of compliments on it.\" and later \"I'm getting much better results from the site.\" (Daniel Reynolds, Dan Reynolds Photography)"]
     lines = ["# Code Bunny", "", f"> {about}", ""] + facts + ["",
-             "## Key pages", f"- [Free website preview]({BASE}/free-website-preview/)", f"- [Pricing]({BASE}/pricing/)", f"- [Website cost calculator]({BASE}/website-cost-calculator/)", f"- [Showit & Squarespace alternative]({BASE}/showit-squarespace-alternative/)", f"- [Portfolio]({BASE}/work/)", f"- [Services]({BASE}/services/)", f"- [Blog]({BASE}/blog/)", f"- [Ready-made sites for sale]({BASE}/templates/)", f"- [About]({BASE}/about/)", f"- [Contact]({BASE}/contact/)", "", "## Services"]
+             "## Key pages", f"- [Free website preview]({BASE}/free-website-preview/)", f"- [Pricing]({BASE}/pricing/)", f"- [Website cost calculator]({BASE}/website-cost-calculator/)", f"- [Free website checker]({BASE}/website-checker/)", f"- [Showit & Squarespace alternative]({BASE}/showit-squarespace-alternative/)", f"- [Portfolio]({BASE}/work/)", f"- [Services]({BASE}/services/)", f"- [Blog]({BASE}/blog/)", f"- [Ready-made sites for sale]({BASE}/templates/)", f"- [About]({BASE}/about/)", f"- [Contact]({BASE}/contact/)", "", "## Services"]
     lines += [f"- [{s['name']}]({BASE}/services/{s['slug']}/): {s['card']}" for s in SERVICES]
     lines += ["", "## Industries"] + [f"- [{i['title']}]({BASE}/industries/{i['slug']}/): {i['card']}" for i in INDUSTRIES]
     lines += ["", "## Selected live work"] + [f"- [{p['name']}]({p['url']}) ({p['location']}): {p['blurb']}" for p in CLIENT_SITES]
@@ -1770,6 +1770,122 @@ def build_calculator():
          schema=[crumbs_schema(trail), app, faq_schema(faqs)])
 
 
+def build_checker():
+    """Free website checker: the visitor pastes a URL, deploy/sitecheck.py (POST /api/check, in the
+    cb-leads container) scores it, and the page shows the score, the top 3 fixes and every check.
+    ?url=example.com in the address runs a check straight away, so results can be shared."""
+    path = "/website-checker/"
+    trail = [("Home", "/"), ("Website checker", path)]
+    groups = [("Leads", "A form or contact link, a clear button near the top, tap-to-call or WhatsApp, and a way to book or chat at any hour."),
+              ("Speed", "How fast your server answers and how heavy your images are, the two things that slow small business sites most."),
+              ("Mobile &amp; trust", "Whether the page fits a phone, loads securely with a padlock, shows reviews, and looks up to date."),
+              ("Google basics", "Your page title, search description, main headline, image descriptions, business details for Google and visitor tracking.")]
+    cards = "".join(f'<div class="card rv{" rv-d" + str(i % 3) if i % 3 else ""}"><span class="kicker-num">0{i + 1}</span><h3 class="h3">{g}</h3><p>{d}</p></div>' for i, (g, d) in enumerate(groups))
+    faqs = [
+        ("Is the website checker really free?", "Yes. There's no sign-up and no email needed to see your score and fixes. If you'd like us to fix what it finds, you can ask at the end, and that part is optional."),
+        ("How is the score worked out?", "We read your page the way a visitor's browser first sees it and run 18 checks. The ones that cost the most leads, like having no clear button or no way to reach you, count the most. A warning counts half."),
+        ("Why does it say I have no form when I do?", "The checker reads the page you enter. If your form is on a separate contact page, it gives you a warning, not a fail, because every extra click loses some visitors. Sites built entirely with JavaScript can also hide things from the checker, and we say so when it happens."),
+        ("Can I check a competitor's website?", "Yes. It works on any public website, and many owners compare their site with the business they lose jobs to."),
+        ("Do you save the sites people check?", "We keep the site address, its score and the time, so we can improve the checker. We don't store your name, email or IP address unless you choose to ask us for help."),
+    ]
+    body = phero(trail, KW("Free website checker"), "Why is your website <em>losing leads?</em>",
+                 "Paste your website address. In about 20 seconds you'll get a score out of 100 and the 3 fixes that would win you the most enquiries. Free, and no email needed.") + f"""
+<section class="section chk-sec" aria-labelledby="chk-h" style="padding-top:0">
+  <div class="wrap chk" data-checker>
+    <h2 class="sr-only" id="chk-h">Check your website</h2>
+    <form class="chk-form rv" novalidate>
+      <label class="sr-only" for="chk-url">Your website address</label>
+      <input id="chk-url" name="url" type="text" inputmode="url" autocomplete="url" spellcheck="false" placeholder="yourbusiness.com" required>
+      <button class="btn" type="submit">Check my site {ARROW}</button>
+    </form>
+    <p class="chk-status" role="status" aria-live="polite"></p>
+    <div class="chk-out" hidden>
+      <div class="chk-head">
+        <div class="chk-ring" style="--s:0"><svg viewBox="0 0 120 120" aria-hidden="true"><circle cx="60" cy="60" r="52" class="t"/><circle cx="60" cy="60" r="52" class="p"/></svg><b data-o="score">0</b><small>out of 100</small></div>
+        <div><span class="eyebrow no-line" data-o="host"></span><h3 class="h2 chk-verdict" data-o="verdict"></h3><p class="chk-note" data-o="note"></p>
+          <div class="chk-share"><a class="btn btn-ghost" data-o="x" target="_blank" rel="noopener">Share on X</a><button class="btn btn-ghost" type="button" data-o="copy">Copy link</button></div></div>
+      </div>
+      <h3 class="h3 chk-sub">Your top 3 fixes</h3>
+      <ol class="chk-top" data-o="top"></ol>
+      <div class="chk-help">
+        <div><h3 class="h3">Want these fixed for you?</h3><p>Code Bunny fixes sites like this every week: faster pages, clear buttons, tap-to-call, online booking and AI chat that answers visitors at any hour. Leave your email and Bhavansh will reply personally with what he'd change first.</p></div>
+        <form class="chk-lead" action="/api/lead" method="post" novalidate>
+          <div class="field"><label for="chk-email">Your email</label><input id="chk-email" name="email" type="email" autocomplete="email" required placeholder="jane@yourbusiness.com"></div>
+          <input type="text" name="_honey" tabindex="-1" autocomplete="off" class="hp" aria-hidden="true">
+          <button class="btn" type="submit">Fix my site {ARROW}</button>
+          <p class="chk-lead-s" role="status"></p>
+          <small>No newsletter unless you ask. Or <a href="/free-website-preview/?ref=website-checker">see a free preview of your new homepage</a>.</small>
+        </form>
+      </div>
+      <h3 class="h3 chk-sub">Every check</h3>
+      <div class="chk-all" data-o="all"></div>
+    </div>
+  </div>
+</section>
+<section class="section light"><div class="wrap">
+  <div class="sec-head"><div class="rv"><span class="eyebrow">What we check</span><h2 class="h2">18 checks for the things that <em>cost you enquiries.</em></h2></div><p class="lead rv rv-d1">Most small business sites don't lose leads because of the design. They lose them because visitors can't see what to do next, the page is slow on a phone, or nobody answers at 9pm.</p></div>
+  <div class="cards-2">{cards}</div>
+</div></section>
+{faq_block(faqs)}
+{cta_block()}
+<script>{CHECKER_JS}</script>"""
+    app = {"@type": "WebApplication", "name": "Free website checker", "url": BASE + path, "applicationCategory": "BusinessApplication",
+           "operatingSystem": "Any", "offers": {"@type": "Offer", "price": 0, "priceCurrency": "USD"}, "provider": {"@id": ORG_ID}}
+    page(path, body, title="Free Website Checker: Find Out Why Your Site Loses Leads",
+         desc="Free website checker for small businesses. Get a score out of 100 and the 3 fixes that would win you the most enquiries, in about 20 seconds. No email needed.",
+         schema=[crumbs_schema(trail), app, faq_schema(faqs)])
+
+
+CHECKER_JS = r"""(function(){
+var box=document.querySelector("[data-checker]");if(!box)return;
+var f=box.querySelector(".chk-form"),inp=f.querySelector("input"),btn=f.querySelector("button"),st=box.querySelector(".chk-status"),out=box.querySelector(".chk-out");
+var o=function(k){return box.querySelector('[data-o="'+k+'"]')},last=null;
+function esc(s){return String(s==null?"":s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var steps=["Opening your site…","Looking for ways to contact you…","Timing how fast it loads…","Weighing your images…","Checking it on a phone…","Reading what Google sees…","Adding up your score…"];
+function run(url){
+  url=(url||"").trim();if(!url){st.textContent="Please enter your website address.";inp.focus();return}
+  btn.disabled=true;out.hidden=true;var i=0;st.className="chk-status busy";st.textContent=steps[0];
+  var tick=setInterval(function(){i=Math.min(i+1,steps.length-1);st.textContent=steps[i]},2200);
+  fetch("/api/check",{method:"POST",headers:{"Content-Type":"application/json"},body:JSON.stringify({url:url})})
+  .then(function(r){return r.json()}).then(function(d){
+    clearInterval(tick);btn.disabled=false;
+    if(!d||!d.ok){st.className="chk-status err";st.textContent=(d&&d.error)||"Something went wrong. Please try again.";return}
+    st.className="chk-status";st.textContent="";show(d);
+    var q="?url="+encodeURIComponent(d.host||url);try{history.replaceState(null,"",location.pathname+q)}catch(e){}
+    if(window.gtag)gtag("event","website_check",{score:d.score});
+  }).catch(function(){clearInterval(tick);btn.disabled=false;st.className="chk-status err";st.textContent="We couldn't reach the checker. Please try again in a moment."});
+}
+function show(d){
+  last=d;out.hidden=false;var ring=box.querySelector(".chk-ring"),n=0,sc=o("score");
+  ring.className="chk-ring "+(d.score>=85?"good":d.score>=60?"mid":"low");
+  var t=setInterval(function(){n=Math.min(d.score,n+2);sc.textContent=n;ring.style.setProperty("--s",n);if(n>=d.score)clearInterval(t)},16);
+  o("host").textContent=d.host;o("verdict").textContent=d.verdict;o("note").textContent=d.note||"";
+  var by={};d.checks.forEach(function(c){by[c.id]=c});
+  o("top").innerHTML=d.top.length?d.top.map(function(id){var c=by[id];return '<li class="'+c.status+'"><b>'+esc(c.label)+'</b><p>'+esc(c.detail)+'</p><p class="why">'+esc(c.why)+'</p><p class="fix"><span>Fix:</span> '+esc(c.fix)+'</p></li>'}).join(""):'<li class="pass"><b>Nothing big to fix.</b><p>This site passes every check that costs the most leads.</p></li>';
+  var groups=[];d.checks.forEach(function(c){if(groups.indexOf(c.group)<0)groups.push(c.group)});
+  var mark={pass:"✓",warn:"!",fail:"✕"};
+  o("all").innerHTML=groups.map(function(g){return '<div class="chk-g"><h4>'+esc(g)+'</h4><ul>'+d.checks.filter(function(c){return c.group===g}).map(function(c){return '<li class="'+c.status+'"><i aria-label="'+c.status+'">'+mark[c.status]+'</i><div><b>'+esc(c.label)+'</b><span>'+esc(c.detail)+'</span></div></li>'}).join("")+'</ul></div>'}).join("");
+  var link=location.origin+location.pathname+"?url="+encodeURIComponent(d.host);
+  o("x").href="https://x.com/intent/post?text="+encodeURIComponent("My website scored "+d.score+"/100 on this free website checker. Check yours:")+"&url="+encodeURIComponent(link);
+  out.scrollIntoView({behavior:"smooth",block:"start"});
+}
+o("copy").addEventListener("click",function(){var b=this,link=location.origin+location.pathname+"?url="+encodeURIComponent(last?last.host:"");(navigator.clipboard?navigator.clipboard.writeText(link):Promise.reject()).then(function(){b.textContent="Link copied"},function(){prompt("Copy this link:",link)})});
+f.addEventListener("submit",function(e){e.preventDefault();run(inp.value)});
+var lf=box.querySelector(".chk-lead");lf.addEventListener("submit",function(e){
+  e.preventDefault();var ls=lf.querySelector(".chk-lead-s"),em=lf.querySelector('[name="email"]'),b=lf.querySelector("button");
+  if(!em.value.trim()||!em.checkValidity()){ls.className="chk-lead-s err";ls.textContent="Please enter a valid email address.";em.focus();return}
+  if(lf.querySelector('[name="_honey"]').value)return;
+  var d=last||{},top=(d.top||[]).map(function(id){var c=(d.checks||[]).filter(function(x){return x.id===id})[0];return c?c.label+": "+c.detail:""}).join("\n");
+  var data={email:em.value.trim(),request:"Website checker: fix my site",current_website:d.final_url||inp.value,message:"Score "+d.score+"/100 ("+d.verdict+").\nTop fixes:\n"+top,source:location.pathname,page:location.href};
+  b.disabled=true;ls.className="chk-lead-s";ls.textContent="Sending…";
+  fetch("/api/lead",{method:"POST",headers:{"Content-Type":"application/json",Accept:"application/json"},body:JSON.stringify(data)})
+  .then(function(r){return r.ok?r.json():Promise.reject()}).then(function(j){if(!j||!j.ok)throw 0;ls.className="chk-lead-s ok";ls.textContent="Thanks! Bhavansh will email you, usually within one business day.";lf.reset();if(window.gtag)gtag("event","generate_lead",{form:"website-checker"})})
+  .catch(function(){ls.className="chk-lead-s err";ls.textContent="Sorry, that didn't go through. Please email bhavansh@codebunny.net."}).finally(function(){b.disabled=false});
+});
+var q=new URLSearchParams(location.search).get("url");if(q){inp.value=q;run(q)}
+})();"""
+
+
 def build_alternative():
     path = "/showit-squarespace-alternative/"
     trail = [("Home", "/"), ("Showit & Squarespace alternative", path)]
@@ -1814,7 +1930,7 @@ def build_alternative():
 
 if __name__ == "__main__":
     build_home(); build_work(); build_services(); build_industries(); build_templates()
-    build_about(); build_contact(); build_preview(); build_privacy(); build_pricing(); build_calculator(); build_alternative(); build_404()
+    build_about(); build_contact(); build_preview(); build_privacy(); build_pricing(); build_calculator(); build_checker(); build_alternative(); build_404()
     build_blog(); build_redirect_stubs(); build_meta_files()
     for _path in UNPUBLISHED:  # remove any copy built before its publish date
         _d = os.path.join(OUT, _path.strip("/"))

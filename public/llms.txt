@@ -16,6 +16,7 @@
 - [Free website preview](https://web.codebunny.net/free-website-preview/)
 - [Pricing](https://web.codebunny.net/pricing/)
 - [Website cost calculator](https://web.codebunny.net/website-cost-calculator/)
+- [Free website checker](https://web.codebunny.net/website-checker/)
 - [Showit & Squarespace alternative](https://web.codebunny.net/showit-squarespace-alternative/)
 - [Portfolio](https://web.codebunny.net/work/)
 - [Services](https://web.codebunny.net/services/)
@@ -241,6 +242,9 @@
 - [CRM for Contractors: What Painting, Roofing and Trade Businesses Need](https://web.codebunny.net/blog/crm-for-contractors/): What a CRM for painting, roofing and other contractors should do, from estimates and follow-up to jobs, crews and reviews, and when a custom CRM is worth it.
 - [AI Receptionist for Med Spas: Answer Every Enquiry and Fill the Calendar](https://web.codebunny.net/blog/ai-receptionist-for-med-spas/): How an AI receptionist helps a med spa answer calls and messages after hours, explain treatments, book consultations and hand over safely to your team.
 - [AI Receptionist for Property Management: Answer Tenants and Owners Around the Clock](https://web.codebunny.net/blog/ai-receptionist-for-property-management/): How property managers use an AI receptionist to answer tenant and owner calls, log maintenance requests, book viewings and escalate emergencies, and how to set one up.
+- [Hiring an n8n or Zapier Consultant: What They Do and How to Choose One](https://web.codebunny.net/blog/n8n-zapier-consultant/): What an n8n or Zapier consultant does, when hiring one pays off, n8n vs Zapier vs Make, what good automation work looks like and the questions to ask before you hire.
+- [Client Onboarding Automation: A Simple Workflow for Small Businesses](https://web.codebunny.net/blog/client-onboarding-automation/): How to automate client onboarding for a small business: contract, payment, welcome email, intake form, folders and kickoff call, triggered by one signature.
+- [Lead Follow-Up Automation: A Simple System That Replies First and Never Forgets](https://web.codebunny.net/blog/lead-follow-up-automation/): How to build a lead follow-up system that replies in minutes, follows up for weeks and hands hot leads to a person, with AI, n8n, Zapier or your CRM.
 
 ## Optional
 - [Full text of every guide](https://web.codebunny.net/llms-full.txt)

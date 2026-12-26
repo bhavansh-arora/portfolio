@@ -37,6 +37,13 @@ from email.message import EmailMessage
 from email.utils import formataddr
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 
+try:  # free website checker (/api/check); the lead receiver works without it
+    sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+    import sitecheck
+except Exception as _e:  # noqa: BLE001
+    sitecheck = None
+    print(f"website checker not loaded: {_e}", flush=True)
+
 DATA = os.environ.get("LEADS_DATA", "/data")
 OUTBOX = os.path.join(DATA, "outbox")
 PORT = int(os.environ.get("LEADS_PORT", "8787"))
@@ -46,6 +53,9 @@ MAX_BODY = 32 * 1024
 RATE = {}  # ip -> [timestamps]
 LOCK = threading.Lock()
 WAKE = threading.Event()
+CHECK_RATE = {}  # ip -> [timestamps] for /api/check
+CHECK_CACHE = {}  # url -> (time, result)
+CHECK_SLOTS = threading.BoundedSemaphore(3)  # at most 3 site checks at once
 
 # fields in the order they appear in the email; anything else is appended after
 ORDER = [("request", "Request"), ("name", "Name"), ("email", "Email"), ("phone", "Phone / WhatsApp"),
@@ -206,6 +216,8 @@ class Handler(BaseHTTPRequestHandler):
         origin = self.headers.get("Origin", "")
         if origin and origin not in ALLOWED_ORIGINS:
             return self.reply(403, {"ok": False, "error": "origin"})
+        if self.path.split("?")[0].rstrip("/") == "/api/check":
+            return self.site_check()
         n = int(self.headers.get("Content-Length") or 0)
         if n <= 0 or n > MAX_BODY:
             return self.reply(413, {"ok": False, "error": "size"})
@@ -245,6 +257,52 @@ class Handler(BaseHTTPRequestHandler):
         log(f"received lead {lead['id']} from {fields.get('email', '?')} ({fields.get('request', '')})")
         WAKE.set()
         self.reply(200, {"ok": True, "id": lead["id"]})
+
+
+    def site_check(self):
+        """Free website checker: {"url": "..."} -> score and fixes. Nothing about the visitor is stored;
+        checks.jsonl keeps the time, the site checked and its score."""
+        if sitecheck is None:
+            return self.reply(503, {"ok": False, "error": "The checker is offline for a moment. Please try again soon."})
+        n = int(self.headers.get("Content-Length") or 0)
+        if n <= 0 or n > 2048:
+            return self.reply(413, {"ok": False, "error": "size"})
+        try:
+            raw = str(json.loads(self.rfile.read(n)).get("url", ""))[:300]
+        except Exception:
+            return self.reply(400, {"ok": False, "error": "Please enter a website address."})
+        ip = (self.headers.get("X-Forwarded-For") or self.client_address[0]).split(",")[0].strip()
+        key = raw.strip().lower().rstrip("/").replace("https://", "").replace("http://", "").removeprefix("www.")
+        now = time.time()
+        with LOCK:
+            hit = CHECK_CACHE.get(key)
+            if hit and now - hit[0] < 600:
+                return self.reply(200, hit[1])
+            hits = [t for t in CHECK_RATE.get(ip, []) if now - t < 600]
+            if len(hits) >= 20:
+                return self.reply(429, {"ok": False, "error": "You've run a lot of checks in a few minutes. Please wait a little and try again."})
+            CHECK_RATE[ip] = hits + [now]
+        if not CHECK_SLOTS.acquire(timeout=25):
+            return self.reply(503, {"ok": False, "error": "The checker is busy right now. Please try again in a minute."})
+        try:
+            result = sitecheck.run(raw)
+        finally:
+            CHECK_SLOTS.release()
+        result.pop("debug", None)
+        with LOCK:
+            if result.get("ok"):
+                CHECK_CACHE[key] = (now, result)
+                if len(CHECK_CACHE) > 500:
+                    for k in sorted(CHECK_CACHE, key=lambda k: CHECK_CACHE[k][0])[:250]:
+                        CHECK_CACHE.pop(k, None)
+            try:
+                with open(os.path.join(DATA, "checks.jsonl"), "a") as f:
+                    f.write(json.dumps({"at": datetime.datetime.now(datetime.timezone.utc).isoformat(timespec="seconds"),
+                                        "site": result.get("host") or key[:120], "score": result.get("score"),
+                                        "error": result.get("error", "")[:80]}) + "\n")
+            except OSError:
+                pass
+        self.reply(200, result)
 
 
 def main():
