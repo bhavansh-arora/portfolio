@@ -55,6 +55,9 @@
 - [Cleaning Business Website Design for Cleaning Companies](https://web.codebunny.net/industries/cleaning/): Home, office and specialist cleaning companies.
 - [Event Planner Website Design for Event & Wedding Planners](https://web.codebunny.net/industries/event-planners/): Wedding planners, event planners and corporate event teams.
 - [Wedding Venue Website Design: Websites That Book Tours](https://web.codebunny.net/industries/wedding-venues/): Wedding and event venues that want more tour bookings.
+- [Website Design for Architects & Architecture Firms](https://web.codebunny.net/industries/architects/): Architects and small practices who want better-fit project enquiries.
+- [Website Design for Insurance Agents & Brokers](https://web.codebunny.net/industries/insurance-agents/): Independent agents and brokers who want more quote requests from search.
+- [Website Design for Massage Therapists & Wellness Studios](https://web.codebunny.net/industries/massage-therapists/): Massage therapists, bodywork studios and wellness practices.
 
 ## Selected live work
 - [Dan Reynolds Photography](https://www.danreynoldsphotography.com/) (Chicago & Peoria, Illinois, USA): A cinematic, editorial site for a top-10 Illinois wedding photography and film duo, built to turn browsing couples into booked dates.
