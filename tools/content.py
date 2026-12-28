@@ -46,7 +46,7 @@ TESTIMONIALS = [
 
 HOME_FAQ = [
     ("Is the free website preview really free?",
-     "Yes. Tell us about your business and we'll design a live homepage preview on a private link like <em>yourbrand.codebunny.net</em>. There's no payment, no card and no contract. If you love it, we quote the full build. If not, you walk away and owe nothing."),
+     "Yes. Tell us about your business and we'll design a live homepage preview on a private link like <em>yourbrand.codebunny.net</em>. There's no payment, no card and no contract. If you love it, we quote the full build. If not, you walk away and owe nothing. Not sure what to tell us? Our <a href=\"/blog/website-brief-template/\">free website brief template</a> covers it."),
     ("How much does a website cost?",
      "Websites start from $699, including one year of hosting and maintenance, on-page SEO, customisation to your brand and a site editor. Every project is quoted on scope: a focused small business site costs far less than a multi-page site with booking, payments or a custom dashboard. You get a fixed, written price before any work starts, and the free preview lets you see the quality before you spend anything."),
     ("How long does it take to build a website?",

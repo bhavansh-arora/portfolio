@@ -1,8 +1,8 @@
-# Website Brief Template (Free Download) and How to Write a Website Design Brief
+# Website Brief Template (Free Download) and How to Write One
 
 Source: https://web.codebunny.net/blog/website-brief-template/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-12-24 · Topic: Website Strategy & Costs · 5 min read
+Published: 2026-11-16 · Updated: 2026-12-28 · Topic: Website Strategy & Costs · 6 min read
 
 > Free website brief template in Word, Google Docs or PDF, no email needed. Includes a filled-in website brief example and 7 steps to write a design brief designers can quote from.
 
@@ -95,6 +95,12 @@ Add a number if you can: "We get about five enquiries a month and want fifteen."
 ## Website brief example (filled in)
 
 Here's the template filled in for a made-up business, so you can see the level of detail that helps. The same example is on the last page of the download.
+
+Here's the example written out, so you can copy its shape:
+
+> **Business:** Rowan & Co, a two-person mortgage broker in Leeds, trading 6 years. // **Customers:** first-time buyers aged 25 to 40 who feel overwhelmed and are comparing three or four brokers. // **Goal:** go from 8 to 20 enquiries a month. // **Current site:** five years old, slow on mobile, no reviews shown. // **Pages:** home, about, first-time buyers, remortgage, self-employed, reviews, contact. // **Features:** mortgage calculator, callback form, Google reviews feed. // **Look:** trustworthy and warm, not corporate. // **Content:** we need help with copy; have 180 Google reviews. // **Budget:** £3,000 to £5,000. // **Launch:** before spring.
+
+That's under 120 words and tells a designer almost everything they need to quote and start.
 
 That's under 120 words and tells a designer almost everything they need to quote and start.
 

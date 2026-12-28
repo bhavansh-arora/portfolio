@@ -2,9 +2,9 @@
 
 Source: https://web.codebunny.net/blog/stripe-payments-website/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Apps, AI & E-commerce · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-28 · Topic: Apps, AI & E-commerce · 3 min read
 
-> How to take payments on your website: picking Stripe, PayPal or another provider, fees, checkout options, deposits, subscriptions and mistakes to avoid.
+> How to accept payments on your website with Stripe or PayPal: which to choose, fees, taking payments online and in person, deposits, subscriptions and mistakes to avoid.
 
 ## Key takeaways
 - Stripe, PayPal and Square cover most small business needs
@@ -120,6 +120,11 @@ Payments built into different kinds of sites: enrol-and-pay for school programme
 - Unclear refund policy
 
 ## Frequently asked questions
+### Can Stripe accept PayPal payments?
+Yes, for some businesses. PayPal is available as a payment method on Stripe for businesses based in the EU (except Hungary), the UK, Switzerland, Norway and Liechtenstein, and their customers can pay from anywhere (Stripe support (https://support.stripe.com/questions/paypal-payment-method-availability)). Elsewhere, you'd run PayPal alongside Stripe as a separate option at checkout.
+
+### Can Stripe take payments both online and in person?
+Yes. Stripe Terminal adds card readers for in-person payments that sit in the same Stripe account as your online payments, so all your sales and payouts are in one place (Stripe Terminal (https://docs.stripe.com/terminal/overview)).
 
 ### How quickly do I get paid?
 Typically within two to seven days of the transaction, depending on provider and country.

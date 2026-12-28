@@ -1,12 +1,15 @@
 === how-much-does-a-website-cost-small-business
-title: How Much Does a Website Cost for a Small Business in 2026?
-desc: Real price ranges for small business websites in 2026, what drives the cost up or down, and how to avoid paying for things you don't need.
+title: How Much Does a Small Business Website Cost in 2026?
+desc: How much a small business website costs in 2026: real price ranges for DIY builders, freelancers, small studios and agencies, what drives the price and the running costs.
+seo: How Much Does a Small Business Website Cost? 2026 Prices
 cat: strategy
-kw: website cost, small business website cost, how much does a website cost, web design pricing, website cost breakdown
-updated: 2026-12-19
+kw: website cost, small business website cost, how much does a website cost, web design pricing, website cost breakdown, small business website price, cost of a small business website, average cost of a website for small business
+updated: 2026-12-28
 takeaways: What you pay depends on scope, features and who builds it, not on page count alone | Page count matters less than features like booking, payments and custom design | Plan for the running costs too: domain, hosting, email and maintenance | A fixed quote and a preview before you pay removes most of the risk
 ---
 "How much does a website cost?" is the first question almost every business owner asks us, and the honest answer is a range. A website is closer to a renovation than a product on a shelf: the price depends on what you're building, who builds it and how much of the thinking is done for you.
+
+**In short:** a small business website costs $500 to $2,500 from a freelancer using a template, and $2,500 to $10,000 for custom design by a small studio. A DIY builder like Wix or Squarespace costs about $17 to $39 a month plus your time, and agency builds start around $10,000.
 
 This guide gives you real numbers, explains what actually moves the price, and shows you how to budget without getting burned.
 
@@ -127,6 +130,9 @@ Sometimes. A $300 website that brings in no enquiries costs more than a $5,000 w
 If one new client is worth $2,000 to you, a site that converts even one extra visitor a month pays for itself quickly. That's the lens to use.
 
 ## Frequently asked questions
+
+### What is the average cost of a website for a small business?
+Most established small businesses pay $2,500 to $10,000 for a custom site from a small studio, or $500 to $2,500 for a freelancer working from a template. A DIY builder costs about $17 to $39 a month. Running costs such as the domain, hosting and maintenance come on top.
 
 ### Can I build a website for free?
 Yes. Builders like Wix and Google Sites have free plans, but they show ads, use a subdomain and limit features. They're fine for testing an idea, not for a business that wants to look established.

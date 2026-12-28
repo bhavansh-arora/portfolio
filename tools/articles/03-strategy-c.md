@@ -1,10 +1,10 @@
 === website-brief-template
-title: Website Brief Template (Free Download) and How to Write a Website Design Brief
-seo: Website Brief Template: Free Website Design Brief (Word, Docs, PDF)
+title: Website Brief Template (Free Download) and How to Write One
+seo: Website Brief Template: Free Download and Filled-In Example
 desc: Free website brief template in Word, Google Docs or PDF, no email needed. Includes a filled-in website brief example and 7 steps to write a design brief designers can quote from.
 cat: strategy
 kw: website brief template, website design brief, website design brief template, web design brief template, how to write a website brief, website project brief, website brief example
-updated: 2026-12-24
+updated: 2026-12-28
 takeaways: Download the template free, no email needed, as a Word file that opens in Google Docs or as a printable PDF | A one-page brief gets you more accurate quotes and a faster project | Describe your customers and your one goal before pages and colours | Send the same brief to every designer so the quotes compare like for like
 ---
 A website brief (also called a website design brief) is a short document that tells a designer what you need and why. It doesn't need to be long or technical. One clear page gets you better quotes, fewer misunderstandings and a faster launch than a dozen back-and-forth emails.
@@ -94,6 +94,12 @@ Add a number if you can: "We get about five enquiries a month and want fifteen."
 Here's the template filled in for a made-up business, so you can see the level of detail that helps. The same example is on the last page of the download.
 
 [[img:website-brief-example|A filled-in website brief for an example mortgage broker, covering business, customers, goal, current site, pages, features, look and feel, content, budget and launch|Example only: Rowan & Co is a made-up business.]]
+
+Here's the example written out, so you can copy its shape:
+
+> **Business:** Rowan & Co, a two-person mortgage broker in Leeds, trading 6 years. // **Customers:** first-time buyers aged 25 to 40 who feel overwhelmed and are comparing three or four brokers. // **Goal:** go from 8 to 20 enquiries a month. // **Current site:** five years old, slow on mobile, no reviews shown. // **Pages:** home, about, first-time buyers, remortgage, self-employed, reviews, contact. // **Features:** mortgage calculator, callback form, Google reviews feed. // **Look:** trustworthy and warm, not corporate. // **Content:** we need help with copy; have 180 Google reviews. // **Budget:** £3,000 to £5,000. // **Launch:** before spring.
+
+That's under 120 words and tells a designer almost everything they need to quote and start.
 
 That's under 120 words and tells a designer almost everything they need to quote and start.
 

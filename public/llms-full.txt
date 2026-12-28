@@ -14,7 +14,7 @@ Code Bunny (https://web.codebunny.net) is a founder-led web design and developme
 
 ## Frequently asked questions
 ### Is the free website preview really free?
-Yes. Tell us about your business and we'll design a live homepage preview on a private link like yourbrand.codebunny.net. There's no payment, no card and no contract. If you love it, we quote the full build. If not, you walk away and owe nothing.
+Yes. Tell us about your business and we'll design a live homepage preview on a private link like yourbrand.codebunny.net. There's no payment, no card and no contract. If you love it, we quote the full build. If not, you walk away and owe nothing. Not sure what to tell us? Our free website brief template covers it.
 
 ### How much does a website cost?
 Every project is quoted on scope: a focused small business site costs far less than a multi-page site with booking, payments or a custom dashboard. You get a fixed, written price before any work starts, and the free preview lets you see the quality before you spend anything.
@@ -58,11 +58,11 @@ Includes: Custom web apps and dashboards; AI chatbots and assistants (OpenAI API
 
 ---
 
-# How Much Does a Website Cost for a Small Business in 2026?
+# How Much Does a Small Business Website Cost in 2026?
 URL: https://web.codebunny.net/blog/how-much-does-a-website-cost-small-business/
-Author: Bhavansh Arora · Updated 2026-12-19
+Author: Bhavansh Arora · Updated 2026-12-28
 
-Real price ranges for small business websites in 2026, what drives the cost up or down, and how to avoid paying for things you don't need.
+How much a small business website costs in 2026: real price ranges for DIY builders, freelancers, small studios and agencies, what drives the price and the running costs.
 
 Key takeaways:
 - What you pay depends on scope, features and who builds it, not on page count alone
@@ -71,6 +71,8 @@ Key takeaways:
 - A fixed quote and a preview before you pay removes most of the risk
 
 "How much does a website cost?" is the first question almost every business owner asks us, and the honest answer is a range. A website is closer to a renovation than a product on a shelf: the price depends on what you're building, who builds it and how much of the thinking is done for you.
+
+**In short:** a small business website costs $500 to $2,500 from a freelancer using a template, and $2,500 to $10,000 for custom design by a small studio. A DIY builder like Wix or Squarespace costs about $17 to $39 a month plus your time, and agency builds start around $10,000.
 
 This guide gives you real numbers, explains what actually moves the price, and shows you how to budget without getting burned.
 
@@ -189,6 +191,9 @@ Sometimes. A $300 website that brings in no enquiries costs more than a $5,000 w
 If one new client is worth $2,000 to you, a site that converts even one extra visitor a month pays for itself quickly. That's the lens to use.
 
 ## Frequently asked questions
+
+### What is the average cost of a website for a small business?
+Most established small businesses pay $2,500 to $10,000 for a custom site from a small studio, or $500 to $2,500 for a freelancer working from a template. A DIY builder costs about $17 to $39 a month. Running costs such as the domain, hosting and maintenance come on top.
 
 ### Can I build a website for free?
 Yes. Builders like Wix and Google Sites have free plans, but they show ads, use a subdomain and limit features. They're fine for testing an idea, not for a business that wants to look established.
@@ -1014,9 +1019,9 @@ Usually the designer, until you do. That's normal and fair. Ownership should tra
 
 ---
 
-# Website Brief Template (Free Download) and How to Write a Website Design Brief
+# Website Brief Template (Free Download) and How to Write One
 URL: https://web.codebunny.net/blog/website-brief-template/
-Author: Bhavansh Arora · Updated 2026-12-24
+Author: Bhavansh Arora · Updated 2026-12-28
 
 Free website brief template in Word, Google Docs or PDF, no email needed. Includes a filled-in website brief example and 7 steps to write a design brief designers can quote from.
 
@@ -1109,6 +1114,12 @@ Add a number if you can: "We get about five enquiries a month and want fifteen."
 ## Website brief example (filled in)
 
 Here's the template filled in for a made-up business, so you can see the level of detail that helps. The same example is on the last page of the download.
+
+Here's the example written out, so you can copy its shape:
+
+> **Business:** Rowan & Co, a two-person mortgage broker in Leeds, trading 6 years. // **Customers:** first-time buyers aged 25 to 40 who feel overwhelmed and are comparing three or four brokers. // **Goal:** go from 8 to 20 enquiries a month. // **Current site:** five years old, slow on mobile, no reviews shown. // **Pages:** home, about, first-time buyers, remortgage, self-employed, reviews, contact. // **Features:** mortgage calculator, callback form, Google reviews feed. // **Look:** trustworthy and warm, not corporate. // **Content:** we need help with copy; have 180 Google reviews. // **Budget:** £3,000 to £5,000. // **Launch:** before spring.
+
+That's under 120 words and tells a designer almost everything they need to quote and start.
 
 That's under 120 words and tells a designer almost everything they need to quote and start.
 
@@ -11833,9 +11844,9 @@ Choose providers with clear data policies, avoid collecting sensitive informatio
 
 # 15 Automation Ideas That Save Small Businesses Hours Every Week
 URL: https://web.codebunny.net/blog/business-automation-ideas/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-28
 
-Fifteen practical automations for small businesses, from lead follow-up and booking to invoicing and reviews, with tools and tips for getting started.
+15 easy automation ideas for small businesses, from lead follow-up and booking to invoicing and reviews, with the tools to use and where to start this week.
 
 Key takeaways:
 - Start by automating repetitive tasks you do every week
@@ -11846,6 +11857,8 @@ Key takeaways:
 Every small business has tasks that are done the same way, over and over: copying enquiry details into a spreadsheet, sending the same reply, chasing invoices, asking for reviews. Each takes minutes. Together they take days.
 
 Automation hands those tasks to software. Here are fifteen that pay back quickly.
+
+**In short:** the easiest automations to start with are instant replies to new enquiries, booking reminders, invoice and payment reminders, and automatic review requests. Each takes an afternoon to set up with tools like Zapier, Make or n8n, and together they save most small businesses several hours a week. For deeper guides, see lead follow-up automation (/blog/lead-follow-up-automation/) and client onboarding automation (/blog/client-onboarding-automation/).
 
 ## Which business tasks should I automate first?
 
@@ -12409,9 +12422,9 @@ Helpful content brings organic traffic and builds trust. Buying guides are espec
 
 # Accepting Payments on Your Website: Stripe, PayPal and Beyond
 URL: https://web.codebunny.net/blog/stripe-payments-website/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2026-12-28
 
-How to take payments on your website: picking Stripe, PayPal or another provider, fees, checkout options, deposits, subscriptions and mistakes to avoid.
+How to accept payments on your website with Stripe or PayPal: which to choose, fees, taking payments online and in person, deposits, subscriptions and mistakes to avoid.
 
 Key takeaways:
 - Stripe, PayPal and Square cover most small business needs
@@ -12527,6 +12540,11 @@ Payments built into different kinds of sites: enrol-and-pay for school programme
 - Unclear refund policy
 
 ## Frequently asked questions
+### Can Stripe accept PayPal payments?
+Yes, for some businesses. PayPal is available as a payment method on Stripe for businesses based in the EU (except Hungary), the UK, Switzerland, Norway and Liechtenstein, and their customers can pay from anywhere (Stripe support (https://support.stripe.com/questions/paypal-payment-method-availability)). Elsewhere, you'd run PayPal alongside Stripe as a separate option at checkout.
+
+### Can Stripe take payments both online and in person?
+Yes. Stripe Terminal adds card readers for in-person payments that sit in the same Stripe account as your online payments, so all your sales and payouts are in one place (Stripe Terminal (https://docs.stripe.com/terminal/overview)).
 
 ### How quickly do I get paid?
 Typically within two to seven days of the transaction, depending on provider and country.
