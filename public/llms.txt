@@ -58,6 +58,7 @@
 - [Website Design for Architects & Architecture Firms](https://web.codebunny.net/industries/architects/): Architects and small practices who want better-fit project enquiries.
 - [Website Design for Insurance Agents & Brokers](https://web.codebunny.net/industries/insurance-agents/): Independent agents and brokers who want more quote requests from search.
 - [Website Design for Massage Therapists & Wellness Studios](https://web.codebunny.net/industries/massage-therapists/): Massage therapists, bodywork studios and wellness practices.
+- [Website Design for Authors & Speakers](https://web.codebunny.net/industries/authors/): Authors, speakers and personal brands who want more readers and bookings.
 
 ## Selected live work
 - [Dan Reynolds Photography](https://www.danreynoldsphotography.com/) (Chicago & Peoria, Illinois, USA): A cinematic, editorial site for a top-10 Illinois wedding photography and film duo, built to turn browsing couples into booked dates.
@@ -213,6 +214,7 @@
 - [How Long Does SEO Take to Work? Honest Timelines](https://web.codebunny.net/blog/how-long-does-seo-take/): Realistic timelines for SEO results, what affects how fast you'll see them, what to expect month by month and how to speed things up.
 - [SEO vs Google Ads: Which Is Better for a Small Business?](https://web.codebunny.net/blog/seo-vs-google-ads/): An honest comparison of SEO and Google Ads for small businesses: cost, speed, trust, longevity and how to combine them for the best return.
 - [What Is llms.txt, and Does Your Business Website Need One?](https://web.codebunny.net/blog/what-is-llms-txt/): llms.txt is a short file that tells AI assistants what your website is about. Here's what it does, what it doesn't, and how to add one in ten minutes.
+- [Website Analytics for Small Businesses: What to Track (and What to Ignore)](https://web.codebunny.net/blog/website-analytics-for-small-business/): A plain-English guide to website analytics for small businesses: the few numbers worth tracking, how to measure enquiries and which metrics to ignore.
 - [Why Is My Website Not Showing Up on Google? (And How to Fix It)](https://web.codebunny.net/blog/website-not-showing-on-google/): Why your website isn't showing up on Google, including new sites and Squarespace, Wix and Pixieset sites, and the step-by-step checks that fix it.
 - [Why Is My Website Not Getting Traffic? 10 Reasons and Fixes](https://web.codebunny.net/blog/why-is-my-website-not-getting-traffic/): Why your website isn't getting traffic, from indexing problems and no target keywords to slow pages and no links, and the practical fixes for each one.
 
