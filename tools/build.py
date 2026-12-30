@@ -182,9 +182,9 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <meta name="twitter:title" content="{esc(og_title or full_title)}">
 <meta name="twitter:description" content="{esc(desc)}">
 <meta name="twitter:image" content="{BASE}/assets/img/og/{og_image}">
-<link rel="icon" href="/favicon.ico?v=2" sizes="48x48">
-<link rel="icon" href="/favicon-96.png?v=2" type="image/png" sizes="96x96">
-<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2">
+<link rel="icon" href="/favicon.ico?v=3" sizes="48x48">
+<link rel="icon" href="/favicon-96.png?v=3" type="image/png" sizes="96x96">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png?v=3">
 <link rel="manifest" href="/site.webmanifest">
 <link rel="preload" href="/assets/img/brand/bunny.webp" as="image">
 <link rel="preload" href="/assets/img/brand/wordmark.webp" as="image">
@@ -200,7 +200,7 @@ def head(*, path, title, desc, schema, og_image="og-default.jpg", noindex=False,
 <body>
 <div class="loader" aria-hidden="true"><span class="ld-orange"></span><span class="ld-black"></span>
   <div class="ld-stage">
-    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny logo" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="281" height="52"></span></div>
+    <div class="ld-lock"><span class="ld-bwrap"><svg class="ld-ring" viewBox="0 0 120 120"><defs><linearGradient id="ldg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ffc27a"/><stop offset=".5" stop-color="#f29228"/><stop offset="1" stop-color="#ff6a1a"/></linearGradient></defs><circle cx="60" cy="60" r="56" class="t"/><circle cx="60" cy="60" r="56" class="p"/></svg><img class="ld-bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny logo" width="78" height="78"></span><span class="ld-wclip"><img class="ld-word" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="281" height="58"></span></div>
     <div class="ld-tag"><span>Web design</span><i></i><span>Development</span><i></i><span>SEO</span></div>
   </div>
   <div class="ld-pct"><span></span></div>
@@ -217,7 +217,7 @@ def nav(active):
   <div class="wrap nav-inner">
     <a href="/" class="brand" aria-label="Code Bunny home">
       <img class="bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny logo" width="34" height="34">
-      <img class="wordmark" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="118" height="22">
+      <img class="wordmark" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="118" height="25">
     </a>
     <nav class="nav-links" aria-label="Main">{links}</nav>
     <div class="nav-cta">
