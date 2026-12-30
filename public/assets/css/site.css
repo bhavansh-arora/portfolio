@@ -2043,5 +2043,6 @@ body.nl-open .sticky-cta,body.nl-open .wa{visibility:hidden}
 
 /* header bunny: bigger (Dec 30), whole logo, never cropped */
 .brand img.bunny{width:42px;height:42px;object-fit:contain;flex:none}
-@media (max-width:430px){.brand img.bunny{width:38px;height:38px}.brand{gap:8px}}
-@media (max-width:350px){.brand img.bunny{width:34px;height:34px}}
+@media (max-width:430px){.brand img.bunny{width:38px;height:38px}.brand{gap:7px}}
+@media (max-width:400px){.brand img.bunny{width:36px;height:36px}.brand{gap:6px}.brand img.wordmark{width:82px}}
+@media (max-width:350px){.brand img.bunny{width:32px;height:32px}.brand img.wordmark{width:76px}}
