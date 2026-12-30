@@ -2040,3 +2040,8 @@ body.nl-open .sticky-cta,body.nl-open .wa{visibility:hidden}
 .stat-box small{font-size:.78rem;color:var(--text-dim)}
 .stat-box small a{color:inherit;text-decoration:underline}
 @media (max-width:640px){.stat-box div+div{border-left:0;border-top:1px solid var(--line);padding-left:0}}
+
+/* header bunny: bigger (Dec 30), whole logo, never cropped */
+.brand img.bunny{width:42px;height:42px;object-fit:contain;flex:none}
+@media (max-width:430px){.brand img.bunny{width:38px;height:38px}.brand{gap:8px}}
+@media (max-width:350px){.brand img.bunny{width:34px;height:34px}}
