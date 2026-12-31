@@ -155,6 +155,9 @@
   /* ---------------------------------------------------------------- WebGL hero */
   (function heroGL() {
     var c = $(".gl"); if (!c || reduce) return;
+    // Nothing touches the GPU until the welcome animation is over: creating the context and
+    // compiling the shader can stall the GPU for a moment, which froze the spinning welcome ring.
+    function setup() {
     var gl = c.getContext("webgl", { antialias: false, alpha: false, powerPreference: "low-power" }); if (!gl) return;
     var vs = "attribute vec2 p;void main(){gl_Position=vec4(p,0.,1.);}";
     var fs = "precision mediump float;uniform vec2 r;uniform float t;uniform vec2 m;uniform vec3 cI,cO,cH;" +
@@ -206,9 +209,10 @@
     }
     new IntersectionObserver(function (es) { vis = es[0].isIntersecting; kick(); }).observe(c);
     d.addEventListener("visibilitychange", kick);
-    function start() { started = true; c.classList.add("on"); kick(); }
-    var wait = html.classList.contains("ld") ? Math.max(0, 3500 - performance.now()) : 300;
-    setTimeout(function () { if (w.requestIdleCallback) requestIdleCallback(start, { timeout: 1200 }); else start(); }, wait);
+    started = true; c.classList.add("on"); kick();
+    }
+    var wait = html.classList.contains("ld") ? Math.max(0, 3600 - performance.now()) : 300;
+    setTimeout(function () { if (w.requestIdleCallback) requestIdleCallback(setup, { timeout: 1200 }); else setup(); }, wait);
   })();
 
   /* ---------------------------------------------------------------- bento globe
@@ -574,7 +578,7 @@
   });
 
   /* ---------------------------------------------------------------- bunny easter egg */
-  $$(".cta-bunny, .brand .bunny").forEach(function (b) {
+  $$(".cta-bunny, .brand .bunny-live").forEach(function (b) {
     b.addEventListener("click", function (e) {
       if (b.closest("a")) e.preventDefault();
       var r = b.getBoundingClientRect(), ox = r.left + r.width / 2, oy = r.top + r.height / 2;

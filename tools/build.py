@@ -216,7 +216,7 @@ def nav(active):
     return f"""<header class="nav" role="banner">
   <div class="wrap nav-inner">
     <a href="/" class="brand" aria-label="Code Bunny home">
-      <img class="bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny logo" width="42" height="42">
+      <span class="bunny-live"><span class="bn-head"><img class="bunny" src="/assets/img/brand/bunny.webp" alt="Code Bunny logo" width="42" height="42"><i class="bn-lids" aria-hidden="true"></i><i class="bn-eyes" aria-hidden="true"></i></span></span>
       <img class="wordmark" src="/assets/img/brand/wordmark.webp" alt="Code Bunny" width="118" height="25">
     </a>
     <nav class="nav-links" aria-label="Main">{links}</nav>

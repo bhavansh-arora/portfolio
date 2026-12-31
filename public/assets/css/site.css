@@ -2046,3 +2046,55 @@ body.nl-open .sticky-cta,body.nl-open .wa{visibility:hidden}
 @media (max-width:430px){.brand img.bunny{width:38px;height:38px}.brand{gap:7px}}
 @media (max-width:400px){.brand img.bunny{width:36px;height:36px}.brand{gap:6px}.brand img.wordmark{width:82px}}
 @media (max-width:350px){.brand img.bunny{width:32px;height:32px}.brand img.wordmark{width:76px}}
+
+/* ---------- welcome ring v6: one smooth turn. ldSpin had a keyframe at 70%, and the easing applies
+   to each keyframe step, so the ring slowed to a near stop there and then started again. Now turn,
+   growth and fade are separate animations, each one continuous step, so the ring never pauses. ---------- */
+@supports (rotate:1deg) and (scale:1){
+  html.ld .loader .ld-ring{transform:none;opacity:0;rotate:-120deg;scale:1.25;will-change:transform,opacity;animation:ldRingTurn 1.65s cubic-bezier(.3,.2,.3,1) .05s forwards,ldRingGrow 1.65s cubic-bezier(.45,0,.85,.45) .05s forwards,ldRingFade 1.65s linear .05s forwards}
+}
+@keyframes ldRingTurn{from{rotate:-120deg}to{rotate:380deg}}
+@keyframes ldRingGrow{from{scale:1.25}to{scale:1.9}}
+@keyframes ldRingFade{0%{opacity:0}12%{opacity:1}72%{opacity:1}100%{opacity:0}}
+
+/* ---------- header bunny that looks around: the eyes are their own layer over an eyeless patch of
+   the same picture, so they can glance left, right, down and up and blink while the head turns.
+   Transform-only animations (smooth, no repaints); paused while the header is hidden; off for reduced motion. ---------- */
+.brand .bunny-live{position:relative;display:block;flex:none;line-height:0}
+.brand .bn-head{position:relative;display:block;transform-origin:50% 64%}
+.brand .bn-head img.bunny{display:block}
+.brand .bn-lids,.brand .bn-eyes{position:absolute;pointer-events:none;background-repeat:no-repeat;background-size:100% 100%}
+.brand .bn-lids{left:27.5%;top:55.625%;width:45%;height:22.5%;background-image:url(data:image/webp;base64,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)}
+.brand .bn-eyes{inset:0;transform-origin:50% 66.9%;background-image:url(data:image/webp;base64,UklGRhgEAABXRUJQVlA4TAsEAAAvn8AnENfnIIDbuDlJ6ctr/BGt2tN2gwCpjSRBkiN7WnOvO0zHH9Q4iCRJUqpqhh9M4d8SLIO2bQR53a7cnj+gV+S2bZPdnviO/e/5ZzH5LidTg0mpwdTBX5QYTA2n6VBRYhAR7EAaTA12IGfEV3BGyN8zKZkISmedko5MJ7CSpy9XHRgd+v2N1tt+0npDRykNJiVORlFqMCkdHTGUjo5RlBp8EiMnXqZ7oeQNPzExTc/F/F6JsugZKRnWn6cOMca7YvhJSs7y5CVnjXdNW0oNKR3mezW2ctLgk2krZ3iDIWcs90pPHv9f2SNg/kiQ6/8XAQ4EBAy4kwYE5EQBBXfygAUBAQMWBCwoCHjgQN+oMwIEBBw4UDDggQUFBQMKwv19KiP4XqjkO/bfD8j///9sI3vVZVnSb7nUnW3bNs+zd/bO2Nm2bdu2bau55S5/wbePx/fXW0T/J4Dt9n+3/7v9/9/yO448/vr92Ym1xrL7/ucfHy9tR8mmK1mqwH/CwNvLjGLX0Z8cQALd2/Xo2Hk5MSSvb1WFn/TKSiPYfCCHk54aEeJPvV+CjEOV4Qn1Y0bV5Ytity+Ht66BV9Y4cnCOMszr5mJEbH0SElM0e+H8iZkB/IFLoW0/7ZXXNn361NFhSo+8zYjYWxIUNGjBvJmddW50ymZoq5pl/YbPnTx2XDnH3+MOGlZfjwoPHzBnVueUXl2+9MXFsPbEhPUfPGPSuI4yB1JVswQJawd4eYf3Gd85bUSwm9ZqCLSzIKq6Z8eEjqFeGFDGb0XCjhpX77C83gNbk/SM2qIW2g2HhMrUvKaGcIzAZN7nkXCw1I0JzsxICPfWyCjLopWwntrEFaaG6AAhwXAZ9QgJx3KZLt/I6KggV6UE2CVAe24TkRwTpJMAIMAkyldIOJ3SJVX7BQZ5qCgS54RBe2PjH+bvpQSA5AkA9QkJZ1LUQrnezVUlAxjPLgbaOxtXL42SxHDcgUNIviDhcIZaKJIzlAyQJGaXuATWSxslpZEROC5wsAHgIxIOZKtFUnmXDJCEgLAuYmE/dJDIAMBxTMBxkIHXSNhWxcjlUhEgcYxDWjZDuwAICU7gOI/H42moe0hY2S5l5CIhSWACDmn5ANqhIIIgcRzj8QSYh+tJJKy+5uwjFv+hDY58g1S6H9qGOnO1gTYYehAC4JW4GAnsoTTF3z8KoYGmfc2rWOirr/KFcpo2OEqAl0MLi8Y1w8TuLs4Mw2j1tpfgsRuLLbRyqUgkc6WofYjYtKfAyd3Tzy8w2PQLa4Srj9N8X61W7eFl/ZJF5cZToYt8/Hz1Jr8WGwPLXuXbMgFaidk3Fp0rTv524tpqP7BGuuRktr2VPfWCRerac3evb2eN+Myt61vYbv//ty4A)}
+@media (prefers-reduced-motion:no-preference){
+  .brand .bn-head{animation:bnHead 12s cubic-bezier(.45,0,.25,1) 1.2s infinite}
+  .brand .bn-eyes{animation:bnLook 12s cubic-bezier(.45,0,.25,1) 1.2s infinite,bnBlink 12s linear 1.2s infinite}
+  html.ld .brand .bn-head,html.ld .brand .bn-eyes{animation-delay:3.6s}
+  .nav.is-hidden .bn-head,.nav.is-hidden .bn-eyes{animation-play-state:paused}
+}
+@keyframes bnHead{
+  0%,10%{transform:perspective(130px) rotateY(0) rotateX(0) translate3d(0,0,0)}
+  15%,25%{transform:perspective(130px) rotateY(-16deg) rotateX(0) translate3d(-3%,0,0)}
+  31%{transform:perspective(130px) rotateY(0) rotateX(0) translate3d(0,0,0)}
+  36%,46%{transform:perspective(130px) rotateY(16deg) rotateX(0) translate3d(3%,0,0)}
+  52%{transform:perspective(130px) rotateY(0) rotateX(0) translate3d(0,0,0)}
+  58%,68%{transform:perspective(130px) rotateY(0) rotateX(-15deg) translate3d(0,3%,0)}
+  74%{transform:perspective(130px) rotateY(0) rotateX(0) translate3d(0,0,0)}
+  79%,84%{transform:perspective(130px) rotateY(-5deg) rotateX(7deg) translate3d(-1%,-2%,0)}
+  90%,100%{transform:perspective(130px) rotateY(0) rotateX(0) translate3d(0,0,0)}
+}
+@keyframes bnLook{
+  0%,10%{translate:0 0}
+  14%,25%{translate:-3.6% .4%}
+  30%{translate:0 0}
+  35%,46%{translate:3.6% .4%}
+  51%{translate:0 0}
+  57%,68%{translate:0 3.6%}
+  73%{translate:0 0}
+  78%,84%{translate:-1.6% -2.6%}
+  89%,100%{translate:0 0}
+}
+@keyframes bnBlink{
+  0%,6%,7.4%,49%,50.4%,92%,93.2%,94.4%,95.6%,100%{scale:1 1}
+  6.7%,49.7%,92.6%,95%{scale:1 .08}
+}
