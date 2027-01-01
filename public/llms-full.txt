@@ -1271,7 +1271,7 @@ At least a year with auto-renew on. Longer terms won't boost SEO but reduce the 
 
 # Website Maintenance: What It Includes, What It Costs and a Free Checklist
 URL: https://web.codebunny.net/blog/website-maintenance-guide/
-Author: Bhavansh Arora · Updated 2026-12-24
+Author: Bhavansh Arora · Updated 2027-01-01
 
 What website maintenance includes, what small businesses pay each month for upkeep and updates, what a maintenance package should cover, and a 30-minute checklist you can run yourself.
 
@@ -1324,6 +1324,10 @@ It depends heavily on how the site was built.
 | Custom web app | High | Quoted individually |
 
 This is one reason we build many client sites as fast static sites: there's no database to hack and no plugins to update, so upkeep is close to zero.
+
+## Website maintenance for small businesses
+
+For most small businesses, website maintenance comes down to four things: keep the software updated, keep a recent backup, check once a month that the site and its forms work, and keep your hours, prices and services current. How much of that you need to pay for depends on how your site was built, as the table above shows. A static or builder site needs little more than the 30-minute monthly check below. A WordPress site or an online store is worth a maintenance package, because updates and backups there are where things break.
 
 ## What a website maintenance package should include
 
@@ -1872,7 +1876,7 @@ Write every section in your own words. For help with the copy, see coaching webs
 
 ## Getting your coaching website found
 
-A great site still needs visitors. Give each service its own page, use the words clients search for in your titles and headings, and answer common client questions in articles. Our step-by-step guide to SEO for coaches (/blog/seo-for-coaches/) covers it, including a 90-day plan.
+A great site still needs visitors. Give each service its own page, use the words clients search for in your titles and headings, and answer common client questions in articles. Our step-by-step coaching SEO guide (/blog/seo-for-coaches/) covers it, including a 90-day plan and when to hire an SEO coach.
 
 ## Website builder or custom coaching website?
 
@@ -3587,9 +3591,9 @@ Review them at least once a year, or whenever you're booking more than about 70%
 
 ---
 
-# Venue Pages: The Most Underrated SEO Strategy for Wedding Photographers
+# Venue Pages for Wedding Photographers: How to Rank for Venue Searches
 URL: https://web.codebunny.net/blog/venue-pages-for-photographers/
-Author: Bhavansh Arora · Updated 2026-11-16
+Author: Bhavansh Arora · Updated 2027-01-01
 
 How wedding photographers and videographers can use venue pages and real-wedding posts to rank on Google and reach couples who have already booked a venue.
 
@@ -3601,7 +3605,7 @@ Key takeaways:
 
 A couple books their venue. That night, they type "Kualoa Ranch wedding photos" into Google to see what their day might look like. Whoever appears is talking to a couple with a date, a location and a budget, who haven't yet chosen a photographer.
 
-That's why venue pages are the best-kept secret in wedding SEO.
+That's why venue pages are the best-kept secret for wedding photographers. This guide is for photographers and videographers. If you own or market a venue, our guide to SEO for wedding venues (/blog/seo-for-wedding-venues/) is written for you.
 
 ## Why they work
 
@@ -11969,6 +11973,8 @@ Begin with lead response. It usually has the biggest impact on revenue.
 
 If your process is unusual, or you're juggling several tools that don't talk to each other, a small piece of custom software can tie everything together: a dashboard, an internal tool or an integration built around how you work. That's part of our software development service (/services/software-development/).
 
+If several of these ideas point to one system, read our guide to custom CRM development (/blog/custom-crm-development/).
+
 ## Keep the human touch
 
 Automate the routine, not the relationship. A personal call after an automated confirmation, a handwritten note with an automated invoice. Customers notice.
@@ -13221,6 +13227,8 @@ The first build isn't a new booking platform. It's one automation: each booking 
 
 Whoever builds it, make sure you get the source code, the accounts and your data. If the developer disappears, you should be able to hand everything to someone else. See website ownership explained (/blog/website-ownership-explained/); the same rules apply to software.
 
+If the tool you've outgrown is your CRM, our guide to custom CRM development (/blog/custom-crm-development/) covers when to build one and what drives the cost.
+
 ## What we build
 
 We build automations, AI chatbots, dashboards, portals, web apps and mobile apps for small businesses, with a fixed, written quote for each scope. CustomBotify, our own no-code AI chatbot builder, runs on software we wrote and maintain:
@@ -13974,6 +13982,8 @@ A custom system, or a custom layer on top of existing tools, pays off when:
 - **You're paying for several tools** that each do part of the job and don't talk to each other.
 
 Start small. Build the one part that costs you the most time, prove it, then extend it.
+
+If you're weighing a build, our custom CRM development (/blog/custom-crm-development/) guide explains what a first version includes and how to start small.
 
 ## Frequently asked questions
 
@@ -15213,7 +15223,7 @@ WordPress gives you full control and the best blogging tools, which helps with S
 
 Builders get you online. A custom site earns its cost when:
 
-- **You want clients from Google,** not only from social media. Ranking takes pages written for what your clients search. See SEO for coaches (/blog/seo-for-coaches/).
+- **You want clients from Google,** not only from social media. Ranking takes pages written for what your clients search. Our coach SEO guide (/blog/seo-for-coaches/) shows how.
 - **Your site looks like every other coach's.** A popular template makes you blend in.
 - **Your offer needs explaining.** A named method, packages and a clear booking flow sell better when the site is built around them.
 
@@ -15289,7 +15299,7 @@ Squarespace works for a simple site with booking, Kajabi suits coaches selling p
 
 ## Get found by business owners on Google
 
-Owners search for things like "business coach for contractors" or "leadership coach in [city]". A page for each niche or service, and articles that answer their questions, help you show up. See SEO for coaches (/blog/seo-for-coaches/), and if you coach senior leaders, executive coach websites (/blog/executive-coach-website/).
+Owners search for things like "business coach for contractors" or "leadership coach in [city]". A page for each niche or service, and articles that answer their questions, help you show up. Our guide to SEO for business coaches (/blog/seo-for-coaches/) covers this, and if you coach senior leaders, executive coach websites (/blog/executive-coach-website/).
 
 ## Frequently asked questions
 
@@ -15682,6 +15692,8 @@ A custom CRM, or a custom layer on top of the tools you already use, pays off wh
 
 Start small. Build the one part that costs you the most time, such as enquiry-to-proposal or sourcing, prove it, then extend it. That's how we approach custom software and AI work (/services/software-development/): a fixed, written quote for a focused first version, and you own the code.
 
+For the wider picture, our guide to custom CRM development (/blog/custom-crm-development/) covers what a first version includes and what drives the cost.
+
 ## Frequently asked questions
 
 ### What is the best CRM for interior designers?
@@ -15797,7 +15809,7 @@ As fast as you can. Couples often contact several photographers at once, so an i
 
 # Custom CRM Development: When to Build Your Own CRM and What It Costs
 URL: https://web.codebunny.net/blog/custom-crm-development/
-Author: Bhavansh Arora · Updated 2026-12-24
+Author: Bhavansh Arora · Updated 2027-01-01
 
 When a custom CRM beats HubSpot or a no-code tool, what building one involves, what drives the cost and how to start small. A guide for small businesses.
 
@@ -15885,6 +15897,15 @@ Keep a person in the loop for anything that commits you to a price or a promise.
 - **Interior designers:** enquiries, proposals, client approvals and sourcing per project. See our CRM for interior designers (/blog/crm-for-interior-designers/) guide.
 - **Trades and contractors:** estimates, jobs, crews and photos from site. See CRM for contractors (/blog/crm-for-contractors/).
 - **Solar installers:** surveys, proposals, approvals and installs. See solar CRM software (/blog/solar-crm-software/).
+
+## Working with custom CRM developers
+
+Whoever builds your custom CRM software, ask for the same things:
+
+- **A fixed, written quote for each stage,** so you know the cost before work starts.
+- **A focused first version in weeks,** built around the part of your process that costs you the most time.
+- **Connections to the tools you already use,** such as Google Workspace, Stripe, accounting software, WhatsApp and email.
+- **Full ownership** of the source code, the database and every account, so there's no lock-in.
 
 ## How we build custom CRMs
 
@@ -16302,6 +16323,8 @@ Some all-in-one tools handle most steps on their own. If you use several tools, 
 
 Off-the-shelf tools and a few automations cover most small businesses. A custom onboarding portal makes sense when clients need to upload documents securely, approve things in stages, or see their project status in one place, or when your process has steps no tool supports. We build client portals, CRMs and automations (/services/software-development/) for small businesses, with a fixed, written quote before any work starts.
 
+When onboarding needs a client portal or your own records, our custom CRM development (/blog/custom-crm-development/) guide covers what a build involves.
+
 ## Frequently asked questions
 
 ### What is client onboarding automation?
@@ -16380,6 +16403,8 @@ The CRM only works if the right people book. A coaching website that explains yo
 - **You want an AI assistant** that answers questions about your programmes at any hour and books discovery calls.
 
 Often a few automations are enough: booking to CRM, payment to onboarding, package end to renewal reminder. Our client onboarding automation (/blog/client-onboarding-automation/) guide walks through one, and our custom software and AI (/services/software-development/) page shows what we build.
+
+Our guide to custom CRM development (/blog/custom-crm-development/) explains when building beats buying and what drives the cost.
 
 ## Frequently asked questions
 
@@ -16604,6 +16629,8 @@ Real estate is the classic case: portal leads go cold within minutes, and many b
 ## How we can help
 
 We build CRMs, automations and AI tools (/services/software-development/) for small businesses with Zapier, Make, n8n or custom code, and connect them to the website forms we build. A follow-up system usually starts with your enquiry form and one sequence, with a fixed, written quote before any work starts. Our 15 automation ideas (/blog/business-automation-ideas/) list has more ideas to build on.
+
+If your follow-up has outgrown off-the-shelf tools, see our guide to custom CRM development (/blog/custom-crm-development/).
 
 ## Frequently asked questions
 

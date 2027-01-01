@@ -244,7 +244,7 @@ WordPress gives you full control and the best blogging tools, which helps with S
 
 Builders get you online. A custom site earns its cost when:
 
-- **You want clients from Google,** not only from social media. Ranking takes pages written for what your clients search. See [SEO for coaches](/blog/seo-for-coaches/).
+- **You want clients from Google,** not only from social media. Ranking takes pages written for what your clients search. Our [coach SEO guide](/blog/seo-for-coaches/) shows how.
 - **Your site looks like every other coach's.** A popular template makes you blend in.
 - **Your offer needs explaining.** A named method, packages and a clear booking flow sell better when the site is built around them.
 
@@ -322,7 +322,7 @@ Squarespace works for a simple site with booking, Kajabi suits coaches selling p
 
 ## Get found by business owners on Google
 
-Owners search for things like "business coach for contractors" or "leadership coach in [city]". A page for each niche or service, and articles that answer their questions, help you show up. See [SEO for coaches](/blog/seo-for-coaches/), and if you coach senior leaders, [executive coach websites](/blog/executive-coach-website/).
+Owners search for things like "business coach for contractors" or "leadership coach in [city]". A page for each niche or service, and articles that answer their questions, help you show up. Our guide to [SEO for business coaches](/blog/seo-for-coaches/) covers this, and if you coach senior leaders, [executive coach websites](/blog/executive-coach-website/).
 
 ## Frequently asked questions
 

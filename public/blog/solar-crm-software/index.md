@@ -78,6 +78,8 @@ A custom system, or a custom layer on top of existing tools, pays off when:
 
 Start small. Build the one part that costs you the most time, prove it, then extend it.
 
+If you're weighing a build, our custom CRM development (/blog/custom-crm-development/) guide explains what a first version includes and how to start small.
+
 ## Frequently asked questions
 
 ### Do small solar companies need a CRM?

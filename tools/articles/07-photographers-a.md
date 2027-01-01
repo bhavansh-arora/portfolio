@@ -403,16 +403,17 @@ A "starting at" line in your highlights or link page is helpful and saves repeti
 Review them at least once a year, or whenever you're booking more than about 70% of enquiries.
 
 === venue-pages-for-photographers
-title: Venue Pages: The Most Underrated SEO Strategy for Wedding Photographers
-seo: Venue Pages: SEO Strategy for Wedding Photographers
+title: Venue Pages for Wedding Photographers: How to Rank for Venue Searches
+seo: Venue Pages for Wedding Photographers: A Photographer's Guide
 desc: How wedding photographers and videographers can use venue pages and real-wedding posts to rank on Google and reach couples who have already booked a venue.
 cat: photographers
-kw: wedding venue pages seo, venue guides for photographers, wedding photographer venue seo, real wedding blog posts
+kw: venue pages for wedding photographers, venue guides for photographers, real wedding blog posts, venue wedding photos, photographer venue guide
 takeaways: Couples search "[venue] wedding photos" the moment they book | Venue pages face far less competition than city keywords | Combine practical venue advice with your best images from that location | Share each page with the venue and vendors to earn links and referrals
+updated: 2027-01-01
 ---
 A couple books their venue. That night, they type "Kualoa Ranch wedding photos" into Google to see what their day might look like. Whoever appears is talking to a couple with a date, a location and a budget, who haven't yet chosen a photographer.
 
-That's why venue pages are the best-kept secret in wedding SEO.
+That's why venue pages are the best-kept secret for wedding photographers. This guide is for photographers and videographers. If you own or market a venue, our guide to [SEO for wedding venues](/blog/seo-for-wedding-venues/) is written for you.
 
 ## Why they work
 

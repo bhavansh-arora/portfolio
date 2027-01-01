@@ -90,6 +90,8 @@ The first build isn't a new booking platform. It's one automation: each booking 
 
 Whoever builds it, make sure you get the source code, the accounts and your data. If the developer disappears, you should be able to hand everything to someone else. See website ownership explained (/blog/website-ownership-explained/); the same rules apply to software.
 
+If the tool you've outgrown is your CRM, our guide to custom CRM development (/blog/custom-crm-development/) covers when to build one and what drives the cost.
+
 ## What we build
 
 We build automations, AI chatbots, dashboards, portals, web apps and mobile apps for small businesses, with a fixed, written quote for each scope. CustomBotify, our own no-code AI chatbot builder, runs on software we wrote and maintain:

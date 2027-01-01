@@ -101,6 +101,8 @@ A custom CRM, or a custom layer on top of the tools you already use, pays off wh
 
 Start small. Build the one part that costs you the most time, such as enquiry-to-proposal or sourcing, prove it, then extend it. That's how we approach custom software and AI work (/services/software-development/): a fixed, written quote for a focused first version, and you own the code.
 
+For the wider picture, our guide to custom CRM development (/blog/custom-crm-development/) covers what a first version includes and what drives the cost.
+
 ## Frequently asked questions
 
 ### What is the best CRM for interior designers?

@@ -63,6 +63,8 @@ The CRM only works if the right people book. A coaching website that explains yo
 
 Often a few automations are enough: booking to CRM, payment to onboarding, package end to renewal reminder. Our client onboarding automation (/blog/client-onboarding-automation/) guide walks through one, and our custom software and AI (/services/software-development/) page shows what we build.
 
+Our guide to custom CRM development (/blog/custom-crm-development/) explains when building beats buying and what drives the cost.
+
 ## Frequently asked questions
 
 ### What is the best CRM for life coaches?

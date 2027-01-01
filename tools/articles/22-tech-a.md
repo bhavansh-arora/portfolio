@@ -257,6 +257,8 @@ If your process is unusual, or you're juggling several tools that don't talk to 
 
 [[work:custombotify,dancecart]]
 
+If several of these ideas point to one system, read our guide to [custom CRM development](/blog/custom-crm-development/).
+
 [[cta]]
 
 ## Keep the human touch

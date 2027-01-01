@@ -59,6 +59,8 @@ The CRM only works if the right people book. A coaching website that explains yo
 
 Often a few automations are enough: booking to CRM, payment to onboarding, package end to renewal reminder. Our [client onboarding automation](/blog/client-onboarding-automation/) guide walks through one, and our [custom software and AI](/services/software-development/) page shows what we build.
 
+Our guide to [custom CRM development](/blog/custom-crm-development/) explains when building beats buying and what drives the cost.
+
 [[cta]]
 
 ## Frequently asked questions
@@ -280,6 +282,8 @@ Real estate is the classic case: portal leads go cold within minutes, and many b
 ## How we can help
 
 We build [CRMs, automations and AI tools](/services/software-development/) for small businesses with Zapier, Make, n8n or custom code, and connect them to the website forms we build. A follow-up system usually starts with your enquiry form and one sequence, with a fixed, written quote before any work starts. Our [15 automation ideas](/blog/business-automation-ideas/) list has more ideas to build on.
+
+If your follow-up has outgrown off-the-shelf tools, see our guide to [custom CRM development](/blog/custom-crm-development/).
 
 [[cta]]
 

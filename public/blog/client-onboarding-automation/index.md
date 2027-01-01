@@ -71,6 +71,8 @@ Some all-in-one tools handle most steps on their own. If you use several tools, 
 
 Off-the-shelf tools and a few automations cover most small businesses. A custom onboarding portal makes sense when clients need to upload documents securely, approve things in stages, or see their project status in one place, or when your process has steps no tool supports. We build client portals, CRMs and automations (/services/software-development/) for small businesses, with a fixed, written quote before any work starts.
 
+When onboarding needs a client portal or your own records, our custom CRM development (/blog/custom-crm-development/) guide covers what a build involves.
+
 ## Frequently asked questions
 
 ### What is client onboarding automation?

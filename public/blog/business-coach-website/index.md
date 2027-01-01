@@ -50,7 +50,7 @@ Squarespace works for a simple site with booking, Kajabi suits coaches selling p
 
 ## Get found by business owners on Google
 
-Owners search for things like "business coach for contractors" or "leadership coach in [city]". A page for each niche or service, and articles that answer their questions, help you show up. See SEO for coaches (/blog/seo-for-coaches/), and if you coach senior leaders, executive coach websites (/blog/executive-coach-website/).
+Owners search for things like "business coach for contractors" or "leadership coach in [city]". A page for each niche or service, and articles that answer their questions, help you show up. Our guide to SEO for business coaches (/blog/seo-for-coaches/) covers this, and if you coach senior leaders, executive coach websites (/blog/executive-coach-website/).
 
 ## Frequently asked questions
 

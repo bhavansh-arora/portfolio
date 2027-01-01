@@ -251,7 +251,7 @@ desc: What website maintenance includes, what small businesses pay each month fo
 cat: strategy
 kw: website maintenance, website maintenance packages, web platform maintenance, website maintenance tips, website maintenance checklist, website maintenance cost, website upkeep, website updates and maintenance, small business website maintenance, hosting and website maintenance, website care plan
 takeaways: Maintenance covers security, backups, updates, performance and content | Static sites need very little upkeep; complex CMS and e-commerce sites need regular care | WordPress needs the most upkeep because of plugins | A 30-minute monthly check catches most problems early
-updated: 2026-12-24
+updated: 2027-01-01
 ---
 A website isn't finished at launch. Like a shop, it needs someone to sweep the floor, change the window display and make sure the lock works. The good news: for most small business sites, that's not much work, and you shouldn't be paying a fortune for it.
 
@@ -296,6 +296,10 @@ It depends heavily on how the site was built.
 | Custom web app | High | Quoted individually |
 
 This is one reason we build many client sites as fast static sites: there's no database to hack and no plugins to update, so upkeep is close to zero.
+
+## Website maintenance for small businesses
+
+For most small businesses, website maintenance comes down to four things: keep the software updated, keep a recent backup, check once a month that the site and its forms work, and keep your hours, prices and services current. How much of that you need to pay for depends on how your site was built, as the table above shows. A static or builder site needs little more than the 30-minute monthly check below. A WordPress site or an online store is worth a maintenance package, because updates and backups there are where things break.
 
 ## What a website maintenance package should include
 

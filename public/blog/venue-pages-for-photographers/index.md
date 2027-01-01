@@ -1,8 +1,8 @@
-# Venue Pages: The Most Underrated SEO Strategy for Wedding Photographers
+# Venue Pages for Wedding Photographers: How to Rank for Venue Searches
 
 Source: https://web.codebunny.net/blog/venue-pages-for-photographers/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmakers · 3 min read
+Published: 2026-11-16 · Updated: 2027-01-01 · Topic: Photographers & Filmmakers · 3 min read
 
 > How wedding photographers and videographers can use venue pages and real-wedding posts to rank on Google and reach couples who have already booked a venue.
 
@@ -14,7 +14,7 @@ Published: 2026-11-16 · Updated: 2026-11-16 · Topic: Photographers & Filmmaker
 
 A couple books their venue. That night, they type "Kualoa Ranch wedding photos" into Google to see what their day might look like. Whoever appears is talking to a couple with a date, a location and a budget, who haven't yet chosen a photographer.
 
-That's why venue pages are the best-kept secret in wedding SEO.
+That's why venue pages are the best-kept secret for wedding photographers. This guide is for photographers and videographers. If you own or market a venue, our guide to SEO for wedding venues (/blog/seo-for-wedding-venues/) is written for you.
 
 ## Why they work
 

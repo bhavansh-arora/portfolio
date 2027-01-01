@@ -351,7 +351,7 @@ Write every section in your own words. For help with the copy, see [coaching web
 
 ## Getting your coaching website found
 
-A great site still needs visitors. Give each service its own page, use the words clients search for in your titles and headings, and answer common client questions in articles. Our step-by-step guide to [SEO for coaches](/blog/seo-for-coaches/) covers it, including a 90-day plan.
+A great site still needs visitors. Give each service its own page, use the words clients search for in your titles and headings, and answer common client questions in articles. Our step-by-step [coaching SEO guide](/blog/seo-for-coaches/) covers it, including a 90-day plan and when to hire an SEO coach.
 
 ## Website builder or custom coaching website?
 

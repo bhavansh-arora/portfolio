@@ -99,6 +99,8 @@ A custom CRM, or a custom layer on top of the tools you already use, pays off wh
 
 Start small. Build the one part that costs you the most time, such as enquiry-to-proposal or sourcing, prove it, then extend it. That's how we approach [custom software and AI work](/services/software-development/): a fixed, written quote for a focused first version, and you own the code.
 
+For the wider picture, our guide to [custom CRM development](/blog/custom-crm-development/) covers what a first version includes and what drives the cost.
+
 [[cta]]
 
 ## Frequently asked questions
@@ -220,7 +222,7 @@ cat: tech
 kw: custom crm development, build a custom crm, custom crm for small business, how much does a custom crm cost, can i build my own crm, custom crm developers, custom crm with ai, custom crm for real estate
 takeaways: Most small businesses should start with an off-the-shelf CRM; custom pays off when your process is your advantage or your tools don't connect | The cost depends on users, stages, integrations, a client portal and AI features, not on the word CRM | Build the one part that costs you the most time first, then extend it | You should own the code and data, with no lock-in
 date: 2026-12-24
-updated: 2026-12-24
+updated: 2027-01-01
 ---
 **Building your own CRM is either the best software decision you make or an expensive detour. The difference is scope.** "Should we just build our own CRM?" comes up in almost every growing business. The sales team has outgrown the spreadsheet, the big CRMs feel like they were made for someone else, and every new seat costs more.
 
@@ -300,6 +302,15 @@ Keep a person in the loop for anything that commits you to a price or a promise.
 - **Interior designers:** enquiries, proposals, client approvals and sourcing per project. See our [CRM for interior designers](/blog/crm-for-interior-designers/) guide.
 - **Trades and contractors:** estimates, jobs, crews and photos from site. See [CRM for contractors](/blog/crm-for-contractors/).
 - **Solar installers:** surveys, proposals, approvals and installs. See [solar CRM software](/blog/solar-crm-software/).
+
+## Working with custom CRM developers
+
+Whoever builds your custom CRM software, ask for the same things:
+
+- **A fixed, written quote for each stage,** so you know the cost before work starts.
+- **A focused first version in weeks,** built around the part of your process that costs you the most time.
+- **Connections to the tools you already use,** such as Google Workspace, Stripe, accounting software, WhatsApp and email.
+- **Full ownership** of the source code, the database and every account, so there's no lock-in.
 
 ## How we build custom CRMs
 
@@ -710,6 +721,8 @@ Some all-in-one tools handle most steps on their own. If you use several tools, 
 ## When custom makes sense
 
 Off-the-shelf tools and a few automations cover most small businesses. A custom onboarding portal makes sense when clients need to upload documents securely, approve things in stages, or see their project status in one place, or when your process has steps no tool supports. We build [client portals, CRMs and automations](/services/software-development/) for small businesses, with a fixed, written quote before any work starts.
+
+When onboarding needs a client portal or your own records, our [custom CRM development](/blog/custom-crm-development/) guide covers what a build involves.
 
 [[cta]]
 

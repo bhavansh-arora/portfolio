@@ -51,7 +51,7 @@ WordPress gives you full control and the best blogging tools, which helps with S
 
 Builders get you online. A custom site earns its cost when:
 
-- **You want clients from Google,** not only from social media. Ranking takes pages written for what your clients search. See SEO for coaches (/blog/seo-for-coaches/).
+- **You want clients from Google,** not only from social media. Ranking takes pages written for what your clients search. Our coach SEO guide (/blog/seo-for-coaches/) shows how.
 - **Your site looks like every other coach's.** A popular template makes you blend in.
 - **Your offer needs explaining.** A named method, packages and a clear booking flow sell better when the site is built around them.
 

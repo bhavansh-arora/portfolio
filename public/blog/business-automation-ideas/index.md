@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/business-automation-ideas/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-11-16 · Updated: 2026-12-28 · Topic: Apps, AI & E-commerce · 3 min read
+Published: 2026-11-16 · Updated: 2026-12-28 · Topic: Apps, AI & E-commerce · 4 min read
 
 > 15 easy automation ideas for small businesses, from lead follow-up and booking to invoicing and reviews, with the tools to use and where to start this week.
 
@@ -126,6 +126,8 @@ Begin with lead response. It usually has the biggest impact on revenue.
 ## When off-the-shelf isn't enough
 
 If your process is unusual, or you're juggling several tools that don't talk to each other, a small piece of custom software can tie everything together: a dashboard, an internal tool or an integration built around how you work. That's part of our software development service (/services/software-development/).
+
+If several of these ideas point to one system, read our guide to custom CRM development (/blog/custom-crm-development/).
 
 ## Keep the human touch
 

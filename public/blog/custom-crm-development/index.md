@@ -2,7 +2,7 @@
 
 Source: https://web.codebunny.net/blog/custom-crm-development/
 Author: Bhavansh Arora, founder of Code Bunny (https://web.codebunny.net/about/)
-Published: 2026-12-24 · Updated: 2026-12-24 · Topic: Apps, AI & E-commerce · 5 min read
+Published: 2026-12-24 · Updated: 2027-01-01 · Topic: Apps, AI & E-commerce · 6 min read
 
 > When a custom CRM beats HubSpot or a no-code tool, what building one involves, what drives the cost and how to start small. A guide for small businesses.
 
@@ -90,6 +90,15 @@ Keep a person in the loop for anything that commits you to a price or a promise.
 - **Interior designers:** enquiries, proposals, client approvals and sourcing per project. See our CRM for interior designers (/blog/crm-for-interior-designers/) guide.
 - **Trades and contractors:** estimates, jobs, crews and photos from site. See CRM for contractors (/blog/crm-for-contractors/).
 - **Solar installers:** surveys, proposals, approvals and installs. See solar CRM software (/blog/solar-crm-software/).
+
+## Working with custom CRM developers
+
+Whoever builds your custom CRM software, ask for the same things:
+
+- **A fixed, written quote for each stage,** so you know the cost before work starts.
+- **A focused first version in weeks,** built around the part of your process that costs you the most time.
+- **Connections to the tools you already use,** such as Google Workspace, Stripe, accounting software, WhatsApp and email.
+- **Full ownership** of the source code, the database and every account, so there's no lock-in.
 
 ## How we build custom CRMs
 
